@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-11-27T15:30:54.452Z",
+   "fetchedAt": "2026-11-29T14:30:38.258Z",
    "cruises": [
     {
      "id": "bsg:adventsbrunch",
@@ -199,29 +199,6 @@
        "depart": "11:00",
        "to": "Biel/Bienne",
        "arrive": "14:00"
-      }
-     ]
-    },
-    {
-     "id": "bsg:raclette-schiff-aare",
-     "url": "https://www.bielersee.ch/events/event/raclette-schiff-aare",
-     "title": {
-      "de": "Raclette-Schiff Aare"
-     },
-     "description": {
-      "de": "Raclette und Winter gehören zusammen. Auf dem Schiff schmeckt ein Raclette besonders gut. Ein gemischter Salat, Kartoffeln und weitere Beilagen stehen zur Auswahl. Als Ergänzung können Sie einen gemischten Fleischteller mit Trockenfleisch, Rohschinken, Hobelspeck und Rauchwurst bestellen. Die Raclettefahrt ist auch als privates Extraschiff buchbar."
-     },
-     "price": {
-      "amount": 68,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-11-27",
-       "from": "Solothurn",
-       "depart": "19:00",
-       "to": "Solothurn",
-       "arrive": "22:00"
       }
      ]
     },
@@ -554,31 +531,8 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-11-28T14:28:53.749Z",
+   "fetchedAt": "2026-11-29T14:30:42.251Z",
    "cruises": [
-    {
-     "id": "lnm:Croisiere-Choucroute-Neuchatel",
-     "url": "https://www.lnm.ch/Evenement/Croisiere-Choucroute-Neuchatel",
-     "title": {
-      "fr": "Croisière Choucroute · Neuchâtel"
-     },
-     "description": {
-      "fr": "Le 29 novembre, éclipsez-vous le temps d'un midi et larguez les amarres pour une croisière gourmande au départ de Neuchâtel.\n\nInstallez-vous confortablement et laissez-vous tenter par une authentique choucroute maison, soigneusement concoctée par notre brigade. Une escale généreuse et réconfortante, suivie d'un nougat glacé tout en finesse à savourer face à la beauté des rives."
-     },
-     "price": {
-      "amount": 60,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-11-29",
-       "from": "Neuchâtel",
-       "depart": "12:15",
-       "to": "Neuchâtel",
-       "arrive": "14:15"
-      }
-     ]
-    },
     {
      "id": "lnm:Croisiere-Fondue-Neuchatel",
      "url": "https://www.lnm.ch/Evenement/Croisiere-Fondue-Neuchatel",
@@ -741,7 +695,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-11-28T14:29:23.138Z",
+   "fetchedAt": "2026-11-29T14:31:15.244Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -11109,7 +11063,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-11-28T14:30:19.828Z",
+   "fetchedAt": "2026-11-29T14:32:12.214Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -11971,47 +11925,6 @@
       "currency": "EUR"
      },
      "departures": [
-      {
-       "date": "2026-11-28",
-       "from": "Bregenz",
-       "depart": "12:00",
-       "to": "Mainau",
-       "arrive": "19:10",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "12:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "12:00"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "14:30"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "14:30"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "16:30"
-        },
-        {
-         "pier": "Mainau",
-         "time": "17:05"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "18:30"
-        },
-        {
-         "pier": "Mainau",
-         "time": "19:10"
-        }
-       ]
-      },
       {
        "date": "2026-12-05",
        "from": "Bregenz",
@@ -12952,7 +12865,8 @@
          "pier": "Bregenz",
          "time": "01:30"
         }
-       ]
+       ],
+       "soldOut": true
       }
      ]
     },
@@ -13613,7 +13527,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-11-28T14:31:13.190Z",
+   "fetchedAt": "2026-11-29T14:33:08.905Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -15080,23 +14994,6 @@
       "currency": "CHF"
      },
      "departures": [
-      {
-       "date": "2026-11-28",
-       "from": "Luzern",
-       "depart": "19:20",
-       "to": "Luzern",
-       "arrive": "21:45",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:20"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:45"
-        }
-       ]
-      },
       {
        "date": "2026-12-05",
        "from": "Luzern",
