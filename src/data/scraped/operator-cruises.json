@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-11-29T14:30:38.258Z",
+   "fetchedAt": "2026-11-30T17:21:55.550Z",
    "cruises": [
     {
      "id": "bsg:adventsbrunch",
@@ -18,13 +18,6 @@
       "currency": "CHF"
      },
      "departures": [
-      {
-       "date": "2026-11-29",
-       "from": "Biel/Bienne",
-       "depart": "09:30",
-       "to": "Biel/Bienne",
-       "arrive": "12:10"
-      },
       {
        "date": "2026-12-06",
        "from": "Biel/Bienne",
@@ -248,25 +241,6 @@
        "depart": "13:15",
        "to": "Biel/Bienne",
        "arrive": "15:55"
-      }
-     ]
-    },
-    {
-     "id": "bsg:seegottesdienst",
-     "url": "https://www.bielersee.ch/events/event/seegottesdienst",
-     "title": {
-      "de": "Seegottesdienst"
-     },
-     "description": {
-      "de": "In den Reben oberhalb von Ligerz und mitten in Twann stehen die beiden prominenten Kirchen am linken Bielerseeufer – Blickfänge auf jeder Schifffahrt und Wahrzeichen der Region. Die reformierte Kirchgemeinde Pilgerweg Bielersee – zu welcher die Kirchen gehören – sowie die Katholische Kirche Lyss-Seeland laden herzlich zum Gottesdienst auf dem See ein."
-     },
-     "departures": [
-      {
-       "date": "2026-11-29",
-       "from": "Biel/Bienne",
-       "depart": "09:30",
-       "to": "Biel/Bienne",
-       "arrive": "12:10"
       }
      ]
     },
@@ -531,7 +505,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-11-29T14:30:42.251Z",
+   "fetchedAt": "2026-11-30T17:22:00.145Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Fondue-Neuchatel",
@@ -695,7 +669,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-11-29T14:31:15.244Z",
+   "fetchedAt": "2026-11-30T17:22:40.751Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -1076,7 +1050,8 @@
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21781/74?lang=en"
+       "booking": "javascript:void(0);",
+       "soldOut": true
       },
       {
        "date": "2027-06-20",
@@ -2359,7 +2334,8 @@
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21781/68?lang=en"
+       "booking": "javascript:void(0);",
+       "soldOut": true
       },
       {
        "date": "2027-06-16",
@@ -4189,7 +4165,8 @@
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21781/67?lang=en"
+       "booking": "javascript:void(0);",
+       "soldOut": true
       },
       {
        "date": "2027-06-16",
@@ -6412,7 +6389,8 @@
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21781/87?lang=en"
+       "booking": "javascript:void(0);",
+       "soldOut": true
       },
       {
        "date": "2027-06-17",
@@ -8122,8 +8100,7 @@
        "depart": "19:00",
        "to": "Zug Schützenmatt",
        "arrive": "21:30",
-       "booking": "javascript:void(0);",
-       "soldOut": true
+       "booking": "https://reservation.zvb.ch/buchung/570/20177?lang=en"
       }
      ]
     },
@@ -9437,6 +9414,1238 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "00:30",
        "booking": "https://reservation.zvb.ch/buchung/594/21313?lang=en"
+      }
+     ]
+    },
+    {
+     "id": "sgz:rigi-queen-of-the-mountains",
+     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/rigi-queen-of-the-mountains/",
+     "title": {
+      "en": "Rigi – Queen of the Mountains"
+     },
+     "description": {
+      "en": "Valid from Monday to Saturday, excluding public holidays (6 May Ascension Day, 17 May Whit Monday, 1 August). Services included in the ticket Cruise from Zug Bahnhofsteg to Arth am See 1 coffee and 1 croissant during the cruise Bus ride from Arth am See to Arth-Goldau train station Day ticket for the Rigi Classic cheese on toast and a drink (PET, non-alcoholic) at the Bahnhöfli restaurant on Rigi Staffel"
+     },
+     "price": {
+      "amount": 134.4,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-04-19",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-20",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-22",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-23",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-27",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-28",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-29",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-04-30",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-01",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-03",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-04",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-05",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-08",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-10",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-12",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-13",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-14",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-15",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-18",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-19",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-20",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-22",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-25",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-28",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-29",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-05-31",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-01",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-02",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-03",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-04",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-05",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-08",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-09",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-10",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-12",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-14",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-16",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-17",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-18",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-19",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-22",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-23",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-25",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-28",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-29",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-06-30",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-01",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-02",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-03",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-05",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-06",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-08",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-09",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-10",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-12",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-13",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-14",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-15",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-16",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-17",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-19",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-20",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-22",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-23",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-27",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-28",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-29",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-30",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-07-31",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-02",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-03",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-04",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-05",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-06",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-09",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-10",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-12",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-13",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-14",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-16",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-17",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-18",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-19",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-20",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-23",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-25",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-27",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-28",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-30",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-08-31",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-01",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-02",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-03",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-04",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-06",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-08",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-09",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-10",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-13",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-14",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-15",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-16",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-17",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-18",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-20",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-22",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-23",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-25",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-27",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-28",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-29",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-09-30",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-01",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-02",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-04",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-05",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-06",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-08",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-09",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-12",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-13",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-14",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-15",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
+      },
+      {
+       "date": "2027-10-16",
+       "from": "Zug Bahnhofsteg",
+       "depart": "09:45",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "11:55",
+       "booking": "https://shop.rigi.ch/de/products/von-zug-auf-die-koenigin-der-berge?lang=en"
       }
      ]
     },
@@ -11063,7 +12272,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-11-29T14:32:12.214Z",
+   "fetchedAt": "2026-11-30T17:24:08.215Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -11841,23 +13050,6 @@
       "currency": "EUR"
      },
      "departures": [
-      {
-       "date": "2026-11-29",
-       "from": "Bregenz",
-       "depart": "10:45",
-       "to": "Bregenz",
-       "arrive": "12:45",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "10:45"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "12:45"
-        }
-       ]
-      },
       {
        "date": "2026-12-06",
        "from": "Bregenz",
@@ -12865,8 +14057,7 @@
          "pier": "Bregenz",
          "time": "01:30"
         }
-       ],
-       "soldOut": true
+       ]
       }
      ]
     },
@@ -12932,7 +14123,8 @@
          "pier": "Bregenz",
          "time": "01:00"
         }
-       ]
+       ],
+       "soldOut": true
       }
      ]
     },
@@ -13527,7 +14719,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-11-29T14:33:08.905Z",
+   "fetchedAt": "2026-11-30T17:24:59.082Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
