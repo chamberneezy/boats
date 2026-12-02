@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-11-30T17:21:55.550Z",
+   "fetchedAt": "2026-12-02T00:15:08.977Z",
    "cruises": [
     {
      "id": "bsg:adventsbrunch",
@@ -505,7 +505,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-11-30T17:22:00.145Z",
+   "fetchedAt": "2026-12-02T00:15:13.155Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Fondue-Neuchatel",
@@ -669,7 +669,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-11-30T17:22:40.751Z",
+   "fetchedAt": "2026-12-02T00:15:42.772Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -5389,8 +5389,7 @@
        "depart": "19:00",
        "to": "Zug Schützenmatt",
        "arrive": "21:30",
-       "booking": "javascript:void(0);",
-       "soldOut": true
+       "booking": "https://reservation.zvb.ch/buchung/590/21304?lang=en"
       },
       {
        "date": "2027-03-21",
@@ -5399,6 +5398,14 @@
        "to": "Zug Schützenmatt",
        "arrive": "16:30",
        "booking": "https://reservation.zvb.ch/buchung/621/22419?lang=en"
+      },
+      {
+       "date": "2027-04-17",
+       "from": "Zug Bahnhofsteg",
+       "depart": "19:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "21:30",
+       "booking": "https://reservation.zvb.ch/buchung/620/22454?lang=en"
       },
       {
        "date": "2027-05-20",
@@ -12272,7 +12279,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-11-30T17:24:08.215Z",
+   "fetchedAt": "2026-12-02T00:16:48.060Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -13478,23 +13485,31 @@
        "from": "Lindau",
        "depart": "18:50",
        "to": "Bregenz",
-       "arrive": "22:30",
+       "arrive": "22:40",
        "stops": [
         {
          "pier": "Lindau",
          "time": "18:50"
         },
         {
+         "pier": "Lindau",
+         "time": "19:00"
+        },
+        {
          "pier": "Bregenz",
-         "time": "19:40"
+         "time": "19:35"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "19:50"
         },
         {
          "pier": "Lindau",
-         "time": "21:55"
+         "time": "22:05"
         },
         {
          "pier": "Bregenz",
-         "time": "22:30"
+         "time": "22:40"
         }
        ]
       },
@@ -13503,23 +13518,31 @@
        "from": "Lindau",
        "depart": "18:50",
        "to": "Bregenz",
-       "arrive": "22:30",
+       "arrive": "22:40",
        "stops": [
         {
          "pier": "Lindau",
          "time": "18:50"
         },
         {
+         "pier": "Lindau",
+         "time": "19:00"
+        },
+        {
          "pier": "Bregenz",
-         "time": "19:40"
+         "time": "19:35"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "19:50"
         },
         {
          "pier": "Lindau",
-         "time": "21:55"
+         "time": "22:05"
         },
         {
          "pier": "Bregenz",
-         "time": "22:30"
+         "time": "22:40"
         }
        ]
       },
@@ -13528,23 +13551,31 @@
        "from": "Lindau",
        "depart": "18:50",
        "to": "Bregenz",
-       "arrive": "22:30",
+       "arrive": "22:40",
        "stops": [
         {
          "pier": "Lindau",
          "time": "18:50"
         },
         {
+         "pier": "Lindau",
+         "time": "19:00"
+        },
+        {
          "pier": "Bregenz",
-         "time": "19:40"
+         "time": "19:35"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "19:50"
         },
         {
          "pier": "Lindau",
-         "time": "21:55"
+         "time": "22:05"
         },
         {
          "pier": "Bregenz",
-         "time": "22:30"
+         "time": "22:40"
         }
        ]
       },
@@ -13553,23 +13584,31 @@
        "from": "Lindau",
        "depart": "18:50",
        "to": "Bregenz",
-       "arrive": "22:30",
+       "arrive": "22:40",
        "stops": [
         {
          "pier": "Lindau",
          "time": "18:50"
         },
         {
+         "pier": "Lindau",
+         "time": "19:00"
+        },
+        {
          "pier": "Bregenz",
-         "time": "19:40"
+         "time": "19:35"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "19:50"
         },
         {
          "pier": "Lindau",
-         "time": "21:55"
+         "time": "22:05"
         },
         {
          "pier": "Bregenz",
-         "time": "22:30"
+         "time": "22:40"
         }
        ]
       },
@@ -13578,23 +13617,31 @@
        "from": "Lindau",
        "depart": "18:50",
        "to": "Bregenz",
-       "arrive": "22:30",
+       "arrive": "22:40",
        "stops": [
         {
          "pier": "Lindau",
          "time": "18:50"
         },
         {
+         "pier": "Lindau",
+         "time": "19:00"
+        },
+        {
          "pier": "Bregenz",
-         "time": "19:40"
+         "time": "19:35"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "19:50"
         },
         {
          "pier": "Lindau",
-         "time": "21:55"
+         "time": "22:05"
         },
         {
          "pier": "Bregenz",
-         "time": "22:30"
+         "time": "22:40"
         }
        ]
       },
@@ -13603,23 +13650,31 @@
        "from": "Lindau",
        "depart": "18:50",
        "to": "Bregenz",
-       "arrive": "22:30",
+       "arrive": "22:40",
        "stops": [
         {
          "pier": "Lindau",
          "time": "18:50"
         },
         {
+         "pier": "Lindau",
+         "time": "19:00"
+        },
+        {
          "pier": "Bregenz",
-         "time": "19:40"
+         "time": "19:35"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "19:50"
         },
         {
          "pier": "Lindau",
-         "time": "21:55"
+         "time": "22:05"
         },
         {
          "pier": "Bregenz",
-         "time": "22:30"
+         "time": "22:40"
         }
        ]
       }
@@ -13990,6 +14045,188 @@
         {
          "pier": "Bregenz",
          "time": "14:00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vlines:murder-mystery-dinner-on-the-lake-2",
+     "url": "https://www.vorarlberg-lines.at/en/cruises/pleasure-cruises/murder-mystery-dinner-on-the-lake-2",
+     "title": {
+      "en": "Murder mystery dinner by Zimt and Zyankali in Lake Constance"
+     },
+     "description": {
+      "en": "Luxury. Power. Money. And a secret worth killing for."
+     },
+     "departures": [
+      {
+       "date": "2027-04-30",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-05-13",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-06-17",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-07-15",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-08-26",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-09-17",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-10-07",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-10-29",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-11-12",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-11-25",
+       "from": "Bregenz",
+       "depart": "19:30",
+       "to": "Bregenz",
+       "arrive": "22:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "19:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "22:30"
         }
        ]
       }
@@ -14719,7 +14956,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-11-30T17:24:59.082Z",
+   "fetchedAt": "2026-12-02T00:17:42.067Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
