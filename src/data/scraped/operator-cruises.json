@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-04T06:17:25.319Z",
+   "fetchedAt": "2026-12-05T14:40:08.594Z",
    "cruises": [
     {
      "id": "bsg:adventsbrunch",
@@ -505,31 +505,8 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-04T06:17:30.197Z",
+   "fetchedAt": "2026-12-05T14:40:12.522Z",
    "cruises": [
-    {
-     "id": "lnm:Croisiere-Fondue-Neuchatel",
-     "url": "https://www.lnm.ch/Evenement/Croisiere-Fondue-Neuchatel",
-     "title": {
-      "fr": "Croisière Fondue · Neuchâtel"
-     },
-     "description": {
-      "fr": "Et si vous vous offriez une parenthèse ultra-gourmande ?\n\nEn décembre, embarquez au départ de Neuchâtel pour une pause de midi hors du temps. Confortablement installé à bord, laissez-vous glisser le long des rives enneigées tout en partageant un authentique menu 3 plats.\n\nAu programme pour les petits et les grands : une salade croquante, une onctueuse fondue moitié-moitié au Gruyère de Sainte-Croix et une délicieuse meringue à la crème double pour terminer en beauté.\n\nChaleur, terroir et détente garantis."
-     },
-     "price": {
-      "amount": 69,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-05",
-       "from": "Neuchâtel",
-       "depart": "12:15",
-       "to": "Neuchâtel",
-       "arrive": "14:15"
-      }
-     ]
-    },
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
      "url": "https://www.lnm.ch/Evenement/Croisiere-Saint-Valentin-Neuchatel",
@@ -669,7 +646,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-04T06:17:58.702Z",
+   "fetchedAt": "2026-12-05T14:40:44.732Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -12263,7 +12240,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-04T06:19:03.392Z",
+   "fetchedAt": "2026-12-05T14:41:45.106Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -13466,39 +13443,6 @@
      },
      "departures": [
       {
-       "date": "2026-12-04",
-       "from": "Lindau",
-       "depart": "18:50",
-       "to": "Bregenz",
-       "arrive": "22:40",
-       "stops": [
-        {
-         "pier": "Lindau",
-         "time": "18:50"
-        },
-        {
-         "pier": "Lindau",
-         "time": "19:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "19:35"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "19:50"
-        },
-        {
-         "pier": "Lindau",
-         "time": "22:05"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "22:40"
-        }
-       ]
-      },
-      {
        "date": "2026-12-11",
        "from": "Lindau",
        "depart": "18:50",
@@ -13529,7 +13473,8 @@
          "pier": "Bregenz",
          "time": "22:40"
         }
-       ]
+       ],
+       "soldOut": true
       },
       {
        "date": "2026-12-18",
@@ -14446,7 +14391,8 @@
          "pier": "Bregenz",
          "time": "17:30"
         }
-       ]
+       ],
+       "soldOut": true
       },
       {
        "date": "2026-12-06",
@@ -14943,7 +14889,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-04T06:19:57.390Z",
+   "fetchedAt": "2026-12-05T14:42:44.863Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -16142,23 +16088,6 @@
       "currency": "CHF"
      },
      "departures": [
-      {
-       "date": "2026-12-04",
-       "from": "Luzern",
-       "depart": "19:20",
-       "to": "Luzern",
-       "arrive": "21:45",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:20"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:45"
-        }
-       ]
-      },
       {
        "date": "2026-12-11",
        "from": "Luzern",
