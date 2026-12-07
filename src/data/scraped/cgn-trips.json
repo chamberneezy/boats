@@ -1,6 +1,6 @@
 {
   "source": "https://qr.cgn.ch/",
-  "fetchedAt": "2026-12-06T14:28:36.846Z",
+  "fetchedAt": "2026-12-07T17:07:37.247Z",
   "routes": {
     "101": [["12:00","Yvoire"],["12:30","Hermance"],["12:35","Anières"],["13:25","Genève Mt-Blanc"],["13:35","Genève Eaux-Vives"],["14:05","Anières"],["14:10","Hermance"],["14:50","Yvoire"]],
     "102": [["14:10","St-Sulpice"],["14:55","Lausanne-Ouchy"],["15:13","St-Sulpice"]],
@@ -75,6 +75,8 @@
     "1156": [["21:05","Evian-les-Bains"],["21:40","Lausanne-Ouchy"]],
     "1161": [["21:45","Lausanne-Ouchy"],["22:20","Evian-les-Bains"]],
     "1162": [["22:25","Evian-les-Bains"],["23:00","Lausanne-Ouchy"]],
+    "1167": [["19:50","Lausanne-Ouchy"],["20:25","Evian-les-Bains"]],
+    "1168": [["20:35","Evian-les-Bains"],["21:10","Lausanne-Ouchy"]],
     "1186": [["06:42","Evian-les-Bains"],["07:17","Lausanne-Ouchy"]],
     "1197": [["17:10","Lausanne-Ouchy"],["17:45","Evian-les-Bains"]],
     "1201": [["04:35","Lausanne-Ouchy"],["05:25","Thonon-les-Bains"]],
