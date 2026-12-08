@@ -1,3 +1,3 @@
 # ZSG traffic-conditions check
 
-No change — last checked 2026-12-07T16:27:18.572Z. Matches the previous snapshot.
+No change — last checked 2026-12-08T16:02:19.509Z. Matches the previous snapshot.
