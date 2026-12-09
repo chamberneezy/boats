@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-07T17:28:45.486Z",
+   "fetchedAt": "2026-12-09T19:21:25.495Z",
    "cruises": [
     {
      "id": "bsg:buurebrunch-aare",
@@ -463,7 +463,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-07T17:28:49.578Z",
+   "fetchedAt": "2026-12-09T19:21:29.806Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -604,7 +604,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-07T17:29:23.183Z",
+   "fetchedAt": "2026-12-09T19:22:09.433Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -8018,8 +8018,7 @@
        "depart": "19:00",
        "to": "Zug Schützenmatt",
        "arrive": "21:30",
-       "booking": "javascript:void(0);",
-       "soldOut": true
+       "booking": "https://reservation.zvb.ch/buchung/570/20176?lang=en"
       },
       {
        "date": "2026-12-18",
@@ -12179,7 +12178,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-07T17:30:29.375Z",
+   "fetchedAt": "2026-12-09T19:23:17.772Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14243,39 +14242,6 @@
      ]
     },
     {
-     "id": "vlines:nicholas-ship-1",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/cruises/nicholas-ship-1",
-     "title": {
-      "en": "Nicholas Ship"
-     },
-     "description": {
-      "en": "Families can get in the mood for a contemplative time with a romantic St. Nicholas trip on the comfortably heated motor ship \"Vorarlberg\". While the ship sails from the port of Bregenz to Lochauer Kaiserstrand, you can enjoy the view. In Lochau, Nikolaus climbs up with servant Rupprecht, from where he goes from salon to salon to read a magical Christmas story. At the same time, Magic Paul begins the entertaining magic demonstrations in another salon. The impressive winter scenery of the places on the lake and especially of the Lindau harbor, which is illuminated for Christmas, as well as the beautifully decorated ship contribute to the fact that young and old feel comfortable on board. A quiet, leisurely trip on board the ship with an atmospheric program. Gastronomy with small snacks on the ship."
-     },
-     "price": {
-      "amount": 24,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2026-12-08",
-       "from": "Bregenz",
-       "depart": "15:00",
-       "to": "Bregenz",
-       "arrive": "17:30",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "15:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "17:30"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "vlines:oktoberfest-ship-1",
      "url": "https://www.vorarlberg-lines.at/en/cruises/pleasure-cruises/oktoberfest-ship-1",
      "title": {
@@ -14733,7 +14699,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-07T17:31:29.268Z",
+   "fetchedAt": "2026-12-09T19:24:18.136Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
