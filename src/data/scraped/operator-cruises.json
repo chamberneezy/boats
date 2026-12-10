@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-09T19:21:25.495Z",
+   "fetchedAt": "2026-12-10T21:16:08.428Z",
    "cruises": [
     {
      "id": "bsg:buurebrunch-aare",
@@ -47,29 +47,6 @@
        "depart": "09:30",
        "to": "Biel/Bienne",
        "arrive": "12:10"
-      }
-     ]
-    },
-    {
-     "id": "bsg:chateaubriand-schiff",
-     "url": "https://www.bielersee.ch/events/event/chateaubriand-schiff",
-     "title": {
-      "de": "Chateaubriand-Schiff"
-     },
-     "description": {
-      "de": "Unser Gastroteam verwöhnt Sie mit einer Chateaubriand-Platte mit Kartoffelgratin und einer Gemüseauswahl als Beilage. Zur Vorspeise wird ein Salat Maison an unserem Hausdressing serviert."
-     },
-     "price": {
-      "amount": 78,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-10",
-       "from": "Biel/Bienne",
-       "depart": "19:00",
-       "to": "Biel/Bienne",
-       "arrive": "22:00"
       }
      ]
     },
@@ -463,7 +440,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-09T19:21:29.806Z",
+   "fetchedAt": "2026-12-10T21:16:12.139Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -604,7 +581,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-09T19:22:09.433Z",
+   "fetchedAt": "2026-12-10T21:16:44.003Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -5377,6 +5354,78 @@
      ]
     },
     {
+     "id": "sgz:escape-game-en-1",
+     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/escape-game-en-1/",
+     "title": {
+      "en": "Escape game"
+     },
+     "description": {
+      "en": "The trip is divided into three parts: the first hour is all about food and drink; in the second hour, you’ll solve the puzzle. We’ll use the remaining time for the return journey to Zug. We’ll be happy to answer any questions you may have about the puzzle during the journey. How the game works: After instructions from the game master, the guessing begins. The case files are then handed over to the teams formed in advance (ideally 2-4 people per team). The teams have one hour to crack the code together. The game is mainly played at the table, where the case files are analysed to solve the case, and elements on the ship also contribute to the solution. A surprise awaits the winning team. The case file and the announcements during the game will be in German."
+     },
+     "price": {
+      "amount": 57,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-03-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "14:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "16:30",
+       "booking": "https://reservation.zvb.ch/buchung/621/22419?lang=en"
+      },
+      {
+       "date": "2027-04-17",
+       "from": "Zug Bahnhofsteg",
+       "depart": "19:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "21:30",
+       "booking": "https://reservation.zvb.ch/buchung/620/22454?lang=en"
+      },
+      {
+       "date": "2027-05-20",
+       "from": "Zug Bahnhofsteg",
+       "depart": "19:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "21:30",
+       "booking": "https://reservation.zvb.ch/buchung/620/22422?lang=en"
+      },
+      {
+       "date": "2027-10-16",
+       "from": "Zug Bahnhofsteg",
+       "depart": "19:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "21:30",
+       "booking": "https://reservation.zvb.ch/buchung/620/22423?lang=en"
+      },
+      {
+       "date": "2027-11-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "14:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "16:30",
+       "booking": "https://reservation.zvb.ch/buchung/621/22421?lang=en"
+      },
+      {
+       "date": "2027-11-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "19:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "21:30",
+       "booking": "https://reservation.zvb.ch/buchung/620/22424?lang=en"
+      },
+      {
+       "date": "2027-12-15",
+       "from": "Zug Bahnhofsteg",
+       "depart": "19:00",
+       "to": "Zug Schützenmatt",
+       "arrive": "21:30",
+       "booking": "https://reservation.zvb.ch/buchung/620/22425?lang=en"
+      }
+     ]
+    },
+    {
      "id": "sgz:evening-cruise",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/evening-cruise/",
      "title": {
@@ -9327,7 +9376,7 @@
       "en": "New Year's Eve Cruise with gala dinner"
      },
      "description": {
-      "en": "Learn more about the musician, Alma Cilurzo: www.almundart.ch"
+      "en": "Learn more about the musician, Adriana De Toffol: www.adrianadetoffol.ch"
      },
      "price": {
       "amount": 197,
@@ -10617,6 +10666,27 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "23:30",
        "booking": "https://reservation.zvb.ch/buchung/625/22434?lang=en"
+      }
+     ]
+    },
+    {
+     "id": "sgz:santa-brunch",
+     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/santa-brunch/",
+     "title": {
+      "en": "Santa brunch"
+     },
+     "price": {
+      "amount": 53.5,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-12-05",
+       "from": "Zug Bahnhofsteg",
+       "depart": "10:30",
+       "to": "Zug Schützenmatt",
+       "arrive": "12:30",
+       "booking": "https://reservation.zvb.ch/buchung/639/22456?lang=en"
       }
      ]
     },
@@ -12178,7 +12248,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-09T19:23:17.772Z",
+   "fetchedAt": "2026-12-10T21:17:47.836Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14204,7 +14274,8 @@
          "pier": "Bregenz",
          "time": "01:30"
         }
-       ]
+       ],
+       "soldOut": true
       }
      ]
     },
@@ -14699,7 +14770,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-09T19:24:18.136Z",
+   "fetchedAt": "2026-12-10T21:18:43.814Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
