@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-10T21:16:08.428Z",
+   "fetchedAt": "2026-12-11T22:19:54.984Z",
    "cruises": [
     {
      "id": "bsg:buurebrunch-aare",
@@ -163,13 +163,6 @@
       "currency": "CHF"
      },
      "departures": [
-      {
-       "date": "2026-12-11",
-       "from": "Biel/Bienne",
-       "depart": "19:00",
-       "to": "Biel/Bienne",
-       "arrive": "22:00"
-      },
       {
        "date": "2027-02-19",
        "from": "Biel/Bienne",
@@ -440,7 +433,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-10T21:16:12.139Z",
+   "fetchedAt": "2026-12-11T22:19:58.293Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -581,7 +574,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-10T21:16:44.003Z",
+   "fetchedAt": "2026-12-11T22:20:32.963Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -3467,6 +3460,38 @@
      ]
     },
     {
+     "id": "sgz:brunch-escape-en",
+     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/brunch-escape-en/",
+     "title": {
+      "en": "Brunch & Escape game"
+     },
+     "description": {
+      "en": "Start the day in style: a brunch cruise Enjoy the morning on Lake Zug and treat yourself to brunch to your heart’s content. A delicious buffet, a relaxing time on board and the beautiful views set the scene for a delightful experience. More about brunch In the afternoon, it’s all about combining clues and solving puzzles: the Escape cruise After a short break, it’s off to the Escape cruise. A mysterious case file is waiting to be solved. Discover clues, crack codes and work together to spot connections: only those who think cleverly and work together as a team will get closer to the solution, step by step. More about the Escape game"
+     },
+     "price": {
+      "amount": 82,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-03-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "10:30",
+       "to": "Zug Schützenmatt",
+       "arrive": "16:30",
+       "booking": "https://reservation.zvb.ch/buchung/638/22451?lang=en"
+      },
+      {
+       "date": "2027-11-21",
+       "from": "Zug Bahnhofsteg",
+       "depart": "10:30",
+       "to": "Zug Schützenmatt",
+       "arrive": "16:30",
+       "booking": "https://reservation.zvb.ch/buchung/638/22452?lang=en"
+      }
+     ]
+    },
+    {
      "id": "sgz:captains-dinner-en",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/captains-dinner-en/",
      "title": {
@@ -5284,78 +5309,6 @@
     {
      "id": "sgz:escape-game-en",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/escape-game-en/",
-     "title": {
-      "en": "Escape game"
-     },
-     "description": {
-      "en": "The trip is divided into three parts: the first hour is all about food and drink; in the second hour, you’ll solve the puzzle. We’ll use the remaining time for the return journey to Zug. We’ll be happy to answer any questions you may have about the puzzle during the journey. How the game works: After instructions from the game master, the guessing begins. The case files are then handed over to the teams formed in advance (ideally 2-4 people per team). The teams have one hour to crack the code together. The game is mainly played at the table, where the case files are analysed to solve the case, and elements on the ship also contribute to the solution. A surprise awaits the winning team. The case file and the announcements during the game will be in German."
-     },
-     "price": {
-      "amount": 57,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-03-21",
-       "from": "Zug Bahnhofsteg",
-       "depart": "14:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "16:30",
-       "booking": "https://reservation.zvb.ch/buchung/621/22419?lang=en"
-      },
-      {
-       "date": "2027-04-17",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/620/22454?lang=en"
-      },
-      {
-       "date": "2027-05-20",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/620/22422?lang=en"
-      },
-      {
-       "date": "2027-10-16",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/620/22423?lang=en"
-      },
-      {
-       "date": "2027-11-21",
-       "from": "Zug Bahnhofsteg",
-       "depart": "14:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "16:30",
-       "booking": "https://reservation.zvb.ch/buchung/621/22421?lang=en"
-      },
-      {
-       "date": "2027-11-26",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/620/22424?lang=en"
-      },
-      {
-       "date": "2027-12-15",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/620/22425?lang=en"
-      }
-     ]
-    },
-    {
-     "id": "sgz:escape-game-en-1",
-     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/escape-game-en-1/",
      "title": {
       "en": "Escape game"
      },
@@ -8067,7 +8020,8 @@
        "depart": "19:00",
        "to": "Zug Schützenmatt",
        "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/570/20176?lang=en"
+       "booking": "javascript:void(0);",
+       "soldOut": true
       },
       {
        "date": "2026-12-18",
@@ -12248,7 +12202,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-10T21:17:47.836Z",
+   "fetchedAt": "2026-12-11T22:21:30.538Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14770,7 +14724,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-10T21:18:43.814Z",
+   "fetchedAt": "2026-12-11T22:22:32.213Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -16516,141 +16470,6 @@
         {
          "pier": "Luzern",
          "time": "00:25"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sgv:spring-chinoise-ship",
-     "url": "https://webshop.lakelucerne.ch/en/stories/spring-chinoise-ship",
-     "title": {
-      "en": "Spring Chinoise Cruise"
-     },
-     "description": {
-      "en": "Celebrate spring on Lake Lucerne with a fondue chinoise cruise featuring Swiss meat, fresh asparagus, vegan options and seasonal specialities."
-     },
-     "price": {
-      "amount": 104,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-04-09",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-04-16",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-04-23",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-04-30",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-07",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-14",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-21",
-       "from": "Luzern",
-       "depart": "19:12",
-       "to": "Luzern",
-       "arrive": "21:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:47"
         }
        ]
       }
