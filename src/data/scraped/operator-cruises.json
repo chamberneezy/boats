@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-11T22:19:54.984Z",
+   "fetchedAt": "2026-12-12T20:59:46.326Z",
    "cruises": [
     {
      "id": "bsg:buurebrunch-aare",
@@ -433,7 +433,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-11T22:19:58.293Z",
+   "fetchedAt": "2026-12-12T20:59:50.081Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -574,7 +574,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-11T22:20:32.963Z",
+   "fetchedAt": "2026-12-12T21:00:24.792Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -8015,15 +8015,6 @@
      },
      "departures": [
       {
-       "date": "2026-12-11",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "javascript:void(0);",
-       "soldOut": true
-      },
-      {
        "date": "2026-12-18",
        "from": "Zug Bahnhofsteg",
        "depart": "19:00",
@@ -12202,7 +12193,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-11T22:21:30.538Z",
+   "fetchedAt": "2026-12-12T21:01:20.117Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -13345,40 +13336,6 @@
       "currency": "EUR"
      },
      "departures": [
-      {
-       "date": "2026-12-11",
-       "from": "Lindau",
-       "depart": "18:50",
-       "to": "Bregenz",
-       "arrive": "22:40",
-       "stops": [
-        {
-         "pier": "Lindau",
-         "time": "18:50"
-        },
-        {
-         "pier": "Lindau",
-         "time": "19:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "19:35"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "19:50"
-        },
-        {
-         "pier": "Lindau",
-         "time": "22:05"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "22:40"
-        }
-       ],
-       "soldOut": true
-      },
       {
        "date": "2026-12-18",
        "from": "Lindau",
@@ -14724,7 +14681,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-11T22:22:32.213Z",
+   "fetchedAt": "2026-12-12T21:02:14.243Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -15923,23 +15880,6 @@
       "currency": "CHF"
      },
      "departures": [
-      {
-       "date": "2026-12-11",
-       "from": "Luzern",
-       "depart": "19:20",
-       "to": "Luzern",
-       "arrive": "21:45",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:20"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:45"
-        }
-       ]
-      },
       {
        "date": "2026-12-18",
        "from": "Luzern",
