@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "retrieved": "2026-10-13",
-  "note": "Figures from each lake's English Wikipedia article (source). The sentences are our own wording of well-known facts; the owner reviews them before release. English only for now; add other languages as further keys beside \"en\". Never add a fact without a source.",
+  "note": "Figures from each lake's English Wikipedia article (source). The sentences are our own wording of well-known facts; the owner reviews them before release. Each fact is in English, German, French and Italian (\"en\", \"de\", \"fr\", \"it\"; Swiss Standard German, ss, never the sharp s); the apps show their language, Swiss German shows \"de\", else English. Never add a fact without a source, and never one without all four languages.",
   "lakes": {
     "lake-lucerne": {
       "areaKm2": 113.6,
@@ -13,13 +13,22 @@
       ],
       "facts": [
         {
-          "en": "Its German name, Vierwaldstättersee, means the lake of the four forest cantons: Uri, Schwyz, Unterwalden and Lucerne."
+          "en": "Its German name, Vierwaldstättersee, means the lake of the four forest cantons: Uri, Schwyz, Unterwalden and Lucerne.",
+          "de": "Der Name Vierwaldstättersee bedeutet See der vier Waldstätten: Uri, Schwyz, Unterwalden und Luzern.",
+          "fr": "Son nom allemand, Vierwaldstättersee, signifie lac des quatre cantons forestiers : Uri, Schwytz, Unterwald et Lucerne.",
+          "it": "Il suo nome tedesco, Vierwaldstättersee, significa lago dei quattro cantoni forestali: Uri, Svitto, Untervaldo e Lucerna."
         },
         {
-          "en": "The Rütli meadow on its shore is the traditional founding place of the Swiss Confederation."
+          "en": "The Rütli meadow on its shore is the traditional founding place of the Swiss Confederation.",
+          "de": "Die Rütliwiese an seinem Ufer gilt als Gründungsort der Schweizerischen Eidgenossenschaft.",
+          "fr": "La prairie du Grütli, sur sa rive, est le lieu de fondation traditionnel de la Confédération suisse.",
+          "it": "Il prato del Grütli, sulla sua riva, è il luogo tradizionale di fondazione della Confederazione svizzera."
         },
         {
-          "en": "The lake has several arms, so a boat from Luzern to Flüelen changes direction again and again."
+          "en": "The lake has several arms, so a boat from Luzern to Flüelen changes direction again and again.",
+          "de": "Der See hat mehrere Arme, deshalb ändert ein Schiff von Luzern nach Flüelen immer wieder die Richtung.",
+          "fr": "Le lac a plusieurs bras : un bateau de Luzern à Flüelen change donc sans cesse de direction.",
+          "it": "Il lago ha diversi bracci, quindi un battello da Luzern a Flüelen cambia direzione più e più volte."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Lucerne"
@@ -35,13 +44,22 @@
       ],
       "facts": [
         {
-          "en": "It is shared by Switzerland and France, and is one of the largest lakes in Western Europe."
+          "en": "It is shared by Switzerland and France, and is one of the largest lakes in Western Europe.",
+          "de": "Er gehört zur Schweiz und zu Frankreich und ist einer der grössten Seen Westeuropas.",
+          "fr": "Il est partagé entre la Suisse et la France et compte parmi les plus grands lacs d’Europe occidentale.",
+          "it": "È condiviso tra Svizzera e Francia ed è uno dei laghi più grandi dell’Europa occidentale."
         },
         {
-          "en": "The Rhône flows in at the eastern end and leaves the lake in Geneva."
+          "en": "The Rhône flows in at the eastern end and leaves the lake in Geneva.",
+          "de": "Die Rhone fliesst am östlichen Ende in den See und verlässt ihn in Genf.",
+          "fr": "Le Rhône s’y jette à l’extrémité est et quitte le lac à Genève.",
+          "it": "Il Rodano vi entra all’estremità orientale ed esce dal lago a Ginevra."
         },
         {
-          "en": "Chillon Castle stands on a rock at the water's edge near Montreux."
+          "en": "Chillon Castle stands on a rock at the water's edge near Montreux.",
+          "de": "Das Schloss Chillon steht bei Montreux auf einem Felsen direkt am Wasser.",
+          "fr": "Le château de Chillon se dresse sur un rocher au bord de l’eau, près de Montreux.",
+          "it": "Il castello di Chillon sorge su uno scoglio in riva al lago, vicino a Montreux."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Geneva"
@@ -56,13 +74,22 @@
       ],
       "facts": [
         {
-          "en": "The lake is long and narrow: about 40 km from end to end and only about 3 km wide."
+          "en": "The lake is long and narrow: about 40 km from end to end and only about 3 km wide.",
+          "de": "Der See ist lang und schmal: rund 40 km von einem Ende zum anderen und nur etwa 3 km breit.",
+          "fr": "Le lac est long et étroit : environ 40 km d’un bout à l’autre et seulement 3 km de large environ.",
+          "it": "Il lago è lungo e stretto: circa 40 km da un capo all’altro e solo 3 km circa di larghezza."
         },
         {
-          "en": "Its water leaves through the Limmat, in the middle of the city of Zurich."
+          "en": "Its water leaves through the Limmat, in the middle of the city of Zurich.",
+          "de": "Sein Wasser fliesst mitten in der Stadt Zürich durch die Limmat ab.",
+          "fr": "Ses eaux s’écoulent par la Limmat, en plein centre de la ville de Zurich.",
+          "it": "Le sue acque escono attraverso la Limmat, nel centro della città di Zurigo."
         },
         {
-          "en": "Ufenau and Lützelau are its two islands, near Rapperswil."
+          "en": "Ufenau and Lützelau are its two islands, near Rapperswil.",
+          "de": "Ufenau und Lützelau, beide nahe Rapperswil, sind seine zwei Inseln.",
+          "fr": "Ufenau et Lützelau, près de Rapperswil, sont ses deux îles.",
+          "it": "Ufenau e Lützelau, vicino a Rapperswil, sono le sue due isole."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Zurich"
@@ -77,13 +104,22 @@
       ],
       "facts": [
         {
-          "en": "The lake lies in three cantons: Zug, Schwyz and Lucerne."
+          "en": "The lake lies in three cantons: Zug, Schwyz and Lucerne.",
+          "de": "Der See liegt in drei Kantonen: Zug, Schwyz und Luzern.",
+          "fr": "Le lac s’étend sur trois cantons : Zoug, Schwytz et Lucerne.",
+          "it": "Il lago si trova in tre cantoni: Zugo, Svitto e Lucerna."
         },
         {
-          "en": "The Rigi rises directly from its southern shore."
+          "en": "The Rigi rises directly from its southern shore.",
+          "de": "Die Rigi steigt direkt von seinem Südufer auf.",
+          "fr": "Le Rigi s’élève directement depuis sa rive sud.",
+          "it": "Il Rigi si innalza direttamente dalla sua sponda meridionale."
         },
         {
-          "en": "The river Lorze flows both into and out of the lake."
+          "en": "The river Lorze flows both into and out of the lake.",
+          "de": "Die Lorze fliesst in den See hinein und auch wieder hinaus.",
+          "fr": "La Lorze s’y jette et en ressort aussi.",
+          "it": "Il fiume Lorze entra nel lago e ne esce anche."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Zug"
@@ -98,13 +134,22 @@
       ],
       "facts": [
         {
-          "en": "The Aare flows in from Lake Brienz and leaves the lake at Thun."
+          "en": "The Aare flows in from Lake Brienz and leaves the lake at Thun.",
+          "de": "Die Aare kommt vom Brienzersee her und verlässt den See in Thun.",
+          "fr": "L’Aar arrive du lac de Brienz et quitte le lac à Thoune.",
+          "it": "L’Aar arriva dal lago di Brienz ed esce dal lago a Thun."
         },
         {
-          "en": "The lake lies entirely in the canton of Bern, at the foot of the Bernese Alps."
+          "en": "The lake lies entirely in the canton of Bern, at the foot of the Bernese Alps.",
+          "de": "Der See liegt ganz im Kanton Bern, am Fuss der Berner Alpen.",
+          "fr": "Le lac se trouve entièrement dans le canton de Berne, au pied des Alpes bernoises.",
+          "it": "Il lago si trova interamente nel Canton Berna, ai piedi delle Alpi bernesi."
         },
         {
-          "en": "Thun and Spiez are its main towns."
+          "en": "Thun and Spiez are its main towns.",
+          "de": "Thun und Spiez sind seine wichtigsten Orte.",
+          "fr": "Thoune et Spiez sont ses principales localités.",
+          "it": "Thun e Spiez sono i suoi centri principali."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Thun"
@@ -119,13 +164,22 @@
       ],
       "facts": [
         {
-          "en": "For its size it is very deep: 260 m at the deepest point."
+          "en": "For its size it is very deep: 260 m at the deepest point.",
+          "de": "Für seine Grösse ist er sehr tief: 260 m an der tiefsten Stelle.",
+          "fr": "Pour sa taille, il est très profond : 260 m au point le plus profond.",
+          "it": "Per le sue dimensioni è molto profondo: 260 m nel punto più profondo."
         },
         {
-          "en": "Rivers from the glaciers carry fine rock flour into it, which gives the water its turquoise colour."
+          "en": "Rivers from the glaciers carry fine rock flour into it, which gives the water its turquoise colour.",
+          "de": "Flüsse aus den Gletschern tragen feines Gesteinsmehl in den See, das dem Wasser seine türkise Farbe gibt.",
+          "fr": "Les rivières venues des glaciers y charrient une fine farine de roche, qui donne à l’eau sa couleur turquoise.",
+          "it": "I fiumi che scendono dai ghiacciai vi portano una fine farina di roccia, che dà all’acqua il suo colore turchese."
         },
         {
-          "en": "The Giessbach falls drop towards the lake on its southern shore."
+          "en": "The Giessbach falls drop towards the lake on its southern shore.",
+          "de": "An seinem Südufer stürzen die Giessbachfälle zum See hinab.",
+          "fr": "Les chutes du Giessbach dévalent vers le lac sur sa rive sud.",
+          "it": "Le cascate del Giessbach scendono verso il lago sulla sua sponda meridionale."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Brienz"
@@ -140,13 +194,22 @@
       ],
       "facts": [
         {
-          "en": "It is the largest lake that lies entirely in Switzerland."
+          "en": "It is the largest lake that lies entirely in Switzerland.",
+          "de": "Er ist der grösste See, der ganz in der Schweiz liegt.",
+          "fr": "C’est le plus grand lac entièrement situé en Suisse.",
+          "it": "È il lago più grande situato interamente in Svizzera."
         },
         {
-          "en": "Canals link it to Lake Biel and Lake Murten, so boats pass between the three lakes."
+          "en": "Canals link it to Lake Biel and Lake Murten, so boats pass between the three lakes.",
+          "de": "Kanäle verbinden ihn mit dem Bielersee und dem Murtensee, so fahren Schiffe zwischen den drei Seen.",
+          "fr": "Des canaux le relient aux lacs de Bienne et de Morat : les bateaux passent ainsi d’un lac à l’autre.",
+          "it": "Dei canali lo collegano ai laghi di Bienne e di Morat, così i battelli passano da un lago all’altro."
         },
         {
-          "en": "Neuchâtel, Yverdon-les-Bains and Estavayer-le-Lac lie on its shores."
+          "en": "Neuchâtel, Yverdon-les-Bains and Estavayer-le-Lac lie on its shores.",
+          "de": "Neuchâtel, Yverdon-les-Bains und Estavayer-le-Lac liegen an seinen Ufern.",
+          "fr": "Neuchâtel, Yverdon-les-Bains et Estavayer-le-Lac se trouvent sur ses rives.",
+          "it": "Neuchâtel, Yverdon-les-Bains ed Estavayer-le-Lac si affacciano sulle sue rive."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Neuch%C3%A2tel"
@@ -161,13 +224,22 @@
       ],
       "facts": [
         {
-          "en": "St. Peter's Island, where Jean-Jacques Rousseau stayed in 1765, is its best-known place."
+          "en": "St. Peter's Island, where Jean-Jacques Rousseau stayed in 1765, is its best-known place.",
+          "de": "Die St. Petersinsel, wo sich Jean-Jacques Rousseau 1765 aufhielt, ist sein bekanntester Ort.",
+          "fr": "L’île Saint-Pierre, où Jean-Jacques Rousseau séjourna en 1765, en est le lieu le plus connu.",
+          "it": "L’isola di San Pietro, dove Jean-Jacques Rousseau soggiornò nel 1765, è il suo luogo più noto."
         },
         {
-          "en": "The lake lies on the language border: German is spoken on one side, French on the other."
+          "en": "The lake lies on the language border: German is spoken on one side, French on the other.",
+          "de": "Der See liegt an der Sprachgrenze: Auf der einen Seite spricht man Deutsch, auf der anderen Französisch.",
+          "fr": "Le lac se trouve sur la frontière linguistique : on parle allemand d’un côté et français de l’autre.",
+          "it": "Il lago si trova sul confine linguistico: da una parte si parla tedesco, dall’altra francese."
         },
         {
-          "en": "Vineyards cover the northern shore between Biel/Bienne and La Neuveville."
+          "en": "Vineyards cover the northern shore between Biel/Bienne and La Neuveville.",
+          "de": "Zwischen Biel/Bienne und La Neuveville bedecken Reben das Nordufer.",
+          "fr": "Entre Biel/Bienne et La Neuveville, les vignes couvrent la rive nord.",
+          "it": "Tra Biel/Bienne e La Neuveville, i vigneti ricoprono la sponda settentrionale."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Biel"
@@ -182,13 +254,22 @@
       ],
       "facts": [
         {
-          "en": "It is the smallest of the three lakes at the foot of the Jura."
+          "en": "It is the smallest of the three lakes at the foot of the Jura.",
+          "de": "Er ist der kleinste der drei Seen am Fuss des Juras.",
+          "fr": "C’est le plus petit des trois lacs au pied du Jura.",
+          "it": "È il più piccolo dei tre laghi ai piedi del Giura."
         },
         {
-          "en": "The Broye canal links it to Lake Neuchâtel."
+          "en": "The Broye canal links it to Lake Neuchâtel.",
+          "de": "Der Broyekanal verbindet ihn mit dem Neuenburgersee.",
+          "fr": "Le canal de la Broye le relie au lac de Neuchâtel.",
+          "it": "Il canale della Broye lo collega al lago di Neuchâtel."
         },
         {
-          "en": "The walled medieval town of Murten gives the lake its name."
+          "en": "The walled medieval town of Murten gives the lake its name.",
+          "de": "Das ummauerte mittelalterliche Städtchen Murten gibt dem See seinen Namen.",
+          "fr": "La petite ville médiévale fortifiée de Morat donne son nom au lac.",
+          "it": "La cittadina medievale fortificata di Morat dà il nome al lago."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Morat"
@@ -205,13 +286,22 @@
       ],
       "facts": [
         {
-          "en": "Three countries share the lake: Switzerland, Germany and Austria."
+          "en": "Three countries share the lake: Switzerland, Germany and Austria.",
+          "de": "Drei Länder teilen sich den See: die Schweiz, Deutschland und Österreich.",
+          "fr": "Trois pays se partagent le lac : la Suisse, l’Allemagne et l’Autriche.",
+          "it": "Tre paesi si dividono il lago: Svizzera, Germania e Austria."
         },
         {
-          "en": "The Rhine flows in near Bregenz and leaves the lake again on its way to the Rhine Falls."
+          "en": "The Rhine flows in near Bregenz and leaves the lake again on its way to the Rhine Falls.",
+          "de": "Der Rhein fliesst bei Bregenz in den See und verlässt ihn wieder auf seinem Weg zum Rheinfall.",
+          "fr": "Le Rhin s’y jette près de Bregenz et en ressort en direction des chutes du Rhin.",
+          "it": "Il Reno vi entra vicino a Bregenz e ne riesce diretto alle cascate del Reno."
         },
         {
-          "en": "Mainau, Reichenau and Lindau are its best-known islands."
+          "en": "Mainau, Reichenau and Lindau are its best-known islands.",
+          "de": "Mainau, Reichenau und Lindau sind seine bekanntesten Inseln.",
+          "fr": "Mainau, Reichenau et Lindau sont ses îles les plus connues.",
+          "it": "Mainau, Reichenau e Lindau sono le sue isole più note."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Constance"
@@ -227,13 +317,22 @@
       ],
       "facts": [
         {
-          "en": "The lake winds between Switzerland and Italy."
+          "en": "The lake winds between Switzerland and Italy.",
+          "de": "Der See schlängelt sich zwischen der Schweiz und Italien hindurch.",
+          "fr": "Le lac serpente entre la Suisse et l’Italie.",
+          "it": "Il lago si snoda tra Svizzera e Italia."
         },
         {
-          "en": "Campione d'Italia, on its shore, is Italian territory surrounded by Switzerland."
+          "en": "Campione d'Italia, on its shore, is Italian territory surrounded by Switzerland.",
+          "de": "Campione d’Italia an seinem Ufer ist italienisches Gebiet, ganz von der Schweiz umgeben.",
+          "fr": "Campione d’Italia, sur sa rive, est un territoire italien entouré par la Suisse.",
+          "it": "Campione d’Italia, sulla sua riva, è territorio italiano circondato dalla Svizzera."
         },
         {
-          "en": "A causeway at Melide carries the road and the railway across the lake."
+          "en": "A causeway at Melide carries the road and the railway across the lake.",
+          "de": "Bei Melide führt ein Damm Strasse und Bahn über den See.",
+          "fr": "À Melide, une digue porte la route et le chemin de fer d’une rive à l’autre.",
+          "it": "A Melide il ponte-diga porta la strada e la ferrovia da una sponda all’altra del lago."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Lugano"
@@ -249,13 +348,22 @@
       ],
       "facts": [
         {
-          "en": "Its shore, at 193 m above sea level, is the lowest point in Switzerland."
+          "en": "Its shore, at 193 m above sea level, is the lowest point in Switzerland.",
+          "de": "Sein Ufer liegt auf 193 m ü. M. und ist der tiefste Punkt der Schweiz.",
+          "fr": "Sa rive, à 193 m d’altitude, est le point le plus bas de Suisse.",
+          "it": "La sua riva, a 193 m sul livello del mare, è il punto più basso della Svizzera."
         },
         {
-          "en": "Only the northern end is Swiss; most of the lake lies in Italy."
+          "en": "Only the northern end is Swiss; most of the lake lies in Italy.",
+          "de": "Nur das nördliche Ende ist schweizerisch; der grösste Teil des Sees liegt in Italien.",
+          "fr": "Seule l’extrémité nord est suisse ; la plus grande partie du lac se trouve en Italie.",
+          "it": "Solo l’estremità settentrionale è svizzera; la maggior parte del lago si trova in Italia."
         },
         {
-          "en": "The Brissago Islands, near the Swiss shore, hold a botanical garden."
+          "en": "The Brissago Islands, near the Swiss shore, hold a botanical garden.",
+          "de": "Auf den Brissago-Inseln nahe dem Schweizer Ufer liegt ein botanischer Garten.",
+          "fr": "Les îles de Brissago, près de la rive suisse, abritent un jardin botanique.",
+          "it": "Le Isole di Brissago, vicino alla sponda svizzera, ospitano un giardino botanico."
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Maggiore"
