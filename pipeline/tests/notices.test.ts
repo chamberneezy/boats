@@ -56,3 +56,9 @@ test('a notice shows on its lake on the days it covers, and nowhere else', () =>
   assert.deepEqual(activeNotices([notice], 'lake-geneva', '2026-10-20'), []);
   assert.deepEqual(activeNotices([open], 'lake-zurich', '2027-06-01').map((n) => n.id), ['open']);
 });
+
+test('every notice is in German, French and Italian too (the apps are)', () => {
+  for (const notice of readNotices().notices) {
+    for (const lang of ['de', 'fr', 'it'] as const) assert.ok(notice.i18n?.[lang], `${notice.id}: add i18n.${lang} (title and details)`);
+  }
+});

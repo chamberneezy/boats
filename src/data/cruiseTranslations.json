@@ -1,0 +1,1005 @@
+{
+  "note": "Reviewed German, French and Italian versions of special cruises' English titles and descriptions, keyed by the English text (as in the published cruises package). pipeline/build-cruises.ts fills them in at publish time; an operator's own text in a language always wins, so a language the operator writes is left out here. Drafts for the owner's review (2026-12-13). npm run test:data fails when a scraped cruise lacks a language.",
+  "titles": {
+    "Brunch Cruise": {
+      "de": "Brunchfahrt",
+      "fr": "Croisière brunch",
+      "it": "Crociera brunch"
+    },
+    "Fondue Chinoise Steamboat": {
+      "de": "Fondue-Chinoise-Dampfschiff",
+      "fr": "Vapeur fondue chinoise",
+      "it": "Fondue chinoise sul battello a vapore"
+    },
+    "Fondue and Raclette Steamboat": {
+      "de": "Fondue- und Raclette-Dampfschiff",
+      "fr": "Vapeur fondue et raclette",
+      "it": "Fondue e raclette sul battello a vapore"
+    },
+    "Chinoise Cruise on Christmas Eve": {
+      "de": "Chinoise-Fahrt an Heiligabend",
+      "fr": "Croisière chinoise du réveillon de Noël",
+      "it": "Crociera chinoise alla vigilia di Natale"
+    },
+    "New Year’s Eve Gala Cruise": {
+      "de": "Silvester-Galafahrt",
+      "fr": "Croisière de gala de la Saint-Sylvestre",
+      "it": "Crociera di gala di San Silvestro"
+    },
+    "New Year’s Eve Fondue Chinoise Cruise": {
+      "de": "Silvester-Fondue-Chinoise-Fahrt",
+      "fr": "Croisière fondue chinoise de la Saint-Sylvestre",
+      "it": "Crociera fondue chinoise di San Silvestro"
+    },
+    "New Year’s Eve Raclette Cruise": {
+      "de": "Silvester-Raclette-Fahrt",
+      "fr": "Croisière raclette de la Saint-Sylvestre",
+      "it": "Crociera raclette di San Silvestro"
+    },
+    "New Year’s Eve Mexican Night with DJ Theo": {
+      "de": "Silvester: Mexikanische Nacht mit DJ Theo",
+      "fr": "Soirée mexicaine de la Saint-Sylvestre avec DJ Theo",
+      "it": "Notte messicana di San Silvestro con DJ Theo"
+    },
+    "New Year’s Magic with Fireworks": {
+      "de": "Neujahrszauber mit Feuerwerk",
+      "fr": "Magie du Nouvel An avec feu d’artifice",
+      "it": "Magia di Capodanno con fuochi d'artificio"
+    },
+    "Fairy tale ship with Jolanda Steiner | in german": {
+      "de": "Märchenschiff mit Jolanda Steiner | auf Deutsch",
+      "fr": "Bateau des contes avec Jolanda Steiner | en allemand",
+      "it": "Battello delle fiabe con Jolanda Steiner | in tedesco"
+    },
+    "Lilu Fondue Cruise": {
+      "de": "Lilu-Fondue-Fahrt",
+      "fr": "Croisière fondue Lilu",
+      "it": "Crociera fondue Lilu"
+    },
+    "Breakfast cruise": {
+      "de": "Frühstücksfahrt",
+      "fr": "Croisière petit-déjeuner",
+      "it": "Crociera con colazione"
+    },
+    "Mother's Day on Lake Lucerne": {
+      "de": "Muttertag auf dem Vierwaldstättersee",
+      "fr": "Fête des mères sur le lac des Quatre-Cantons",
+      "it": "Festa della mamma sul lago dei Quattro Cantoni"
+    },
+    "1 August with a 3-course meal on a motor vessel": {
+      "de": "1. August mit 3-Gang-Menü auf dem Motorschiff",
+      "fr": "1er août avec menu en 3 services sur un bateau à moteur",
+      "it": "1° agosto con menu di 3 portate su una motonave"
+    },
+    "1 August with a 3-course meal on a steamboat": {
+      "de": "1. August mit 3-Gang-Menü auf dem Dampfschiff",
+      "fr": "1er août avec menu en 3 services sur un bateau à vapeur",
+      "it": "1° agosto con menu di 3 portate su un battello a vapore"
+    },
+    "1st August with or without Table Reservation": {
+      "de": "1. August mit oder ohne Tischreservation",
+      "fr": "1er août avec ou sans réservation de table",
+      "it": "1° agosto con o senza tavolo riservato"
+    },
+    "Thai Cruise": {
+      "de": "Thai-Fahrt",
+      "fr": "Croisière thaïe",
+      "it": "Crociera thailandese"
+    },
+    "Craft ship for children | in german": {
+      "de": "Bastelschiff für Kinder | auf Deutsch",
+      "fr": "Bateau bricolage pour enfants | en allemand",
+      "it": "Battello dei lavoretti per bambini | in tedesco"
+    },
+    "Brunch buffet (low season)": {
+      "de": "Brunchbuffet (Nebensaison)",
+      "fr": "Buffet brunch (basse saison)",
+      "it": "Brunch a buffet (bassa stagione)"
+    },
+    "Fondue Chinoise": {
+      "de": "Fondue Chinoise",
+      "fr": "Fondue chinoise",
+      "it": "Fondue chinoise"
+    },
+    "Lightboat": {
+      "de": "Lichterschiff",
+      "fr": "Lightboat",
+      "it": "Lightboat"
+    },
+    "New Year's Eve Cruise with gala dinner": {
+      "de": "Silvesterfahrt mit Galadinner",
+      "fr": "Croisière de la Saint-Sylvestre avec souper de gala",
+      "it": "Crociera di San Silvestro con cena di gala"
+    },
+    "Mafia dinner": {
+      "de": "Mafia-Dinner",
+      "fr": "Souper mafia",
+      "it": "Cena con delitto a tema mafia"
+    },
+    "Brunch & Escape game": {
+      "de": "Brunch & Escape Game",
+      "fr": "Brunch et Escape game",
+      "it": "Brunch ed escape game"
+    },
+    "Escape game": {
+      "de": "Escape Game",
+      "fr": "Escape game",
+      "it": "Escape game"
+    },
+    "Easter brunch": {
+      "de": "Osterbrunch",
+      "fr": "Brunch de Pâques",
+      "it": "Brunch di Pasqua"
+    },
+    "Captain’s Dinner": {
+      "de": "Kapitänsdinner",
+      "fr": "Souper du capitaine",
+      "it": "Cena del capitano"
+    },
+    "Whitsun brunch": {
+      "de": "Pfingstbrunch",
+      "fr": "Brunch de Pentecôte",
+      "it": "Brunch di Pentecoste"
+    },
+    "Adventure cruise": {
+      "de": "Abenteuerfahrt",
+      "fr": "Croisière aventure",
+      "it": "Crociera avventura"
+    },
+    "Aperitif Hit": {
+      "de": "Apéro-Hit",
+      "fr": "Apéro Hit",
+      "it": "Aperitivo Hit"
+    },
+    "Dessert cruise": {
+      "de": "Dessertfahrt",
+      "fr": "Croisière dessert",
+      "it": "Crociera dessert"
+    },
+    "Sunset barbecue": {
+      "de": "Grillabend bei Sonnenuntergang",
+      "fr": "Barbecue au coucher du soleil",
+      "it": "Barbecue al tramonto"
+    },
+    "Evening cruise": {
+      "de": "Abendfahrt",
+      "fr": "Croisière du soir",
+      "it": "Crociera serale"
+    },
+    "Salsa cruise with crash-course in dancing": {
+      "de": "Salsa-Fahrt mit Tanz-Crashkurs",
+      "fr": "Croisière salsa avec cours de danse express",
+      "it": "Crociera salsa con corso lampo di ballo"
+    },
+    "80s party": {
+      "de": "80er-Party",
+      "fr": "Soirée années 80",
+      "it": "Festa anni '80"
+    },
+    "Afterwork presented by ZugerKB": {
+      "de": "Afterwork, präsentiert von der ZugerKB",
+      "fr": "Afterwork présenté par la ZugerKB",
+      "it": "Afterwork presentato da ZugerKB"
+    },
+    "1 August cruise": {
+      "de": "1.-August-Fahrt",
+      "fr": "Croisière du 1er août",
+      "it": "Crociera del 1° agosto"
+    },
+    "10 years of Classic Rock Boat": {
+      "de": "10 Jahre Classic Rock Boat",
+      "fr": "10 ans du Classic Rock Boat",
+      "it": "10 anni di Classic Rock Boat"
+    },
+    "Dancing Queens": {
+      "de": "Dancing Queens",
+      "fr": "Dancing Queens",
+      "it": "Dancing Queens"
+    },
+    "Starry Night Cruise": {
+      "de": "Sternennacht-Fahrt",
+      "fr": "Croisière nuit étoilée",
+      "it": "Crociera sotto le stelle"
+    },
+    "Santa brunch": {
+      "de": "Samichlaus-Brunch",
+      "fr": "Brunch avec le Père Noël",
+      "it": "Brunch con Babbo Natale"
+    },
+    "Festival of Lights · Neuchâtel ↔ Murten · With a meal": {
+      "de": "Licht-Festival · Neuchâtel ↔ Murten · Mit Essen",
+      "it": "Festival delle luci · Neuchâtel ↔ Murten · Con pasto"
+    },
+    "Festival of Lights · Neuchâtel ↔ Murten · Without a meal": {
+      "de": "Licht-Festival · Neuchâtel ↔ Murten · Ohne Essen",
+      "it": "Festival delle luci · Neuchâtel ↔ Murten · Senza pasto"
+    },
+    "New Year's Eve gala cruise": {
+      "fr": "Croisière Gala de la Saint-Sylvestre",
+      "it": "Crociera di gala di San Silvestro"
+    },
+    "New Year's Eve chateaubriand boat": {
+      "fr": "Bateau Saint-Sylvestre Chateaubriand",
+      "it": "Battello chateaubriand di San Silvestro"
+    },
+    "New Year's Eve fondue chinoise boat": {
+      "fr": "Bateau Fondue chinoise Sylvestre",
+      "it": "Battello fondue chinoise di San Silvestro"
+    },
+    "New Year's Eve boat on the Aare": {
+      "fr": "Bateau Saint-Sylvestre Aar",
+      "it": "Battello di San Silvestro sull'Aar"
+    },
+    "Valentine's cruise on the Aare": {
+      "fr": "Saint-Valentin Aar",
+      "it": "Crociera di San Valentino sull'Aar"
+    },
+    "Valentine's cruise on Lake Biel": {
+      "fr": "Saint-Valentin Lac de Bienne",
+      "it": "Crociera di San Valentino sul lago di Bienne"
+    },
+    "Raclette boat on Lake Biel": {
+      "fr": "Bateau Raclette Lac de Bienne",
+      "it": "Battello raclette sul lago di Bienne"
+    },
+    "Full moon fondue boat": {
+      "fr": "Bateau Fondue Pleine lune",
+      "it": "Battello fondue di luna piena"
+    },
+    "Treberwurst boat on Lake Biel": {
+      "fr": "Bateau Saucisse au marc Lac de Bienne",
+      "it": "Battello Treberwurst sul lago di Bienne"
+    },
+    "Treberwurst boat on the Aare": {
+      "fr": "Bateau Saucisse au marc Aar",
+      "it": "Battello Treberwurst sull'Aar"
+    },
+    "Games boat on Lake Biel": {
+      "fr": "Bateau-jeux Lac de Bienne",
+      "it": "Battello dei giochi sul lago di Bienne"
+    },
+    "Farmers' brunch on the Aare": {
+      "fr": "Brunch paysan Aar",
+      "it": "Brunch contadino sull'Aar"
+    },
+    "Easter brunch on the Aare": {
+      "fr": "Brunch de Pâques Aar",
+      "it": "Brunch di Pasqua sull'Aar"
+    },
+    "Easter brunch on Lake Biel": {
+      "fr": "Brunch de Pâques Lac de Bienne",
+      "it": "Brunch di Pasqua sul lago di Bienne"
+    },
+    "Winemakers' boat": {
+      "fr": "Bateau Vignerons",
+      "it": "Battello dei viticoltori"
+    },
+    "Mexican evening on Lake Biel": {
+      "fr": "Soirée mexicaine Lac de Bienne",
+      "it": "Serata messicana sul lago di Bienne"
+    },
+    "Mexican evening on the Aare": {
+      "fr": "Soirée mexicaine Aar",
+      "it": "Serata messicana sull'Aar"
+    },
+    "Christmas Brunch": {
+      "de": "Weihnachtsbrunch",
+      "fr": "Brunch de Noël",
+      "it": "Brunch di Natale"
+    },
+    "Fondue Cruise": {
+      "de": "Fondue-Fahrt",
+      "fr": "Croisière fondue",
+      "it": "Crociera fondue"
+    },
+    "Christmas cruises": {
+      "de": "Weihnachtsfahrten",
+      "fr": "Croisières de Noël",
+      "it": "Crociere di Natale"
+    },
+    "New Year's Eve Gala MS Austria": {
+      "de": "Silvester-Gala MS Austria",
+      "fr": "Gala de la Saint-Sylvestre MS Austria",
+      "it": "Gala di San Silvestro sulla MS Austria"
+    },
+    "New Year's Eve All-inclusive": {
+      "de": "Silvester All-inclusive",
+      "fr": "Saint-Sylvestre tout compris",
+      "it": "San Silvestro all-inclusive"
+    },
+    "New Year's Eve Dinner Deluxe": {
+      "de": "Silvester-Dinner Deluxe",
+      "fr": "Souper de la Saint-Sylvestre Deluxe",
+      "it": "Cena di San Silvestro Deluxe"
+    },
+    "New Year's Eve Gala MS Vorarlberg": {
+      "de": "Silvester-Gala MS Vorarlberg",
+      "fr": "Gala de la Saint-Sylvestre MS Vorarlberg",
+      "it": "Gala di San Silvestro sulla MS Vorarlberg"
+    },
+    "New Year's Eve Gala MS Sonnenkönigin": {
+      "de": "Silvester-Gala MS Sonnenkönigin",
+      "fr": "Gala de la Saint-Sylvestre MS Sonnenkönigin",
+      "it": "Gala di San Silvestro sulla MS Sonnenkönigin"
+    },
+    "New Year's Brunch": {
+      "de": "Neujahrsbrunch",
+      "fr": "Brunch du Nouvel An",
+      "it": "Brunch di Capodanno"
+    },
+    "Captain´s Brunch": {
+      "de": "Kapitänsbrunch",
+      "fr": "Brunch du capitaine",
+      "it": "Brunch del capitano"
+    },
+    "54th Star Fleet Cruise": {
+      "de": "54. Sternfahrt",
+      "fr": "54e croisière en étoile de la flotte",
+      "it": "54ª crociera a stella della flotta"
+    },
+    "Murder mystery dinner by Zimt and Zyankali in Lake Constance": {
+      "de": "Krimidinner von Zimt und Zyankali auf dem Bodensee",
+      "fr": "Souper-enquête de Zimt und Zyankali sur le lac de Constance",
+      "it": "Cena con delitto di Zimt and Zyankali sul lago di Costanza"
+    },
+    "ABBA DINNER SHOW on Lake Constance": {
+      "de": "ABBA DINNER SHOW auf dem Bodensee",
+      "fr": "Souper-spectacle ABBA sur le lac de Constance",
+      "it": "ABBA DINNER SHOW sul lago di Costanza"
+    },
+    "Mother's Day Tour": {
+      "de": "Muttertagsfahrt",
+      "fr": "Croisière de la fête des mères",
+      "it": "Giro per la festa della mamma"
+    },
+    "Mother's Day Cruise MS Sonnenkönigin": {
+      "de": "Muttertagsfahrt MS Sonnenkönigin",
+      "fr": "Croisière de la fête des mères MS Sonnenkönigin",
+      "it": "Crociera per la festa della mamma sulla MS Sonnenkönigin"
+    },
+    "Afternoon Mother´s Day tour with coffee and cake": {
+      "de": "Muttertagsfahrt am Nachmittag mit Kaffee und Kuchen",
+      "fr": "Fête des mères l’après-midi, café et gâteau",
+      "it": "Giro pomeridiano per la festa della mamma con caffè e torta"
+    },
+    "Italian Evening Deluxe": {
+      "de": "Italienischer Abend Deluxe",
+      "fr": "Soirée italienne Deluxe",
+      "it": "Serata italiana Deluxe"
+    },
+    "Barbecue Ship": {
+      "de": "Grillschiff",
+      "fr": "Bateau barbecue",
+      "it": "Battello del barbecue"
+    },
+    "Barbecue Ship Deluxe": {
+      "de": "Grillschiff Deluxe",
+      "fr": "Bateau barbecue Deluxe",
+      "it": "Battello del barbecue Deluxe"
+    },
+    "Vintage Night": {
+      "de": "Vintage Night",
+      "fr": "Soirée vintage",
+      "it": "Serata vintage"
+    },
+    "White Night Constance": {
+      "de": "Weisse Nacht Konstanz",
+      "fr": "Nuit blanche à Constance",
+      "it": "Notte bianca a Costanza"
+    },
+    "White Night Bregenz": {
+      "de": "Weisse Nacht Bregenz",
+      "fr": "Nuit blanche à Bregenz",
+      "it": "Notte bianca a Bregenz"
+    },
+    "Fireworks Friedrichshafen": {
+      "de": "Feuerwerk Friedrichshafen",
+      "fr": "Feu d’artifice à Friedrichshafen",
+      "it": "Fuochi d'artificio a Friedrichshafen"
+    },
+    "Royal Brunch": {
+      "de": "Royal Brunch",
+      "fr": "Brunch royal",
+      "it": "Brunch reale"
+    },
+    "Oldie Night": {
+      "de": "Oldie Night",
+      "fr": "Soirée oldies",
+      "it": "Serata oldies"
+    },
+    "Seenachtsfest Konstanz Sonnenkönigin": {
+      "de": "Seenachtsfest Konstanz Sonnenkönigin",
+      "fr": "Seenachtsfest Konstanz Sonnenkönigin",
+      "it": "Seenachtsfest di Costanza sulla Sonnenkönigin"
+    },
+    "Constance Fireworks MS Austria": {
+      "de": "Feuerwerk Konstanz MS Austria",
+      "fr": "Feu d’artifice de Constance MS Austria",
+      "it": "Fuochi d'artificio di Costanza sulla MS Austria"
+    },
+    "Constance Fireworks MS Vorarlberg": {
+      "de": "Feuerwerk Konstanz MS Vorarlberg",
+      "fr": "Feu d’artifice de Constance MS Vorarlberg",
+      "it": "Fuochi d'artificio di Costanza sulla MS Vorarlberg"
+    },
+    "Grand Lake Constance Tour": {
+      "de": "Grosse Bodensee-Rundfahrt",
+      "fr": "Grand tour du lac de Constance",
+      "it": "Grande giro del lago di Costanza"
+    },
+    "Wine Festival Of Meersburg": {
+      "de": "Meersburger Weinfest",
+      "fr": "Fête du vin de Meersburg",
+      "it": "Festa del vino di Meersburg"
+    },
+    "October ship": {
+      "de": "Oktoberschiff",
+      "fr": "Bateau d’octobre",
+      "it": "Battello d'ottobre"
+    },
+    "Törggele Eve": {
+      "de": "Törggele-Abend",
+      "fr": "Soirée Törggele",
+      "it": "Serata del Törggelen"
+    },
+    "Heurigen Mood": {
+      "de": "Heurigen-Stimmung",
+      "fr": "Ambiance de Heuriger",
+      "it": "Atmosfera da Heuriger"
+    },
+    "\"Martini\" - Traditional Goose Dinner On The Lake DELUXE": {
+      "de": "«Martini» – traditionelles Gansl-Essen auf dem See DELUXE",
+      "fr": "« Martini » – souper traditionnel de l’oie sur le lac DELUXE",
+      "it": "«Martini»: cena tradizionale dell'oca sul lago DELUXE"
+    },
+    "Full Moon Clubbing Night": {
+      "de": "Full Moon Clubbing Night",
+      "fr": "Soirée clubbing de pleine lune",
+      "it": "Clubbing di luna piena"
+    },
+    "Valentine's Day cruise · Neuchâtel": {
+      "de": "Valentinsfahrt · Neuchâtel",
+      "it": "Crociera di San Valentino · Neuchâtel"
+    },
+    "Farmers' brunch on Lake Biel": {
+      "fr": "Brunch paysan Lac de Bienne",
+      "it": "Brunch contadino sul lago di Bienne"
+    },
+    "1st August brunch": {
+      "de": "1.-August-Brunch",
+      "fr": "Brunch du 1er août",
+      "it": "Brunch del 1° agosto"
+    },
+    "Ascension Day brunch": {
+      "de": "Auffahrtsbrunch",
+      "fr": "Brunch de l’Ascension",
+      "it": "Brunch dell'Ascensione"
+    },
+    "Games cruise": {
+      "de": "Spielschiff",
+      "fr": "Bateau-jeux",
+      "it": "Battello dei giochi"
+    },
+    "Jassen on board": {
+      "de": "Jassen an Bord",
+      "fr": "Jouer au jass à bord",
+      "it": "Giocare a jass a bordo"
+    },
+    "Morning cruise to enjoy": {
+      "de": "Morgenfahrt zum Geniessen",
+      "fr": "Croisière du matin à savourer",
+      "it": "Crociera mattutina da gustare"
+    },
+    "Mother's Day brunch": {
+      "de": "Muttertagsbrunch",
+      "fr": "Brunch de la fête des mères",
+      "it": "Brunch per la festa della mamma"
+    },
+    "Rigi – Queen of the Mountains": {
+      "de": "Rigi – Königin der Berge",
+      "fr": "Rigi – la reine des montagnes",
+      "it": "Rigi – la regina delle montagne"
+    },
+    "Tea Time": {
+      "de": "Tea Time",
+      "fr": "L’heure du thé",
+      "it": "L'ora del tè"
+    },
+    "Lake Zug breakfast": {
+      "de": "Zugersee-Zmorge",
+      "fr": "Petit-déjeuner du lac de Zoug",
+      "it": "Colazione sul lago di Zugo"
+    },
+    "3 Countries Panorama Tour Sonnenkönigin": {
+      "de": "3-Länder-Panoramatour Sonnenkönigin",
+      "fr": "Tour panoramique des 3 pays Sonnenkönigin",
+      "it": "Giro panoramico dei 3 paesi sulla Sonnenkönigin"
+    },
+    "Brunch Steamer": {
+      "de": "Brunch-Dampfer",
+      "fr": "Brunch sur le bateau à vapeur",
+      "it": "Brunch sul battello a vapore"
+    },
+    "Burger Cruise": {
+      "de": "Burger-Schiff",
+      "fr": "Croisière burger",
+      "it": "Crociera burger"
+    },
+    "Fajita Cruise": {
+      "de": "Fajita-Schiff",
+      "fr": "Croisière fajita",
+      "it": "Crociera fajita"
+    },
+    "Swiss folk music boat with breakfast": {
+      "de": "Ländlerschiff mit Zmorge",
+      "fr": "Bateau de musique folklorique avec petit-déjeuner",
+      "it": "Battello della musica popolare svizzera con colazione"
+    }
+  },
+  "descriptions": {
+    "Sunday brunch on Lake Lucerne departing from Lucerne. 2.5-hour cruise with a rich buffet. Book online now and enjoy a relaxed start to your Sunday.": {
+      "de": "Sonntagsbrunch auf dem Vierwaldstättersee ab Luzern. 2,5-stündige Fahrt mit reichhaltigem Buffet. Buchen Sie jetzt online und starten Sie entspannt in den Sonntag.",
+      "fr": "Brunch du dimanche sur le lac des Quatre-Cantons au départ de Lucerne. Croisière de 2 h 30 avec un riche buffet. Réservez dès maintenant en ligne et profitez d’un début de dimanche en toute détente.",
+      "it": "Brunch domenicale sul lago dei Quattro Cantoni con partenza da Lucerna. Crociera di 2 ore e mezza con un ricco buffet. Prenota ora online e goditi un inizio di domenica rilassato."
+    },
+    "Fondue chinoise steamboat cruise on Lake Lucerne. Enjoy cooking together on a historic steamboat and experience a cosy winter evening on the lake. Book now.": {
+      "de": "Fondue-Chinoise-Fahrt mit dem Dampfschiff auf dem Vierwaldstättersee. Geniessen Sie das gemeinsame Kochen auf einem historischen Dampfschiff und erleben Sie einen gemütlichen Winterabend auf dem See. Jetzt buchen.",
+      "fr": "Croisière fondue chinoise à bord d’un vapeur sur le lac des Quatre-Cantons. Cuisinez ensemble à bord d’un bateau à vapeur historique et vivez une soirée d’hiver chaleureuse sur le lac. Réservez dès maintenant.",
+      "it": "Crociera con fondue chinoise su un battello a vapore sul lago dei Quattro Cantoni. Cucina in compagnia su uno storico battello a vapore e vivi una serata invernale accogliente sul lago. Prenota ora."
+    },
+    "Fondue and Raclette steamboat cruise on Lake Lucerne à discrétion on a historic steamboat and experience a cosy winter boat trip. Book now.": {
+      "de": "Fondue- und Raclette-Fahrt mit dem Dampfschiff auf dem Vierwaldstättersee: à discrétion auf einem historischen Dampfschiff, für eine gemütliche winterliche Schifffahrt. Jetzt buchen.",
+      "fr": "Croisière fondue et raclette à discrétion sur le lac des Quatre-Cantons, à bord d’un bateau à vapeur historique, pour une sortie en bateau chaleureuse en hiver. Réservez dès maintenant.",
+      "it": "Crociera con fondue e raclette à discrétion su uno storico battello a vapore sul lago dei Quattro Cantoni: vivi un'accogliente gita invernale in battello. Prenota ora."
+    },
+    "Christmas Eve dinner cruise on Lake Lucerne with fondue chinoise. Enjoy a festive evening on board and experience a magical winter atmosphere. Book now.": {
+      "de": "Dinnerfahrt an Heiligabend auf dem Vierwaldstättersee mit Fondue Chinoise. Geniessen Sie einen festlichen Abend an Bord und erleben Sie eine zauberhafte winterliche Stimmung. Jetzt buchen.",
+      "fr": "Souper-croisière de la veille de Noël sur le lac des Quatre-Cantons avec fondue chinoise. Profitez d’une soirée de fête à bord et d’une atmosphère d’hiver féerique. Réservez dès maintenant.",
+      "it": "Crociera con cena alla vigilia di Natale sul lago dei Quattro Cantoni con fondue chinoise. Goditi una serata di festa a bordo e vivi un'atmosfera invernale magica. Prenota ora."
+    },
+    "New Year’s Eve gala cruise on Lake Lucerne with a 5-course dinner, live music and champagne at midnight. Elegant celebration in Lucerne.": {
+      "de": "Silvester-Galafahrt auf dem Vierwaldstättersee mit 5-Gang-Dinner, Livemusik und Champagner um Mitternacht. Eine elegante Feier in Luzern.",
+      "fr": "Croisière de gala de la Saint-Sylvestre sur le lac des Quatre-Cantons avec souper en 5 services, musique live et champagne à minuit. Une fête élégante à Lucerne.",
+      "it": "Crociera di gala di San Silvestro sul lago dei Quattro Cantoni con cena di 5 portate, musica dal vivo e champagne a mezzanotte. Una festa elegante a Lucerna."
+    },
+    "New Year’s Eve cruise on Lake Lucerne with fondue chinoise. Enjoy a cosy dinner on board and celebrate the turn of the year in a relaxed atmosphere.": {
+      "de": "Silvesterfahrt auf dem Vierwaldstättersee mit Fondue Chinoise. Geniessen Sie ein gemütliches Abendessen an Bord und feiern Sie den Jahreswechsel in entspannter Atmosphäre.",
+      "fr": "Croisière de la Saint-Sylvestre sur le lac des Quatre-Cantons avec fondue chinoise. Savourez un souper convivial à bord et fêtez le passage à la nouvelle année dans une ambiance détendue.",
+      "it": "Crociera di San Silvestro sul lago dei Quattro Cantoni con fondue chinoise. Goditi una cena accogliente a bordo e festeggia il passaggio all'anno nuovo in un'atmosfera rilassata."
+    },
+    "New Year’s Eve raclette cruise on Lake Lucerne. Enjoy raclette à discrétion on board and celebrate the turn of the year in a cosy atmosphere.": {
+      "de": "Silvester-Raclette-Fahrt auf dem Vierwaldstättersee. Geniessen Sie Raclette à discrétion an Bord und feiern Sie den Jahreswechsel in gemütlicher Atmosphäre.",
+      "fr": "Croisière raclette de la Saint-Sylvestre sur le lac des Quatre-Cantons. Savourez une raclette à discrétion à bord et fêtez le passage à la nouvelle année dans une ambiance chaleureuse.",
+      "it": "Crociera raclette di San Silvestro sul lago dei Quattro Cantoni. Goditi la raclette à discrétion a bordo e festeggia il passaggio all'anno nuovo in un'atmosfera accogliente."
+    },
+    "New Year’s Eve party cruise on Lake Lucerne with DJ and fajitas. Celebrate the countdown on board and enjoy a lively night in Lucerne.": {
+      "de": "Silvester-Partyfahrt auf dem Vierwaldstättersee mit DJ und Fajitas. Feiern Sie den Countdown an Bord und geniessen Sie eine ausgelassene Nacht in Luzern.",
+      "fr": "Croisière festive de la Saint-Sylvestre sur le lac des Quatre-Cantons avec DJ et fajitas. Vivez le compte à rebours à bord et profitez d’une nuit animée à Lucerne.",
+      "it": "Crociera party di San Silvestro sul lago dei Quattro Cantoni con DJ e fajitas. Festeggia il conto alla rovescia a bordo e goditi una notte animata a Lucerna."
+    },
+    "New Year cruise on Lake Lucerne on January 1st with fireworks in Lucerne and Swiss macaroni on board. Book your boat experience now.": {
+      "de": "Neujahrsfahrt auf dem Vierwaldstättersee am 1. Januar mit Feuerwerk in Luzern und Älplermagronen an Bord. Buchen Sie jetzt Ihr Schiffserlebnis.",
+      "fr": "Croisière du Nouvel An sur le lac des Quatre-Cantons le 1er janvier, avec feu d’artifice à Lucerne et macaronis à la suisse à bord. Réservez dès maintenant votre sortie en bateau.",
+      "it": "Crociera di Capodanno sul lago dei Quattro Cantoni il 1° gennaio con i fuochi d'artificio di Lucerna e maccheroni alla svizzera a bordo. Prenota ora la tua esperienza in battello."
+    },
+    "Experience the world of fairy tales on Lake Lucerne | Jolanda Steiner takes you on a fascinating boat trip. | Children's ship": {
+      "de": "Erleben Sie die Welt der Märchen auf dem Vierwaldstättersee | Jolanda Steiner nimmt Sie mit auf eine faszinierende Schifffahrt. | Kinderschiff",
+      "fr": "Découvrez le monde des contes sur le lac des Quatre-Cantons | Jolanda Steiner vous emmène pour une sortie en bateau passionnante. | Bateau pour enfants",
+      "it": "Scopri il mondo delle fiabe sul lago dei Quattro Cantoni | Jolanda Steiner ti porta in un'affascinante gita in battello. | Battello per bambini"
+    },
+    "Experience LiLu Light Festival Lucerne with a cosy fondue cruise on Lake Lucerne. Enjoy Swiss cheese fondue and beautiful city lights. Book now!": {
+      "de": "Erleben Sie das LiLu Lichtfestival Luzern auf einer gemütlichen Fondue-Fahrt auf dem Vierwaldstättersee. Geniessen Sie Schweizer Käsefondue und die schönen Lichter der Stadt. Jetzt buchen.",
+      "fr": "Vivez le festival des lumières LiLu de Lucerne avec une croisière fondue chaleureuse sur le lac des Quatre-Cantons. Savourez une fondue au fromage suisse et les belles lumières de la ville. Réservez dès maintenant.",
+      "it": "Vivi il festival delle luci LiLu di Lucerna con un'accogliente crociera fondue sul lago dei Quattro Cantoni. Goditi la fondue di formaggio svizzera e le belle luci della città. Prenota ora."
+    },
+    "Cozy breakfast cruise on Lake Lucerne departing from Lucerne. 2-hour morning round trip with a fine breakfast selection. Book online now.": {
+      "de": "Gemütliche Frühstücksfahrt auf dem Vierwaldstättersee ab Luzern. 2-stündige Rundfahrt am Morgen mit einer feinen Frühstücksauswahl. Buchen Sie jetzt online.",
+      "fr": "Croisière petit-déjeuner conviviale sur le lac des Quatre-Cantons au départ de Lucerne. Aller-retour de 2 heures en matinée avec un beau choix pour le petit-déjeuner. Réservez dès maintenant en ligne.",
+      "it": "Accogliente crociera con colazione sul lago dei Quattro Cantoni con partenza da Lucerna. Giro mattutino di 2 ore con una buona scelta per la colazione. Prenota ora online."
+    },
+    "Celebrate Mother's Day on Lake Lucerne with a scenic cruise and a delicious 3-course menu. A memorable experience from Lucerne.": {
+      "de": "Feiern Sie den Muttertag auf dem Vierwaldstättersee mit einer malerischen Fahrt und einem feinen 3-Gang-Menü. Ein unvergessliches Erlebnis ab Luzern.",
+      "fr": "Célébrez la fête des mères sur le lac des Quatre-Cantons avec une croisière panoramique et un délicieux menu en 3 services. Un moment mémorable au départ de Lucerne.",
+      "it": "Festeggia la festa della mamma sul lago dei Quattro Cantoni con una crociera panoramica e un gustoso menu di 3 portate. Un'esperienza da ricordare, con partenza da Lucerna."
+    },
+    "Celebrate Swiss National Day on a motor vessel with a 3-course dinner. Enjoy the Brunnen fireworks on Lake Lucerne during this festive evening cruise.": {
+      "de": "Feiern Sie den Schweizer Nationalfeiertag auf einem Motorschiff mit einem 3-Gang-Dinner. Geniessen Sie auf dieser festlichen Abendfahrt das Feuerwerk von Brunnen auf dem Vierwaldstättersee.",
+      "fr": "Célébrez la fête nationale suisse à bord d’un bateau à moteur avec un souper en 3 services. Admirez le feu d’artifice de Brunnen sur le lac des Quatre-Cantons lors de cette croisière du soir festive.",
+      "it": "Festeggia la festa nazionale svizzera su una motonave con una cena di 3 portate. Goditi i fuochi d'artificio di Brunnen sul lago dei Quattro Cantoni durante questa crociera serale di festa."
+    },
+    "Celebrate Swiss National Day on a historic steamboat with a 3-course dinner. Enjoy the Brunnen fireworks on Lake Lucerne. Book your evening cruise.": {
+      "de": "Feiern Sie den Schweizer Nationalfeiertag auf einem historischen Dampfschiff mit einem 3-Gang-Dinner. Geniessen Sie das Feuerwerk von Brunnen auf dem Vierwaldstättersee. Buchen Sie Ihre Abendfahrt.",
+      "fr": "Célébrez la fête nationale suisse à bord d’un bateau à vapeur historique avec un souper en 3 services. Admirez le feu d’artifice de Brunnen sur le lac des Quatre-Cantons. Réservez votre croisière du soir.",
+      "it": "Festeggia la festa nazionale svizzera su uno storico battello a vapore con una cena di 3 portate. Goditi i fuochi d'artificio di Brunnen sul lago dei Quattro Cantoni. Prenota la tua crociera serale."
+    },
+    "Swiss National Day event on Lake Lucerne. Cruise to the Brunnen fireworks with optional 3-course dinner or transfer without table reservation.": {
+      "de": "Anlass zum Nationalfeiertag auf dem Vierwaldstättersee. Fahrt zum Feuerwerk von Brunnen, wahlweise mit 3-Gang-Dinner oder als Transfer ohne Tischreservation.",
+      "fr": "Événement de la fête nationale suisse sur le lac des Quatre-Cantons. Croisière vers le feu d’artifice de Brunnen avec souper en 3 services en option, ou transfert sans réservation de table.",
+      "it": "Evento per la festa nazionale svizzera sul lago dei Quattro Cantoni. Crociera verso i fuochi d'artificio di Brunnen con cena di 3 portate facoltativa, oppure trasferimento senza tavolo riservato."
+    },
+    "Thai buffet cruise on Lake Lucerne from Lucerne. Enjoy authentic Thai specialities in the on-board restaurant during a scenic evening cruise. Book now.": {
+      "de": "Thai-Buffet-Fahrt auf dem Vierwaldstättersee ab Luzern. Geniessen Sie auf einer malerischen Abendfahrt authentische thailändische Spezialitäten im Bordrestaurant. Jetzt buchen.",
+      "fr": "Croisière avec buffet thaï sur le lac des Quatre-Cantons au départ de Lucerne. Savourez d’authentiques spécialités thaïes au restaurant de bord pendant une croisière du soir panoramique. Réservez dès maintenant.",
+      "it": "Crociera con buffet thailandese sul lago dei Quattro Cantoni da Lucerna. Goditi autentiche specialità thailandesi nel ristorante di bordo durante una crociera serale panoramica. Prenota ora."
+    },
+    "Craft ship on Lake Lucerne | Wednesday afternoon | Children's offer | Creative afternoon for children on the ship": {
+      "de": "Bastelschiff auf dem Vierwaldstättersee | Mittwochnachmittag | Angebot für Kinder | Kreativer Nachmittag für Kinder auf dem Schiff",
+      "fr": "Bateau bricolage sur le lac des Quatre-Cantons | Mercredi après-midi | Offre pour enfants | Après-midi créatif pour les enfants à bord",
+      "it": "Battello dei lavoretti sul lago dei Quattro Cantoni | Mercoledì pomeriggio | Offerta per bambini | Un pomeriggio creativo per i bambini sul battello"
+    },
+    "Learn more about the musician, Adriana De Toffol: www.adrianadetoffol.ch": {
+      "de": "Mehr über die Musikerin Adriana De Toffol: www.adrianadetoffol.ch",
+      "fr": "En savoir plus sur la musicienne Adriana De Toffol : www.adrianadetoffol.ch",
+      "it": "Scopri di più sulla musicista Adriana De Toffol: www.adrianadetoffol.ch"
+    },
+    "While you enjoy a delicious dinner, a Mafia case unfolds right before your eyes. At the end, you can actively guess who the murderer was.": {
+      "de": "Während Sie ein köstliches Dinner geniessen, entfaltet sich vor Ihren Augen ein Mafia-Fall. Am Ende können Sie selbst mitraten, wer der Mörder war.",
+      "fr": "Pendant que vous savourez un délicieux souper, une affaire de mafia se déroule sous vos yeux. À la fin, vous pouvez deviner vous-même qui était le meurtrier.",
+      "it": "Mentre ti godi una cena squisita, un caso di mafia si svolge davanti ai tuoi occhi. Alla fine puoi provare tu stesso a indovinare chi era l'assassino."
+    },
+    "Start the day in style: a brunch cruise Enjoy the morning on Lake Zug and treat yourself to brunch to your heart’s content. A delicious buffet, a relaxing time on board and the beautiful views set the scene for a delightful experience. More about brunch In the afternoon, it’s all about combining clues and solving puzzles: the Escape cruise After a short break, it’s off to the Escape cruise. A mysterious case file is waiting to be solved. Discover clues, crack codes and work together to spot connections: only those who think cleverly and work together as a team will get closer to the solution, step by step. More about the Escape game": {
+      "de": "Stilvoll in den Tag: die Brunchfahrt Geniessen Sie den Morgen auf dem Zugersee und brunchen Sie nach Herzenslust. Ein feines Buffet, entspannte Zeit an Bord und die schöne Aussicht sorgen für ein genussvolles Erlebnis. Mehr zum Brunch Am Nachmittag heisst es Hinweise kombinieren und Rätsel lösen: die Escape-Fahrt Nach einer kurzen Pause geht es weiter zur Escape-Fahrt. Eine rätselhafte Fallakte wartet darauf, gelöst zu werden. Entdecken Sie Hinweise, knacken Sie Codes und erkennen Sie gemeinsam Zusammenhänge: Nur wer clever denkt und im Team zusammenarbeitet, kommt der Lösung Schritt für Schritt näher. Mehr zum Escape Game",
+      "fr": "Commencez la journée en beauté : une croisière brunch Profitez de la matinée sur le lac de Zoug et offrez-vous un brunch à volonté. Un délicieux buffet, un moment de détente à bord et une vue magnifique composent le cadre d’une expérience savoureuse. En savoir plus sur le brunch L’après-midi, place aux indices et aux énigmes : la croisière Escape Après une courte pause, c’est le départ de la croisière Escape. Un mystérieux dossier attend d’être résolu. Découvrez des indices, déchiffrez des codes et travaillez ensemble pour faire des liens : seuls ceux qui réfléchissent avec astuce et collaborent en équipe se rapprochent pas à pas de la solution. En savoir plus sur l’Escape game",
+      "it": "Inizia la giornata con stile: una crociera brunch Goditi la mattina sul lago di Zugo e concediti un brunch a volontà. Un buffet squisito, momenti di relax a bordo e un bel panorama fanno da cornice a un'esperienza piacevole. Di più sul brunch Nel pomeriggio si tratta di mettere insieme gli indizi e risolvere enigmi: la crociera Escape Dopo una breve pausa si parte per la crociera Escape. Un misterioso fascicolo aspetta di essere risolto. Scopri indizi, decifra codici e lavora con gli altri per individuare i collegamenti: solo chi ragiona con astuzia e lavora in squadra si avvicina passo dopo passo alla soluzione. Di più sull'escape game"
+    },
+    "The trip is divided into three parts: the first hour is all about food and drink; in the second hour, you’ll solve the puzzle. We’ll use the remaining time for the return journey to Zug. We’ll be happy to answer any questions you may have about the puzzle during the journey. How the game works: After instructions from the game master, the guessing begins. The case files are then handed over to the teams formed in advance (ideally 2-4 people per team). The teams have one hour to crack the code together. The game is mainly played at the table, where the case files are analysed to solve the case, and elements on the ship also contribute to the solution. A surprise awaits the winning team. The case file and the announcements during the game will be in German.": {
+      "de": "Die Fahrt ist in drei Teile gegliedert: In der ersten Stunde stehen Essen und Trinken im Mittelpunkt, in der zweiten Stunde lösen Sie das Rätsel. Die restliche Zeit nutzen wir für die Rückfahrt nach Zug. Fragen zum Rätsel beantworten wir Ihnen während der Fahrt gerne. So funktioniert das Spiel: Nach der Einführung durch den Spielleiter beginnt das Rätseln. Die Fallakten werden dann den im Voraus gebildeten Teams übergeben (idealerweise 2-4 Personen pro Team). Die Teams haben eine Stunde Zeit, um gemeinsam den Code zu knacken. Gespielt wird hauptsächlich am Tisch, wo die Fallakten analysiert werden, um den Fall zu lösen; auch Elemente auf dem Schiff tragen zur Lösung bei. Auf das Gewinnerteam wartet eine Überraschung. Die Fallakte und die Ansagen während des Spiels sind auf Deutsch.",
+      "fr": "Le trajet se divise en trois parties : la première heure est consacrée au repas et aux boissons ; pendant la deuxième heure, vous résolvez l’énigme. Le temps restant est consacré au retour à Zoug. Nous répondons volontiers à vos questions sur l’énigme pendant le trajet. Déroulement du jeu : après les instructions du maître du jeu, l’enquête commence. Les dossiers sont alors remis aux équipes formées à l’avance (idéalement 2 à 4 personnes par équipe). Les équipes ont une heure pour déchiffrer le code ensemble. Le jeu se joue surtout à table, où l’on analyse les dossiers pour résoudre l’affaire, et des éléments du bateau contribuent aussi à la solution. Une surprise attend l’équipe gagnante. Le dossier et les annonces pendant le jeu sont en allemand.",
+      "it": "La gita si divide in tre parti: la prima ora è dedicata al cibo e alle bevande; nella seconda ora risolvi l'enigma. Il tempo restante serve per il viaggio di ritorno a Zugo. Durante il viaggio rispondiamo volentieri alle tue domande sull'enigma. Come funziona il gioco: dopo le istruzioni del game master inizia l'indagine. I fascicoli vengono poi consegnati alle squadre formate in anticipo (idealmente 2-4 persone per squadra). Le squadre hanno un'ora per decifrare insieme il codice. Si gioca soprattutto al tavolo, dove si analizzano i fascicoli per risolvere il caso, e anche alcuni elementi del battello aiutano a trovare la soluzione. Una sorpresa attende la squadra vincitrice. Il fascicolo e gli annunci durante il gioco sono in tedesco."
+    },
+    "Whilst you’re enjoying a delicious dinner, a murder mystery unfolds right before your eyes. At the end, you can play an active part in trying to work out who the murderer was.": {
+      "de": "Während Sie ein köstliches Dinner geniessen, spielt sich vor Ihren Augen ein Kriminalfall ab. Am Ende können Sie aktiv mitraten, wer der Mörder war.",
+      "fr": "Pendant que vous savourez un délicieux souper, une énigme criminelle se déroule sous vos yeux. À la fin, vous pouvez participer activement pour découvrir qui était le meurtrier.",
+      "it": "Mentre ti godi una cena squisita, un giallo si svolge davanti ai tuoi occhi. Alla fine puoi partecipare attivamente per scoprire chi era l'assassino."
+    },
+    "Held on the scheduled around-the-lake cruise starting at 10.45 from Zug. Guests who would like to have lunch à la carte are also very welcome on this cruise. When booking online, please note \"Lunch à la carte\" in the message field.": {
+      "de": "Findet auf der fahrplanmässigen Seerundfahrt um 10.45 Uhr ab Zug statt. Gäste, die à la carte zu Mittag essen möchten, sind auf dieser Fahrt ebenfalls herzlich willkommen. Bitte vermerken Sie bei der Online-Buchung «Lunch à la carte» im Nachrichtenfeld.",
+      "fr": "A lieu lors du tour du lac régulier au départ de Zoug à 10:45. Les personnes qui souhaitent dîner à la carte sont aussi les bienvenues sur cette croisière. Lors de la réservation en ligne, veuillez indiquer « Lunch à la carte » dans le champ de message.",
+      "it": "Si svolge sulla crociera di linea del giro del lago con partenza alle 10.45 da Zugo. Anche chi desidera pranzare à la carte è benvenuto su questa crociera. Se prenoti online, indica «Lunch à la carte» nel campo del messaggio."
+    },
+    "The puzzle mission on the adventure ship is suitable for children from 6 to approx. 11 years. The accompaniment of an adult is required for safety reasons. The adventure can be booked on the course ship on Wednesdays at 15.15 as well as Sundays at 14.00 and 15.15. Allow a good hour for the adventure. During the Zug school holidays , an adventure ride is even possible every day at 15.15. Allow about an hour for the adventure. At the end, the little ones will receive a surprise from the treasure chest or from the witch's cauldron. Detailed information on the current theme of the adventure ship can be found here.": {
+      "de": "Die Rätselmission auf dem Abenteuerschiff eignet sich für Kinder von 6 bis ca. 11 Jahren. Aus Sicherheitsgründen ist die Begleitung durch eine erwachsene Person erforderlich. Das Abenteuer kann auf dem Kursschiff mittwochs um 15.15 Uhr sowie sonntags um 14.00 und 15.15 Uhr gebucht werden. Rechnen Sie mit gut einer Stunde für das Abenteuer. Während der Zuger Schulferien ist eine Abenteuerfahrt sogar täglich um 15.15 Uhr möglich. Rechnen Sie mit etwa einer Stunde für das Abenteuer. Am Ende erhalten die Kleinen eine Überraschung aus der Schatztruhe oder aus dem Hexenkessel. Ausführliche Informationen zum aktuellen Thema des Abenteuerschiffs finden Sie hier.",
+      "fr": "La mission énigme du bateau aventure convient aux enfants de 6 à 11 ans environ. Pour des raisons de sécurité, la présence d’un adulte est obligatoire. L’aventure peut être réservée sur le bateau de ligne le mercredi à 15:15 ainsi que le dimanche à 14:00 et à 15:15. Comptez une bonne heure pour l’aventure. Pendant les vacances scolaires zougoises, une sortie aventure est même possible tous les jours à 15:15. Comptez environ une heure pour l’aventure. À la fin, les petits reçoivent une surprise du coffre au trésor ou du chaudron de la sorcière. Vous trouverez ici des informations détaillées sur le thème actuel du bateau aventure.",
+      "it": "La missione a enigmi sul battello dell'avventura è adatta ai bambini da 6 a circa 11 anni. Per motivi di sicurezza è richiesta la presenza di un adulto. L'avventura si può prenotare sul battello di linea il mercoledì alle 15.15 e la domenica alle 14.00 e alle 15.15. Calcola una buona ora per l'avventura. Durante le vacanze scolastiche di Zugo, una corsa d'avventura è possibile addirittura ogni giorno alle 15.15. Calcola circa un'ora per l'avventura. Alla fine i piccoli ricevono una sorpresa dal forziere del tesoro o dal calderone della strega. Informazioni dettagliate sul tema attuale del battello dell'avventura si trovano qui."
+    },
+    "From Monday to Sunday on our afternoon cruise 15.15 to 17.30 from 18 April to 17 October 2027 and afternoon cruise on Sundays and public holidays 14.00 to 16.45 from 9 May to 19 September 2027.": {
+      "de": "Von Montag bis Sonntag auf unserer Nachmittagsfahrt von 15.15 bis 17.30 Uhr vom 18. April bis 17. Oktober 2027 sowie auf der Nachmittagsfahrt an Sonn- und Feiertagen von 14.00 bis 16.45 Uhr vom 9. Mai bis 19. September 2027.",
+      "fr": "Du lundi au dimanche lors de notre croisière de l’après-midi de 15:15 à 17:30, du 18 avril au 17 octobre 2027, et lors de la croisière de l’après-midi des dimanches et jours fériés de 14:00 à 16:45, du 9 mai au 19 septembre 2027.",
+      "it": "Da lunedì a domenica sulla nostra crociera pomeridiana delle 15.15-17.30 dal 18 aprile al 17 ottobre 2027 e sulla crociera pomeridiana delle domeniche e dei giorni festivi delle 14.00-16.45 dal 9 maggio al 19 settembre 2027."
+    },
+    "Afternoon cruise daily from 18 April to 17 October 2027 at 15.15, and on an afternoon cruise on Sundays and public holidays from 9 May to 19 September 2027 at 14.00.": {
+      "de": "Nachmittagsfahrt täglich vom 18. April bis 17. Oktober 2027 um 15.15 Uhr sowie auf einer Nachmittagsfahrt an Sonn- und Feiertagen vom 9. Mai bis 19. September 2027 um 14.00 Uhr.",
+      "fr": "Croisière de l’après-midi tous les jours du 18 avril au 17 octobre 2027 à 15:15, et croisière de l’après-midi les dimanches et jours fériés du 9 mai au 19 septembre 2027 à 14:00.",
+      "it": "Crociera pomeridiana ogni giorno dal 18 aprile al 17 ottobre 2027 alle 15.15, e su una crociera pomeridiana delle domeniche e dei giorni festivi dal 9 maggio al 19 settembre 2027 alle 14.00."
+    },
+    "Regular Wednesday evening cruises from 16 June to 11 August 2027.": {
+      "de": "Regelmässige Abendfahrten am Mittwoch vom 16. Juni bis 11. August 2027.",
+      "fr": "Croisières du soir régulières le mercredi, du 16 juin au 11 août 2027.",
+      "it": "Crociere serali regolari il mercoledì dal 16 giugno all'11 agosto 2027."
+    },
+    "Salsa crash course with a professional salsa dancer from Latin Promotion www.latinpromotion.ch with live percussion on board. DJ Giovanni will provide the atmosphere.": {
+      "de": "Salsa-Crashkurs mit einem professionellen Salsatänzer von Latin Promotion www.latinpromotion.ch, mit Live-Perkussion an Bord. Für die Stimmung sorgt DJ Giovanni.",
+      "fr": "Cours express de salsa avec un danseur de salsa professionnel de Latin Promotion www.latinpromotion.ch, avec percussions live à bord. DJ Giovanni assure l’ambiance.",
+      "it": "Corso lampo di salsa con un ballerino di salsa professionista di Latin Promotion www.latinpromotion.ch, con percussioni dal vivo a bordo. DJ Giovanni crea l'atmosfera."
+    },
+    "The \"Zugerländer\" group sets the mood on Lake Zug.": {
+      "de": "Die Formation «Zugerländer» sorgt auf dem Zugersee für Stimmung.",
+      "fr": "Le groupe « Zugerländer » met l’ambiance sur le lac de Zoug.",
+      "it": "Il gruppo «Zugerländer» crea l'atmosfera sul lago di Zugo."
+    },
+    "The event that warms the heart of winter. In January, Murten's old town dresses in light for an 11th edition true to its reputation: poetic, spectacular and immersive.\n\nLNM invites you on board again for its crossing from one lake to the other. A calm moment away from the bustle, in a cosy setting.\n\nThen the medieval town comes into view. As you near the shore, the festival's large projections and art installations appear. You see the illuminated town from the deck, where the view is best, before joining the lively streets.": {
+      "de": "Der Anlass, der das Herz des Winters wärmt. Im Januar hüllt sich die Altstadt von Murten in Licht, für eine 11. Ausgabe, die ihrem Ruf gerecht wird: poetisch, spektakulär und immersiv.\n\nDie LNM lädt Sie wieder an Bord ein, für ihre Fahrt von einem See zum anderen. Ein ruhiger Moment fern vom Trubel, in gemütlicher Umgebung.\n\nDann zeichnet sich die mittelalterliche Stadt ab. Wenn Sie sich dem Ufer nähern, erscheinen die grossen Projektionen und Kunstinstallationen des Festivals. Vom Deck aus, wo die Aussicht am schönsten ist, sehen Sie die beleuchtete Stadt, bevor Sie sich ins lebhafte Treiben der Gassen begeben.",
+      "it": "L'evento che scalda il cuore dell'inverno. A gennaio la città vecchia di Morat si veste di luce per un'11ª edizione fedele alla sua fama: poetica, spettacolare e immersiva.\n\nLa LNM ti invita di nuovo a bordo per la sua corsa da un lago all'altro. Un momento di calma lontano dalla frenesia, in un ambiente accogliente.\n\nPoi appare la città medievale. Avvicinandoti alla riva compaiono le grandi proiezioni e le installazioni artistiche del festival. Vedi la città illuminata dal ponte, dove la vista è migliore, prima di unirti alla vita delle sue vie."
+    },
+    "Pop the corks on the boat and celebrate the start of 2027. A DJ plays the music on board, and our catering team serves a five-course menu.": {
+      "fr": "Faites sauter les bouchons à bord et fêtez le début de 2027. Un DJ s’occupe de la musique à bord, et notre équipe de restauration sert un menu en cinq services.",
+      "it": "Fai saltare i tappi a bordo e festeggia l'inizio del 2027. Un DJ mette la musica a bordo e il nostro team della ristorazione serve un menu di cinque portate."
+    },
+    "End the year with a chateaubriand platter on board, then welcome the new year with a glass of sparkling wine at midnight in the chalet of the Restaurant Joran.": {
+      "fr": "Terminez l’année avec un plateau de chateaubriand à bord, puis accueillez la nouvelle année avec une coupe de mousseux à minuit dans le chalet du Restaurant Joran.",
+      "it": "Chiudi l'anno con un piatto di chateaubriand a bordo, poi accogli l'anno nuovo con un bicchiere di spumante a mezzanotte nello chalet del Restaurant Joran."
+    },
+    "See the year out with a fondue chinoise on the boat, then welcome the new year with a glass of sparkling wine at midnight in the chalet of the Restaurant Joran.": {
+      "fr": "Terminez l’année avec une fondue chinoise à bord, puis accueillez la nouvelle année avec une coupe de mousseux à minuit dans le chalet du Restaurant Joran.",
+      "it": "Saluta l'anno con una fondue chinoise sul battello, poi accogli l'anno nuovo con un bicchiere di spumante a mezzanotte nello chalet del Restaurant Joran."
+    },
+    "Surprise your loved one with a romantic trip along the Aare. Love, as they say, goes through the stomach, so we serve an aphrodisiac four-course menu and a sensual dessert.": {
+      "fr": "Surprenez l’être aimé avec un trajet romantique sur l’Aar. L’amour passe, dit-on, par l’estomac : nous vous servons donc un menu aphrodisiaque en quatre services et un dessert sensuel.",
+      "it": "Sorprendi la persona che ami con una corsa romantica lungo l'Aar. L'amore, si sa, passa per lo stomaco: per questo serviamo un menu afrodisiaco di quattro portate e un dessert sensuale."
+    },
+    "Surprise your loved one with a romantic trip on Lake Biel. Love, as they say, goes through the stomach, so we serve an aphrodisiac four-course menu and a sensual dessert.": {
+      "fr": "Surprenez l’être aimé avec un trajet romantique sur le lac de Bienne. L’amour passe, dit-on, par l’estomac : nous vous servons donc un menu aphrodisiaque en quatre services et un dessert sensuel.",
+      "it": "Sorprendi la persona che ami con una corsa romantica sul lago di Bienne. L'amore, si sa, passa per lo stomaco: per questo serviamo un menu afrodisiaco di quattro portate e un dessert sensuale."
+    },
+    "Raclette and winter belong together, and raclette tastes especially good on a boat. A mixed salad, potatoes and other sides are on offer. You can add a mixed meat platter with air-dried beef, raw ham, bacon and smoked sausage. The raclette trip can also be booked as a private boat.": {
+      "fr": "La raclette et l’hiver vont de pair, et la raclette est particulièrement bonne à bord d’un bateau. Une salade mêlée, des pommes de terre et d’autres accompagnements sont proposés. Vous pouvez y ajouter une assiette de viandes avec viande séchée, jambon cru, lard et saucisse fumée. Le trajet raclette peut aussi être réservé comme bateau privé.",
+      "it": "Raclette e inverno vanno insieme, e la raclette è particolarmente buona su un battello. Ci sono un'insalata mista, patate e altri contorni. Puoi aggiungere un piatto di carni miste con carne secca, prosciutto crudo, pancetta e salsiccia affumicata. La corsa raclette si può prenotare anche come battello privato."
+    },
+    "Enjoy a cheese fondue under the full moon. You glide quietly across Lake Biel until the full moon seems within reach, while our on-board kitchen serves everything that belongs to a good cheese fondue.": {
+      "fr": "Savourez une fondue au fromage sous la pleine lune. Vous glissez tranquillement sur le lac de Bienne jusqu’à ce que la pleine lune semble à portée de main, pendant que notre cuisine de bord sert tout ce qui fait une bonne fondue au fromage.",
+      "it": "Goditi una fondue di formaggio sotto la luna piena. Scivoli tranquillo sul lago di Bienne finché la luna piena sembra a portata di mano, mentre la nostra cucina di bordo serve tutto ciò che fa parte di una buona fondue di formaggio."
+    },
+    "The original Twann Treberwurst is a local speciality of the Lake Biel wine region. Enjoying it on the boat, with a view of the beautiful shores, is a special experience. It comes with a potato and leek gratin, and a dessert to finish. We are happy to recommend a local wine to go with it.": {
+      "fr": "L’authentique saucisse au marc de Douanne est une spécialité locale de la région viticole du lac de Bienne. La savourer à bord, avec vue sur les belles rives, est une expérience particulière. Elle est servie avec un gratin de pommes de terre et poireaux, et un dessert pour finir. Nous vous recommandons volontiers un vin de la région pour l’accompagner.",
+      "it": "La Treberwurst originale di Twann è una specialità locale della regione viticola del lago di Bienne. Gustarla sul battello, con vista sulle belle rive, è un'esperienza speciale. È servita con un gratin di patate e porri e, per finire, un dessert. Ti consigliamo volentieri un vino della regione da abbinare."
+    },
+    "The original Twann Treberwurst is a local speciality of the Lake Biel wine region. It comes with a potato and leek gratin, and a dessert to finish. We are happy to recommend a local wine to go with it.": {
+      "fr": "L’authentique saucisse au marc de Douanne est une spécialité locale de la région viticole du lac de Bienne. Elle est servie avec un gratin de pommes de terre et poireaux, et un dessert pour finir. Nous vous recommandons volontiers un vin de la région pour l’accompagner.",
+      "it": "La Treberwurst originale di Twann è una specialità locale della regione viticola del lago di Bienne. È servita con un gratin di patate e porri e, per finire, un dessert. Ti consigliamo volentieri un vino della regione da abbinare."
+    },
+    "The experts from the Biel game shop «Delirium Ludens» bring new and well-known board games on board. Try different games on your own or have them explained to you. The game boat is suitable for players aged 8 and up.": {
+      "fr": "Les spécialistes du magasin de jeux biennois « Delirium Ludens » apportent à bord des jeux de société nouveaux et connus. Essayez différents jeux par vous-même ou faites-vous-les expliquer. Le bateau-jeux convient aux joueuses et joueurs dès 8 ans.",
+      "it": "Gli esperti del negozio di giochi di Bienne «Delirium Ludens» portano a bordo giochi da tavolo nuovi e conosciuti. Prova diversi giochi da solo o fatteli spiegare. Il battello dei giochi è adatto a giocatori dagli 8 anni in su."
+    },
+    "On board, the trio «Guido Frei» sets the mood with Swiss accordion and double bass. Enjoy a hearty farmer's brunch with rösti, fried bacon and egg, sausages, cheese and much more.": {
+      "fr": "À bord, le trio « Guido Frei » met l’ambiance avec accordéon schwyzois et contrebasse. Savourez un copieux brunch paysan avec rösti, lard grillé et œuf au plat, saucisses, fromage et bien plus encore.",
+      "it": "A bordo il trio «Guido Frei» crea l'atmosfera con lo Schwyzerörgeli e il contrabbasso. Goditi un ricco brunch contadino con rösti, pancetta e uovo fritti, salsicce, formaggio e molto altro."
+    },
+    "Celebrate Easter on a relaxed trip along the Aare with a fine Easter brunch: fried egg, bacon, the captain's honey, cheese and much more.": {
+      "fr": "Fêtez Pâques lors d’un trajet détendu sur l’Aar, avec un bon brunch de Pâques : œuf au plat, lard, miel du capitaine, fromage et bien plus encore.",
+      "it": "Festeggia la Pasqua con una corsa rilassante lungo l'Aar e un buon brunch di Pasqua: uovo fritto, pancetta, il miele del capitano, formaggio e molto altro."
+    },
+    "Celebrate Easter on a relaxed round trip on Lake Biel with a fine Easter brunch: fried egg, bacon, the captain's honey, cheese and much more.": {
+      "fr": "Fêtez Pâques lors d’un tour détendu sur le lac de Bienne, avec un bon brunch de Pâques : œuf au plat, lard, miel du capitaine, fromage et bien plus encore.",
+      "it": "Festeggia la Pasqua con un giro rilassante sul lago di Bienne e un buon brunch di Pasqua: uovo fritto, pancetta, il miele del capitano, formaggio e molto altro."
+    },
+    "At the exhibition on board you meet winemakers from the region. The on-board kitchen serves local food such as the Treberwurst sausage speciality with a potato and leek gratin.": {
+      "fr": "Lors de l’exposition à bord, vous faites la connaissance de vignerons de la région. La cuisine de bord sert des mets locaux, comme la saucisse au marc, une spécialité de la région, avec un gratin de pommes de terre et poireaux.",
+      "it": "All'esposizione a bordo incontri i viticoltori della regione. La cucina di bordo serve piatti locali come la specialità di salsiccia Treberwurst con un gratin di patate e porri."
+    },
+    "Look forward to a culinary journey to Central America on a leisurely trip across Lake Biel. Our on-board kitchen serves a delicious three-course Mexican menu.": {
+      "fr": "Réjouissez-vous d’un voyage gourmand en Amérique centrale lors d’un trajet tranquille sur le lac de Bienne. Notre cuisine de bord sert un délicieux menu mexicain en trois services.",
+      "it": "Preparati a un viaggio culinario in America centrale durante una tranquilla corsa sul lago di Bienne. La nostra cucina di bordo serve un gustoso menu messicano di tre portate."
+    },
+    "On a relaxed trip along the Aare, our on-board kitchen serves a delicious three-course menu. Let it take you to Central America and enjoy a taste of Mexico.": {
+      "fr": "Lors d’un trajet détendu sur l’Aar, notre cuisine de bord sert un délicieux menu en trois services. Laissez-vous emmener en Amérique centrale et goûtez aux saveurs du Mexique.",
+      "it": "Durante una corsa rilassante lungo l'Aar, la nostra cucina di bordo serve un gustoso menu di tre portate. Lasciati portare in America centrale e assapora il Messico."
+    },
+    "Come aboard and treat yourself to a remarkable Sunday morning with unique panoramic views. The tour takes you past the Festival grounds, the Bregenz \"Skyline\", the mouth of the Rhine, the Kaiserstrand beach in Bregenz, then returning Bregenz.": {
+      "de": "Kommen Sie an Bord und gönnen Sie sich einen besonderen Sonntagmorgen mit einzigartigem Panoramablick. Die Fahrt führt vorbei am Festspielgelände, an der Bregenzer «Skyline», an der Rheinmündung und am Kaiserstrand in Bregenz und dann zurück nach Bregenz.",
+      "fr": "Montez à bord et offrez-vous un dimanche matin remarquable, avec une vue panoramique unique. Le tour passe devant le site du Festival, la « skyline » de Bregenz, l’embouchure du Rhin et la plage du Kaiserstrand à Bregenz, puis revient à Bregenz.",
+      "it": "Sali a bordo e regalati una domenica mattina speciale con una vista panoramica unica. Il giro passa davanti all'area del festival, alla «skyline» di Bregenz, alla foce del Reno e alla spiaggia Kaiserstrand di Bregenz, poi torna a Bregenz."
+    },
+    "Enjoy either a Swiss- style cheese fondue or opt for a classic fondue with a variety of meats, spicy sauces and crunchy salads.": {
+      "de": "Geniessen Sie ein Käsefondue nach Schweizer Art oder entscheiden Sie sich für ein klassisches Fondue mit verschiedenen Fleischsorten, würzigen Saucen und knackigen Salaten.",
+      "fr": "Savourez une fondue au fromage à la suisse, ou optez pour une fondue classique avec différentes viandes, des sauces relevées et des salades croquantes.",
+      "it": "Goditi una fondue di formaggio alla svizzera oppure scegli una fondue classica con diverse carni, salse piccanti e insalate croccanti."
+    },
+    "Enjoy the winter cruise on the beautifully decorated ship. The view of the stunning winter landscape will enchant you. The christmas cruise takes to to the city Constance where a spectacular christmas market located directly at the harbour offers lovely products suitable as christmas gifts. The largest city on the lake, with its unique atmosphere, attracts many visitors every year.": {
+      "de": "Geniessen Sie die Winterfahrt auf dem festlich geschmückten Schiff. Der Blick auf die eindrucksvolle Winterlandschaft wird Sie verzaubern. Die Weihnachtsfahrt bringt Sie nach Konstanz, wo ein spektakulärer Weihnachtsmarkt direkt am Hafen schöne Produkte anbietet, die sich als Weihnachtsgeschenke eignen. Die grösste Stadt am See zieht mit ihrer einzigartigen Atmosphäre jedes Jahr viele Besucher an.",
+      "fr": "Profitez de la croisière d’hiver à bord du bateau joliment décoré. La vue sur le magnifique paysage d’hiver vous enchantera. La croisière de Noël vous emmène à Constance, où un splendide marché de Noël, installé directement au port, propose de jolis produits à offrir à Noël. La plus grande ville du lac, avec son atmosphère unique, attire chaque année de nombreux visiteurs.",
+      "it": "Goditi la crociera invernale sul battello splendidamente decorato. La vista sul magnifico paesaggio invernale ti incanterà. La crociera di Natale ti porta in città a Costanza, dove uno spettacolare mercatino di Natale proprio sul porto offre bei prodotti adatti come regali di Natale. La città più grande del lago, con la sua atmosfera unica, attira ogni anno molti visitatori."
+    },
+    "The cozy warm ships of the Vorarlberg Lines await you, appropriately adorned for the occasion, and the gastronomy aboard PIER69 - On Board leaves no culinary desires unfulfilled with an exclusive New Year's Eve Gala Buffet. At midnight, the grand fireworks take place right on the lake as you raise a toast to the beginning of the new year! \"Prosit Neujahr!\"": {
+      "de": "Die gemütlich warmen Schiffe der Vorarlberg Lines erwarten Sie, dem Anlass entsprechend geschmückt, und die Bordgastronomie PIER69 - On Board lässt mit einem exklusiven Silvester-Galabuffet keine kulinarischen Wünsche offen. Um Mitternacht findet das grosse Feuerwerk direkt auf dem See statt, während Sie auf den Beginn des neuen Jahres anstossen. «Prosit Neujahr.»",
+      "fr": "Les bateaux de Vorarlberg Lines, confortables et bien chauffés, vous attendent, décorés pour l’occasion, et la restauration de bord PIER69 - On Board comble tous les désirs culinaires avec un buffet de gala exclusif de la Saint-Sylvestre. À minuit, le grand feu d’artifice a lieu directement sur le lac, pendant que vous trinquez au début de la nouvelle année. « Prosit Neujahr »",
+      "it": "Ti aspettano i battelli accoglienti e riscaldati della Vorarlberg Lines, addobbati per l'occasione, e la ristorazione di bordo PIER69 - On Board soddisfa ogni desiderio culinario con un esclusivo buffet di gala di San Silvestro. A mezzanotte i grandi fuochi d'artificio si svolgono proprio sul lago mentre brindi all'inizio del nuovo anno. «Prosit Neujahr»"
+    },
+    "Then the all-inclusive New Year's Eve aboard the MS Stadt Bregenz is exactly what you're looking for. Enjoy the atmospheric music on the festively decorated and comfortably warm ship. On this traditional and cozy vessel, the onboard gastronomy PIER69 - On Board will indulge you with a New Year's Eve buffet including drinks – excluding spirits – that leaves nothing to be desired.": {
+      "de": "Dann ist das All-inclusive-Silvester an Bord der MS Stadt Bregenz genau das Richtige für Sie. Geniessen Sie die stimmungsvolle Musik auf dem festlich geschmückten und angenehm warmen Schiff. Auf diesem traditionsreichen und gemütlichen Schiff verwöhnt Sie die Bordgastronomie PIER69 - On Board mit einem Silvesterbuffet inklusive Getränke – ausser Spirituosen –, das keine Wünsche offenlässt.",
+      "fr": "Alors la Saint-Sylvestre tout compris à bord du MS Stadt Bregenz est exactement ce qu’il vous faut. Profitez de la musique d’ambiance sur le bateau décoré pour la fête et bien chauffé. Sur ce bateau traditionnel et accueillant, la restauration de bord PIER69 - On Board vous gâte avec un buffet de la Saint-Sylvestre, boissons comprises – sauf spiritueux –, qui ne laisse rien à désirer.",
+      "it": "Allora il San Silvestro all-inclusive a bordo della MS Stadt Bregenz è proprio quello che cerchi. Goditi la musica d'atmosfera sul battello addobbato a festa e piacevolmente riscaldato. Su questo battello tradizionale e accogliente, la ristorazione di bordo PIER69 - On Board ti vizia con un buffet di San Silvestro bevande comprese, superalcolici esclusi, che non lascia nulla a desiderare."
+    },
+    "In the stylish ambiance of the MS \"Alpenstadt Bludenz,\" you'll spend the New Year's Eve aboard the yacht of Vorarlberg Lines. During a dreamy cruise on Lake Constance, you'll indulge in a delightful New Year's Eve menu. Exactly at midnight, amidst the fireworks on the lake, you'll toast to the new year. Everything your heart desires to celebrate the New Year in style.": {
+      "de": "Im stilvollen Ambiente der MS «Alpenstadt Bludenz» verbringen Sie den Silvesterabend an Bord der Yacht der Vorarlberg Lines. Während einer traumhaften Fahrt auf dem Bodensee geniessen Sie ein feines Silvestermenü. Genau um Mitternacht, inmitten des Feuerwerks auf dem See, stossen Sie auf das neue Jahr an. Alles, was das Herz begehrt, um das neue Jahr stilvoll zu feiern.",
+      "fr": "Dans le cadre élégant du MS « Alpenstadt Bludenz », vous passez la Saint-Sylvestre à bord du yacht de Vorarlberg Lines. Pendant une croisière de rêve sur le lac de Constance, vous savourez un délicieux menu de la Saint-Sylvestre. À minuit précis, au milieu du feu d’artifice sur le lac, vous trinquez à la nouvelle année. Tout ce qu’il faut pour fêter le Nouvel An avec style.",
+      "it": "Nell'ambiente elegante della MS «Alpenstadt Bludenz» trascorri il San Silvestro a bordo dello yacht della Vorarlberg Lines. Durante una crociera da sogno sul lago di Costanza gusti un delizioso menu di San Silvestro. Esattamente a mezzanotte, tra i fuochi d'artificio sul lago, brindi al nuovo anno. Tutto ciò che desideri per festeggiare il Capodanno con stile."
+    },
+    "The MS Vorarlberg awaits you, appropriately adorned for the occasion, and the gastronomy aboard PIER69 - On Board leaves no culinary desires unfulfilled with an exclusive New Year's Eve Gala Buffet. At midnight, the grand fireworks take place right on the lake as you raise a toast to the beginning of the new year! \"Prosit Neujahr!\"": {
+      "de": "Die MS Vorarlberg erwartet Sie, dem Anlass entsprechend geschmückt, und die Bordgastronomie PIER69 - On Board lässt mit einem exklusiven Silvester-Galabuffet keine kulinarischen Wünsche offen. Um Mitternacht findet das grosse Feuerwerk direkt auf dem See statt, während Sie auf den Beginn des neuen Jahres anstossen. «Prosit Neujahr.»",
+      "fr": "Le MS Vorarlberg vous attend, décoré pour l’occasion, et la restauration de bord PIER69 - On Board comble tous les désirs culinaires avec un buffet de gala exclusif de la Saint-Sylvestre. À minuit, le grand feu d’artifice a lieu directement sur le lac, pendant que vous trinquez au début de la nouvelle année. « Prosit Neujahr »",
+      "it": "Ti aspetta la MS Vorarlberg, addobbata per l'occasione, e la ristorazione di bordo PIER69 - On Board soddisfa ogni desiderio culinario con un esclusivo buffet di gala di San Silvestro. A mezzanotte i grandi fuochi d'artificio si svolgono proprio sul lago mentre brindi all'inizio del nuovo anno. «Prosit Neujahr»"
+    },
+    "Clebrate New Year in the ballroom on the “Sonnenkönigin”. In a stylish setting, the MO Catering team will serve a delicious 4-course gala dinner. At midnight, welcome in the New Year with a glas prosecco in this breathtaking setting while viewing the Lake Constance.": {
+      "de": "Feiern Sie Neujahr im Ballsaal der «Sonnenkönigin». In stilvollem Rahmen serviert Ihnen das Team von MO Catering ein köstliches 4-Gang-Galadinner. Um Mitternacht begrüssen Sie in dieser atemberaubenden Umgebung das neue Jahr mit einem Glas Prosecco, mit Blick auf den Bodensee.",
+      "fr": "Fêtez le Nouvel An dans la salle de bal du « Sonnenkönigin ». Dans un cadre élégant, l’équipe de MO Catering sert un délicieux souper de gala en 4 services. À minuit, accueillez la nouvelle année avec une coupe de prosecco dans ce cadre exceptionnel, face au lac de Constance.",
+      "it": "Festeggia il Capodanno nella sala da ballo della «Sonnenkönigin». In un ambiente elegante, il team di MO Catering serve una deliziosa cena di gala di 4 portate. A mezzanotte accogli il nuovo anno con un bicchiere di prosecco in questa cornice mozzafiato, con vista sul lago di Costanza."
+    },
+    "Start the New Year with a generous brunch. The tour takes you past the festival grounds, the Bregenz \"skyline\", the mouth of the Rhine, the island town of Lindau, the Kaiserstrand in Lochau and back to Bregenz.": {
+      "de": "Starten Sie mit einem reichhaltigen Brunch ins neue Jahr. Die Fahrt führt vorbei am Festspielgelände, an der Bregenzer «Skyline», an der Rheinmündung, an der Inselstadt Lindau und am Kaiserstrand in Lochau und zurück nach Bregenz.",
+      "fr": "Commencez la nouvelle année avec un copieux brunch. Le tour passe devant le site du festival, la « skyline » de Bregenz, l’embouchure du Rhin, la ville insulaire de Lindau et le Kaiserstrand à Lochau, puis revient à Bregenz.",
+      "it": "Inizia il nuovo anno con un brunch abbondante. Il giro passa davanti all'area del festival, alla «skyline» di Bregenz, alla foce del Reno, alla città insulare di Lindau e al Kaiserstrand di Lochau, e torna a Bregenz."
+    },
+    "Immerse yourself in stunning views of Lake Constance as you indulge in a delightful brunch featuring classic dishes and exceptional treats served on elegant tiered platters by the gastronomy PIER69 - On Board . Be enchanted by the expansive lake, where sky and water blend seamlessly into the horizon, while the picturesque shoreline and majestic mountain backdrop add to the breathtaking scenery. Let this unique cruise inspire and delight you as you enjoy a selection of sweet and savory delicacies amidst a truly unforgettable panorama.": {
+      "de": "Tauchen Sie ein in die herrlichen Ausblicke auf den Bodensee und geniessen Sie einen feinen Brunch mit klassischen Gerichten und besonderen Köstlichkeiten, die Ihnen die Bordgastronomie PIER69 - On Board auf eleganten Etageren serviert. Lassen Sie sich vom weiten See verzaubern, wo Himmel und Wasser am Horizont nahtlos ineinander übergehen, während die malerische Uferlandschaft und die majestätische Bergkulisse das atemberaubende Bild vervollständigen. Lassen Sie sich von dieser einzigartigen Fahrt inspirieren und begeistern, während Sie inmitten eines unvergesslichen Panoramas eine Auswahl süsser und herzhafter Köstlichkeiten geniessen.",
+      "fr": "Plongez dans de superbes vues sur le lac de Constance en savourant un délicieux brunch de plats classiques et de mets d’exception, servis sur d’élégants plateaux à étages par la restauration de bord PIER69 - On Board. Laissez-vous charmer par le vaste lac, où le ciel et l’eau se fondent dans l’horizon, tandis que les rives pittoresques et la majestueuse toile de fond des montagnes complètent ce paysage à couper le souffle. Laissez cette croisière unique vous inspirer et vous ravir, en savourant un choix de délices sucrés et salés face à un panorama inoubliable.",
+      "it": "Immergiti nella splendida vista sul lago di Costanza mentre gusti un delizioso brunch con piatti classici e specialità eccezionali, servito su eleganti alzatine dalla ristorazione di bordo PIER69 - On Board. Lasciati incantare dalla vastità del lago, dove cielo e acqua si fondono all'orizzonte, mentre le rive pittoresche e le maestose montagne sullo sfondo completano il panorama mozzafiato. Lasciati ispirare e conquistare da questa crociera unica, gustando una scelta di prelibatezze dolci e salate davanti a un panorama davvero indimenticabile."
+    },
+    "The ships of the Vereinigten Bodenseesschifffahrt of Lake Constance and the Rhine meet in the middle of Lake Constance for the start of the season! This year the tour starts in Bregenz for a relaxing boat tour in the moring. During lunchtime the ships turn to Friedrichshafen, where guests hare time to explore the city. In the afternoon the ships departure again for the imposing star fomraiton on Lake Constance. After the formation in the afternoon the ships will return to the hailing port Bregenz.": {
+      "de": "Die Schiffe der Vereinigten Schifffahrtsunternehmen für den Bodensee und Rhein treffen sich zum Saisonstart mitten auf dem Bodensee. Dieses Jahr beginnt die Fahrt in Bregenz mit einer entspannten Schifffahrt am Vormittag. Über Mittag fahren die Schiffe nach Friedrichshafen, wo die Gäste Zeit haben, die Stadt zu erkunden. Am Nachmittag legen die Schiffe wieder ab zur eindrucksvollen Sternformation auf dem Bodensee. Nach der Formation am Nachmittag kehren die Schiffe in den Heimathafen Bregenz zurück.",
+      "fr": "Les bateaux des compagnies de navigation réunies du lac de Constance et du Rhin se retrouvent au milieu du lac de Constance pour l’ouverture de la saison. Cette année, le tour part de Bregenz pour une croisière tranquille le matin. À midi, les bateaux mettent le cap sur Friedrichshafen, où les passagers ont le temps de découvrir la ville. L’après-midi, les bateaux repartent pour l’impressionnante formation en étoile sur le lac de Constance. Après la formation de l’après-midi, les bateaux reviennent à leur port d’attache, Bregenz.",
+      "it": "I battelli della Vereinigte Bodensee-Schifffahrt del lago di Costanza e del Reno si incontrano in mezzo al lago di Costanza per l'inizio della stagione. Quest'anno il giro parte da Bregenz per una rilassante gita in battello al mattino. All'ora di pranzo i battelli si dirigono verso Friedrichshafen, dove gli ospiti hanno tempo per visitare la città. Nel pomeriggio i battelli ripartono per l'imponente formazione a stella sul lago di Costanza. Dopo la formazione, nel pomeriggio, i battelli tornano al porto d'origine, Bregenz."
+    },
+    "Luxury. Power. Money. And a secret worth killing for.": {
+      "de": "Luxus. Macht. Geld. Und ein Geheimnis, für das man töten würde.",
+      "fr": "Luxe. Pouvoir. Argent. Et un secret pour lequel on tuerait.",
+      "it": "Lusso. Potere. Denaro. E un segreto per cui vale la pena uccidere."
+    },
+    "Dinner Musical: The Musical Sound of Showtime": {
+      "de": "Dinner-Musical: The Musical Sound of Showtime",
+      "fr": "Souper-spectacle musical : The Musical Sound of Showtime",
+      "it": "Cena musical: The Musical Sound of Showtime"
+    },
+    "Gorgeous impressions from the deck ensure that your Mother's Day will be a very special one. A long with your loved ones, enjoy a beautifully presented menu, which fullfils every culinary desire imaginable. On this three-hour tour of Lake Constance, hear the captain reveal his vast knowledge of shorelines and towns along the way.": {
+      "de": "Herrliche Eindrücke vom Deck sorgen dafür, dass Ihr Muttertag ein ganz besonderer wird. Geniessen Sie zusammen mit Ihren Liebsten ein schön angerichtetes Menü, das keine kulinarischen Wünsche offenlässt. Auf dieser dreistündigen Bodensee-Rundfahrt erzählt Ihnen der Kapitän viel Wissenswertes über die Ufer und Orte entlang der Strecke.",
+      "fr": "De superbes impressions depuis le pont font de votre fête des mères un jour très particulier. Avec vos proches, savourez un menu joliment présenté, qui comble tous les désirs culinaires. Pendant ce tour de trois heures sur le lac de Constance, le capitaine partage sa vaste connaissance des rives et des localités le long du parcours.",
+      "it": "Splendide impressioni dal ponte rendono la tua festa della mamma davvero speciale. Insieme ai tuoi cari goditi un menu presentato con cura, che soddisfa ogni desiderio culinario. Durante questo giro di tre ore sul lago di Costanza, il capitano racconta tutto ciò che sa delle rive e delle località lungo il percorso."
+    },
+    "A tour onboard the region's most modern vessel guarantees an extraordinary experience filled with entertainment and excitement for every mother and her family. Indulge in superb cuisine while relaxing on the spacious 360° sun deck that overlooks the lake. Aside from the culinary delights, the atmosphere is enhanced by live music, resulting in a great audio experience. Explore the ship and enjoy peaceful moments with your loved ones while the soothing songs enhance your stay on board.": {
+      "de": "Eine Fahrt an Bord des modernsten Schiffs der Region verspricht jeder Mutter und ihrer Familie ein aussergewöhnliches Erlebnis voller Unterhaltung und Spannung. Geniessen Sie hervorragende Küche und entspannen Sie auf dem grosszügigen 360°-Sonnendeck mit Blick über den See. Neben den kulinarischen Genüssen sorgt Livemusik für Stimmung und ein schönes Hörerlebnis. Erkunden Sie das Schiff und geniessen Sie ruhige Momente mit Ihren Liebsten, während die sanften Lieder Ihren Aufenthalt an Bord begleiten.",
+      "fr": "Un tour à bord du bateau le plus moderne de la région promet une expérience hors du commun, pleine de divertissement et d’émotions pour chaque mère et sa famille. Savourez une excellente cuisine en vous détendant sur le vaste pont soleil à 360° qui domine le lac. En plus des plaisirs culinaires, la musique live enrichit l’ambiance et offre une belle expérience sonore. Explorez le bateau et profitez de moments paisibles avec vos proches, pendant que des chansons apaisantes agrémentent votre séjour à bord.",
+      "it": "Un giro a bordo del battello più moderno della regione garantisce un'esperienza straordinaria, ricca di intrattenimento ed emozioni per ogni mamma e la sua famiglia. Gusta un'ottima cucina e rilassati sull'ampio ponte solarium a 360° affacciato sul lago. Oltre ai piaceri della tavola, l'atmosfera è arricchita dalla musica dal vivo, per una bella esperienza d'ascolto. Esplora il battello e goditi momenti tranquilli con i tuoi cari, mentre le canzoni rilassanti accompagnano il tuo tempo a bordo."
+    },
+    "Enjoy the mother´s day in the afternoon on a specail round trip boat tour with coffee and cake on the MS Vorarlberg. The marvelous view on the shore of three countries in spring time is a very special perspective when the first spring flours blossom and the trees and grasps show the first green leaves. You can listen to the information about the shoreline on board.": {
+      "de": "Geniessen Sie den Muttertag am Nachmittag auf einer besonderen Rundfahrt mit Kaffee und Kuchen auf der MS Vorarlberg. Der herrliche Blick auf die Ufer dreier Länder im Frühling ist eine ganz besondere Perspektive, wenn die ersten Frühlingsblumen blühen und Bäume und Gräser die ersten grünen Blätter zeigen. An Bord können Sie Informationen über die Uferlandschaft hören.",
+      "fr": "Profitez de la fête des mères l’après-midi lors d’un tour spécial en bateau avec café et gâteau à bord du MS Vorarlberg. La magnifique vue sur les rives de trois pays au printemps offre une perspective très particulière, quand s’ouvrent les premières fleurs et que les arbres et les herbes montrent leurs premières feuilles vertes. À bord, vous pouvez écouter des informations sur les rives.",
+      "it": "Goditi la festa della mamma nel pomeriggio con uno speciale giro in battello con caffè e torta sulla MS Vorarlberg. In primavera la splendida vista sulle rive di tre paesi offre una prospettiva tutta particolare, quando sbocciano i primi fiori e gli alberi e i prati mostrano le prime foglie verdi. A bordo puoi ascoltare informazioni sulle rive."
+    },
+    "Spoil yourself with culinary delicacies from Italian cuisine & Italian wines in the middle of Lake Constance!": {
+      "de": "Lassen Sie sich mitten auf dem Bodensee mit kulinarischen Köstlichkeiten der italienischen Küche und italienischen Weinen verwöhnen.",
+      "fr": "Régalez-vous de délices de la cuisine italienne et de vins italiens au milieu du lac de Constance.",
+      "it": "Concediti le prelibatezze della cucina italiana e vini italiani in mezzo al lago di Costanza."
+    },
+    "Enjoy the two-and-a-half hour Lake Constance tour, and a delicat grill-buffet including different types of meat, spicy sauces and a ceasar salad. Especially the view is breattaking when the sky is magically reflected in the water and the colors draw the picturesque landscape. Get ready to be excited - take a look at the wonderful panorama view. The gastronomy offers delicacies from the grill: Finely marinated meats, crisp salads, tasty side dishes and homemade dips await for you.": {
+      "de": "Geniessen Sie die zweieinhalbstündige Bodensee-Rundfahrt und ein feines Grillbuffet mit verschiedenen Fleischsorten, würzigen Saucen und einem Caesar Salad. Besonders atemberaubend ist die Aussicht, wenn sich der Himmel zauberhaft im Wasser spiegelt und die Farben die malerische Landschaft zeichnen. Lassen Sie sich begeistern und geniessen Sie den wunderbaren Panoramablick. Die Gastronomie bietet Köstlichkeiten vom Grill: Fein marinierte Fleischsorten, knackige Salate, schmackhafte Beilagen und hausgemachte Dips erwarten Sie.",
+      "fr": "Profitez d’un tour de deux heures et demie sur le lac de Constance et d’un délicieux buffet de grillades avec différentes viandes, des sauces relevées et une salade César. La vue est particulièrement saisissante quand le ciel se reflète comme par magie dans l’eau et que les couleurs dessinent le paysage pittoresque. Préparez-vous à être conquis : admirez le magnifique panorama. La restauration propose des spécialités du gril : viandes finement marinées, salades croquantes, accompagnements savoureux et sauces maison vous attendent.",
+      "it": "Goditi il giro di due ore e mezza sul lago di Costanza e un raffinato buffet alla griglia con diversi tipi di carne, salse piccanti e una Caesar salad. La vista è particolarmente mozzafiato quando il cielo si riflette magicamente nell'acqua e i colori disegnano il paesaggio pittoresco. Preparati a lasciarti entusiasmare: ammira il meraviglioso panorama. La ristorazione offre specialità alla griglia: carni finemente marinate, insalate croccanti, contorni gustosi e salse fatte in casa ti aspettano."
+    },
+    "Let the senses be enchanted! Culinary delights of the extra class are waiting for you. At the premium buffet, the PIER69-On Board team will spoil you with delicious salmon fillets, tender spare ribs and the Jamaican classic jerk chicken! Entrecote is grilled whole and offered at the cutting station. In addition, a fantastic sunset on the unique Lake Constance!": {
+      "de": "Lassen Sie Ihre Sinne verzaubern. Kulinarische Genüsse der Extraklasse erwarten Sie. Am Premium-Buffet verwöhnt Sie das Team von PIER69 - On Board mit feinen Lachsfilets, zarten Spareribs und dem jamaikanischen Klassiker Jerk Chicken. Das Entrecôte wird am Stück gegrillt und an der Tranchierstation angeboten. Dazu ein fantastischer Sonnenuntergang auf dem einzigartigen Bodensee.",
+      "fr": "Laissez vos sens s’émerveiller. Des délices culinaires de première classe vous attendent. Au buffet premium, l’équipe de PIER69 - On Board vous régale avec de délicieux filets de saumon, de tendres spare ribs et le classique jamaïcain, le jerk chicken. L’entrecôte est grillée entière et servie à la station de découpe. Et en plus, un coucher de soleil fantastique sur l’unique lac de Constance.",
+      "it": "Lascia che i sensi si incantino. Ti aspettano prelibatezze di prima classe. Al buffet premium il team di PIER69 - On Board ti vizia con gustosi filetti di salmone, tenere spare ribs e il classico giamaicano jerk chicken. L'entrecôte viene grigliata intera e servita alla postazione di taglio. In più, uno splendido tramonto sull'unico lago di Costanza."
+    },
+    "Embark on an exquisite journey through time as we transport you to four decades of musical excellence, where you may soak up the mesmerizing ambiance of the Königin. Immerse yourself in 'The MONROES' live performances and DJ Vinyl's superb selections, which will serenade you with legendary music from the 50s, 60s, 70s, and 80s. The Sonnenkönigin will reveal a collection of nostalgic treasures, and we urge you to get into the mood of the evening with a dress code inspired by the magnificent trends of these memorable decades.": {
+      "de": "Begeben Sie sich auf eine exquisite Zeitreise durch vier Jahrzehnte musikalischer Glanzzeiten und lassen Sie das faszinierende Ambiente der Königin auf sich wirken. Tauchen Sie ein in die Liveauftritte von «The MONROES» und die erstklassige Auswahl von DJ Vinyl, die Sie mit legendärer Musik aus den 50er-, 60er-, 70er- und 80er-Jahren unterhalten. Die Sonnenkönigin zeigt eine Sammlung nostalgischer Schätze, und wir laden Sie ein, sich mit einem Dresscode im Stil der grossartigen Trends dieser unvergesslichen Jahrzehnte auf den Abend einzustimmen.",
+      "fr": "Embarquez pour un voyage raffiné dans le temps, à travers quatre décennies d’excellence musicale, et imprégnez-vous de l’ambiance envoûtante du Königin. Laissez-vous porter par les concerts live de « The MONROES » et la superbe sélection de DJ Vinyl, qui vous feront entendre la musique légendaire des années 50, 60, 70 et 80. Le Sonnenkönigin dévoilera une collection de trésors nostalgiques, et nous vous invitons à vous mettre dans l’ambiance de la soirée avec un dress code inspiré des magnifiques tendances de ces décennies mémorables.",
+      "it": "Parti per uno straordinario viaggio nel tempo attraverso quattro decenni di grande musica, immerso nell'atmosfera affascinante della Königin. Lasciati trasportare dalle esibizioni dal vivo dei «The MONROES» e dalle ottime scelte di DJ Vinyl, con musica leggendaria degli anni '50, '60, '70 e '80. La Sonnenkönigin svela una collezione di tesori nostalgici, e ti invitiamo a entrare nello spirito della serata con un dress code ispirato alle splendide mode di quei decenni memorabili."
+    },
+    "A majestic ship, the evening Lake Constance, chillout on the sun deck – pure summer feeling. According to the dress code, the guests are sporty-elegant and dressed in white.": {
+      "de": "Ein majestätisches Schiff, der Bodensee am Abend, Chillout auf dem Sonnendeck – pures Sommergefühl. Laut Dresscode erscheinen die Gäste sportlich-elegant und in Weiss gekleidet.",
+      "fr": "Un bateau majestueux, le lac de Constance le soir, détente sur le pont soleil – un pur sentiment d’été. Selon le dress code, les invités sont en tenue sport-élégante et habillés de blanc.",
+      "it": "Un battello maestoso, il lago di Costanza di sera, chillout sul ponte solarium: pura sensazione d'estate. Secondo il dress code, gli ospiti sono in stile sportivo-elegante e vestiti di bianco."
+    },
+    "A majestic ship, the evening Lake Constance, chillout on the sun deck – pure summer feeling. According to the dress code, the guests are sporty-elegant and dressed in white. Cool sound by the band »MAXIN« & DJane »DAYTONA ft. SAX«": {
+      "de": "Ein majestätisches Schiff, der Bodensee am Abend, Chillout auf dem Sonnendeck – pures Sommergefühl. Laut Dresscode erscheinen die Gäste sportlich-elegant und in Weiss gekleidet. Cooler Sound von der Band «MAXIN» & DJane «DAYTONA ft. SAX»",
+      "fr": "Un bateau majestueux, le lac de Constance le soir, détente sur le pont soleil – un pur sentiment d’été. Selon le dress code, les invités sont en tenue sport-élégante et habillés de blanc. Son cool du groupe « MAXIN » et de la DJane « DAYTONA ft. SAX »",
+      "it": "Un battello maestoso, il lago di Costanza di sera, chillout sul ponte solarium: pura sensazione d'estate. Secondo il dress code, gli ospiti sono in stile sportivo-elegante e vestiti di bianco. Suono cool della band «MAXIN» e della DJane «DAYTONA ft. SAX»"
+    },
+    "Welcome on board of our ship take the journey with us to Friedrichshafen, to the impressive fireworks display at the Seehasenfest. Take a look at the fireworks in front of Friedrichshafen when the evening sky tunes into marvellouse bright colours. On board the ship, our gastronomy will offer you delicious grill specialties. A treat for the senses!": {
+      "de": "Willkommen an Bord unseres Schiffs: Fahren Sie mit uns nach Friedrichshafen zum eindrucksvollen Feuerwerk am Seehasenfest. Sehen Sie sich das Feuerwerk vor Friedrichshafen an, wenn sich der Abendhimmel in wunderbar leuchtende Farben taucht. An Bord bietet Ihnen unsere Gastronomie feine Grillspezialitäten an. Ein Genuss für die Sinne.",
+      "fr": "Bienvenue à bord de notre bateau : partez avec nous pour Friedrichshafen, vers l’impressionnant feu d’artifice du Seehasenfest. Admirez le feu d’artifice devant Friedrichshafen, quand le ciel du soir se pare de couleurs vives et magnifiques. À bord, notre restauration vous propose de délicieuses spécialités grillées. Un régal pour les sens.",
+      "it": "Benvenuto a bordo del nostro battello: vieni con noi a Friedrichshafen, ai suggestivi fuochi d'artificio del Seehasenfest. Ammira i fuochi davanti a Friedrichshafen, quando il cielo della sera si accende di colori meravigliosi e brillanti. A bordo la nostra ristorazione ti offre gustose specialità alla griglia. Una delizia per i sensi."
+    },
+    "Enjoy the wonderful allure of a Sunday morning by embarking on a cruise onboard the famous Queen of the Lake. Enjoy the splendor of the region's most expansive 360° sun deck, where spectacular views blend with the refined ambiance of the ship's beautiful interior, all while serenaded by enchanting live music. MO Catering invites you to enjoy a regal gourmet buffet, expertly prepared with the greatest ingredients and tailored to excite your taste buds. Prepare for a spectacular sensory encounter that will be nothing short of astounding. Live Music Schedule: August 1st \"Kisses and Cake\" | August 29th Kisses & Cake": {
+      "de": "Erleben Sie den wunderbaren Reiz eines Sonntagmorgens auf einer Fahrt an Bord der berühmten Königin des Sees. Geniessen Sie die Pracht des grössten 360°-Sonnendecks der Region, wo spektakuläre Ausblicke mit dem edlen Ambiente des schönen Schiffsinneren verschmelzen, begleitet von bezaubernder Livemusik. MO Catering lädt Sie zu einem königlichen Gourmet-Buffet ein, sorgfältig aus besten Zutaten zubereitet, um Ihren Gaumen zu begeistern. Freuen Sie sich auf ein spektakuläres Sinneserlebnis, das schlicht erstaunlich sein wird. Livemusik: 1. August «Kisses and Cake» | 29. August Kisses & Cake",
+      "fr": "Profitez du charme d’un dimanche matin en embarquant pour une croisière à bord de la célèbre reine du lac. Profitez de la splendeur du plus grand pont soleil à 360° de la région, où des vues spectaculaires se mêlent à l’ambiance raffinée du bel intérieur du bateau, le tout accompagné d’une musique live envoûtante. MO Catering vous invite à savourer un buffet gastronomique royal, préparé avec les meilleurs ingrédients pour ravir vos papilles. Préparez-vous à une expérience sensorielle spectaculaire, tout simplement étonnante. Programme musical : 1er août « Kisses and Cake » | 29 août Kisses & Cake",
+      "it": "Goditi il fascino di una domenica mattina con una crociera a bordo della famosa regina del lago. Goditi lo splendore del ponte solarium a 360° più ampio della regione, dove viste spettacolari si uniscono all'ambiente raffinato dei begli interni del battello, il tutto accompagnato da incantevole musica dal vivo. MO Catering ti invita a gustare un regale buffet gourmet, preparato con cura con i migliori ingredienti per stuzzicare il palato. Preparati a un'esperienza per i sensi a dir poco sorprendente. Programma della musica dal vivo: 1° agosto «Kisses and Cake» | 29 agosto Kisses & Cake"
+    },
+    "Join us again this year for a sizzling atmosphere filled with spectacular dance rhythms from past decades. The local band will be playing popular hits from the King of Rock'n'Roll, The Rolling Stones, The Beatles and many more. The bar provides on-board catering with refreshing drinks. Take a journey through time and enjoy the atmosphere of bygone decades either indoors or outdoors on the deck when the sun is setting on the horizon. Dance with friends into the mild summer night.": {
+      "de": "Seien Sie auch dieses Jahr wieder dabei, bei mitreissender Stimmung und spektakulären Tanzrhythmen vergangener Jahrzehnte. Die lokale Band spielt beliebte Hits vom King of Rock'n'Roll, von den Rolling Stones, den Beatles und vielen mehr. Die Bar sorgt an Bord für erfrischende Getränke. Gehen Sie auf eine Zeitreise und geniessen Sie die Stimmung vergangener Jahrzehnte, drinnen oder draussen an Deck, wenn die Sonne am Horizont untergeht. Tanzen Sie mit Freunden in die milde Sommernacht.",
+      "fr": "Rejoignez-nous à nouveau cette année pour une ambiance torride, avec des rythmes de danse spectaculaires des décennies passées. Le groupe local joue les tubes du King of Rock’n’Roll, des Rolling Stones, des Beatles et de bien d’autres. Le bar de bord sert des boissons rafraîchissantes. Faites un voyage dans le temps et profitez de l’ambiance des décennies d’autrefois, à l’intérieur ou dehors sur le pont quand le soleil se couche à l’horizon. Dansez avec vos amis dans la douce nuit d’été.",
+      "it": "Anche quest'anno unisciti a noi per un'atmosfera travolgente, piena di spettacolari ritmi da ballo dei decenni passati. La band locale suona i grandi successi del re del rock'n'roll, dei Rolling Stones, dei Beatles e di molti altri. Il bar a bordo offre bevande rinfrescanti. Fai un viaggio nel tempo e goditi l'atmosfera dei decenni passati, all'interno o all'aperto sul ponte, mentre il sole tramonta all'orizzonte. Balla con gli amici nella mite notte d'estate."
+    },
+    "Experience the biggest fireworks in the Lake Constance region!": {
+      "de": "Erleben Sie das grösste Feuerwerk der Bodenseeregion.",
+      "fr": "Vivez le plus grand feu d’artifice de la région du lac de Constance.",
+      "it": "Vivi i più grandi fuochi d'artificio della regione del lago di Costanza."
+    },
+    "Lake Constance Night Festival, a spectacle on Lake Constance that attracts numerous visitors from the region every year! Come on board for the wonderful evening cruise, the gastronomy PIER69 - On Board will spoil you with a delicious 3-course menu while you cross the lake to Constance. The captain brings the ship into the best position, where you can admire the largest fireworks on the lake in \"front row\".": {
+      "de": "Das Seenachtsfest Konstanz ist ein Spektakel auf dem Bodensee, das jedes Jahr zahlreiche Besucher aus der Region anzieht. Kommen Sie an Bord zur wunderbaren Abendfahrt: Die Bordgastronomie PIER69 - On Board verwöhnt Sie mit einem feinen 3-Gang-Menü, während Sie über den See nach Konstanz fahren. Der Kapitän bringt das Schiff in die beste Position, wo Sie das grösste Feuerwerk am See aus der «ersten Reihe» bewundern können.",
+      "fr": "La fête nocturne du lac de Constance, un spectacle sur le lac qui attire chaque année de nombreux visiteurs de la région. Montez à bord pour une belle croisière du soir : la restauration de bord PIER69 - On Board vous régale d’un délicieux menu en 3 services pendant que vous traversez le lac vers Constance. Le capitaine place le bateau au meilleur endroit, d’où vous admirez « au premier rang » le plus grand feu d’artifice du lac.",
+      "it": "Il Seenachtsfest del lago di Costanza, uno spettacolo sul lago di Costanza che ogni anno attira numerosi visitatori dalla regione. Sali a bordo per la splendida crociera serale: la ristorazione di bordo PIER69 - On Board ti vizia con un gustoso menu di 3 portate mentre attraversi il lago verso Costanza. Il capitano porta il battello nella posizione migliore, da dove puoi ammirare in «prima fila» i più grandi fuochi d'artificio del lago."
+    },
+    "Take an amazing cruise around the lovely coastlines and spectacular views of Lake Constance onboard the legendary MS Sonnenkönigin. For the first time, enjoy a luxurious boat excursion that takes you from Bregenz harbor to the picturesque Mainau Island, Sipplingen, Überlingen, Unteruhldingen, Meersburg, Langenargen, Wasserburg, Lindau, and Lochau. The breathtaking views of Upper Lake and Lake Überlingen, along with the opulence of this magnificent sailboat, offer a wonderful day of exploration. MO Catering satisfies customers with a wide range of delicious culinary choices.": {
+      "de": "Erleben Sie eine wunderbare Fahrt entlang der schönen Ufer und spektakulären Ausblicke des Bodensees an Bord der legendären MS Sonnenkönigin. Geniessen Sie zum ersten Mal einen luxuriösen Schiffsausflug, der Sie vom Hafen Bregenz zur malerischen Insel Mainau, nach Sipplingen, Überlingen, Unteruhldingen, Meersburg, Langenargen, Wasserburg, Lindau und Lochau führt. Die atemberaubenden Ausblicke auf den Obersee und den Überlinger See und die Pracht dieses prachtvollen Schiffs versprechen einen wunderbaren Tag voller Entdeckungen. MO Catering verwöhnt die Gäste mit einer grossen Auswahl an feinen Gerichten.",
+      "fr": "Faites une magnifique croisière le long des belles rives et des vues spectaculaires du lac de Constance, à bord du légendaire MS Sonnenkönigin. Pour la première fois, profitez d’une excursion en bateau luxueuse qui vous emmène du port de Bregenz à l’île pittoresque de Mainau, Sipplingen, Überlingen, Unteruhldingen, Meersburg, Langenargen, Wasserburg, Lindau et Lochau. Les vues à couper le souffle sur le lac Supérieur et le lac d’Überlingen, ainsi que le faste de ce magnifique bateau, offrent une merveilleuse journée de découverte. MO Catering régale ses clients avec un large choix de délices culinaires.",
+      "it": "Fai una splendida crociera lungo le belle rive del lago di Costanza, con viste spettacolari, a bordo della leggendaria MS Sonnenkönigin. Per la prima volta goditi una lussuosa gita in battello che ti porta dal porto di Bregenz alla pittoresca isola di Mainau, a Sipplingen, Überlingen, Unteruhldingen, Meersburg, Langenargen, Wasserburg, Lindau e Lochau. Le viste mozzafiato sul lago Superiore e sul lago di Überlingen, insieme allo sfarzo di questo magnifico battello, regalano una splendida giornata di scoperta. MO Catering soddisfa gli ospiti con un'ampia scelta di deliziose proposte culinarie."
+    },
+    "A particularly comfortable way to arrive at the wine festival: hop on board in Bregenz, enjoy the beautiful cruise and arrive right in the center of the largest wine festival on Lake Constance, which takes place all around the old town of the picturesque lakeside village of Meersburg.": {
+      "de": "Eine besonders bequeme Art, zum Weinfest zu kommen: Steigen Sie in Bregenz an Bord, geniessen Sie die schöne Fahrt und kommen Sie mitten im grössten Weinfest am Bodensee an, das rund um die Altstadt des malerischen Seeorts Meersburg stattfindet.",
+      "fr": "Une façon particulièrement confortable de se rendre à la fête du vin : montez à bord à Bregenz, profitez d’une belle croisière et arrivez en plein centre de la plus grande fête du vin du lac de Constance, qui a lieu tout autour de la vieille ville du pittoresque village de Meersburg, au bord du lac.",
+      "it": "Un modo particolarmente comodo per arrivare alla festa del vino: sali a bordo a Bregenz, goditi la bella crociera e arriva proprio nel centro della più grande festa del vino del lago di Costanza, che si svolge tutt'intorno al centro storico del pittoresco borgo lacustre di Meersburg."
+    },
+    "Now it's called \"O'zapft\" is on Lake Constance! Atmospheric live music on board, there comes a real Oktoberfest atmosphere. Dress code: Bavarian costume ♥ desired! Live Music: \"Trio Musik Pur\"": {
+      "de": "Jetzt heisst es «O'zapft is» auf dem Bodensee. Mit stimmungsvoller Livemusik an Bord kommt echte Oktoberfest-Stimmung auf. Dresscode: bayerische Tracht erwünscht. Livemusik: «Trio Musik Pur»",
+      "fr": "Place au « O’zapft is » sur le lac de Constance. Avec la musique live d’ambiance à bord, c’est une vraie atmosphère d’Oktoberfest. Dress code : costume bavarois souhaité. Musique live : « Trio Musik Pur »",
+      "it": "Ora si dice «O'zapft is» sul lago di Costanza. Con la musica dal vivo d'atmosfera a bordo nasce un vero clima da Oktoberfest. Dress code: costume tradizionale bavarese gradito. Musica dal vivo: «Trio Musik Pur»"
+    },
+    "It comes from the ancient custom of farmers and wine merchants, between early October and the beginning of the Advent season, who meet to taste the young wines of the season along with a hearty meal. For this annual ritual we have taken the opportunity to invite you on a special cruise to enjoy the wonderful evening mood of autumn on the lake.": {
+      "de": "Der Brauch geht auf eine alte Tradition von Bauern und Weinhändlern zurück, die sich zwischen Anfang Oktober und Beginn der Adventszeit treffen, um die jungen Weine der Saison zu einem herzhaften Essen zu verkosten. Dieses jährliche Ritual nehmen wir zum Anlass, Sie zu einer besonderen Fahrt einzuladen, auf der Sie die wunderbare herbstliche Abendstimmung auf dem See geniessen.",
+      "fr": "Cela vient d’une ancienne coutume des paysans et des marchands de vin qui, entre début octobre et le début de l’Avent, se retrouvent pour goûter les vins nouveaux de la saison avec un repas copieux. Pour ce rituel annuel, nous vous invitons à une croisière spéciale pour profiter de la belle ambiance d’automne du soir sur le lac.",
+      "it": "Nasce dall'antica usanza di contadini e commercianti di vino che, tra l'inizio di ottobre e l'inizio dell'Avvento, si incontrano per assaggiare i vini giovani della stagione accompagnati da un pasto sostanzioso. Per questo rito annuale abbiamo colto l'occasione per invitarti a una crociera speciale, per goderti la splendida atmosfera serale d'autunno sul lago."
+    },
+    "Beautiful view and Austrian cultural cuisine on the plate. In the middle of Lake Constance, the team of PIER69 - On Board will take care of you with hearty delicacies of Austrian cuisine - from Styrian specialties to cheese from the Bregenzerwald Cheese Route - plus \"new\" wines of the region. The taste of the refreshing mountain air, the fresh pastures and the pleasurable lightness can be felt in the various cheese specialities from the Bregenzerwald and are offered on a rustic cheese platter at the buffet. In keeping with the region, the topic of wine ensnares the evening: with the wonderful wines, flavors are emphasized even more intensively. Take the chance of the only Heurigen evening on the water in the Lake Constance region! In addition, the hearty sound of \"Hand g'́macht\"!": {
+      "de": "Schöne Aussicht und österreichische Kulinarik auf dem Teller. Mitten auf dem Bodensee verwöhnt Sie das Team von PIER69 - On Board mit herzhaften Köstlichkeiten der österreichischen Küche, von steirischen Spezialitäten bis zu Käse von der KäseStrasse Bregenzerwald, dazu «neue» Weine der Region. Der Geschmack der frischen Bergluft, der saftigen Weiden und der genussvollen Leichtigkeit ist in den verschiedenen Käsespezialitäten aus dem Bregenzerwald zu spüren, die am Buffet auf einer rustikalen Käseplatte angeboten werden. Passend zur Region dreht sich der Abend um den Wein: Die wunderbaren Weine bringen die Aromen noch intensiver zur Geltung. Nutzen Sie die Gelegenheit für den einzigen Heurigenabend auf dem Wasser in der Bodenseeregion. Dazu der urige Sound von «Hand g'macht».",
+      "fr": "Une belle vue et la cuisine traditionnelle autrichienne dans l’assiette. Au milieu du lac de Constance, l’équipe de PIER69 - On Board vous régale de mets copieux de la cuisine autrichienne – des spécialités styriennes aux fromages de la route du fromage du Bregenzerwald – accompagnés des vins « nouveaux » de la région. Le goût de l’air frais de la montagne, des pâturages et d’une agréable légèreté se retrouve dans les différents fromages du Bregenzerwald, proposés au buffet sur un plateau de fromages rustique. Comme il sied à la région, le vin est au cœur de la soirée : les excellents vins font ressortir les saveurs encore plus intensément. Saisissez l’occasion de vivre la seule soirée Heuriger sur l’eau de la région du lac de Constance. Et en plus, la musique chaleureuse de « Hand g'́macht ».",
+      "it": "Una bella vista e la cucina tradizionale austriaca nel piatto. In mezzo al lago di Costanza, il team di PIER69 - On Board ti vizia con sostanziose prelibatezze della cucina austriaca, dalle specialità della Stiria ai formaggi della Bregenzerwälder Käsestrasse, insieme ai vini «nuovi» della regione. Il sapore della fresca aria di montagna, dei pascoli verdi e della piacevole leggerezza si ritrova nelle diverse specialità di formaggio del Bregenzerwald, offerte su un rustico tagliere di formaggi al buffet. In sintonia con la regione, il vino è il filo conduttore della serata: con questi ottimi vini i sapori risaltano ancora di più. Approfitta dell'unica serata Heuriger sull'acqua della regione del lago di Costanza. In più, la musica genuina degli «Hand g'́macht»."
+    },
+    "The goose dinner at Martini has been a tradition for years and is a culinary experience that is still celebrated around St. Martin's Day today. The delicious goose with wafer-tender inner meat is served classically with tasty apple-red cabbage and falmigy potato dumplings from PIER69 - On Board with a glittering view of the lake. The Martinigans trip will take place at some chestnuts and a reception aperitif on board. “Ganslessen” (traditional goose dinner)": {
+      "de": "Das Gänseessen zu Martini ist seit Jahren Tradition und ein kulinarisches Erlebnis, das rund um den Martinstag bis heute gefeiert wird. Die köstliche Gans mit hauchzartem Fleisch wird von PIER69 - On Board klassisch mit feinem Apfelrotkraut und flaumigen Kartoffelknödeln serviert, mit glitzerndem Blick auf den See. Zur Martinigans-Fahrt gibt es Maroni und einen Begrüssungsaperitif an Bord. «Ganslessen» (traditionelles Gänseessen)",
+      "fr": "Le souper de l’oie de la Saint-Martin est une tradition depuis des années et une expérience culinaire qu’on célèbre encore aujourd’hui autour de la Saint-Martin. La délicieuse oie, à la chair tendre à souhait, est servie de façon classique par PIER69 - On Board avec un savoureux chou rouge aux pommes et des quenelles de pommes de terre moelleuses, avec une vue scintillante sur le lac. La croisière de l’oie de la Saint-Martin commence avec quelques châtaignes et un apéritif de bienvenue à bord. « Ganslessen » (souper traditionnel de l’oie)",
+      "it": "La cena dell'oca a San Martino è una tradizione da anni ed è un'esperienza culinaria che ancora oggi si celebra intorno al giorno di San Martino. La gustosa oca, con la carne tenerissima, viene servita in modo classico con un saporito cavolo rosso alle mele e soffici canederli di patate da PIER69 - On Board, con una vista scintillante sul lago. La corsa dell'oca di San Martino si svolge con delle castagne e un aperitivo di benvenuto a bordo. «Ganslessen» (cena tradizionale dell'oca)"
+    },
+    "We bring the flair and feeling of the legendary Ländle cult disco scene of the 80s/90s (Opal, Sender and Xiberger Fescht) to the mysterious Lake Constance. Full Moon Clubbing Night on the MS Sun Queen. Dance to cool sound from B'52, U2, The Cure, Peter Gabriel, Falco, Duran Duran etc.": {
+      "de": "Wir bringen das Flair und Gefühl der legendären Ländle-Kultdiscoszene der 80er/90er (Opal, Sender und Xiberger Fescht) auf den geheimnisvollen Bodensee. Full Moon Clubbing Night auf der MS Sonnenkönigin. Tanzen Sie zu coolem Sound von B'52, U2, The Cure, Peter Gabriel, Falco, Duran Duran usw.",
+      "fr": "Nous apportons l’esprit et l’ambiance de la légendaire scène disco culte du Ländle des années 80/90 (Opal, Sender et Xiberger Fescht) sur le mystérieux lac de Constance. Full Moon Clubbing Night sur le MS Sonnenkönigin. Dansez sur le son de B'52, U2, The Cure, Peter Gabriel, Falco, Duran Duran, etc.",
+      "it": "Portiamo sul misterioso lago di Costanza il fascino e l'atmosfera della leggendaria scena delle discoteche di culto del Ländle degli anni '80 e '90 (Opal, Sender e Xiberger Fescht). Full Moon Clubbing Night sulla MS Sonnenkönigin. Balla al suono cool di B'52, U2, The Cure, Peter Gabriel, Falco, Duran Duran ecc."
+    },
+    "See the year out with a fine fondue chinoise on board, then welcome the new year with a midnight glass of sparkling wine at the boat landing in Solothurn.": {
+      "fr": "Terminez l’année avec une bonne fondue chinoise à bord, puis accueillez la nouvelle année avec une coupe de mousseux à minuit au débarcadère de Solothurn.",
+      "it": "Saluta l'anno con una buona fondue chinoise a bordo, poi accogli l'anno nuovo con un bicchiere di spumante a mezzanotte all'approdo di Solothurn."
+    },
+    "On Sunday, 14 February 2027, love is celebrated on the water.\n\nThis year, why not swap the usual restaurant for Lake Neuchâtel?\n\nBoard a two-hour evening cruise and share a special moment in a soft, romantic setting.\n\nFor the occasion, the crew's kitchen prepares a refined three-course menu, preceded by an amuse-bouche to share. From starter to dessert, all you have to do is enjoy the moment and let yourself be carried along, in every sense.\n\nA surprise for your partner, a special date to celebrate, or simply a wish to get away together on the lake? This evening is for you.": {
+      "de": "Am Sonntag, 14. Februar 2027, wird die Liebe auf dem Wasser gefeiert.\n\nWarum tauschen Sie dieses Jahr nicht das gewohnte Restaurant gegen den Neuenburgersee?\n\nGehen Sie an Bord einer zweistündigen Abendfahrt und teilen Sie einen besonderen Moment in sanfter, romantischer Atmosphäre.\n\nZu diesem Anlass bereitet die Küchenbrigade ein raffiniertes Drei-Gang-Menü zu, mit einem Amuse-Bouche zum Teilen vorweg. Von der Vorspeise bis zum Dessert müssen Sie nur den Moment geniessen und sich treiben lassen, in jedem Sinn.\n\nEine Überraschung für Ihre bessere Hälfte, ein besonderes Datum zum Feiern oder einfach der Wunsch, gemeinsam auf den See hinauszufahren? Dieser Abend ist für Sie.",
+      "it": "Domenica 14 febbraio 2027 l'amore si festeggia sull'acqua.\n\nQuest'anno, perché non scambiare il solito ristorante con il lago di Neuchâtel?\n\nSali a bordo per una crociera serale di due ore e condividi un momento speciale in un ambiente soffuso e romantico.\n\nPer l'occasione, la cucina dell'equipaggio prepara un raffinato menu di tre portate, preceduto da un amuse-bouche da condividere. Dall'antipasto al dessert, non devi far altro che goderti il momento e lasciarti trasportare, in tutti i sensi.\n\nUna sorpresa per la persona che ami, una data speciale da festeggiare o semplicemente la voglia di evadere insieme sul lago? Questa serata fa per te."
+    },
+    "The event that warms the heart of winter. In January, the old town of Murten dresses in light for an 11th edition true to its name: poetic, spectacular and immersive. As every year, the experience would not be complete without its trip on the lake.\n\nLNM welcomes you on board again for a trip from one lake to the other. A quiet moment, away from the bustle, over a fine cheese fondue served on the way there in a cosy setting.\n\nThen the medieval town comes into view. As the boat nears the shore, the festival's huge projections and art installations appear. You see the lit-up town from the deck, where the view is at its best, before joining the bustle of its lanes.": {
+      "de": "Der Anlass, der das Herz des Winters wärmt. Im Januar hüllt sich die Altstadt von Murten in Licht, für eine 11. Ausgabe, die ihrem Ruf gerecht wird: poetisch, spektakulär und immersiv. Wie jedes Jahr wäre das Erlebnis nicht vollständig ohne die Fahrt auf dem See.\n\nDie LNM lädt Sie wieder an Bord ein, für eine Fahrt von einem See zum anderen. Ein ruhiger Moment fern vom Trubel, bei einem feinen Käsefondue, das auf der Hinfahrt in gemütlicher Umgebung serviert wird.\n\nDann zeichnet sich die mittelalterliche Stadt ab. Wenn sich das Schiff dem Ufer nähert, erscheinen die riesigen Projektionen und Kunstinstallationen des Festivals. Vom Deck aus, wo die Aussicht am schönsten ist, sehen Sie die beleuchtete Stadt, bevor Sie sich ins Treiben ihrer Gassen begeben.",
+      "it": "L'evento che scalda il cuore dell'inverno. A gennaio la città vecchia di Morat si veste di luce per un'11ª edizione all'altezza del suo nome: poetica, spettacolare e immersiva. Come ogni anno, l'esperienza non sarebbe completa senza la sua corsa sul lago.\n\nLa LNM ti accoglie di nuovo a bordo per una corsa da un lago all'altro. Un momento tranquillo, lontano dalla frenesia, con una buona fondue di formaggio servita all'andata in un ambiente accogliente.\n\nPoi appare la città medievale. Mentre il battello si avvicina alla riva, compaiono le enormi proiezioni e le installazioni artistiche del festival. Vedi la città illuminata dal ponte, dove la vista è migliore, prima di unirti alla vita delle sue vie."
+    },
+    "On board, the Bielersee Buebe set the mood with Swiss accordion and double bass. Enjoy a hearty farmer's brunch with braided bread, fried bacon, sausages, cheese and much more.": {
+      "fr": "À bord, les Bielersee Buebe mettent l’ambiance avec accordéon schwyzois et contrebasse. Savourez un copieux brunch paysan avec tresse, lard grillé, saucisses, fromage et bien plus encore.",
+      "it": "A bordo i Bielersee Buebe creano l'atmosfera con lo Schwyzerörgeli e il contrabbasso. Goditi un ricco brunch contadino con treccia, pancetta fritta, salsicce, formaggio e molto altro."
+    },
+    "Held on the scheduled around-the-lake cruise starting at 9.45 from Zug.": {
+      "de": "Findet auf der fahrplanmässigen Seerundfahrt um 9.45 Uhr ab Zug statt.",
+      "fr": "A lieu lors du tour du lac régulier au départ de Zoug à 9:45.",
+      "it": "Si svolge sulla crociera di linea del giro del lago con partenza alle 9.45 da Zugo."
+    },
+    "Held on the dates listed below. The standard cruise fares apply.": {
+      "de": "Findet an den unten aufgeführten Daten statt. Es gelten die normalen Fahrpreise.",
+      "fr": "A lieu aux dates indiquées ci-dessous. Les tarifs normaux s’appliquent.",
+      "it": "Si svolge nelle date indicate qui sotto. Valgono le tariffe normali."
+    },
+    "Held on the scheduled cruise , from Monday to Saturday at 9.45 and daily at 15.15 from Zug Bahnhofsteg jetty.": {
+      "de": "Findet auf der fahrplanmässigen Fahrt von Montag bis Samstag um 9.45 Uhr und täglich um 15.15 Uhr ab Zug Bahnhofsteg statt.",
+      "fr": "A lieu lors de la croisière régulière du lundi au samedi à 9:45 et tous les jours à 15:15, au départ du débarcadère Zug Bahnhofsteg.",
+      "it": "Si svolge sulla crociera di linea da lunedì a sabato alle 9.45 e ogni giorno alle 15.15 dall'approdo Zug Bahnhofsteg."
+    },
+    "Held on the scheduled cruise from Monday to Saturday at 9.45 a.m.": {
+      "de": "Findet auf der fahrplanmässigen Fahrt von Montag bis Samstag um 9.45 Uhr statt.",
+      "fr": "A lieu lors de la croisière régulière du lundi au samedi à 9:45.",
+      "it": "Si svolge sulla crociera di linea da lunedì a sabato alle 9.45."
+    },
+    "Valid from Monday to Saturday, excluding public holidays (6 May Ascension Day, 17 May Whit Monday, 1 August). Services included in the ticket Cruise from Zug Bahnhofsteg to Arth am See 1 coffee and 1 croissant during the cruise Bus ride from Arth am See to Arth-Goldau train station Day ticket for the Rigi Classic cheese on toast and a drink (PET, non-alcoholic) at the Bahnhöfli restaurant on Rigi Staffel": {
+      "de": "Gültig von Montag bis Samstag, ausser an Feiertagen (6. Mai Auffahrt, 17. Mai Pfingstmontag, 1. August). Im Billett inbegriffen: Schifffahrt von Zug Bahnhofsteg nach Arth am See, 1 Kaffee und 1 Gipfeli während der Fahrt, Busfahrt von Arth am See zum Bahnhof Arth-Goldau, Tageskarte für die Rigi, klassische Käseschnitte und ein Getränk (PET, alkoholfrei) im Restaurant Bahnhöfli auf Rigi Staffel.",
+      "fr": "Valable du lundi au samedi, sauf les jours fériés (6 mai Ascension, 17 mai lundi de Pentecôte, 1er août). Compris dans le billet : croisière de Zug Bahnhofsteg à Arth am See, 1 café et 1 croissant pendant la croisière, trajet en bus d’Arth am See à la gare d’Arth-Goldau, carte journalière pour le Rigi, croûte au fromage classique et une boisson (PET, sans alcool) au restaurant Bahnhöfli sur Rigi Staffel.",
+      "it": "Valido da lunedì a sabato, esclusi i giorni festivi (6 maggio Ascensione, 17 maggio lunedì di Pentecoste, 1° agosto). Compresi nel biglietto: crociera da Zug Bahnhofsteg ad Arth am See, 1 caffè e 1 cornetto durante la crociera, corsa in bus da Arth am See alla stazione di Arth-Goldau, carta giornaliera per il Rigi, classico crostone al formaggio e una bibita (PET, analcolica) al ristorante Bahnhöfli sul Rigi Staffel."
+    },
+    "Afternoon departure at 15.15 on selected dates.": {
+      "de": "Nachmittagsfahrt um 15.15 Uhr an ausgewählten Daten.",
+      "fr": "Départ l’après-midi à 15:15 à certaines dates.",
+      "it": "Partenza pomeridiana alle 15.15 in date selezionate."
+    },
+    "Monday to Saturday, 19 April to 16 October as well as on Sundays from 16 May to 19 September 2027 on the scheduled cruise at 9.45 a.m. from Zug.": {
+      "de": "Montag bis Samstag, 19. April bis 16. Oktober, sowie sonntags vom 16. Mai bis 19. September 2027 auf der fahrplanmässigen Fahrt um 9.45 Uhr ab Zug.",
+      "fr": "Du lundi au samedi, du 19 avril au 16 octobre, ainsi que le dimanche du 16 mai au 19 septembre 2027, lors de la croisière régulière de 9:45 au départ de Zoug.",
+      "it": "Da lunedì a sabato, dal 19 aprile al 16 ottobre, e la domenica dal 16 maggio al 19 settembre 2027, sulla crociera di linea delle 9.45 da Zugo."
+    },
+    "Enjoy a tour with the modern ship MS Sonnenkönigin on the Lake Constance with a breathtaking view on the beautiful shoreline landscape and the most impressive sights in the Bay of Bregenz, passing the Bregenz Festival site, Hard, the Rhine dam, the island town of Lindau and Lochau back to Bregenz harbour. Gastronomy MO Catering on board!": {
+      "de": "Geniessen Sie eine Rundfahrt mit dem modernen Schiff MS Sonnenkönigin auf dem Bodensee, mit atemberaubendem Blick auf die schöne Uferlandschaft und die eindrucksvollsten Sehenswürdigkeiten der Bregenzer Bucht: vorbei am Festspielgelände Bregenz, an Hard, am Rheindamm, an der Inselstadt Lindau und an Lochau zurück zum Hafen Bregenz. Bordgastronomie von MO Catering.",
+      "fr": "Profitez d’un tour à bord du bateau moderne MS Sonnenkönigin sur le lac de Constance, avec une vue à couper le souffle sur les belles rives et les sites les plus impressionnants de la baie de Bregenz : devant le site du Festival de Bregenz, Hard, la digue du Rhin, la ville insulaire de Lindau et Lochau, puis retour au port de Bregenz. Restauration à bord par MO Catering.",
+      "it": "Goditi un giro sulla moderna MS Sonnenkönigin sul lago di Costanza, con una vista mozzafiato sulle belle rive e sui luoghi più suggestivi della baia di Bregenz: passando davanti all'area del Festival di Bregenz, a Hard, alla diga del Reno, alla città insulare di Lindau e a Lochau, fino al ritorno al porto di Bregenz. Ristorazione di bordo a cura di MO Catering."
+    },
+    "Brunch on a historic steamboat on Lake Lucerne departing from Lucerne. Varied buffet in an elegant, nostalgic setting. Book online now.": {
+      "de": "Brunch auf einem historischen Dampfschiff auf dem Vierwaldstättersee ab Luzern. Vielseitiges Buffet in stilvollem, nostalgischem Ambiente. Jetzt online buchen.",
+      "fr": "Brunch à bord d’un bateau à vapeur historique sur le lac des Quatre-Cantons au départ de Lucerne. Buffet varié dans un cadre élégant et nostalgique. Réservez dès maintenant en ligne.",
+      "it": "Brunch su uno storico battello a vapore sul lago dei Quattro Cantoni con partenza da Lucerna. Buffet vario in un ambiente elegante e nostalgico. Prenota ora online."
+    },
+    "Burger cruise on Lake Lucerne from Lucerne. Create your favourite burger with a wide selection of toppings and enjoy as many burgers as you like.": {
+      "de": "Burger-Fahrt auf dem Vierwaldstättersee ab Luzern. Stellen Sie Ihren Lieblingsburger aus einer grossen Auswahl an Zutaten selbst zusammen und geniessen Sie so viele Burger, wie Sie mögen.",
+      "fr": "Croisière burger sur le lac des Quatre-Cantons au départ de Lucerne. Composez votre burger préféré parmi un large choix de garnitures et savourez autant de burgers que vous le souhaitez.",
+      "it": "Crociera burger sul lago dei Quattro Cantoni da Lucerna. Componi il tuo burger preferito con un'ampia scelta di ingredienti e gustane quanti ne vuoi."
+    },
+    "Fajita cruise on Lake Lucerne. Enjoy Mexican specialities on board during a scenic evening cruise from Lucerne. Book your dinner boat experience online.": {
+      "de": "Fajita-Fahrt auf dem Vierwaldstättersee. Geniessen Sie mexikanische Spezialitäten an Bord, auf einer malerischen Abendfahrt ab Luzern. Buchen Sie Ihr Dinner-Erlebnis auf dem Schiff online.",
+      "fr": "Croisière fajita sur le lac des Quatre-Cantons. Savourez des spécialités mexicaines à bord lors d’une croisière du soir panoramique au départ de Lucerne. Réservez en ligne votre souper sur le bateau.",
+      "it": "Crociera fajita sul lago dei Quattro Cantoni. Goditi specialità messicane a bordo durante una crociera serale panoramica da Lucerna. Prenota online la tua cena in battello."
+    },
+    "Breakfast cruise on Lake Lucerne with live Swiss folk music. Submit your song requests for Radio Central & Eviva on board.": {
+      "de": "Frühstücksfahrt auf dem Vierwaldstättersee mit Schweizer Volksmusik live. Geben Sie an Bord Ihre Musikwünsche für Radio Central & Eviva ab.",
+      "fr": "Croisière petit-déjeuner sur le lac des Quatre-Cantons avec musique folklorique suisse live. À bord, transmettez vos demandes musicales pour Radio Central & Eviva.",
+      "it": "Crociera con colazione sul lago dei Quattro Cantoni con musica popolare svizzera dal vivo. A bordo puoi inviare le tue richieste musicali per Radio Central & Eviva."
+    }
+  }
+}

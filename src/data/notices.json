@@ -19,7 +19,39 @@
         "name": "ZSG traffic conditions",
         "url": "https://www.zsg.ch/en/traffic-conditions/"
       },
-      "updated": "2026-10-19"
+      "updated": "2026-10-19",
+      "i18n": {
+        "de": {
+          "title": "Niedrigwasser: reduzierter Fahrplan",
+          "details": [
+            "Seit dem 19. Oktober 2026 fährt die ZSG auf dem Zürichsee einen Niedrigwasser-Fahrplan. Ein Ende ist nicht angekündigt.",
+            "Küsnacht und Erlenbach werden nicht bedient. Das Schiff ab Thalwil hält stattdessen in Küsnacht Goldbach.",
+            "Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg. Die Grosse Seerundfahrt ist eine Rundfahrt ab Bürkliplatz über Horgen oder Meilen; Lacus zeigt nur den Hinweg, weil der offizielle Fahrplan den Rückweg nicht enthält.",
+            "Für den 1. bis 12. Dezember enthält der offizielle Fahrplan die Niedrigwasser-Zeiten noch nicht, darum können sich die Fahrten ändern, die für diese Tage angezeigt werden.",
+            "Wegen steiler Rampen rät die ZSG davon ab, mit Rollstuhl oder Kinderwagen auf ihre Schiffe zu kommen."
+          ]
+        },
+        "fr": {
+          "title": "Basses eaux : horaire réduit",
+          "details": [
+            "Depuis le 19 octobre 2026, la ZSG applique un horaire de basses eaux sur le lac de Zurich. Aucune date de fin n’a été annoncée.",
+            "Küsnacht et Erlenbach ne sont pas desservis. Le bateau de Thalwil s’arrête à la place à Küsnacht Goldbach.",
+            "Le petit tour du lac circule seulement entre Bürkliplatz et Kilchberg. Le grand tour du lac est un aller-retour depuis Bürkliplatz via Horgen ou Meilen ; Lacus affiche seulement l’aller, car l’horaire officiel ne contient pas le retour.",
+            "Du 1er au 12 décembre, l’horaire officiel ne contient pas encore les heures de basses eaux : les trajets affichés pour ces jours peuvent donc changer.",
+            "En raison de rampes raides, la ZSG déconseille de monter à bord de ses bateaux avec un fauteuil roulant ou une poussette."
+          ]
+        },
+        "it": {
+          "title": "Acque basse: orario ridotto",
+          "details": [
+            "Dal 19 ottobre 2026 la ZSG applica sul lago di Zurigo un orario per acque basse. Non è stata annunciata una data di fine.",
+            "Küsnacht ed Erlenbach non sono servite. Il battello di Thalwil ferma invece a Küsnacht Goldbach.",
+            "La crociera breve sul lago circola solo tra Bürkliplatz e Kilchberg. La crociera lunga sul lago è un giro con partenza e arrivo a Bürkliplatz, via Horgen o Meilen; Lacus mostra solo l'andata, perché l'orario ufficiale non contiene il ritorno.",
+            "Per i giorni dal 1° al 12 dicembre l'orario ufficiale non contiene ancora gli orari per acque basse, quindi le corse mostrate per quei giorni possono cambiare.",
+            "A causa delle rampe ripide, la ZSG sconsiglia di salire sui suoi battelli con sedie a rotelle o passeggini."
+          ]
+        }
+      }
     },
     {
       "id": "bls-brienz-low-water-2026",
@@ -36,7 +68,33 @@
         "name": "BLS current operating situation",
         "url": "https://www.bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz"
       },
-      "updated": "2026-10-19"
+      "updated": "2026-10-19",
+      "i18n": {
+        "de": {
+          "title": "Niedrigwasser: Niederried nicht bedient",
+          "details": [
+            "Wegen Niedrigwasser kann die BLS den Steg in Niederried nicht anfahren. Ein Ende ist nicht angekündigt, und Lacus zeigt die Schiffe ohne den Halt in Niederried.",
+            "Eingesetzt wird ein kleineres Schiff, darum ist der Platz beschränkt, und die BLS kann das Einsteigen nicht garantieren.",
+            "In Ringgenberg und Oberried ist das Einsteigen nur über Treppen möglich, also nicht mit dem Rollstuhl. In Iseltwald und Bönigen ist das Einsteigen sehr steil."
+          ]
+        },
+        "fr": {
+          "title": "Basses eaux : Niederried non desservi",
+          "details": [
+            "En raison des basses eaux, BLS ne peut pas desservir le débarcadère de Niederried. Aucune date de fin n’a été annoncée, et Lacus affiche les bateaux sans l’arrêt de Niederried.",
+            "Les bateaux circulent avec une unité plus petite : la place est donc limitée et BLS ne peut pas garantir l’embarquement.",
+            "À Ringgenberg et à Oberried, vous ne pouvez embarquer que par un escalier, donc pas en fauteuil roulant. L’embarquement à Iseltwald et à Bönigen est très raide."
+          ]
+        },
+        "it": {
+          "title": "Acque basse: Niederried non servito",
+          "details": [
+            "A causa delle acque basse, la BLS non può servire l'approdo di Niederried. Non è stata annunciata una data di fine, e Lacus mostra i battelli senza la fermata di Niederried.",
+            "I battelli circolano con un'unità più piccola, quindi i posti sono limitati e la BLS non può garantire l'imbarco.",
+            "A Ringgenberg e Oberried si sale a bordo solo con una scala, quindi non in sedia a rotelle. A Iseltwald e Bönigen l'imbarco è molto ripido."
+          ]
+        }
+      }
     }
   ]
 }

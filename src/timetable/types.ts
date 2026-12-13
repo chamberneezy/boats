@@ -158,7 +158,15 @@ export interface CruiseStop {
 
 // Text in the languages an operator (or our reviewed translation) provides; `en` is always present
 // on operator-listed cruises. More languages are added later without changing this shape.
+// A text in the languages Lacus is written in. `en` is always there where the text is; de/fr/it are
+// the operator's own text in that language, else a reviewed translation of the English (since
+// 2026-12-13: src/data/cruiseTranslations.json, filled in at publish time). An app shows its own
+// language, else `en`; Swiss German (gsw) shows `de`.
 export type LocalizedText = Partial<Record<'en' | 'de' | 'fr' | 'it', string>>;
+
+/** The languages other than English that data texts are translated into (see LocalizedText). */
+export type DataLang = 'de' | 'fr' | 'it';
+export const DATA_LANGS: readonly DataLang[] = ['de', 'fr', 'it'];
 
 export interface Cruise {
   date: string; // YYYY-MM-DD, Swiss service day
@@ -327,6 +335,10 @@ export interface LakeNotice {
   details: string[]; // what a tap shows, one short paragraph each, in order
   source: { name: string; url: string }; // the operator's own page, linked under the details
   updated: string; // YYYY-MM-DD the text was last checked against the source
+  // The title and details in German, French and Italian (added 2026-12-13, additive; same length
+  // limit, same number of paragraphs). An app shows its own language, else the English; Swiss German
+  // (gsw) shows `de`.
+  i18n?: Partial<Record<DataLang, { title: string; details: string[] }>>;
 }
 
 export interface NoticesPackage {
@@ -370,6 +382,10 @@ export interface WaterTaxi {
   booking: { url: string; online: boolean }; // its taxi or booking page; online = it takes bookings there
   source: string; // the operator's page these facts come from
   updated: string; // YYYY-MM-DD the facts were last checked there
+  // The same texts in German, French and Italian (added 2026-12-13, additive): each language has
+  // every one of area/hours/price that is text above. An app shows its own language, else the
+  // English fields; Swiss German (gsw) shows `de`.
+  i18n?: Partial<Record<DataLang, { area: string; hours?: string; price?: string }>>;
 }
 
 export interface WaterTaxisPackage {

@@ -3,8 +3,8 @@
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { NoticesPackage } from '../src/timetable/types.ts';
-import { NOTICES_SCHEMA_VERSION } from '../src/timetable/types.ts';
+import type { DataLang, NoticesPackage } from '../src/timetable/types.ts';
+import { DATA_LANGS, NOTICES_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import { LAKES } from './lakes.ts';
 
 export const NOTICES_PATH = join(import.meta.dirname, '..', 'src', 'data', 'notices.json');
@@ -35,6 +35,11 @@ export function validateNotices(pkg: NoticesPackage): string[] {
     if (!Array.isArray(notice.details) || notice.details.length === 0 || notice.details.some((line) => !line.trim())) problems.push(`${where}: details need at least one non-empty paragraph`);
     if (!notice.source?.name?.trim() || !/^https:\/\//.test(notice.source?.url ?? '')) problems.push(`${where}: source needs a name and an https link`);
     if (!ISO_DATE.test(notice.updated ?? '')) problems.push(`${where}: updated must be YYYY-MM-DD`);
+    for (const [lang, text] of Object.entries(notice.i18n ?? {})) {
+      if (!DATA_LANGS.includes(lang as DataLang)) problems.push(`${where}: i18n.${lang} is not one of ${DATA_LANGS.join(', ')}`);
+      if (!text?.title?.trim() || text.title.length > MAX_TITLE) problems.push(`${where}: i18n.${lang}.title must be 1-${MAX_TITLE} characters`);
+      if (!Array.isArray(text?.details) || text.details.length !== notice.details.length || text.details.some((line) => !line?.trim())) problems.push(`${where}: i18n.${lang}.details needs the same ${notice.details.length} non-empty paragraphs`);
+    }
   }
   return problems;
 }

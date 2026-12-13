@@ -2,8 +2,8 @@
 // boat for on a day that the public timetable doesn't run that day. Used by build-cruises.ts and
 // tests/cruises.test.ts.
 
-import { CRUISES_SCHEMA_VERSION } from '../src/timetable/types.ts';
-import type { Cruise, CruisesPackage, CruiseStop, TimetablePackage } from '../src/timetable/types.ts';
+import { CRUISES_SCHEMA_VERSION, DATA_LANGS } from '../src/timetable/types.ts';
+import type { Cruise, CruisesPackage, CruiseStop, DataLang, LocalizedText, TimetablePackage } from '../src/timetable/types.ts';
 
 // The scraped deployments file per lake: { source, fetchedAt, routes: { id: [["HH:MM", stop name], …] },
 // days: { YYYY-MM-DD: { kurs: routeId } } }. Only operators whose scraper records which Kurs runs
@@ -160,6 +160,28 @@ export const CRUISE_TITLES_FILE = 'src/data/cruiseTitles.json';
 // write only in German or French (BSG, LNM), keyed by the operator's exact text: a changed text
 // needs a new review. Hand-maintained; npm run test:data fails when a scraped description has none.
 export const CRUISE_DESCRIPTIONS_FILE = 'src/data/cruiseDescriptions.json';
+// Reviewed German, French and Italian versions of every cruise's English title and description,
+// keyed by the English text (owner, 2026-12-13: the apps are in those languages). Filled into the
+// package at publish time; the operator's own text in a language always wins. Hand-maintained;
+// npm run test:data fails when a scraped cruise has a language with neither.
+export const CRUISE_TRANSLATIONS_FILE = 'src/data/cruiseTranslations.json';
+export interface CruiseTranslations {
+  note?: string;
+  titles: Record<string, Partial<Record<DataLang, string>>>;
+  descriptions: Record<string, Partial<Record<DataLang, string>>>;
+}
+
+/** A cruise text with every language the operator didn't write filled in from the reviewed translations of its English. */
+export function withTranslations(text: LocalizedText | undefined, table: CruiseTranslations['titles']): LocalizedText | undefined {
+  if (!text?.en) return text;
+  const out: LocalizedText = { ...text };
+  for (const lang of DATA_LANGS) if (!out[lang] && table[text.en]?.[lang]) out[lang] = table[text.en][lang];
+  return out;
+}
+
+/** The languages a cruise text would still lack after withTranslations. */
+export const missingLanguages = (text: LocalizedText | undefined, table: CruiseTranslations['titles']): DataLang[] =>
+  !text?.en ? [] : DATA_LANGS.filter((lang) => !withTranslations(text, table)![lang]);
 
 type Lang = 'en' | 'de' | 'fr' | 'it';
 export interface OperatorDeparture {

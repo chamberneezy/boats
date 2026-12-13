@@ -6,7 +6,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import type { TimetableManifest, TimetablePackage } from '../../src/timetable/types.ts';
-import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, OPERATOR_CRUISES_FILE, detectCruises, englishDescription, englishTitle, nameDeployedCruises, operatorCruises, pierResolver } from '../cruises.ts';
+import type { CruiseTranslations } from '../cruises.ts';
+import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, CRUISE_TRANSLATIONS_FILE, missingLanguages, withTranslations, OPERATOR_CRUISES_FILE, detectCruises, englishDescription, englishTitle, nameDeployedCruises, operatorCruises, pierResolver } from '../cruises.ts';
 // @ts-expect-error - plain JavaScript script, no type declarations
 import { sgvDates } from '../../scripts/scrape-cruises.mjs';
 import type { OperatorCruisesFile, ScrapedTrips } from '../cruises.ts';
@@ -131,6 +132,30 @@ test('every operator-listed cruise description has an English version', { skip: 
   const missing = Object.values(file.operators).flatMap((o) =>
     o.cruises.filter((c) => c.description && !englishDescription(c, descriptions)).map((c) => Object.values(c.title)[0]));
   assert.deepEqual(missing, [], `add an English description to ${CRUISE_DESCRIPTIONS_FILE}`);
+});
+
+test('every operator-listed cruise has German, French and Italian (its own or reviewed)', { skip: !existsSync(operatorFile) && 'no scraped operator cruises' }, () => {
+  const root = join(import.meta.dirname, '..', '..');
+  const file: OperatorCruisesFile = JSON.parse(readFileSync(operatorFile, 'utf8'));
+  const titles = JSON.parse(readFileSync(join(root, CRUISE_TITLES_FILE), 'utf8'));
+  const descriptions = JSON.parse(readFileSync(join(root, CRUISE_DESCRIPTIONS_FILE), 'utf8'));
+  const translations: CruiseTranslations = JSON.parse(readFileSync(join(root, CRUISE_TRANSLATIONS_FILE), 'utf8'));
+  const missing = Object.values(file.operators).flatMap((o) =>
+    o.cruises.flatMap((c) => {
+      const title = { ...c.title, en: englishTitle(c, titles) ?? undefined };
+      const description = c.description && { ...c.description, en: englishDescription(c, descriptions) ?? undefined };
+      return [
+        ...missingLanguages(title, translations.titles).map((lang) => `title ${lang}: ${title.en}`),
+        ...missingLanguages(description, translations.descriptions).map((lang) => `description ${lang}: ${description!.en!.slice(0, 50)}`),
+      ];
+    }));
+  assert.deepEqual(missing, [], `add them to ${CRUISE_TRANSLATIONS_FILE}, keyed by the English`);
+});
+
+test('the operator\'s own text wins over a translation, and English stays', () => {
+  const table = { 'Fondue boat': { de: 'Fondue-Schiff (übersetzt)', fr: 'Bateau fondue', it: 'Battello della fondue' } };
+  assert.deepEqual(withTranslations({ de: 'Fondue-Schiff', en: 'Fondue boat' }, table), { de: 'Fondue-Schiff', en: 'Fondue boat', fr: 'Bateau fondue', it: 'Battello della fondue' });
+  assert.deepEqual(missingLanguages({ en: 'Mittagsfahrt' }, table), ['de', 'fr', 'it']);
 });
 
 test("SGV's date wording", () => {

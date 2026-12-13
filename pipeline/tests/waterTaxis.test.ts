@@ -68,3 +68,10 @@ test('real data: a few searches riders will make', () => {
   // A lake without taxis shows none.
   assert.deepEqual(ids('lake-thun', '8507150', '8507151', '2026-07-01'), []);
 });
+
+test('every water taxi is in German, French and Italian too (the apps are)', () => {
+  const pkg = JSON.parse(readFileSync(new URL('../../src/data/waterTaxis.json', import.meta.url), 'utf8')) as WaterTaxisPackage;
+  for (const taxi of pkg.taxis) {
+    for (const lang of ['de', 'fr', 'it'] as const) assert.ok(taxi.i18n?.[lang], `${taxi.id}: add i18n.${lang} (area, and hours/price where set)`);
+  }
+});

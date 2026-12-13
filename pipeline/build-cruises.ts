@@ -16,7 +16,8 @@ import { parseArgs } from 'node:util';
 import { CRUISES_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import type { CruisesManifest, TimetableManifest, TimetablePackage } from '../src/timetable/types.ts';
 import { zurichParts } from '../src/timetable/zurich.ts';
-import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, OPERATOR_CRUISE_LAKES, OPERATOR_CRUISES_FILE, detectCruises, nameDeployedCruises, operatorCruises, pierResolver } from './cruises.ts';
+import type { CruiseTranslations } from './cruises.ts';
+import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, CRUISE_TRANSLATIONS_FILE, missingLanguages, withTranslations, OPERATOR_CRUISE_LAKES, OPERATOR_CRUISES_FILE, detectCruises, nameDeployedCruises, operatorCruises, pierResolver } from './cruises.ts';
 import type { ListedTemplate } from './cruises.ts';
 import type { OperatorCruisesFile, ScrapedTrips } from './cruises.ts';
 
@@ -65,9 +66,19 @@ const templates: ListedTemplate[] = Object.entries(OPERATOR_CRUISE_LAKES)
     fields: { title: { en: c.title.en ?? Object.values(c.title)[0]! }, ...(c.description ? { description: c.description } : {}), url: c.url, ...(c.price ? { price: c.price } : {}) },
   }));
 const combined = deployed && listed ? nameDeployedCruises(deployed.pkg.cruises, listed.cruises, templates, deployed.pkg.validUntil) : [...(deployed?.pkg.cruises ?? []), ...(listed?.cruises ?? [])];
-const cruises = combined.sort(
-  (a, b) => a.date.localeCompare(b.date) || a.stops[0].time - b.stops[0].time || a.kurs.localeCompare(b.kurs),
-);
+// Every language the apps are written in: the operator's own text, else the reviewed translation.
+const translationsFile = join(root, CRUISE_TRANSLATIONS_FILE);
+const translations: CruiseTranslations = existsSync(translationsFile) ? JSON.parse(readFileSync(translationsFile, 'utf8')) : { titles: {}, descriptions: {} };
+const untranslatedTexts = new Set<string>();
+const cruises = combined
+  .map((c) => {
+    for (const [text, table] of [[c.title, translations.titles], [c.description, translations.descriptions]] as const) {
+      if (missingLanguages(text, table).length) untranslatedTexts.add(text!.en!.slice(0, 60));
+    }
+    return { ...c, ...(c.title ? { title: withTranslations(c.title, translations.titles) } : {}), ...(c.description ? { description: withTranslations(c.description, translations.descriptions) } : {}) };
+  })
+  .sort((a, b) => a.date.localeCompare(b.date) || a.stops[0].time - b.stops[0].time || a.kurs.localeCompare(b.kurs));
+if (untranslatedTexts.size) console.warn(`${lakeId}: no German/French/Italian yet for: ${[...untranslatedTexts].join(' | ')} (add them to ${CRUISE_TRANSLATIONS_FILE}; riders see English meanwhile)`);
 const lastListed = listed?.cruises.reduce((max, c) => (c.date > max ? c.date : max), today) ?? today;
 const pkg = {
   schemaVersion: CRUISES_SCHEMA_VERSION,

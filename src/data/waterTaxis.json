@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "note": "On-call water taxis (contract WaterTaxisPackage in src/timetable/types.ts). Only what each operator publishes on its own page, in English; a field it doesn't publish is null. Search results show a taxi when both piers are in `piers` (and one is in `oneEndAt`, when set) and the date is in `season`. Edit here, never in app code; a push to main publishes it. Recheck each entry against `source` and update `updated`.",
+  "note": "On-call water taxis (contract WaterTaxisPackage in src/timetable/types.ts). Only what each operator publishes on its own page, in English, with reviewed German, French and Italian versions of area/hours/price in `i18n` (the apps show their language); a field it doesn't publish is null. Search results show a taxi when both piers are in `piers` (and one is in `oneEndAt`, when set) and the date is in `season`. Edit here, never in app code; a push to main publishes it. Recheck each entry against `source` and update `updated`.",
   "taxis": [
     {
       "id": "lucerne-speedy-taxiboot",
@@ -12,9 +12,26 @@
       "price": null,
       "capacity": 7,
       "phone": "+41794458773",
-      "booking": { "url": "https://www.speedytaxiboot.ch/Kontakt.html", "online": false },
+      "booking": {
+        "url": "https://www.speedytaxiboot.ch/Kontakt.html",
+        "online": false
+      },
       "source": "https://www.speedytaxiboot.ch/Angebot.html",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Überall auf dem See, ab dem Standort in Brunnen",
+          "hours": "Fahrten jederzeit, auch nachts; Buchungen per Telefon 09:00–18:00"
+        },
+        "fr": {
+          "area": "Partout sur le lac, depuis sa base à Brunnen",
+          "hours": "Courses à toute heure, aussi la nuit ; réservations par téléphone de 09:00 à 18:00"
+        },
+        "it": {
+          "area": "Ovunque sul lago, dalla sua base a Brunnen",
+          "hours": "Corse a qualsiasi ora, anche di notte; prenotazioni per telefono 09:00–18:00"
+        }
+      }
     },
     {
       "id": "lucerne-swiss-lake-twins",
@@ -27,9 +44,29 @@
       "capacity": 7,
       "phone": "+41788888928",
       "whatsapp": true,
-      "booking": { "url": "https://swisslaketwins.ch/water-taxi/", "online": false },
+      "booking": {
+        "url": "https://swisslaketwins.ch/water-taxi/",
+        "online": false
+      },
       "source": "https://swisslaketwins.ch/water-taxi/",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Überall auf dem See, Abholung an einem vereinbarten Steg",
+          "hours": "Ganzjährig",
+          "price": "Fahrpreis pro Strecke auf der Seite des Anbieters; nach der Dämmerung +20%"
+        },
+        "fr": {
+          "area": "Partout sur le lac, prise en charge à un débarcadère convenu",
+          "hours": "Toute l’année",
+          "price": "Tarif par trajet sur la page de l’exploitant ; après la tombée de la nuit +20 %"
+        },
+        "it": {
+          "area": "Ovunque sul lago, salita a bordo a un approdo concordato",
+          "hours": "Tutto l'anno",
+          "price": "Tariffa per percorso sulla pagina dell'operatore; dopo il tramonto +20%"
+        }
+      }
     },
     {
       "id": "lucerne-private-lake-lucerne",
@@ -37,29 +74,72 @@
       "name": "Private Lake Lucerne",
       "area": "Around the lake, e.g. Luzern to Weggis, Vitznau or Bürgenstock",
       "piers": "all",
-      "season": { "from": "04-01", "until": "10-31" },
+      "season": {
+        "from": "04-01",
+        "until": "10-31"
+      },
       "hours": "April to October, around the clock",
       "price": null,
       "capacity": 24,
       "phone": "+41787490006",
-      "booking": { "url": "https://private-lake-lucerne.ch/services", "online": false },
+      "booking": {
+        "url": "https://private-lake-lucerne.ch/services",
+        "online": false
+      },
       "source": "https://private-lake-lucerne.ch/services",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Rund um den See, z. B. von Luzern nach Weggis, Vitznau oder Bürgenstock",
+          "hours": "April bis Oktober, rund um die Uhr"
+        },
+        "fr": {
+          "area": "Autour du lac, p. ex. de Luzern à Weggis, Vitznau ou Bürgenstock",
+          "hours": "D’avril à octobre, 24 heures sur 24"
+        },
+        "it": {
+          "area": "Intorno al lago, per esempio da Luzern a Weggis, Vitznau o Bürgenstock",
+          "hours": "Da aprile a ottobre, 24 ore su 24"
+        }
+      }
     },
     {
       "id": "lucerne-sail-and-more",
       "lakeId": "lake-lucerne",
       "name": "Sail and More",
       "area": "From Weggis to Vitznau, Beckenried, Kehrsiten, Luzern, Hertenstein and more",
-      "piers": ["8508463", "8508464", "8508467", "8508480", "8508492", "8508462"],
-      "oneEndAt": ["8508463"],
+      "piers": [
+        "8508463",
+        "8508464",
+        "8508467",
+        "8508480",
+        "8508492",
+        "8508462"
+      ],
+      "oneEndAt": [
+        "8508463"
+      ],
       "hours": null,
       "price": null,
       "capacity": null,
       "phone": "+41786011738",
-      "booking": { "url": "https://www.sail-and-more.ch/taxi-service.html", "online": false },
+      "booking": {
+        "url": "https://www.sail-and-more.ch/taxi-service.html",
+        "online": false
+      },
       "source": "https://www.sail-and-more.ch/taxi-service.html",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Von Weggis nach Vitznau, Beckenried, Kehrsiten, Luzern, Hertenstein und weiteren Orten"
+        },
+        "fr": {
+          "area": "De Weggis à Vitznau, Beckenried, Kehrsiten, Luzern, Hertenstein et ailleurs"
+        },
+        "it": {
+          "area": "Da Weggis a Vitznau, Beckenried, Kehrsiten, Luzern, Hertenstein e altri ancora"
+        }
+      }
     },
     {
       "id": "zurich-wassertaxi",
@@ -71,9 +151,26 @@
       "price": "Shared ride in the Zurich basin from CHF 20 per person (at least CHF 60); private transfer in the basin CHF 140, to Küsnacht or Thalwil CHF 250, to Rapperswil CHF 680",
       "capacity": 11,
       "phone": "+41787309600",
-      "booking": { "url": "https://shop.e-guma.ch/sail/de/tickets", "online": true },
+      "booking": {
+        "url": "https://shop.e-guma.ch/sail/de/tickets",
+        "online": true
+      },
       "source": "https://www.sail.ch/reisen/wassertaxi-stadt-zuerich-seetaxi-zuerichsee-taxiboot-und-schiffstransfer",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Zürich und der See bis Schmerikon, überall dort, wo das Schiff anlegen kann",
+          "price": "Geteilte Fahrt im Zürcher Seebecken ab CHF 20 pro Person (mindestens CHF 60); privater Transfer im Seebecken CHF 140, nach Küsnacht oder Thalwil CHF 250, nach Rapperswil CHF 680"
+        },
+        "fr": {
+          "area": "Zurich et le lac jusqu’à Schmerikon, partout où le bateau peut accoster",
+          "price": "Course partagée dans le bassin de Zurich dès CHF 20 par personne (au moins CHF 60) ; transfert privé dans le bassin CHF 140, vers Küsnacht ou Thalwil CHF 250, vers Rapperswil CHF 680"
+        },
+        "it": {
+          "area": "Zurigo e il lago fino a Schmerikon, ovunque il battello possa approdare",
+          "price": "Corsa condivisa nel bacino di Zurigo da CHF 20 a persona (minimo CHF 60); trasferimento privato nel bacino CHF 140, fino a Küsnacht o Thalwil CHF 250, fino a Rapperswil CHF 680"
+        }
+      }
     },
     {
       "id": "zurich-seetaxi",
@@ -81,59 +178,195 @@
       "name": "Seetaxi Zürichsee",
       "area": "From Utoquai in Zurich to anywhere on the lake",
       "piers": "all",
-      "oneEndAt": ["8503651", "8505333", "8503653", "8505332", "8503681"],
+      "oneEndAt": [
+        "8503651",
+        "8505333",
+        "8503653",
+        "8505332",
+        "8503681"
+      ],
       "hours": "MS Rosa summer and winter; the sloop in summer only",
       "price": "CHF 380–450 per hour, at least one hour",
       "capacity": 12,
       "phone": "+41797753244",
-      "booking": { "url": "https://www.lago-zuerich.ch/wassertaxi/", "online": false },
+      "booking": {
+        "url": "https://www.lago-zuerich.ch/wassertaxi/",
+        "online": false
+      },
       "source": "https://www.lago-zuerich.ch/wassertaxi/",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Vom Utoquai in Zürich überallhin auf dem See",
+          "hours": "MS Rosa im Sommer und im Winter; die Schaluppe nur im Sommer",
+          "price": "CHF 380–450 pro Stunde, mindestens eine Stunde"
+        },
+        "fr": {
+          "area": "De l’Utoquai, à Zurich, vers n’importe quel point du lac",
+          "hours": "MS Rosa en été et en hiver ; le sloop en été seulement",
+          "price": "CHF 380–450 de l’heure, au moins une heure"
+        },
+        "it": {
+          "area": "Da Utoquai a Zurigo verso qualsiasi punto del lago",
+          "hours": "MS Rosa in estate e in inverno; lo sloop solo in estate",
+          "price": "CHF 380–450 all'ora, minimo un'ora"
+        }
+      }
     },
     {
       "id": "zurich-schiffstaxi-ufenau",
       "lakeId": "lake-zurich",
       "name": "Schiffstaxi",
       "area": "Pfäffikon or Rapperswil to the island of Ufenau",
-      "piers": ["8503680", "8503667", "8503668"],
-      "oneEndAt": ["8503668"],
+      "piers": [
+        "8503680",
+        "8503667",
+        "8503668"
+      ],
+      "oneEndAt": [
+        "8503668"
+      ],
       "hours": null,
       "price": "Pfäffikon–Ufenau and back CHF 9 per person; Rapperswil–Ufenau and back CHF 150 per trip",
       "capacity": 12,
       "phone": "+41762262728",
-      "booking": { "url": "https://www.schiffstaxi.ch", "online": false },
+      "booking": {
+        "url": "https://www.schiffstaxi.ch",
+        "online": false
+      },
       "source": "https://www.schiffstaxi.ch",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Von Pfäffikon oder Rapperswil zur Insel Ufenau",
+          "price": "Pfäffikon–Ufenau und zurück CHF 9 pro Person; Rapperswil–Ufenau und zurück CHF 150 pro Fahrt"
+        },
+        "fr": {
+          "area": "De Pfäffikon ou Rapperswil à l’île d’Ufenau",
+          "price": "Pfäffikon–Ufenau aller-retour CHF 9 par personne ; Rapperswil–Ufenau aller-retour CHF 150 par course"
+        },
+        "it": {
+          "area": "Da Pfäffikon o Rapperswil all'isola di Ufenau",
+          "price": "Pfäffikon–Ufenau andata e ritorno CHF 9 a persona; Rapperswil–Ufenau andata e ritorno CHF 150 per corsa"
+        }
+      }
     },
     {
       "id": "constance-wasser-taxi-hanhart",
       "lakeId": "lake-constance",
       "name": "Wasser Taxi Hanhart",
       "area": "The Untersee and the Rhine: Schaffhausen, Stein am Rhein, Konstanz, Reichenau",
-      "piers": ["8506150", "1101322", "8506152", "8506153", "1101745", "1103929", "8506155", "1101477", "8506157", "1101424", "8506159", "8506160", "1101894", "8506162", "8506163", "8014575", "1101805", "8014587", "8506165"],
+      "piers": [
+        "8506150",
+        "1101322",
+        "8506152",
+        "8506153",
+        "1101745",
+        "1103929",
+        "8506155",
+        "1101477",
+        "8506157",
+        "1101424",
+        "8506159",
+        "8506160",
+        "1101894",
+        "8506162",
+        "8506163",
+        "8014575",
+        "1101805",
+        "8014587",
+        "8506165"
+      ],
       "hours": null,
       "price": "CHF 150 per hour",
       "capacity": 11,
       "phone": "+41787917777",
-      "booking": { "url": "https://www.wasser-taxi.ch", "online": false },
+      "booking": {
+        "url": "https://www.wasser-taxi.ch",
+        "online": false
+      },
       "source": "https://www.wasser-taxi.ch",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Der Untersee und der Rhein: Schaffhausen, Stein am Rhein, Konstanz, Reichenau",
+          "price": "CHF 150 pro Stunde"
+        },
+        "fr": {
+          "area": "L’Untersee et le Rhin : Schaffhausen, Stein am Rhein, Konstanz, Reichenau",
+          "price": "CHF 150 de l’heure"
+        },
+        "it": {
+          "area": "L'Untersee e il Reno: Schaffhausen, Stein am Rhein, Konstanz, Reichenau",
+          "price": "CHF 150 all'ora"
+        }
+      }
     },
     {
       "id": "constance-seetaxi-bregenz",
       "lakeId": "lake-constance",
       "name": "Seetaxi Bregenz",
       "area": "From Bregenz across Lake Constance",
-      "piers": ["8102338", "8014655", "8014653", "8014652", "8014651", "8014650", "8014649", "8011121", "8014614", "8014613", "8014611", "8014608", "8099998", "8099992", "8014592", "1101618", "8014587", "8506165", "8530720", "8530834", "8595982", "8530835", "8506112", "8506346", "8506110", "8506111", "8506113"],
-      "oneEndAt": ["8102338"],
-      "season": { "from": "04-01", "until": "10-15" },
+      "piers": [
+        "8102338",
+        "8014655",
+        "8014653",
+        "8014652",
+        "8014651",
+        "8014650",
+        "8014649",
+        "8011121",
+        "8014614",
+        "8014613",
+        "8014611",
+        "8014608",
+        "8099998",
+        "8099992",
+        "8014592",
+        "1101618",
+        "8014587",
+        "8506165",
+        "8530720",
+        "8530834",
+        "8595982",
+        "8530835",
+        "8506112",
+        "8506346",
+        "8506110",
+        "8506111",
+        "8506113"
+      ],
+      "oneEndAt": [
+        "8102338"
+      ],
+      "season": {
+        "from": "04-01",
+        "until": "10-15"
+      },
       "hours": "April to mid-October, daily from 09:00 to sunset, weather permitting",
       "price": null,
       "capacity": 10,
       "phone": "+436641487017",
-      "booking": { "url": "https://www.bootsvermietung-bregenz.at/jetzt-buchen/", "online": true },
+      "booking": {
+        "url": "https://www.bootsvermietung-bregenz.at/jetzt-buchen/",
+        "online": true
+      },
       "source": "https://www.seetaxi.at",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Ab Bregenz über den Bodensee",
+          "hours": "April bis Mitte Oktober, täglich von 09:00 bis Sonnenuntergang, je nach Wetter"
+        },
+        "fr": {
+          "area": "De Bregenz à travers le lac de Constance",
+          "hours": "D’avril à mi-octobre, tous les jours de 09:00 au coucher du soleil, selon la météo"
+        },
+        "it": {
+          "area": "Da Bregenz attraverso il lago di Costanza",
+          "hours": "Da aprile a metà ottobre, ogni giorno dalle 09:00 al tramonto, se il tempo lo permette"
+        }
+      }
     },
     {
       "id": "lugano-ambra-taxi",
@@ -145,24 +378,72 @@
       "price": "From CHF 280 per hour, skipper and fuel included; +40% after midnight",
       "capacity": 12,
       "phone": "+41774067191",
-      "booking": { "url": "https://www.ambrataxi.ch/taxi-trapletti/", "online": true },
+      "booking": {
+        "url": "https://www.ambrataxi.ch/taxi-trapletti/",
+        "online": true
+      },
       "source": "https://www.ambrataxi.ch/taxi-trapletti/",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Der ganze See, von Porlezza bis Ponte Tresa",
+          "hours": "Jeden Tag, rund um die Uhr; nur Barzahlung",
+          "price": "Ab CHF 280 pro Stunde, inklusive Skipper und Treibstoff; nach Mitternacht +40%"
+        },
+        "fr": {
+          "area": "Tout le lac, de Porlezza à Ponte Tresa",
+          "hours": "Tous les jours, 24 heures sur 24 ; paiement en espèces uniquement",
+          "price": "Dès CHF 280 de l’heure, pilote et carburant compris ; +40 % après minuit"
+        },
+        "it": {
+          "area": "Tutto il lago, da Porlezza a Ponte Tresa",
+          "hours": "Ogni giorno, 24 ore su 24; solo in contanti",
+          "price": "Da CHF 280 all'ora, pilota e carburante inclusi; +40% dopo mezzanotte"
+        }
+      }
     },
     {
       "id": "lugano-party-boat",
       "lakeId": "lake-lugano",
       "name": "Party Boat Lugano",
       "area": "From Lugano to Gandria, Caprino and Morcote",
-      "piers": ["8505550", "8505553", "8587842", "8505551", "8505655", "8505557"],
-      "oneEndAt": ["8505550", "8505553", "8587842"],
+      "piers": [
+        "8505550",
+        "8505553",
+        "8587842",
+        "8505551",
+        "8505655",
+        "8505557"
+      ],
+      "oneEndAt": [
+        "8505550",
+        "8505553",
+        "8587842"
+      ],
       "hours": null,
       "price": "One way for 4 people: Caprino CHF 50, Gandria CHF 70, Morcote CHF 150; CHF 5 for each extra person",
       "capacity": 12,
       "phone": "+41787841333",
-      "booking": { "url": "https://www.partyboat.ch/taxi", "online": false },
+      "booking": {
+        "url": "https://www.partyboat.ch/taxi",
+        "online": false
+      },
       "source": "https://www.partyboat.ch/taxi",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Von Lugano nach Gandria, Caprino und Morcote",
+          "price": "Einfache Fahrt für 4 Personen: Caprino CHF 50, Gandria CHF 70, Morcote CHF 150; CHF 5 für jede weitere Person"
+        },
+        "fr": {
+          "area": "De Lugano à Gandria, Caprino et Morcote",
+          "price": "Aller simple pour 4 personnes : Caprino CHF 50, Gandria CHF 70, Morcote CHF 150 ; CHF 5 par personne supplémentaire"
+        },
+        "it": {
+          "area": "Da Lugano a Gandria, Caprino e Morcote",
+          "price": "Sola andata per 4 persone: Caprino CHF 50, Gandria CHF 70, Morcote CHF 150; CHF 5 per ogni persona in più"
+        }
+      }
     },
     {
       "id": "maggiore-taxiboats",
@@ -174,9 +455,26 @@
       "price": "CHF 3 per minute of travel, CHF 1 per minute of waiting; +50% from 22:00, +100% from midnight",
       "capacity": 12,
       "phone": "+41799177979",
-      "booking": { "url": "https://www.taxiboats.ch", "online": false },
+      "booking": {
+        "url": "https://www.taxiboats.ch",
+        "online": false
+      },
       "source": "https://www.taxiboats.ch",
-      "updated": "2026-11-14"
+      "updated": "2026-11-14",
+      "i18n": {
+        "de": {
+          "area": "Abholung in Locarno, Ascona, Brissago, Tenero, Magadino und entlang dem Ufer des Gambarogno; bis Cannobio",
+          "price": "CHF 3 pro Fahrminute, CHF 1 pro Warteminute; ab 22:00 +50%, ab Mitternacht +100%"
+        },
+        "fr": {
+          "area": "Prise en charge à Locarno, Ascona, Brissago, Tenero, Magadino et le long de la rive du Gambarogno ; jusqu’à Cannobio",
+          "price": "CHF 3 par minute de trajet, CHF 1 par minute d’attente ; +50 % dès 22:00, +100 % dès minuit"
+        },
+        "it": {
+          "area": "Salita a bordo a Locarno, Ascona, Brissago, Tenero, Magadino e lungo la riva del Gambarogno; fino a Cannobio",
+          "price": "CHF 3 per minuto di viaggio, CHF 1 per minuto di attesa; +50% dalle 22:00, +100% da mezzanotte"
+        }
+      }
     }
   ]
 }

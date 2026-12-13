@@ -3,8 +3,8 @@
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { WaterTaxisPackage } from '../src/timetable/types.ts';
-import { WATER_TAXIS_SCHEMA_VERSION } from '../src/timetable/types.ts';
+import type { DataLang, WaterTaxisPackage } from '../src/timetable/types.ts';
+import { DATA_LANGS, WATER_TAXIS_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import { LAKES } from './lakes.ts';
 
 export const WATER_TAXIS_PATH = join(import.meta.dirname, '..', 'src', 'data', 'waterTaxis.json');
@@ -65,6 +65,14 @@ export function validateWaterTaxis(pkg: WaterTaxisPackage): string[] {
     if (!HTTPS.test(taxi.booking?.url ?? '') || typeof taxi.booking?.online !== 'boolean') problems.push(`${where}: booking needs an https url and online true/false`);
     if (!taxi.phone && !taxi.booking?.url) problems.push(`${where}: needs a phone or a booking page`);
     if (!HTTPS.test(taxi.source ?? '')) problems.push(`${where}: source must be an https link`);
+    for (const [lang, text] of Object.entries(taxi.i18n ?? {})) {
+      if (!DATA_LANGS.includes(lang as DataLang)) problems.push(`${where}: i18n.${lang} is not one of ${DATA_LANGS.join(', ')}`);
+      if (!text?.area?.trim()) problems.push(`${where}: i18n.${lang} needs area`);
+      for (const field of ['hours', 'price'] as const) {
+        const has = typeof text?.[field] === 'string' && text[field]!.trim() !== '';
+        if (has !== (taxi[field] !== null)) problems.push(`${where}: i18n.${lang}.${field} must be there exactly when ${field} is`);
+      }
+    }
     if (!ISO_DATE.test(taxi.updated ?? '')) problems.push(`${where}: updated must be YYYY-MM-DD`);
   }
   return problems;
