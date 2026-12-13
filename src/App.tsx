@@ -12,6 +12,10 @@ import { LakeGuidePage } from './pages/LakeGuidePage';
 import { SearchPage } from './pages/SearchPage';
 import { TripPage } from './pages/TripPage';
 import { ACCOUNT_PATH, COMING_SOON_PATH } from './routes';
+import { GUIDE_LANGS } from './guides/guides';
+import { guideRouteIn, lakesPathIn } from './i18n/i18n';
+
+const COMING_SOON_HOME = import.meta.env.VITE_COMING_SOON_HOME === '1';
 
 // New pages open at the top; going back or forward keeps the browser's own scroll position.
 function ScrollToTop() {
@@ -51,11 +55,19 @@ function App() {
       <Routes>
       {/* Full-screen, outside the Layout: no header, no menu. */}
       <Route path={COMING_SOON_PATH} element={<ComingSoonPage />} />
+      {COMING_SOON_HOME && <Route path="/" element={<ComingSoonPage />} />}
       <Route element={<Layout />}>
-        <Route path="/" element={<HomePage />} />
+        {/* lacusapp.ch before launch (VITE_COMING_SOON_HOME, `npm run build:site`): Home is the
+            coming-soon page, served as the domain's own index.html; everything else is live. */}
+        {!COMING_SOON_HOME && <Route path="/" element={<HomePage />} />}
         <Route path="/schedules" element={<SchedulesPage />} />
         <Route path="/lakes" element={<LakesPage />} />
         <Route path="/lakes/:slug" element={<LakeGuidePage />} />
+        {/* The guides in other languages (/de/seen, /de/see/vierwaldstaettersee ...), once one exists. */}
+        {GUIDE_LANGS.filter((lang) => lang !== 'en').flatMap((lang) => [
+          <Route key={`${lang}-lakes`} path={lakesPathIn(lang)} element={<LakesPage key={lang} lang={lang} />} />,
+          <Route key={`${lang}-guide`} path={guideRouteIn(lang)} element={<LakeGuidePage key={lang} lang={lang} />} />,
+        ])}
         <Route path="/search/:lake" element={<SearchPage />} />
         <Route path="/trip/:lake" element={<TripPage />} />
         <Route path={ACCOUNT_PATH} element={<AccountPage />} />

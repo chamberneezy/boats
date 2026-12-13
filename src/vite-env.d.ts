@@ -6,6 +6,8 @@ interface ImportMetaEnv {
    * When unset, `src/timetable/client.ts` falls back to the site-relative `/data` path.
    */
   readonly VITE_DATA_BASE_URL?: string;
+  /** '1' on lacusapp.ch before launch: Home is the coming-soon page. */
+  readonly VITE_COMING_SOON_HOME?: string;
   /**
    * Firebase web config for accounts (`src/account/auth.ts`). Public values, not secrets.
    * When unset, accounts are off and the menu shows Account as "Coming soon".

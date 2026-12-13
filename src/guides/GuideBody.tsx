@@ -7,6 +7,7 @@ import { homePhoto, searchHref } from '../home/data';
 import { searchPath } from '../routes';
 import { searchPiers, isExactPierName } from '../piers';
 import type { PierOption } from '../types';
+import { stringsFor, type Lang } from '../i18n/i18n';
 import { inline, tableRows, type GuideBlock } from './markdown';
 
 /** A pier of the lake by the name the guide uses ("Küssnacht am Rigi", "Gersau (car ferry)"). */
@@ -27,24 +28,26 @@ const TH = 'border-b border-hairline px-4 py-3 text-left align-bottom font-displ
 const BODY = 'm-0 font-body text-[16px] leading-[26px] text-deep-lake md:text-[17px] md:leading-[27px]';
 
 /** "Find your trip": into the lake's search, in the text (`[[search]]`) and at the guide's end. */
-export function GuideSearchCard({ lakeId, lakeName }: { lakeId: string; lakeName: string }) {
+export function GuideSearchCard({ lakeId, lakeName, lang = 'en' }: { lakeId: string; lakeName: string; lang?: Lang }) {
+  const t = stringsFor(lang);
   return (
     <div className="flex flex-col gap-3 rounded-[16px] bg-deep-lake p-5 text-chalk shadow-card md:flex-row md:items-center md:justify-between md:p-6">
       <div>
-        <div className="font-display text-lg font-medium">Find your trip on {lakeName}</div>
-        <div className="font-body text-sm text-chalk/80">Any two piers, any date in the timetable, with the boat that runs it.</div>
+        <div className="font-display text-lg font-medium">{t.findYourTripOn(lakeName)}</div>
+        <div className="font-body text-sm text-chalk/80">{t.searchCardText}</div>
       </div>
       <Link
         to={searchPath(lakeId)}
         className="inline-flex h-11 shrink-0 items-center justify-center rounded-[10px] border border-chalk/40 px-6 font-display text-[15px] font-medium text-chalk no-underline"
       >
-        Search trips
+        {t.searchTrips}
       </Link>
     </div>
   );
 }
 
-export function GuideBody({ blocks, lakeId, lakeName }: { blocks: GuideBlock[]; lakeId: string; lakeName: string }) {
+export function GuideBody({ blocks, lakeId, lakeName, lang = 'en' }: { blocks: GuideBlock[]; lakeId: string; lakeName: string; lang?: Lang }) {
+  const t = stringsFor(lang);
   return (
     <div className="mt-8 flex flex-col gap-5 md:mt-10">
       {blocks.map((block, i) => {
@@ -70,7 +73,7 @@ export function GuideBody({ blocks, lakeId, lakeName }: { blocks: GuideBlock[]; 
               </ul>
             );
           case 'search':
-            return <GuideSearchCard key={i} lakeId={lakeId} lakeName={lakeName} />;
+            return <GuideSearchCard key={i} lakeId={lakeId} lakeName={lakeName} lang={lang} />;
           case 'img': {
             const [key, alt] = block.lines;
             const credit = HOME_PHOTOS[key];
@@ -79,7 +82,7 @@ export function GuideBody({ blocks, lakeId, lakeName }: { blocks: GuideBlock[]; 
                 <img src={homePhoto(key)} alt={alt} loading="lazy" className="block aspect-[16/9] w-full object-cover" />
                 {credit && (
                   <figcaption className="bg-surface-card px-4 py-2 font-body text-[12px] text-stone-grey">
-                    {alt}. Photo:{' '}
+                    {alt}. {t.photo}:{' '}
                     <a href={credit.sourceUrl} target="_blank" rel="noreferrer" className="text-inherit">
                       {credit.author}
                     </a>
@@ -91,7 +94,7 @@ export function GuideBody({ blocks, lakeId, lakeName }: { blocks: GuideBlock[]; 
           }
           case 'table': {
             const { head, rows } = tableRows(block.lines);
-            if (head?.[0] === 'From' && head?.[1] === 'To') return <TripTable key={i} lakeId={lakeId} head={head} rows={rows} />;
+            if (head?.[0] === t.tableFrom && head?.[1] === t.tableTo) return <TripTable key={i} lakeId={lakeId} head={head} rows={rows} lang={lang} />;
             return (
               <div key={i} className="overflow-x-auto rounded-[14px] bg-surface-card shadow-card">
                 <table className="w-full border-collapse font-body text-[14px] leading-5 text-deep-lake md:text-[15px]">
@@ -145,20 +148,22 @@ export function GuideBody({ blocks, lakeId, lakeName }: { blocks: GuideBlock[]; 
 
 // Popular trips (columns From, To, fastest, most boats, then boats per day): one row a trip, the trip
 // itself a link into its search for now, the usual time with the fastest under it when it differs.
-function TripTable({ lakeId, head, rows }: { lakeId: string; head: string[]; rows: string[][] }) {
+function TripTable({ lakeId, head, rows, lang }: { lakeId: string; head: string[]; rows: string[][]; lang: Lang }) {
+  const t = stringsFor(lang);
   const counts = head.slice(4);
-  const short = (label: string) => label.replace(/^Boats per day,\s*/i, '').replace(/^./, (c) => c.toUpperCase());
+  const short = (label: string) => (label.toLowerCase().startsWith(t.perDayPrefix.toLowerCase()) ? label.slice(t.perDayPrefix.length).trim() : label);
+  const withoutAbout = (value: string) => (value.startsWith(t.about) ? value.slice(t.about.length) : value);
   return (
     <div className="overflow-hidden rounded-[14px] bg-surface-card shadow-card">
       <table className="w-full border-collapse font-body text-[14px] leading-5 text-deep-lake md:text-[15px]">
         <thead>
           <tr>
-            <th className={TH}>Trip</th>
-            <th className={TH}>Time</th>
+            <th className={TH}>{t.trip}</th>
+            <th className={TH}>{t.time}</th>
             {counts.map((label) => (
               <th key={label} className={`${TH} text-right`}>
-                <span className="hidden md:inline">Boats a day, </span>
-                {short(label).toLowerCase()}
+                <span className="hidden md:inline">{t.boatsADay}</span>
+                {short(label)}
               </th>
             ))}
           </tr>
@@ -184,8 +189,8 @@ function TripTable({ lakeId, head, rows }: { lakeId: string; head: string[]; row
                   )}
                 </td>
                 <td className="whitespace-nowrap px-3 py-3 align-top tabular-nums md:px-4">
-                  {usual.replace(/^about /, '')}
-                  {fastest !== usual && <div className="text-[12px] text-stone-grey">fastest {fastest.replace(/^about /, '')}</div>}
+                  {withoutAbout(usual)}
+                  {fastest !== usual && <div className="text-[12px] text-stone-grey">{t.fastest} {withoutAbout(fastest)}</div>}
                 </td>
                 {perDay.map((count, k) => (
                   <td key={k} className="px-3 py-3 text-right align-top tabular-nums md:px-4">

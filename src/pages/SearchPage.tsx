@@ -12,6 +12,7 @@ import { findActiveLake } from '../lakes';
 import { findPier, parseOriginPreset, parseSearchQuery, searchPath, tripPath, type SearchQuery } from '../routes';
 import type { BoatConnection, PierOption } from '../types';
 import { useDocumentTitle } from '../useDocumentTitle';
+import { useMetaDescription } from '../useMetaDescription';
 import { formatDayLabel, formatShortDate, isSameDay, nowTimeString, timestampToDateTimeParts, todayDateString } from '../utils';
 
 const EMPTY_PIER: PierOption = { id: '', name: '' };
@@ -78,6 +79,11 @@ export function SearchPage() {
     query
       ? `${findPier(query.from)?.name} to ${findPier(query.to)?.name} — Lacus`
       : `Search trips, ${lake?.name ?? 'Lake'} — Lacus`,
+  );
+  useMetaDescription(
+    !query && lake
+      ? `${lake.name} boat timetable: search every trip between its piers, today or any day this week, with departure and arrival times, changes between boats and the boat itself.`
+      : null,
   );
 
   const runSearch = useCallback(async (q: SearchQuery) => {

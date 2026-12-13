@@ -5,6 +5,7 @@
 // "Find your trip" card into the lake's search. Under the "Frequently asked questions" heading, a
 // paragraph that starts with a **bold question** line becomes an open/close question, as on Home.
 // No HTML in the text is ever rendered as HTML.
+import { LANGS, stringsFor } from '../i18n/i18n';
 import type { ReactNode } from 'react';
 
 export interface GuideBlock {
@@ -17,7 +18,9 @@ export interface FaqItem {
   a: string;
 }
 
-const FAQ_HEADING = /^frequently asked questions$/i;
+// The questions' heading in every language the guides are written in.
+const FAQ_HEADINGS = LANGS.map((lang) => stringsFor(lang).faqHeading.toLowerCase());
+const isFaqHeading = (text: string) => FAQ_HEADINGS.includes(text.toLowerCase());
 const PHOTO = /^!\[(.*)\]\(photo:([\w-]+)\)$/;
 
 export function parseGuide(source: string): GuideBlock[] {
@@ -29,7 +32,7 @@ export function parseGuide(source: string): GuideBlock[] {
     const first = lines[0];
     if (first.startsWith('# ')) blocks.push({ kind: 'h1', lines: [first.slice(2)] });
     else if (first.startsWith('## ')) {
-      inFaq = FAQ_HEADING.test(first.slice(3).trim());
+      inFaq = isFaqHeading(first.slice(3).trim());
       blocks.push({ kind: 'h2', lines: [first.slice(3)] });
     } else if (/^-{3,}$/.test(first.trim())) blocks.push({ kind: 'hr', lines: [] });
     else if (first.trim() === '[[search]]') blocks.push({ kind: 'search', lines: [] });

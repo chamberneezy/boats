@@ -22,5 +22,8 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 )
 
+// After a 404.html redirect, index.html's pre-rendered Home was kept hidden; the app has drawn now.
+requestAnimationFrame(() => document.getElementById('spa-redirect')?.remove())
+
 // Have the timetable ready before the first search.
 void getTimetable()

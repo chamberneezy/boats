@@ -2,7 +2,8 @@
 // "Search trips" into that lake's search, then the guide's text in the site's type, each popular
 // trip a link into its search, and a search card at the end. On desktop the lake's 3D relief and
 // its cruise showcase (the search page's own pieces) stay beside the text; phones get the text alone.
-// Web only.
+// Web only. In every language it has (src/i18n/i18n.ts): the route gives the language, the page's
+// words and the lake's name follow it, and the guide links to its other versions.
 import { useEffect, useMemo } from 'react';
 import { Link, Navigate, useParams } from 'react-router';
 import { CruiseTeaser } from '../components/CruiseTeaser';
@@ -10,28 +11,32 @@ import { LakeMapPanel } from '../components/LakeMapPanel';
 import { LakeNotices } from '../components/LakeNotices';
 import { LakeWaterTaxis } from '../components/WaterTaxis';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
-import { guideBySlug, LAKES_PATH } from '../guides/guides';
+import { guideBySlug, guideVersions } from '../guides/guides';
+import { LANG_NAMES, lakeNameIn, lakesPathIn, stringsFor, type Lang } from '../i18n/i18n';
 import { GuideBody, GuideSearchCard } from '../guides/GuideBody';
 import { guideFaq, parseGuide } from '../guides/markdown';
 import { lakePhotoLarge } from '../home/data';
-import { LAKES } from '../lakes';
 import { searchPath } from '../routes';
+import { useDocumentLang } from '../useDocumentLang';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
 
-export function LakeGuidePage() {
+export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
   const { slug } = useParams();
-  const guide = guideBySlug(slug);
+  const guide = guideBySlug(slug, lang);
+  const t = stringsFor(lang);
   const blocks = useMemo(() => (guide ? parseGuide(guide.markdown) : []), [guide]);
   useDocumentTitle(guide?.title ?? 'Lakes — Lacus');
   useMetaDescription(guide?.description ?? null);
+  useDocumentLang(lang);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
-  if (!guide) return <Navigate to={LAKES_PATH} replace />;
+  if (!guide) return <Navigate to={lakesPathIn(lang)} replace />;
 
   const [title, ...rest] = blocks;
-  const lakeName = LAKES.find((lake) => lake.id === guide.lakeId)?.name ?? '';
+  const lakeName = lakeNameIn(guide.lakeId, lang);
+  const otherVersions = guideVersions(guide.lakeId).filter((version) => version.lang !== lang);
   const photo = LAKE_PHOTOS[guide.lakeId];
   const faq = guideFaq(blocks);
   const faqJson = JSON.stringify({
@@ -46,8 +51,8 @@ export function LakeGuidePage() {
         <img src={lakePhotoLarge(guide.lakeId)} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-deep-lake/90 via-deep-lake/30 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 mx-auto max-w-[1440px] px-5 pb-6 md:px-16 md:pb-10">
-          <Link to={LAKES_PATH} className="font-body text-[13px] uppercase tracking-[0.08em] text-chalk/80 no-underline">
-            Lake guides
+          <Link to={lakesPathIn(lang)} className="font-body text-[13px] uppercase tracking-[0.08em] text-chalk/80 no-underline">
+            {t.allLakes}
           </Link>
           <h1 className="m-0 mt-2 max-w-[860px] font-display text-[30px] font-semibold leading-[36px] text-chalk md:text-[52px] md:leading-[60px]">
             {title?.lines[0]}
@@ -60,7 +65,7 @@ export function LakeGuidePage() {
             rel="noreferrer"
             className="absolute right-3 top-3 font-body text-[11px] text-chalk/80 no-underline [text-shadow:0_1px_3px_rgba(0,0,0,0.7)]"
           >
-            Photo: {photo.author}, {photo.license}
+            {t.photo}: {photo.author}, {photo.license}
           </a>
         )}
       </div>
@@ -69,16 +74,31 @@ export function LakeGuidePage() {
         <div className="min-w-0 max-w-[760px] flex-1">
           <div className="mt-6 flex flex-col gap-3 rounded-[16px] bg-surface-card p-5 shadow-card md:mt-10 md:flex-row md:items-center md:justify-between md:p-6">
             <div>
-              <div className="font-display text-lg font-medium text-deep-lake">Plan your trip</div>
-              <div className="font-body text-sm text-stone-grey">Every pier and every boat on the lake, for the day you choose.</div>
+              <div className="font-display text-lg font-medium text-deep-lake">{t.planYourTrip}</div>
+              <div className="font-body text-sm text-stone-grey">{t.planYourTripText}</div>
             </div>
             <Link
               to={searchPath(guide.lakeId)}
               className="inline-flex h-11 shrink-0 items-center justify-center rounded-[10px] bg-sunline-gold px-6 font-display text-[15px] font-medium text-white no-underline"
             >
-              Search trips
+              {t.searchTrips}
             </Link>
           </div>
+
+          {/* The same guide in other languages: for readers, and for search engines to find them. */}
+          {otherVersions.length > 0 && (
+            <p className="m-0 mt-4 font-body text-sm text-stone-grey">
+              {t.alsoIn}:{' '}
+              {otherVersions.map((version, i) => (
+                <span key={version.lang}>
+                  {i > 0 && ' · '}
+                  <Link to={version.path} hrefLang={version.lang} lang={version.lang} className="text-alpine-sky">
+                    {LANG_NAMES[version.lang]}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
 
           {/* Today's notices on this lake: the guide describes the normal timetable. */}
           <LakeNotices lakeId={guide.lakeId} className="mt-4" />
@@ -86,10 +106,10 @@ export function LakeGuidePage() {
           {/* On-call water taxis on this lake today (src/data/waterTaxis.json); nothing on a lake without. */}
           <LakeWaterTaxis lakeId={guide.lakeId} lakeName={lakeName} className="mt-4" />
 
-          <GuideBody blocks={rest} lakeId={guide.lakeId} lakeName={lakeName} />
+          <GuideBody blocks={rest} lakeId={guide.lakeId} lakeName={lakeName} lang={lang} />
 
           <div className="mt-12">
-            <GuideSearchCard lakeId={guide.lakeId} lakeName={lakeName} />
+            <GuideSearchCard lakeId={guide.lakeId} lakeName={lakeName} lang={lang} />
           </div>
         </div>
 

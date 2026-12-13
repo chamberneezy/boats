@@ -1,0 +1,219 @@
+// Languages of the web (owner, 2026-12-13): the site is to rank for many keywords and be found by
+// AI answers in several languages, web only. English stays at the root (/lakes/lucerne); every
+// other language is a prefix with its own words and lake names in the address, e.g.
+// /de/see/vierwaldstaettersee (owner: "see", not "seen", for one lake). A page exists in a
+// language only once its content does (a lake guide is src/content/lakes/<lake>.<lang>.md), so
+// adding a language's words here publishes nothing by itself.
+//
+// Translations of the strings below are drafts for the owner's review, like the guides.
+
+export const LANGS = ['en', 'de', 'fr', 'it'] as const;
+export type Lang = (typeof LANGS)[number];
+
+export const isLang = (value: string | undefined): value is Lang => LANGS.includes(value as Lang);
+
+/** Each language in its own name, for the links between versions. */
+export const LANG_NAMES: Record<Lang, string> = { en: 'English', de: 'Deutsch', fr: 'Français', it: 'Italiano' };
+
+// ---- Addresses ---------------------------------------------------------------------------------
+
+/** The word for "lakes" (the overview) and for one lake (a guide) in each language's addresses. */
+const LAKES_WORD: Record<Lang, string> = { en: 'lakes', de: 'seen', fr: 'lacs', it: 'laghi' };
+const LAKE_WORD: Record<Lang, string> = { en: 'lakes', de: 'see', fr: 'lac', it: 'lago' };
+
+/** Each lake's name in each language: as riders search for it. */
+export const LAKE_NAMES: Record<string, Record<Lang, string>> = {
+  'lake-lucerne': { en: 'Lake Lucerne', de: 'Vierwaldstättersee', fr: 'Lac des Quatre-Cantons', it: 'Lago dei Quattro Cantoni' },
+  'lake-geneva': { en: 'Lake Geneva', de: 'Genfersee', fr: 'Lac Léman', it: 'Lago Lemano' },
+  'lake-zurich': { en: 'Lake Zurich', de: 'Zürichsee', fr: 'Lac de Zurich', it: 'Lago di Zurigo' },
+  'lake-zug': { en: 'Lake Zug', de: 'Zugersee', fr: 'Lac de Zoug', it: 'Lago di Zugo' },
+  'lake-thun': { en: 'Lake Thun', de: 'Thunersee', fr: 'Lac de Thoune', it: 'Lago di Thun' },
+  'lake-brienz': { en: 'Lake Brienz', de: 'Brienzersee', fr: 'Lac de Brienz', it: 'Lago di Brienz' },
+  'lake-neuchatel': { en: 'Lake Neuchâtel', de: 'Neuenburgersee', fr: 'Lac de Neuchâtel', it: 'Lago di Neuchâtel' },
+  'lake-biel': { en: 'Lake Biel', de: 'Bielersee', fr: 'Lac de Bienne', it: 'Lago di Bienne' },
+  'lake-murten': { en: 'Lake Murten', de: 'Murtensee', fr: 'Lac de Morat', it: 'Lago di Morat' },
+  'lake-constance': { en: 'Lake Constance', de: 'Bodensee', fr: 'Lac de Constance', it: 'Lago di Costanza' },
+  'lake-lugano': { en: 'Lake Lugano', de: 'Luganersee', fr: 'Lac de Lugano', it: 'Lago di Lugano' },
+  'lake-maggiore': { en: 'Lake Maggiore', de: 'Lago Maggiore', fr: 'Lac Majeur', it: 'Lago Maggiore' },
+};
+
+/** Each lake's part of a guide's address. English keeps the slugs it has always had. */
+export const LAKE_SLUGS: Record<string, Record<Lang, string>> = {
+  'lake-lucerne': { en: 'lucerne', de: 'vierwaldstaettersee', fr: 'quatre-cantons', it: 'quattro-cantoni' },
+  'lake-geneva': { en: 'geneva', de: 'genfersee', fr: 'leman', it: 'lemano' },
+  'lake-zurich': { en: 'zurich', de: 'zuerichsee', fr: 'zurich', it: 'zurigo' },
+  'lake-zug': { en: 'zug', de: 'zugersee', fr: 'zoug', it: 'zugo' },
+  'lake-thun': { en: 'thun', de: 'thunersee', fr: 'thoune', it: 'thun' },
+  'lake-brienz': { en: 'brienz', de: 'brienzersee', fr: 'brienz', it: 'brienz' },
+  'lake-neuchatel': { en: 'neuchatel', de: 'neuenburgersee', fr: 'neuchatel', it: 'neuchatel' },
+  'lake-biel': { en: 'biel', de: 'bielersee', fr: 'bienne', it: 'bienne' },
+  'lake-murten': { en: 'murten', de: 'murtensee', fr: 'morat', it: 'morat' },
+  'lake-constance': { en: 'constance', de: 'bodensee', fr: 'constance', it: 'costanza' },
+  'lake-lugano': { en: 'lugano', de: 'luganersee', fr: 'lugano', it: 'lugano' },
+  'lake-maggiore': { en: 'maggiore', de: 'lago-maggiore', fr: 'majeur', it: 'maggiore' },
+};
+
+const prefix = (lang: Lang) => (lang === 'en' ? '' : `/${lang}`);
+
+/** The lakes overview in a language: /lakes, /de/seen, /fr/lacs, /it/laghi. */
+export const lakesPathIn = (lang: Lang) => `${prefix(lang)}/${LAKES_WORD[lang]}`;
+
+/** The route pattern of a guide in a language: /lakes/:slug, /de/see/:slug ... */
+export const guideRouteIn = (lang: Lang) => `${prefix(lang)}/${LAKE_WORD[lang]}/:slug`;
+
+/** A lake guide's address in a language. */
+export const guidePathIn = (lakeId: string, lang: Lang) =>
+  `${prefix(lang)}/${LAKE_WORD[lang]}/${LAKE_SLUGS[lakeId]?.[lang] ?? lakeId.replace(/^lake-/, '')}`;
+
+/** The lake a guide address's slug stands for, in that language. */
+export const lakeIdForSlug = (slug: string | undefined, lang: Lang) =>
+  Object.keys(LAKE_SLUGS).find((lakeId) => LAKE_SLUGS[lakeId][lang] === slug);
+
+export const lakeNameIn = (lakeId: string, lang: Lang) => LAKE_NAMES[lakeId]?.[lang] ?? LAKE_NAMES[lakeId]?.en ?? lakeId;
+
+// ---- Words on the pages ------------------------------------------------------------------------
+
+const EN = {
+  // Lake guide
+  allLakes: 'Lake guides',
+  planYourTrip: 'Plan your trip',
+  planYourTripText: 'Every pier and every boat on the lake, for the day you choose.',
+  searchTrips: 'Search trips',
+  findYourTripOn: (lake: string) => `Find your trip on ${lake}`,
+  searchCardText: 'Any two piers, any date in the timetable, with the boat that runs it.',
+  photo: 'Photo',
+  alsoIn: 'Also in',
+  // The guide's Markdown: what the text calls these, so the page can recognise them.
+  faqHeading: 'Frequently asked questions',
+  tableFrom: 'From',
+  tableTo: 'To',
+  perDayPrefix: 'Boats per day,',
+  about: 'about ',
+  // Popular trips table
+  trip: 'Trip',
+  time: 'Time',
+  boatsADay: 'Boats a day, ',
+  fastest: 'fastest',
+  // Lakes overview
+  lakesTitle: 'Swiss lakes by boat: lake guides — Lacus',
+  lakesDescription:
+    'Boat trips on the twelve Swiss lakes: guides to each lake’s boats, piers, timetables, passes and special cruises, and a search for every trip.',
+  lakesHeading: 'Swiss lakes by boat',
+  lakesIntro:
+    'Where the boats go, how long trips take, when they run and which passes are valid, lake by lake. Then find your trip in one search.',
+  statLakes: 'Lakes',
+  statPiers: 'Piers',
+  statSearch: 'Search for all',
+  readGuide: 'Read the guide →',
+  readGuideIn: (lake: string) => `${lake}: read the guide`,
+  guideInEnglish: 'Guide in English →',
+  guideSoon: 'Guide coming soon',
+};
+
+export type Strings = typeof EN;
+
+const DE: Strings = {
+  allLakes: 'Alle Seen',
+  planYourTrip: 'Fahrt planen',
+  planYourTripText: 'Jede Anlegestelle und jedes Schiff auf dem See, für den Tag Ihrer Wahl.',
+  searchTrips: 'Fahrten suchen',
+  findYourTripOn: (lake) => `Ihre Fahrt auf dem ${lake}`,
+  searchCardText: 'Zwei beliebige Anlegestellen, jedes Datum im Fahrplan, mit dem Schiff, das fährt.',
+  photo: 'Foto',
+  alsoIn: 'Auch auf',
+  faqHeading: 'Häufige Fragen',
+  tableFrom: 'Von',
+  tableTo: 'Nach',
+  perDayPrefix: 'Schiffe pro Tag,',
+  about: 'ca. ',
+  trip: 'Fahrt',
+  time: 'Fahrzeit',
+  boatsADay: 'Schiffe pro Tag, ',
+  fastest: 'schnellste',
+  lakesTitle: 'Schweizer Seen mit dem Schiff: Reiseführer — Lacus',
+  lakesDescription:
+    'Schifffahrt auf den zwölf Schweizer Seen: Schiffe, Anlegestellen, Fahrpläne, Pässe und Sonderfahrten jedes Sees, und eine Suche für jede Fahrt.',
+  lakesHeading: 'Schweizer Seen mit dem Schiff',
+  lakesIntro:
+    'Wohin die Schiffe fahren, wie lange eine Fahrt dauert, wann sie fahren und welche Pässe gelten, See für See. Dann Ihre Fahrt in einer Suche finden.',
+  statLakes: 'Seen',
+  statPiers: 'Anlegestellen',
+  statSearch: 'Suche für alle',
+  readGuide: 'Zum Reiseführer →',
+  readGuideIn: (lake) => `${lake}: zum Reiseführer`,
+  guideInEnglish: 'Reiseführer auf Englisch →',
+  guideSoon: 'Reiseführer folgt',
+};
+
+// French and Italian write a lake's name in lower case inside a sentence ("sur le lac Léman").
+const inSentence = (lake: string) => lake.replace(/^(Lac|Lago)\b/, (word) => word.toLowerCase());
+
+const FR: Strings = {
+  allLakes: 'Tous les lacs',
+  planYourTrip: 'Planifier un trajet',
+  planYourTripText: 'Chaque débarcadère et chaque bateau du lac, pour le jour de votre choix.',
+  searchTrips: 'Rechercher un trajet',
+  findYourTripOn: (lake) => `Votre trajet sur le ${inSentence(lake)}`,
+  searchCardText: 'Deux débarcadères au choix, toute date de l’horaire, avec le bateau qui assure le trajet.',
+  photo: 'Photo',
+  alsoIn: 'Aussi en',
+  faqHeading: 'Questions fréquentes',
+  tableFrom: 'De',
+  tableTo: 'À',
+  perDayPrefix: 'Bateaux par jour,',
+  about: 'env. ',
+  trip: 'Trajet',
+  time: 'Durée',
+  boatsADay: 'Bateaux par jour, ',
+  fastest: 'le plus rapide',
+  lakesTitle: 'Les lacs suisses en bateau : guides — Lacus',
+  lakesDescription:
+    'Les bateaux des douze lacs suisses : débarcadères, horaires, abonnements et croisières spéciales de chaque lac, et une recherche pour chaque trajet.',
+  lakesHeading: 'Les lacs suisses en bateau',
+  lakesIntro:
+    'Où vont les bateaux, combien de temps dure un trajet, quand ils circulent et quels abonnements sont valables, lac par lac. Puis trouvez votre trajet en une recherche.',
+  statLakes: 'Lacs',
+  statPiers: 'Débarcadères',
+  statSearch: 'Recherche pour tous',
+  readGuide: 'Lire le guide →',
+  readGuideIn: (lake) => `${lake} : lire le guide`,
+  guideInEnglish: 'Guide en anglais →',
+  guideSoon: 'Guide à venir',
+};
+
+const IT: Strings = {
+  allLakes: 'Tutti i laghi',
+  planYourTrip: 'Pianifica una corsa',
+  planYourTripText: 'Ogni approdo e ogni battello del lago, per il giorno che scegli.',
+  searchTrips: 'Cerca corse',
+  findYourTripOn: (lake) => `La tua corsa sul ${inSentence(lake)}`,
+  searchCardText: 'Due approdi qualsiasi, qualsiasi data dell’orario, con il battello che la effettua.',
+  photo: 'Foto',
+  alsoIn: 'Anche in',
+  faqHeading: 'Domande frequenti',
+  tableFrom: 'Da',
+  tableTo: 'A',
+  perDayPrefix: 'Battelli al giorno,',
+  about: 'circa ',
+  trip: 'Corsa',
+  time: 'Durata',
+  boatsADay: 'Battelli al giorno, ',
+  fastest: 'la più veloce',
+  lakesTitle: 'I laghi svizzeri in battello: guide — Lacus',
+  lakesDescription:
+    'I battelli dei dodici laghi svizzeri: approdi, orari, abbonamenti e crociere speciali di ogni lago, e una ricerca per ogni corsa.',
+  lakesHeading: 'I laghi svizzeri in battello',
+  lakesIntro:
+    'Dove vanno i battelli, quanto dura una corsa, quando navigano e quali abbonamenti sono validi, lago per lago. Poi trova la tua corsa con una sola ricerca.',
+  statLakes: 'Laghi',
+  statPiers: 'Approdi',
+  statSearch: 'Ricerca per tutti',
+  readGuide: 'Leggi la guida →',
+  readGuideIn: (lake) => `${lake}: leggi la guida`,
+  guideInEnglish: 'Guida in inglese →',
+  guideSoon: 'Guida in arrivo',
+};
+
+const STRINGS: Record<Lang, Strings> = { en: EN, de: DE, fr: FR, it: IT };
+
+export const stringsFor = (lang: Lang): Strings => STRINGS[lang];

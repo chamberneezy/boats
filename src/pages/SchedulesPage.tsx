@@ -3,6 +3,7 @@ import { loadUpcomingDepartures, type UpcomingDeparture } from '../connections';
 import { SAMPLE_SCHEDULES } from '../data/sampleSchedules';
 import { getHubPier, pierLabel } from '../piers';
 import { useDocumentTitle } from '../useDocumentTitle';
+import { useMetaDescription } from '../useMetaDescription';
 import { formatShortDate, formatTime, isSameDay } from '../utils';
 
 // Enough upcoming departures that every destination served from the pier turns up at least once.
@@ -78,6 +79,7 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
 
 export function SchedulesPage() {
   useDocumentTitle('Schedules — Lacus');
+  useMetaDescription('Boat timetables for the twelve Swiss lakes: the next departures from each lake’s main pier, with every destination, from the operators’ own timetables.');
 
   return (
     <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-2 md:px-16 md:pt-14">

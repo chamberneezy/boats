@@ -21,6 +21,9 @@
             .map(function (s) { return s.replace(/~and~/g, '&'); })
             .join('?');
           window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+          // index.html is the pre-rendered Home (scripts/prerender.mjs): hide it until the app
+          // draws the page that was asked for (main.tsx removes this).
+          document.write('<style id="spa-redirect">#root{visibility:hidden}</style>');
         }
       })(window.location);
     </script>

@@ -3,14 +3,24 @@
 // src/content/lakes/<lake-id>.en.md (its first line the H1); its sources are kept with the drafts
 // (private), every claim checked before publishing. A file there is a guide: its page, its card
 // on /lakes and its title follow from it. A lake without a file is listed without a link.
-import { LAKES } from '../lakes';
+// Other languages (2026-12-13): src/content/lakes/<lake-id>.<lang>.md, its address and lake name
+// from src/i18n/i18n.ts. A translated file starts with a header giving its search-result line:
+//   ---
+//   description: ...
+//   ---
+// (English may have one too; without it, DESCRIPTIONS below.)
 
-const FILES = import.meta.glob<string>('../content/lakes/*.en.md', { query: '?raw', import: 'default', eager: true });
+import { guidePathIn, isLang, lakeNameIn, lakesPathIn, LAKE_SLUGS, LANGS, type Lang } from '../i18n/i18n';
+
+const FILES = import.meta.glob<string>('../content/lakes/*.md', { query: '?raw', import: 'default', eager: true });
 
 export interface LakeGuide {
   lakeId: string;
-  /** The page's address: /lakes/<slug>. */
+  lang: Lang;
+  /** The address's last part: /lakes/<slug>, /de/see/<slug>. */
   slug: string;
+  /** The page's address. */
+  path: string;
   /** The browser tab and search result title. */
   title: string;
   /** The search result's description. */
@@ -46,20 +56,44 @@ const DESCRIPTIONS: Record<string, string> = {
     'Lake Biel boat trips: BSG boats from Biel to St. Peter’s Island, Erlach, Solothurn and Murten, trip times, Sunday winter boats and tickets.',
 };
 
-const description = (lakeId: string, name: string) =>
+const fallbackDescription = (lakeId: string) =>
   DESCRIPTIONS[lakeId] ??
-  `${name} boats: where they go, how long trips take, how often they run in summer and winter, and which tickets and passes are valid.`;
+  `${lakeNameIn(lakeId, 'en')} boats: where they go, how long trips take, how often they run in summer and winter, and which tickets and passes are valid.`;
 
-export const LAKE_GUIDES: LakeGuide[] = Object.entries(FILES).flatMap(([path, markdown]) => {
-  const lakeId = path.match(/([\w-]+)\.en\.md$/)?.[1];
-  const name = LAKES.find((lake) => lake.id === lakeId)?.name;
-  if (!lakeId || !name) return [];
-  const h1 = markdown.match(/^# (.+)$/m)?.[1] ?? name;
-  return [{ lakeId, slug: lakeId.replace(/^lake-/, ''), title: `${h1} — Lacus`, description: description(lakeId, name), markdown }];
+/** The optional header block ("---" lines) of a guide: its fields and the text after it. */
+function splitHeader(raw: string): { fields: Record<string, string>; markdown: string } {
+  const match = raw.match(/^---\n([\s\S]*?)\n---\n/);
+  if (!match) return { fields: {}, markdown: raw };
+  const fields = Object.fromEntries(
+    match[1].split('\n').flatMap((line) => {
+      const field = line.match(/^(\w+):\s*(.+)$/);
+      return field ? [[field[1], field[2].trim()]] : [];
+    }),
+  );
+  return { fields, markdown: raw.slice(match[0].length) };
+}
+
+export const LAKE_GUIDES: LakeGuide[] = Object.entries(FILES).flatMap(([file, raw]) => {
+  const match = file.match(/([\w-]+)\.(\w+)\.md$/);
+  const lakeId = match?.[1];
+  const lang = match?.[2];
+  if (!lakeId || !isLang(lang) || !LAKE_SLUGS[lakeId]) return [];
+  const { fields, markdown } = splitHeader(raw);
+  const description = fields.description ?? (lang === 'en' ? fallbackDescription(lakeId) : null);
+  if (!description) return []; // A translation without its description is not ready.
+  const h1 = markdown.match(/^# (.+)$/m)?.[1] ?? lakeNameIn(lakeId, lang);
+  return [{ lakeId, lang, slug: LAKE_SLUGS[lakeId][lang], path: guidePathIn(lakeId, lang), title: `${h1} — Lacus`, description, markdown }];
 });
 
-export const guidePath = (slug: string) => `/lakes/${slug}`;
-export const LAKES_PATH = '/lakes';
+/** Languages with at least one guide: the ones the site is published in. */
+export const GUIDE_LANGS: Lang[] = LANGS.filter((lang) => LAKE_GUIDES.some((guide) => guide.lang === lang));
 
-export const guideForLake = (lakeId: string) => LAKE_GUIDES.find((guide) => guide.lakeId === lakeId);
-export const guideBySlug = (slug: string | undefined) => LAKE_GUIDES.find((guide) => guide.slug === slug);
+export const LAKES_PATH = lakesPathIn('en');
+
+export const guideForLake = (lakeId: string, lang: Lang = 'en') =>
+  LAKE_GUIDES.find((guide) => guide.lakeId === lakeId && guide.lang === lang);
+export const guideBySlug = (slug: string | undefined, lang: Lang = 'en') =>
+  LAKE_GUIDES.find((guide) => guide.slug === slug && guide.lang === lang);
+/** A lake's guide in every language it has, English first. */
+export const guideVersions = (lakeId: string) =>
+  LANGS.flatMap((lang) => LAKE_GUIDES.filter((guide) => guide.lakeId === lakeId && guide.lang === lang));

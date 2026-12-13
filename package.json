@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prerender.mjs",
     "lint": "oxlint",
     "scrape:sgv": "node scripts/scrape-sgv.mjs",
     "scrape:zsg": "NODE_EXTRA_CA_CERTS=scripts/certs/digicert-global-g2-tls-rsa-sha256-2020-ca1.pem node scripts/scrape-zsg.mjs",
@@ -22,7 +22,8 @@
     "build:notices": "node --disable-warning=ExperimentalWarning pipeline/build-notices.ts",
     "build:water-taxis": "node --disable-warning=ExperimentalWarning pipeline/build-water-taxis.ts",
     "test:data": "node --disable-warning=ExperimentalWarning --test \"pipeline/tests/*.test.ts\"",
-    "build:landing": "tsc -b && vite build --config vite.landing.config.ts"
+    "build:landing": "tsc -b && vite build --config vite.landing.config.ts",
+    "build:site": "tsc -b && BASE_PATH=/ OUT_DIR=dist-site VITE_COMING_SOON_HOME=1 vite build && BASE_PATH=/ OUT_DIR=dist-site PRERENDER_HOME=0 node scripts/prerender.mjs && vite build --config vite.landing.config.ts && node deploy/site/assemble.mjs"
   },
   "dependencies": {
     "firebase": "^12.19.0",

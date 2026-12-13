@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router';
-import { guideForLake, guidePath } from '../guides/guides';
+import { guideForLake } from '../guides/guides';
 import { Maps, Pier, Search } from '../icons/lacus';
 import { LAKES } from '../lakes';
 import { foldDiacritics, matchRank, searchAllPiers } from '../piers';
@@ -33,7 +33,7 @@ function findResults(query: string): Result[] {
       kind: 'lake',
       name: lake.name,
       detail: guide ? 'Lake guide' : 'Search trips',
-      to: guide ? guidePath(guide.slug) : searchPath(lake.id),
+      to: guide ? guide.path : searchPath(lake.id),
     };
     return [{ result, rank: Math.min(...ranks) }];
   })

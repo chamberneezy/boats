@@ -66,6 +66,9 @@ export function HomePage() {
   return (
     <div className="hm">
       <div className="hm-hero">
+        {/* The hero's headline is drawn inside its frame; the page's own heading says the same for
+            search engines and screen readers. */}
+        <h1 className="sr-only">Every pier. Every boat. Boat timetables for every Swiss lake.</h1>
         <iframe ref={hero} src={HERO_SRC} title="Lake Lucerne, its piers and boat routes" onLoad={(event) => wireHero(event.currentTarget)} />
         {/* The menu, level with the hero's own logo; it scrolls away with the hero. */}
         <div className="hm-hero-menu">
