@@ -270,6 +270,11 @@ export interface DirectoryLake {
   id: string; // e.g. "lake-lucerne", the id every package uses
   name: string; // "Lake Lucerne"
   localName: string; // "Vierwaldstättersee"
+  // The lake's name in each app/site language other than English (added 2026-12-13, additive):
+  // de "Vierwaldstättersee", fr "Lac des Quatre-Cantons", it "Lago dei Quattro Cantoni". Show it
+  // when the app runs in that language; English and any other language use `name`. Swiss German
+  // readers get `de`. Same names as the website's (src/i18n/i18n.ts; npm run test:data checks).
+  names?: DirectoryNames;
   active: boolean;
   region: string | null; // a DirectoryRegion id; null for the popular lakes listed first
   piers: string; // key into pierLists (Neuchâtel and Murten share one)
@@ -279,6 +284,14 @@ export interface DirectoryLake {
 export interface DirectoryRegion {
   id: string;
   label: string; // Switzerland Tourism's region name
+  labels?: DirectoryNames; // the same in de/fr/it (Switzerland Tourism's own), additive like `names`
+}
+
+/** A name in the languages besides English that the apps and the site are written in. */
+export interface DirectoryNames {
+  de: string;
+  fr: string;
+  it: string;
 }
 
 export interface DirectoryPackage {

@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "note": "Lakes and piers as riders see them, on every platform (web, iOS, Android). Edit here, never in app code; a push to main publishes it to the data bucket. Pier name = the short place name riders see (unique within a lake); fullName = the official station name, only where it differs, still searchable. Pier ids are the national didok numbers (see CLAUDE.md for exceptions such as Küsnacht Goldbach).",
   "regions": [
-    {"id": "central", "label": "Central Switzerland"},
-    {"id": "bernese-oberland", "label": "Bernese Oberland"},
-    {"id": "three-lakes", "label": "Jura & Three-Lakes"},
-    {"id": "eastern", "label": "Eastern Switzerland"},
-    {"id": "ticino", "label": "Ticino"}
+    {"id": "central", "label": "Central Switzerland", "labels": {"de": "Zentralschweiz", "fr": "Suisse centrale", "it": "Svizzera centrale"}},
+    {"id": "bernese-oberland", "label": "Bernese Oberland", "labels": {"de": "Berner Oberland", "fr": "Oberland bernois", "it": "Oberland bernese"}},
+    {"id": "three-lakes", "label": "Jura & Three-Lakes", "labels": {"de": "Jura & Drei-Seen-Land", "fr": "Jura & Trois-Lacs", "it": "Giura & Tre Laghi"}},
+    {"id": "eastern", "label": "Eastern Switzerland", "labels": {"de": "Ostschweiz", "fr": "Suisse orientale", "it": "Svizzera orientale"}},
+    {"id": "ticino", "label": "Ticino", "labels": {"de": "Tessin", "fr": "Tessin", "it": "Ticino"}}
   ],
   "lakes": [
-    {"id": "lake-lucerne", "name": "Lake Lucerne", "localName": "Vierwaldstättersee", "active": true, "region": null, "piers": "lake-lucerne", "popularPiers": ["8508492", "8508463", "8508464", "8508489", "8508470"]},
-    {"id": "lake-geneva", "name": "Lake Geneva", "localName": "Lac Léman", "active": true, "region": null, "piers": "lake-geneva", "popularPiers": ["8501236", "8501075", "8501077", "8501248", "8501234"]},
-    {"id": "lake-zurich", "name": "Lake Zurich", "localName": "Zürichsee", "active": true, "region": null, "piers": "lake-zurich", "popularPiers": ["8503651", "8503667", "8503657", "8503661", "8503670"]},
-    {"id": "lake-zug", "name": "Lake Zug", "localName": "Zugersee", "active": true, "region": "central", "piers": "lake-zug", "popularPiers": ["8502251", "8505060", "8502258", "8502250", "8502257"]},
-    {"id": "lake-thun", "name": "Lake Thun", "localName": "Thunersee", "active": true, "region": "bernese-oberland", "piers": "lake-thun", "popularPiers": ["8507150", "8507154", "8507169", "8507156", "8507151"]},
-    {"id": "lake-brienz", "name": "Lake Brienz", "localName": "Brienzersee", "active": true, "region": "bernese-oberland", "piers": "lake-brienz", "popularPiers": ["8508370", "8508376", "8508378", "8508379", "8508371"]},
-    {"id": "lake-neuchatel", "name": "Lake Neuchâtel", "localName": "Lac de Neuchâtel", "active": true, "region": "three-lakes", "piers": "neuchatel-murten", "popularPiers": ["8504550", "8504577", "8504564", "8504571", "8504561"]},
-    {"id": "lake-biel", "name": "Lake Biel", "localName": "Bielersee", "active": true, "region": "three-lakes", "piers": "lake-biel", "popularPiers": ["8504371", "8504375", "8504377", "8504376", "8504374"]},
-    {"id": "lake-murten", "name": "Lake Murten", "localName": "Murtensee", "active": true, "region": "three-lakes", "piers": "neuchatel-murten", "popularPiers": ["8504577", "8504550", "8504572", "8530821", "8504573"]},
-    {"id": "lake-constance", "name": "Lake Constance", "localName": "Bodensee", "active": true, "region": "eastern", "piers": "lake-constance", "popularPiers": ["8014587", "8102338", "8014655", "8014611", "8099992"]},
-    {"id": "lake-lugano", "name": "Lake Lugano", "localName": "Lago di Lugano", "active": true, "region": "ticino", "piers": "lake-lugano", "popularPiers": ["8505550", "8505551", "8505557", "8505535", "8505553"]},
-    {"id": "lake-maggiore", "name": "Lake Maggiore", "localName": "Lago Maggiore", "active": true, "region": "ticino", "piers": "lake-maggiore", "popularPiers": ["8505469", "8505573", "8505577", "8505524", "1300091"]}
+    {"id": "lake-lucerne", "name": "Lake Lucerne", "localName": "Vierwaldstättersee", "names": {"de": "Vierwaldstättersee", "fr": "Lac des Quatre-Cantons", "it": "Lago dei Quattro Cantoni"}, "active": true, "region": null, "piers": "lake-lucerne", "popularPiers": ["8508492", "8508463", "8508464", "8508489", "8508470"]},
+    {"id": "lake-geneva", "name": "Lake Geneva", "localName": "Lac Léman", "names": {"de": "Genfersee", "fr": "Lac Léman", "it": "Lago Lemano"}, "active": true, "region": null, "piers": "lake-geneva", "popularPiers": ["8501236", "8501075", "8501077", "8501248", "8501234"]},
+    {"id": "lake-zurich", "name": "Lake Zurich", "localName": "Zürichsee", "names": {"de": "Zürichsee", "fr": "Lac de Zurich", "it": "Lago di Zurigo"}, "active": true, "region": null, "piers": "lake-zurich", "popularPiers": ["8503651", "8503667", "8503657", "8503661", "8503670"]},
+    {"id": "lake-zug", "name": "Lake Zug", "localName": "Zugersee", "names": {"de": "Zugersee", "fr": "Lac de Zoug", "it": "Lago di Zugo"}, "active": true, "region": "central", "piers": "lake-zug", "popularPiers": ["8502251", "8505060", "8502258", "8502250", "8502257"]},
+    {"id": "lake-thun", "name": "Lake Thun", "localName": "Thunersee", "names": {"de": "Thunersee", "fr": "Lac de Thoune", "it": "Lago di Thun"}, "active": true, "region": "bernese-oberland", "piers": "lake-thun", "popularPiers": ["8507150", "8507154", "8507169", "8507156", "8507151"]},
+    {"id": "lake-brienz", "name": "Lake Brienz", "localName": "Brienzersee", "names": {"de": "Brienzersee", "fr": "Lac de Brienz", "it": "Lago di Brienz"}, "active": true, "region": "bernese-oberland", "piers": "lake-brienz", "popularPiers": ["8508370", "8508376", "8508378", "8508379", "8508371"]},
+    {"id": "lake-neuchatel", "name": "Lake Neuchâtel", "localName": "Lac de Neuchâtel", "names": {"de": "Neuenburgersee", "fr": "Lac de Neuchâtel", "it": "Lago di Neuchâtel"}, "active": true, "region": "three-lakes", "piers": "neuchatel-murten", "popularPiers": ["8504550", "8504577", "8504564", "8504571", "8504561"]},
+    {"id": "lake-biel", "name": "Lake Biel", "localName": "Bielersee", "names": {"de": "Bielersee", "fr": "Lac de Bienne", "it": "Lago di Bienne"}, "active": true, "region": "three-lakes", "piers": "lake-biel", "popularPiers": ["8504371", "8504375", "8504377", "8504376", "8504374"]},
+    {"id": "lake-murten", "name": "Lake Murten", "localName": "Murtensee", "names": {"de": "Murtensee", "fr": "Lac de Morat", "it": "Lago di Morat"}, "active": true, "region": "three-lakes", "piers": "neuchatel-murten", "popularPiers": ["8504577", "8504550", "8504572", "8530821", "8504573"]},
+    {"id": "lake-constance", "name": "Lake Constance", "localName": "Bodensee", "names": {"de": "Bodensee", "fr": "Lac de Constance", "it": "Lago di Costanza"}, "active": true, "region": "eastern", "piers": "lake-constance", "popularPiers": ["8014587", "8102338", "8014655", "8014611", "8099992"]},
+    {"id": "lake-lugano", "name": "Lake Lugano", "localName": "Lago di Lugano", "names": {"de": "Luganersee", "fr": "Lac de Lugano", "it": "Lago di Lugano"}, "active": true, "region": "ticino", "piers": "lake-lugano", "popularPiers": ["8505550", "8505551", "8505557", "8505535", "8505553"]},
+    {"id": "lake-maggiore", "name": "Lake Maggiore", "localName": "Lago Maggiore", "names": {"de": "Lago Maggiore", "fr": "Lac Majeur", "it": "Lago Maggiore"}, "active": true, "region": "ticino", "piers": "lake-maggiore", "popularPiers": ["8505469", "8505573", "8505577", "8505524", "1300091"]}
   ],
   "pierLists": {
     "lake-lucerne": [
