@@ -213,6 +213,10 @@ export interface OperatorCruisesFile {
 export const englishTitle = (cruise: OperatorCruise, titles: Record<string, string>): string | null =>
   cruise.title.en ?? Object.values(cruise.title).map((t) => t && titles[t]).find(Boolean) ?? null;
 
+/** The languages an operator wrote a text in itself, in a fixed order (en, de, fr, it). */
+export const ownLanguages = (text: Partial<Record<Lang, string>>): Lang[] =>
+  (['en', 'de', 'fr', 'it'] as const).filter((lang) => !!text[lang]?.trim());
+
 /** The English description of an operator cruise: the operator's own, else the reviewed translation; null without a description. */
 export const englishDescription = (cruise: OperatorCruise, descriptions: Record<string, string>): string | null =>
   !cruise.description ? null : cruise.description.en ?? Object.values(cruise.description).map((t) => t && descriptions[t]).find(Boolean) ?? null;
@@ -301,7 +305,12 @@ export function operatorCruises(
           stops,
           operator: name,
           title: { ...cruise.title, ...(en ? { en } : {}) },
-          ...(cruise.description ? { description: { ...cruise.description, ...(enDescription ? { en: enDescription } : {}) } } : {}),
+          ...(cruise.description
+            ? {
+                description: { ...cruise.description, ...(enDescription ? { en: enDescription } : {}) },
+                descriptionOwn: ownLanguages(cruise.description),
+              }
+            : {}),
           url: dep.booking ?? cruise.url,
           ...(cruise.price ? { price: cruise.price } : {}),
           ...(dep.soldOut ? { soldOut: true } : {}),
@@ -322,7 +331,7 @@ export interface ListedTemplate {
   weekday: number; // 0 = Sunday
   pierId: string | null;
   time: number; // seconds after midnight
-  fields: Pick<Cruise, 'title' | 'description' | 'url' | 'price'>;
+  fields: Pick<Cruise, 'title' | 'description' | 'descriptionOwn' | 'url' | 'price'>;
 }
 
 /**
@@ -337,7 +346,7 @@ export interface ListedTemplate {
 export function nameDeployedCruises(deployed: Cruise[], listed: Cruise[], templates: ListedTemplate[], deployedUntil: string): Cruise[] {
   const fieldsOf = (c: Cruise) => ({
     ...(c.title ? { title: c.title } : {}),
-    ...(c.description ? { description: c.description } : {}),
+    ...(c.description ? { description: c.description, ...(c.descriptionOwn ? { descriptionOwn: c.descriptionOwn } : {}) } : {}),
     ...(c.url ? { url: c.url } : {}),
     ...(c.price ? { price: c.price } : {}),
   });

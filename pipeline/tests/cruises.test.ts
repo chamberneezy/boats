@@ -109,6 +109,7 @@ test('operator-listed cruises: regular-sailing packages, shuttles and English ti
   file.operators.bsg.cruises[2].description = { de: 'Käsefondue an Bord.' };
   const { cruises, untranslated } = operatorCruises('lake-biel', lake, file, { 'Fondue-Schiff': 'Fondue boat' }, '2026-10-01', { 'Käsefondue an Bord.': 'Cheese fondue on board.' });
   assert.deepEqual(cruises[0].description, { de: 'Käsefondue an Bord.', en: 'Cheese fondue on board.' });
+  assert.deepEqual(cruises[0].descriptionOwn, ['de']); // the English is our reviewed translation, so the apps say so
   assert.deepEqual(cruises.map((c) => `${c.date} ${c.title?.en}`), ['2026-10-02 Fondue boat', '2026-10-09 Fondue boat', '2027-09-30 Fondue boat']);
   assert.deepEqual(untranslated, ['Mittagsfahrt']);
   const late = cruises[1];

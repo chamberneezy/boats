@@ -179,6 +179,10 @@ export interface Cruise {
   operator?: string; // e.g. "BSG", "LNM", "SGZ", "Vorarlberg Lines"
   title?: LocalizedText; // the operator's name for the cruise ("Fondue-Schiff"), with an English `en`
   description?: LocalizedText; // only where the operator writes one in that language
+  // The languages in which `description` is the operator's own words (added 2026-12-13, additive).
+  // Every other language in it is our reviewed translation, which the apps label as translated
+  // ("Text from BSG, translated"). Absent on older packages: treat every language as the operator's.
+  descriptionOwn?: ('en' | DataLang)[];
   url?: string; // the operator's page for this cruise, which is also where it's booked
   price?: { amount: number; currency: 'CHF' | 'EUR' }; // the adult price, "from"
   soldOut?: boolean; // the operator marks this date as fully booked

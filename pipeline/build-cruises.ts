@@ -17,7 +17,7 @@ import { CRUISES_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import type { CruisesManifest, TimetableManifest, TimetablePackage } from '../src/timetable/types.ts';
 import { zurichParts } from '../src/timetable/zurich.ts';
 import type { CruiseTranslations } from './cruises.ts';
-import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, CRUISE_TRANSLATIONS_FILE, missingLanguages, withTranslations, OPERATOR_CRUISE_LAKES, OPERATOR_CRUISES_FILE, detectCruises, nameDeployedCruises, operatorCruises, pierResolver } from './cruises.ts';
+import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, CRUISE_TRANSLATIONS_FILE, missingLanguages, ownLanguages, withTranslations, OPERATOR_CRUISE_LAKES, OPERATOR_CRUISES_FILE, detectCruises, nameDeployedCruises, operatorCruises, pierResolver } from './cruises.ts';
 import type { ListedTemplate } from './cruises.ts';
 import type { OperatorCruisesFile, ScrapedTrips } from './cruises.ts';
 
@@ -63,7 +63,7 @@ const templates: ListedTemplate[] = Object.entries(OPERATOR_CRUISE_LAKES)
     weekday: c.weekday!,
     pierId: resolvePier(c.template!.from),
     time: Number(c.template!.depart.slice(0, 2)) * 3600 + Number(c.template!.depart.slice(3, 5)) * 60,
-    fields: { title: { en: c.title.en ?? Object.values(c.title)[0]! }, ...(c.description ? { description: c.description } : {}), url: c.url, ...(c.price ? { price: c.price } : {}) },
+    fields: { title: { en: c.title.en ?? Object.values(c.title)[0]! }, ...(c.description ? { description: c.description, descriptionOwn: ownLanguages(c.description) } : {}), url: c.url, ...(c.price ? { price: c.price } : {}) },
   }));
 const combined = deployed && listed ? nameDeployedCruises(deployed.pkg.cruises, listed.cruises, templates, deployed.pkg.validUntil) : [...(deployed?.pkg.cruises ?? []), ...(listed?.cruises ?? [])];
 // Every language the apps are written in: the operator's own text, else the reviewed translation.
