@@ -129,9 +129,17 @@ async function launchChrome() {
     });
     proc.on('exit', (code) => reject(new Error(`prerender: Chrome exited (${code})`)));
   });
-  const close = () => {
+  // Wait for Chrome to exit before removing its profile (it may still be writing to it); a
+  // leftover temporary folder must never fail the build.
+  const close = async () => {
+    const exited = new Promise((resolve) => (proc.exitCode !== null ? resolve() : proc.once('exit', resolve)));
     proc.kill();
-    rmSync(profile, { recursive: true, force: true });
+    await Promise.race([exited, wait(5000)]);
+    try {
+      rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+    } catch (error) {
+      console.warn(`prerender: could not remove ${profile} (${error.code})`);
+    }
   };
   return { wsUrl, close };
 }
@@ -288,7 +296,7 @@ try {
   }
 } finally {
   cdp.close();
-  chrome.close();
+  await chrome.close();
   await new Promise((resolve) => server.httpServer.close(resolve));
 }
 if (failed) {
