@@ -24,7 +24,7 @@ The lake lines fall into three parts. In the east, boats link Lausanne-Ouchy wit
 
 In Geneva, most boats leave from the Mont-Blanc pier, on the Quai du Mont-Blanc; a few use Jardin-Anglais, on the Promenade du Lac, and Eaux-Vives. In Lausanne, the pier is at Ouchy, on the lakefront.
 
-The Mouettes genevoises, the small boats in the Geneva harbour, are a separate company. They run four lines, M1 to M4, all year, between Molard, Pâquis, Eaux-Vives, Port Noir and De-Chateaubriand, and they are part of Geneva's unireso fare network. Lacus does not include them.
+The Mouettes genevoises, the small boats in the Geneva harbour, are a separate company. They run four lines, M1 to M4, all year, between Molard, Pâquis, Eaux-Vives, Port Noir and De-Chateaubriand, and they are part of Geneva's unireso fare network. Lacus includes them: their piers are in the same search as the CGN boats.
 
 ## Popular trips
 

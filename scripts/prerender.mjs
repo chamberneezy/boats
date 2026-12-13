@@ -242,9 +242,11 @@ const pageUrl = (page) => SITE_URL + (page.path === '/' ? '/' : page.path);
 const versionsOf = (page) =>
   pages.filter((other) => other.key === page.key).sort((a, b) => LANGUAGES.indexOf(a.lang) - LANGUAGES.indexOf(b.lang));
 
-/** hreflang links, only when the page exists in more than one language. */
+/** hreflang links, only when the page exists in more than one language. Google takes two-letter
+ *  language codes only, so Swiss German (gsw) pages stand alone (they are in the sitemap). */
 function alternates(page) {
-  const versions = versionsOf(page);
+  if (page.lang.length !== 2) return [];
+  const versions = versionsOf(page).filter((version) => version.lang.length === 2);
   if (versions.length < 2) return [];
   const english = versions.find((version) => version.lang === 'en') ?? versions[0];
   return [
@@ -261,7 +263,7 @@ function withHeadTags(html, page, { title, description }) {
     ...(NOINDEX ? [] : alternates(page)).map((alt) => `<link rel="alternate" hreflang="${alt.lang}" href="${escapeAttr(alt.url)}" />`),
     `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="Lacus" />`,
-    `<meta property="og:locale" content="${{ en: 'en_GB', de: 'de_CH', fr: 'fr_CH', it: 'it_CH' }[page.lang] ?? page.lang}" />`,
+    `<meta property="og:locale" content="${{ en: 'en_GB', de: 'de_CH', fr: 'fr_CH', it: 'it_CH', gsw: 'de_CH' }[page.lang] ?? page.lang}" />`,
     `<meta property="og:title" content="${escapeAttr(title)}" />`,
     description && `<meta property="og:description" content="${escapeAttr(description)}" />`,
     `<meta property="og:url" content="${escapeAttr(url)}" />`,

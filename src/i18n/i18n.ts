@@ -7,50 +7,56 @@
 //
 // Translations of the strings below are drafts for the owner's review, like the guides.
 
-export const LANGS = ['en', 'de', 'fr', 'it'] as const;
+// gsw = Swiss German (owner, 2026-12-13: for local readers, written in Lucerne dialect). Google's
+// hreflang takes two-letter codes only, so gsw pages are listed in the sitemap but not linked as
+// language versions (scripts/prerender.mjs); their addresses use Standard German words.
+export const LANGS = ['en', 'de', 'fr', 'it', 'gsw'] as const;
 export type Lang = (typeof LANGS)[number];
 
 export const isLang = (value: string | undefined): value is Lang => LANGS.includes(value as Lang);
 
 /** Each language in its own name, for the links between versions. */
-export const LANG_NAMES: Record<Lang, string> = { en: 'English', de: 'Deutsch', fr: 'Français', it: 'Italiano' };
+export const LANG_NAMES: Record<Lang, string> = { en: 'English', de: 'Deutsch', fr: 'Français', it: 'Italiano', gsw: 'Schwiizerdütsch' };
+
+/** Where a page not yet written in a language links instead: Swiss German readers to Standard German. */
+export const FALLBACK_LANG: Record<Lang, Lang> = { en: 'en', de: 'en', fr: 'en', it: 'en', gsw: 'de' };
 
 // ---- Addresses ---------------------------------------------------------------------------------
 
 /** The word for "lakes" (the overview) and for one lake (a guide) in each language's addresses. */
-const LAKES_WORD: Record<Lang, string> = { en: 'lakes', de: 'seen', fr: 'lacs', it: 'laghi' };
-const LAKE_WORD: Record<Lang, string> = { en: 'lakes', de: 'see', fr: 'lac', it: 'lago' };
+const LAKES_WORD: Record<Lang, string> = { en: 'lakes', de: 'seen', fr: 'lacs', it: 'laghi', gsw: 'seen' };
+const LAKE_WORD: Record<Lang, string> = { en: 'lakes', de: 'see', fr: 'lac', it: 'lago', gsw: 'see' };
 
 /** Each lake's name in each language: as riders search for it. */
 export const LAKE_NAMES: Record<string, Record<Lang, string>> = {
-  'lake-lucerne': { en: 'Lake Lucerne', de: 'Vierwaldstättersee', fr: 'Lac des Quatre-Cantons', it: 'Lago dei Quattro Cantoni' },
-  'lake-geneva': { en: 'Lake Geneva', de: 'Genfersee', fr: 'Lac Léman', it: 'Lago Lemano' },
-  'lake-zurich': { en: 'Lake Zurich', de: 'Zürichsee', fr: 'Lac de Zurich', it: 'Lago di Zurigo' },
-  'lake-zug': { en: 'Lake Zug', de: 'Zugersee', fr: 'Lac de Zoug', it: 'Lago di Zugo' },
-  'lake-thun': { en: 'Lake Thun', de: 'Thunersee', fr: 'Lac de Thoune', it: 'Lago di Thun' },
-  'lake-brienz': { en: 'Lake Brienz', de: 'Brienzersee', fr: 'Lac de Brienz', it: 'Lago di Brienz' },
-  'lake-neuchatel': { en: 'Lake Neuchâtel', de: 'Neuenburgersee', fr: 'Lac de Neuchâtel', it: 'Lago di Neuchâtel' },
-  'lake-biel': { en: 'Lake Biel', de: 'Bielersee', fr: 'Lac de Bienne', it: 'Lago di Bienne' },
-  'lake-murten': { en: 'Lake Murten', de: 'Murtensee', fr: 'Lac de Morat', it: 'Lago di Morat' },
-  'lake-constance': { en: 'Lake Constance', de: 'Bodensee', fr: 'Lac de Constance', it: 'Lago di Costanza' },
-  'lake-lugano': { en: 'Lake Lugano', de: 'Luganersee', fr: 'Lac de Lugano', it: 'Lago di Lugano' },
-  'lake-maggiore': { en: 'Lake Maggiore', de: 'Lago Maggiore', fr: 'Lac Majeur', it: 'Lago Maggiore' },
+  'lake-lucerne': { en: 'Lake Lucerne', de: 'Vierwaldstättersee', fr: 'Lac des Quatre-Cantons', it: 'Lago dei Quattro Cantoni', gsw: 'Vierwaldstättersee' },
+  'lake-geneva': { en: 'Lake Geneva', de: 'Genfersee', fr: 'Lac Léman', it: 'Lago Lemano', gsw: 'Genfersee' },
+  'lake-zurich': { en: 'Lake Zurich', de: 'Zürichsee', fr: 'Lac de Zurich', it: 'Lago di Zurigo', gsw: 'Zürisee' },
+  'lake-zug': { en: 'Lake Zug', de: 'Zugersee', fr: 'Lac de Zoug', it: 'Lago di Zugo', gsw: 'Zugersee' },
+  'lake-thun': { en: 'Lake Thun', de: 'Thunersee', fr: 'Lac de Thoune', it: 'Lago di Thun', gsw: 'Thunersee' },
+  'lake-brienz': { en: 'Lake Brienz', de: 'Brienzersee', fr: 'Lac de Brienz', it: 'Lago di Brienz', gsw: 'Brienzersee' },
+  'lake-neuchatel': { en: 'Lake Neuchâtel', de: 'Neuenburgersee', fr: 'Lac de Neuchâtel', it: 'Lago di Neuchâtel', gsw: 'Neueburgersee' },
+  'lake-biel': { en: 'Lake Biel', de: 'Bielersee', fr: 'Lac de Bienne', it: 'Lago di Bienne', gsw: 'Bielersee' },
+  'lake-murten': { en: 'Lake Murten', de: 'Murtensee', fr: 'Lac de Morat', it: 'Lago di Morat', gsw: 'Murtesee' },
+  'lake-constance': { en: 'Lake Constance', de: 'Bodensee', fr: 'Lac de Constance', it: 'Lago di Costanza', gsw: 'Bodesee' },
+  'lake-lugano': { en: 'Lake Lugano', de: 'Luganersee', fr: 'Lac de Lugano', it: 'Lago di Lugano', gsw: 'Luganersee' },
+  'lake-maggiore': { en: 'Lake Maggiore', de: 'Lago Maggiore', fr: 'Lac Majeur', it: 'Lago Maggiore', gsw: 'Lago Maggiore' },
 };
 
 /** Each lake's part of a guide's address. English keeps the slugs it has always had. */
 export const LAKE_SLUGS: Record<string, Record<Lang, string>> = {
-  'lake-lucerne': { en: 'lucerne', de: 'vierwaldstaettersee', fr: 'quatre-cantons', it: 'quattro-cantoni' },
-  'lake-geneva': { en: 'geneva', de: 'genfersee', fr: 'leman', it: 'lemano' },
-  'lake-zurich': { en: 'zurich', de: 'zuerichsee', fr: 'zurich', it: 'zurigo' },
-  'lake-zug': { en: 'zug', de: 'zugersee', fr: 'zoug', it: 'zugo' },
-  'lake-thun': { en: 'thun', de: 'thunersee', fr: 'thoune', it: 'thun' },
-  'lake-brienz': { en: 'brienz', de: 'brienzersee', fr: 'brienz', it: 'brienz' },
-  'lake-neuchatel': { en: 'neuchatel', de: 'neuenburgersee', fr: 'neuchatel', it: 'neuchatel' },
-  'lake-biel': { en: 'biel', de: 'bielersee', fr: 'bienne', it: 'bienne' },
-  'lake-murten': { en: 'murten', de: 'murtensee', fr: 'morat', it: 'morat' },
-  'lake-constance': { en: 'constance', de: 'bodensee', fr: 'constance', it: 'costanza' },
-  'lake-lugano': { en: 'lugano', de: 'luganersee', fr: 'lugano', it: 'lugano' },
-  'lake-maggiore': { en: 'maggiore', de: 'lago-maggiore', fr: 'majeur', it: 'maggiore' },
+  'lake-lucerne': { en: 'lucerne', de: 'vierwaldstaettersee', fr: 'quatre-cantons', it: 'quattro-cantoni', gsw: 'vierwaldstaettersee' },
+  'lake-geneva': { en: 'geneva', de: 'genfersee', fr: 'leman', it: 'lemano', gsw: 'genfersee' },
+  'lake-zurich': { en: 'zurich', de: 'zuerichsee', fr: 'zurich', it: 'zurigo', gsw: 'zuerichsee' },
+  'lake-zug': { en: 'zug', de: 'zugersee', fr: 'zoug', it: 'zugo', gsw: 'zugersee' },
+  'lake-thun': { en: 'thun', de: 'thunersee', fr: 'thoune', it: 'thun', gsw: 'thunersee' },
+  'lake-brienz': { en: 'brienz', de: 'brienzersee', fr: 'brienz', it: 'brienz', gsw: 'brienzersee' },
+  'lake-neuchatel': { en: 'neuchatel', de: 'neuenburgersee', fr: 'neuchatel', it: 'neuchatel', gsw: 'neuenburgersee' },
+  'lake-biel': { en: 'biel', de: 'bielersee', fr: 'bienne', it: 'bienne', gsw: 'bielersee' },
+  'lake-murten': { en: 'murten', de: 'murtensee', fr: 'morat', it: 'morat', gsw: 'murtensee' },
+  'lake-constance': { en: 'constance', de: 'bodensee', fr: 'constance', it: 'costanza', gsw: 'bodensee' },
+  'lake-lugano': { en: 'lugano', de: 'luganersee', fr: 'lugano', it: 'lugano', gsw: 'luganersee' },
+  'lake-maggiore': { en: 'maggiore', de: 'lago-maggiore', fr: 'majeur', it: 'maggiore', gsw: 'lago-maggiore' },
 };
 
 const prefix = (lang: Lang) => (lang === 'en' ? '' : `/${lang}`);
@@ -106,7 +112,8 @@ const EN = {
   statSearch: 'Search for all',
   readGuide: 'Read the guide →',
   readGuideIn: (lake: string) => `${lake}: read the guide`,
-  guideInEnglish: 'Guide in English →',
+  /** On a card whose lake has no guide in this language yet: it opens the FALLBACK_LANG one. */
+  guideInFallback: 'Guide in English →',
   guideSoon: 'Guide coming soon',
 };
 
@@ -141,7 +148,7 @@ const DE: Strings = {
   statSearch: 'Suche für alle',
   readGuide: 'Zum Reiseführer →',
   readGuideIn: (lake) => `${lake}: zum Reiseführer`,
-  guideInEnglish: 'Reiseführer auf Englisch →',
+  guideInFallback: 'Reiseführer auf Englisch →',
   guideSoon: 'Reiseführer folgt',
 };
 
@@ -177,7 +184,7 @@ const FR: Strings = {
   statSearch: 'Recherche pour tous',
   readGuide: 'Lire le guide →',
   readGuideIn: (lake) => `${lake} : lire le guide`,
-  guideInEnglish: 'Guide en anglais →',
+  guideInFallback: 'Guide en anglais →',
   guideSoon: 'Guide à venir',
 };
 
@@ -210,10 +217,45 @@ const IT: Strings = {
   statSearch: 'Ricerca per tutti',
   readGuide: 'Leggi la guida →',
   readGuideIn: (lake) => `${lake}: leggi la guida`,
-  guideInEnglish: 'Guida in inglese →',
+  guideInFallback: 'Guida in inglese →',
   guideSoon: 'Guida in arrivo',
 };
 
-const STRINGS: Record<Lang, Strings> = { en: EN, de: DE, fr: FR, it: IT };
+// Swiss German, Lucerne dialect (Luzerndeutsch), informal "du" as written dialect is. A draft for a
+// native Lucerner's review: spellings marked in guides/translations/gsw-review.md.
+const GSW: Strings = {
+  allLakes: 'Alli Seeä',
+  planYourTrip: 'Fahrt plane',
+  planYourTripText: 'Jede Steg und jedes Schiff ufem See, för de Tag, wo du wotsch.',
+  searchTrips: 'Fahrte sueche',
+  findYourTripOn: (lake) => `Dini Fahrt ufem ${lake}`,
+  searchCardText: 'Zwee Stege, wo du wotsch, jedes Datum im Fahrplan, mit em Schiff, wo fahrt.',
+  photo: 'Foti',
+  alsoIn: 'Au uf',
+  faqHeading: 'Hüüfigi Froge',
+  tableFrom: 'Vo',
+  tableTo: 'Bis',
+  perDayPrefix: 'Schiff pro Tag,',
+  about: 'öppe ',
+  trip: 'Fahrt',
+  time: 'Fahrziit',
+  boatsADay: 'Schiff pro Tag, ',
+  fastest: 'am schnällschte',
+  lakesTitle: 'Schwiizer Seeä mit em Schiff — Lacus',
+  lakesDescription:
+    'Mit em Schiff uf de zwölf Schwiizer Seeä: wo d Schiff fahred, wie lang e Fahrt goht, weli Billett und Abos gälted, und e Suechi för jedi Fahrt.',
+  lakesHeading: 'Schwiizer Seeä mit em Schiff',
+  lakesIntro:
+    'Wo d Schiff fahred, wie lang e Fahrt goht, wenn s fahred und weli Päss gälted, See för See. Und denn dini Fahrt i eire Suechi finde.',
+  statLakes: 'Seeä',
+  statPiers: 'Stege',
+  statSearch: 'Suechi för alli',
+  readGuide: 'Zum Füehrer →',
+  readGuideIn: (lake) => `${lake}: zum Füehrer`,
+  guideInFallback: 'Füehrer uf Hochdütsch →',
+  guideSoon: 'Füehrer chunnt bald',
+};
+
+const STRINGS: Record<Lang, Strings> = { en: EN, de: DE, fr: FR, it: IT, gsw: GSW };
 
 export const stringsFor = (lang: Lang): Strings => STRINGS[lang];

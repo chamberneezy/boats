@@ -5,7 +5,7 @@
 // card opens the guide, never the search: the guide has the ways into the search.
 import { Link } from 'react-router';
 import { guideForLake } from '../guides/guides';
-import { lakeNameIn, stringsFor, type Lang } from '../i18n/i18n';
+import { FALLBACK_LANG, lakeNameIn, stringsFor, type Lang } from '../i18n/i18n';
 import { lakePhoto, lakePhotoLarge } from '../home/data';
 import { LAKES } from '../lakes';
 import { useDocumentLang } from '../useDocumentLang';
@@ -20,9 +20,10 @@ function LakeCard({ lakeId, large, lang }: { lakeId: string; large: boolean; lan
   if (!lake) return null;
   const t = stringsFor(lang);
   const name = lakeNameIn(lakeId, lang);
-  // A lake not yet written in this language links to its English guide, and says so.
-  const guide = guideForLake(lakeId, lang) ?? guideForLake(lakeId, 'en');
-  const inEnglish = guide && guide.lang !== lang;
+  // A lake not yet written in this language links to its guide in the fallback language (Swiss
+  // German readers: Standard German; the others: English), and says so.
+  const guide = guideForLake(lakeId, lang) ?? guideForLake(lakeId, FALLBACK_LANG[lang]) ?? guideForLake(lakeId, 'en');
+  const fallback = guide && guide.lang !== lang;
   const body = (
     <>
       <img
@@ -37,7 +38,7 @@ function LakeCard({ lakeId, large, lang }: { lakeId: string; large: boolean; lan
           {name}
         </h2>
         {guide ? (
-          <span className="font-display text-[15px] font-medium text-chalk">{inEnglish ? t.guideInEnglish : t.readGuide}</span>
+          <span className="font-display text-[15px] font-medium text-chalk">{fallback ? t.guideInFallback : t.readGuide}</span>
         ) : (
           <span className="font-display text-[14px] font-medium text-chalk/70">{t.guideSoon}</span>
         )}
@@ -46,7 +47,7 @@ function LakeCard({ lakeId, large, lang }: { lakeId: string; large: boolean; lan
   );
   const box = `group relative block overflow-hidden rounded-[16px] bg-deep-lake shadow-card ${large ? 'h-[300px] md:h-[440px]' : 'h-[190px] md:h-[240px]'}`;
   return guide ? (
-    <Link to={guide.path} className={`${box} no-underline`} aria-label={t.readGuideIn(name)} hrefLang={inEnglish ? 'en' : undefined}>
+    <Link to={guide.path} className={`${box} no-underline`} aria-label={t.readGuideIn(name)} hrefLang={fallback ? guide.lang : undefined}>
       {body}
     </Link>
   ) : (
