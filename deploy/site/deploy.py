@@ -69,3 +69,8 @@ for p, h in hashes.items():
 call('PATCH', f'{API}/{name}?update_mask=status', {'status': 'FINALIZED'})
 rel = call('POST', f'{API}/sites/{SITE}/releases?versionName={name}', {'message': 'Lacus site: coming-soon root, guides and search'})
 print('released', rel.get('name', rel))
+
+# Tell the search engines (IndexNow for Bing and others, the sitemap again for Google). A failure here
+# never undoes the release; run it again by hand with: node deploy/site/search-engines.mjs notify
+repo = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+subprocess.run(['node', 'deploy/site/search-engines.mjs', 'notify'], cwd=repo)

@@ -28,6 +28,9 @@ writeFileSync(join(SITE, 'app.html'), app.replace('<meta charset="UTF-8" />', '<
 copyFileSync(join(LANDING, 'index.html'), join(SITE, 'index.html'));
 cpSync(join(LANDING, 'assets'), join(SITE, 'assets'), { recursive: true });
 for (const name of ['og-image.jpg']) copyFileSync(join(LANDING, name), join(SITE, name));
+// The IndexNow key file (32 hex characters .txt, landing/public): proves to Bing and the other
+// IndexNow engines that our pings come from the site (deploy/site/search-engines.mjs).
+for (const name of readdirSync(LANDING).filter((file) => /^[0-9a-f]{32}\.txt$/.test(file))) copyFileSync(join(LANDING, name), join(SITE, name));
 // GitHub Pages' redirect page has no use here (Firebase serves app.html instead).
 rmSync(join(SITE, '404.html'), { force: true });
 
