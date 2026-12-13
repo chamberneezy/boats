@@ -32,7 +32,12 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
-  if (!guide) return <Navigate to={lakesPathIn(lang)} replace />;
+  if (!guide) {
+    // A link copied out of a sentence often keeps its full stop ("…/vierwaldstaettersee."): open
+    // that guide at its real address rather than the overview.
+    const trimmed = guideBySlug(slug?.replace(/[.,;:!?)\]'"»]+$/, ''), lang);
+    return <Navigate to={trimmed?.path ?? lakesPathIn(lang)} replace />;
+  }
 
   const [title, ...rest] = blocks;
   const lakeName = lakeNameIn(guide.lakeId, lang);
