@@ -81,12 +81,12 @@ La linea turistica e i battelli per Cannobio passano in Italia, e le pagine dell
 
 Lacus copre i battelli della SNL nella parte svizzera del lago, da Magadino e Locarno fino a Brissago e alle Isole di Brissago, e oltre fino a Cannobio, in Italia. Cerca corse tra due qualsiasi di questi approdi, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina degli orari e dei biglietti della SNL quando vuoi comprare un biglietto.
 
-Nell'app Lacus, gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
+Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né nient'altro. Il biglietto lo compri dalla SNL, la compagnia di navigazione, online; Lacus collega ogni corsa alla pagina degli orari e dei biglietti della SNL.
+No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla SNL, la compagnia di navigazione, online; Lacus collega ogni corsa alla pagina degli orari e dei biglietti della SNL.
 
 **Lacus mostra i battelli per Stresa e le Isole Borromee?**
 No. Lacus copre solo i battelli della SNL nella parte svizzera del lago, più Cannobio. I battelli nella parte italiana del lago, per Stresa e le Isole Borromee, sono gestiti da Navigazione Laghi e non sono in Lacus.
@@ -97,8 +97,8 @@ Prendi la linea turistica da Locarno, Ascona o Brissago. Da Ascona ci vogliono c
 **I battelli sul lago Maggiore circolano in inverno?**
 In parte. La linea 351 tra Locarno e Magadino circola tutto l'anno, con 12 battelli al giorno in ogni direzione in un giorno feriale d'inverno. La linea turistica per Ascona e le Isole di Brissago si ferma dopo l'8 novembre e non circola nell'orario invernale.
 
-**Quanto dura il battello da Locarno ad Ascona?**
-Da circa 30 a 50 minuti, a seconda delle fermate. La maggior parte dei battelli impiega circa 35 minuti, con fermata a San Nazzaro e talvolta anche a Vira e Gerra. In un giorno feriale d'estate ci sono 5 battelli diretti.
+**Quanto dura la corsa in battello da Locarno ad Ascona?**
+Da circa 30 a 50 minuti, a seconda delle fermate. La maggior parte dei battelli impiega circa 35 minuti, con fermata a San Nazzaro, e alcuni anche a Vira e Gerra. In un giorno feriale d'estate ci sono 5 battelli diretti.
 
 **Posso andare in battello a Cannobio?**
 Sì, il martedì e la domenica dal 29 marzo all'8 novembre 2026. Un battello diretto al giorno parte da Locarno alle 09:40, e tre partono da Brissago, con circa 20 minuti di corsa.

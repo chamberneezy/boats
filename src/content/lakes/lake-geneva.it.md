@@ -3,18 +3,18 @@ description: Orari dei battelli sul lago Lemano: corse CGN da Losanna, Ginevra e
 ---
 # Lago Lemano: battelli e orari
 
-Questa guida spiega i battelli sul lago Lemano e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago Lemano, in francese Lac Léman, è condiviso tra la Svizzera e la Francia, e i suoi battelli collegano Ginevra, Losanna e la Riviera di Montreux con le località sulle due rive. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli CGN del lago, dall'orario ufficiale.
+Questa guida presenta i battelli sul lago Lemano e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago Lemano, in francese Lac Léman, è condiviso tra la Svizzera e la Francia, e i suoi battelli collegano Ginevra, Losanna e la Riviera di Montreux con le località sulle due rive. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli CGN del lago, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
-I battelli lungo e attraverso il lago Lemano sono gestiti da un'unica società, la Compagnie Générale de Navigation sur le lac Léman (CGN). La sua flotta comprende otto storici battelli a ruote Belle Époque. I piccoli battelli nel porto di Ginevra appartengono a un'altra società (vedi sotto).
+I battelli che percorrono il lago Lemano in lungo e in largo sono gestiti da un'unica società, la Compagnie Générale de Navigation sur le lac Léman (CGN). La sua flotta comprende otto storici battelli a ruote Belle Époque. I piccoli battelli nel porto di Ginevra appartengono a un'altra società (vedi sotto).
 
 La CGN offre due tipi di servizio. Le linee del lago sono le corse più lunghe lungo la riva, per lo più dalla primavera all'autunno. Le linee CGN-Mobilité sono collegamenti brevi e frequenti attraverso il lago, in servizio tutto l'anno:
 
 - N1: Lausanne-Ouchy – Evian
 - N2: Lausanne-Ouchy – Thonon
 - N3: Nyon – Yvoire
-- N4: Corsier – Bellevue, attraverso il lago dalla parte di Ginevra
+- N4: Corsier – Bellevue, attraverso il lago all'estremità ginevrina
 
 L'orario cambia con le stagioni. Nell'orario 2026 i periodi sono:
 
@@ -27,11 +27,11 @@ Le linee del lago si dividono in tre parti. A est, i battelli collegano Lausanne
 
 A Ginevra la maggior parte dei battelli parte dall'approdo Mont-Blanc, sul Quai du Mont-Blanc; alcuni usano Jardin-Anglais, sulla Promenade du Lac, ed Eaux-Vives. A Losanna l'approdo è a Ouchy, sul lungolago.
 
-Le Mouettes genevoises, i piccoli battelli del porto di Ginevra, sono una società a sé. Gestiscono quattro linee, da M1 a M4, tutto l'anno, tra Molard, Pâquis, Eaux-Vives, Port Noir e De-Chateaubriand, e fanno parte della comunità tariffale unireso di Ginevra. Lacus le include: i loro pontili sono nella stessa ricerca dei battelli della CGN.
+Le Mouettes genevoises, i piccoli battelli del porto di Ginevra, sono una società a sé. Gestiscono quattro linee, da M1 a M4, tutto l'anno, tra Molard, Pâquis, Eaux-Vives, Port Noir e De-Chateaubriand, e fanno parte della comunità tariffale unireso di Ginevra. Lacus le include: i loro approdi sono nella stessa ricerca dei battelli della CGN.
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Molti battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Molti battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Gli altri tre, il Vevey (1907), l'Italie (1908) e l'Helvétie (1926), conservano
 
 I battelli a ruote fanno anche corse di linea, non solo crociere speciali. Dal 27 settembre all'11 ottobre 2026, secondo i tabelloni delle partenze della CGN, i battelli a vapore Montreux e Rhône e il Vevey hanno fatto corse di linea ogni giorno. Le prime domeniche d'inverno, il 18 e il 25 ottobre 2026, il Vevey ha fatto le corse da Ginevra.
 
-Tra le motonavi ci sono il Lausanne, la più grande, per 1200 passeggeri, e l'Évian-les-Bains, un battello ibrido entrato in servizio nel 2024, oltre al Léman, all'Henry-Dunant, al Général-Guisan e al Ville-de-Genève. I piccoli Morges, Lavaux e Valais portano 200 passeggeri ciascuno, e il Valais fa la linea N4. Ogni battello della CGN ha una toilette per persone con disabilità, e l'accesso in sedia a rotelle di solito è possibile, ma dipende dal battello e da quanta gente c'è a bordo. Lacus mostra per ogni corsa il nome del battello, quando la CGN lo pubblica.
+Tra le motonavi ci sono il Lausanne, il più grande, per 1200 passeggeri, e l'Évian-les-Bains, un battello ibrido entrato in servizio nel 2024, oltre al Léman, all'Henry-Dunant, al Général-Guisan e al Ville-de-Genève. I piccoli Morges, Lavaux e Valais portano 200 passeggeri ciascuno, e il Valais fa la linea N4. Ogni battello della CGN ha una toilette per persone con disabilità, e l'accesso in sedia a rotelle di solito è possibile, ma dipende dal battello e da quanta gente c'è a bordo. Lacus mostra per ogni corsa il nome del battello, quando la CGN lo pubblica.
 
 ## Biglietti e abbonamenti
 
@@ -86,7 +86,7 @@ Sui battelli della CGN valgono questi biglietti e abbonamenti, tranne che per gl
 - abbonamento generale (AG)
 - Swiss Travel Pass
 - carte giornaliere emesse dai Comuni svizzeri
-- Carta Junior e Carta Nipotino, per i bambini dai 6 ai 16 anni
+- Carta Junior e Carta Bimbi accompagnati, per i bambini dai 6 ai 16 anni
 
 L'abbonamento metà-prezzo dà il 50% di sconto. I bambini dai 6 anni in su pagano metà prezzo e quelli sotto i 6 anni viaggiano gratis. Non ci sono tariffe ridotte per anziani o studenti. Gli abbonamenti regionali dei trasporti pubblici, come Mobilis e unireso, non valgono sui battelli della CGN.
 
@@ -98,7 +98,7 @@ I battelli hanno la prima e la seconda classe. La prima classe dà accesso a tut
 
 ## Crociere speciali
 
-Oltre all'orario, la CGN propone crociere a tema, per esempio menu serali delle feste da Ginevra e crociere Flying Santa da Montreux a fine 2026.
+Oltre all'orario, la CGN propone crociere a tema, per esempio crociere serali con menu delle feste da Ginevra e crociere Flying Santa da Montreux a fine 2026.
 
 ## Il lago in cifre
 

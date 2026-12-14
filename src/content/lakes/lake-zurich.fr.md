@@ -3,11 +3,11 @@ description: Bateaux et horaires sur le lac de Zurich : lignes de la ZSG de Zur
 ---
 # Lac de Zurich : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Zurich et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zurich, Zürichsee en allemand, est un lac long et étroit qui s’étend de la ville de Zurich jusqu’à Rapperswil et, au-delà, jusqu’au lac supérieur, et ses bateaux relient la ville aux villages des deux rives, à l’île d’Ufenau et à la Limmat. Lacus réunit chaque débarcadère et chaque bateau du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Zurich et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zurich, Zürichsee en allemand, est un lac long et étroit qui s’étend de la ville de Zurich jusqu’à Rapperswil et, au-delà, jusqu’au lac supérieur, et ses bateaux relient la ville aux villages des deux rives, à l’île d’Ufenau et à la Limmat. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
-Les bateaux réguliers du lac de Zurich et de la Limmat sont exploités par une seule compagnie, la Zürichsee-Schifffahrtsgesellschaft (ZSG), la compagnie de navigation du lac de Zurich. Elle possède 17 bateaux, dessert 31 débarcadères et circule tous les jours de l’année. La ZSG fait partie du réseau de transports zurichois (ZVV) : ses bateaux acceptent donc les billets de zone ordinaires du ZVV.
+Les bateaux réguliers du lac de Zurich et de la Limmat sont exploités par une seule compagnie, la Zürichsee-Schifffahrtsgesellschaft (ZSG), la compagnie de navigation du lac de Zurich. Elle possède 17 bateaux, dessert 31 débarcadères et navigue tous les jours de l’année. La ZSG fait partie du réseau de transports zurichois (ZVV) : ses bateaux acceptent donc les billets de zone ordinaires du ZVV.
 
 L’horaire change avec les saisons. Pour 2026, les périodes sont les suivantes :
 
@@ -30,7 +30,7 @@ Un bac pour voitures entre Horgen et Meilen est exploité par une compagnie dist
 
 ### L’horaire de basses eaux
 
-Depuis le 19 octobre 2026, la ZSG applique un horaire réduit de basses eaux, sans date de fin annoncée. Küsnacht et Erlenbach ne sont pas desservis. Le bateau de Thalwil fait escale à Küsnacht Goldbach au lieu de Küsnacht. Le petit tour du lac ne circule qu’entre Bürkliplatz et Kilchberg. Le grand tour du lac est remplacé par un circuit d’environ 1 heure trois quarts au départ de Bürkliplatz, avec un arrêt soit à Horgen, soit à Meilen. La navette Wädenswil–Stäfa circule normalement. En raison de rampes raides, la ZSG déconseille de venir à bord avec un fauteuil roulant ou une poussette tant que cet horaire s’applique.
+Depuis le 19 octobre 2026, la ZSG applique un horaire réduit de basses eaux, sans date de fin annoncée. Küsnacht et Erlenbach ne sont pas desservis. Le bateau de Thalwil fait escale à Küsnacht Goldbach au lieu de Küsnacht. Le petit tour du lac ne circule qu’entre Bürkliplatz et Kilchberg. Le grand tour du lac est remplacé par un circuit d’environ une heure trois quarts au départ de Bürkliplatz, avec un arrêt soit à Horgen, soit à Meilen. La navette Wädenswil–Stäfa circule normalement. En raison de rampes raides, la ZSG déconseille de venir à bord avec un fauteuil roulant ou une poussette tant que cet horaire s’applique.
 
 Lacus ne montre que les trajets qui circulent selon l’horaire de basses eaux. Les données officielles de l’horaire ne contiennent que l’aller du nouveau circuit : Lacus montre donc le bateau de Bürkliplatz à Horgen ou à Meilen, mais pas le retour.
 
@@ -59,10 +59,10 @@ En été, en semaine, le premier bateau direct de Bürkliplatz à Rapperswil par
 
 ## Combinaisons classiques
 
-- **Rapperswil et le zoo pour enfants :** le zoo pour enfants Knie se trouve à environ dix minutes à pied du débarcadère de Rapperswil. Si vous achetez l’entrée du zoo au guichet de Bürkliplatz ou sur le bateau, vous payez le prix de groupe.
-- **Ufenau :** l’île proche de Rapperswil a son propre débarcadère. La navette depuis Rapperswil met environ 15 minutes, et en été des bateaux partent aussi de Pfäffikon.
-- **La Limmat et le lac :** la croisière fluviale part du Landesmuseum et suit la Limmat jusqu’à Bürkliplatz et au lac avant de revenir.
-- **Zürich Card :** pour un séjour d’un à trois jours, la Zürich Card comprend le mini-tour du lac, le petit tour du lac ou une croisière sur un bateau de la Limmat, ainsi que les trams, les bus et les trains de la ville et de la région.
+- **Rapperswil et le zoo pour enfants :** le zoo pour enfants Knie se trouve à environ dix minutes à pied du débarcadère de Rapperswil. Si vous achetez l’entrée du zoo au guichet de Bürkliplatz ou sur le bateau, vous payez le prix de groupe.
+- **Ufenau :** l’île proche de Rapperswil a son propre débarcadère. La navette depuis Rapperswil met environ 15 minutes, et en été des bateaux partent aussi de Pfäffikon.
+- **La Limmat et le lac :** la croisière fluviale part du Landesmuseum et suit la Limmat jusqu’à Bürkliplatz et au lac avant de revenir.
+- **Zürich Card :** pour un séjour d’un à trois jours, la Zürich Card comprend le mini-tour du lac, le petit tour du lac ou une croisière sur un bateau de la Limmat, ainsi que les trams, les bus et les trains de la ville et de la région.
 
 ## Les bateaux
 
@@ -121,28 +121,28 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni rien d’autre. Les bateaux de la ZSG appliquent les tarifs du ZVV : vous achetez donc un billet ZVV en ligne, par exemple dans la boutique ou l’application du ZVV. Lacus relie chaque trajet à l’horaire du ZVV, avec le trajet déjà saisi, où vous pouvez acheter le billet correspondant.
 
-**Le bateau sur le lac de Zurich est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac de Zurich est-il compris dans le Swiss Travel Pass ?**
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex sont valables sur les lignes régulières de la ZSG, y compris le trajet de Zurich à Rapperswil et retour. Les croisières à thème comme la croisière fondue au fromage nécessitent un billet spécial de la ZSG.
 
-**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
+**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
 L’AG est valable sur toutes les lignes régulières. Avec l’abonnement demi-tarif, vous payez le tarif réduit.
 
-**Les bateaux du lac de Zurich circulent-ils en hiver ?**
+**Les bateaux du lac de Zurich circulent-ils en hiver ?**
 Oui. La ZSG fait circuler des bateaux tous les jours de l’année, avec un horaire d’hiver réduit du 19 octobre au 12 décembre 2026 et, depuis le 19 octobre, l’horaire de basses eaux. Un jour de semaine en hiver, il y a 14 bateaux de Wädenswil à Stäfa et 14 de Thalwil à Küsnacht Goldbach, mais aucun bateau direct de Bürkliplatz à Rapperswil.
 
-**Combien de temps dure le trajet en bateau de Zurich à Rapperswil ?**
-Environ 2 heures 10 minutes avec un bateau direct depuis Bürkliplatz, avec des arrêts sur les deux rives. L’horaire d’été 2026 compte 7 bateaux directs par jour. Avec l’horaire de basses eaux, il n’y en a aucun.
+**Combien de temps dure le trajet en bateau de Zurich à Rapperswil ?**
+Environ 2 heures 10 minutes en bateau direct depuis Bürkliplatz, avec des arrêts sur les deux rives. L’horaire d’été 2026 compte 7 bateaux directs par jour. Avec l’horaire de basses eaux, il n’y en a aucun.
 
-**Peut-on réserver une table à bord ?**
+**Peut-on réserver une table à bord ?**
 Oui, si vous commandez un repas. Une table ne peut être réservée qu’avec une commande de repas, et pour le jour même uniquement par téléphone, jusqu’à deux heures avant le départ.
 
-**Puis-je emmener mon chien sur le bateau ?**
+**Puis-je emmener mon chien sur le bateau ?**
 Oui. Les chiens et les petits animaux jusqu’à 30 cm au garrot voyagent gratuitement dans un panier ou un contenant adapté. Les autres chiens paient le tarif réduit de deuxième classe. Les chiens voyagent gratuitement sur les croisières à thème.
 
-**Puis-je emmener mon vélo sur le bateau ?**
+**Puis-je emmener mon vélo sur le bateau ?**
 Seulement s’il y a de la place, car la ZSG ne peut pas garantir le transport des vélos. Il vous faut un billet ZVV supplémentaire (deuxième classe, tarif réduit) ou une carte journalière Vélo des CFF. Les vélos ne sont pas admis sur les bateaux de la Limmat.
 
 ---

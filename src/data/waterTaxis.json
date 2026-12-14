@@ -25,7 +25,7 @@
         },
         "fr": {
           "area": "Partout sur le lac, depuis sa base à Brunnen",
-          "hours": "Courses à toute heure, aussi la nuit ; réservations par téléphone de 09:00 à 18:00"
+          "hours": "Courses à toute heure, y compris la nuit ; réservations par téléphone de 09:00 à 18:00"
         },
         "it": {
           "area": "Ovunque sul lago, dalla sua base a Brunnen",
@@ -54,7 +54,7 @@
         "de": {
           "area": "Überall auf dem See, Abholung an einem vereinbarten Steg",
           "hours": "Ganzjährig",
-          "price": "Fahrpreis pro Strecke auf der Seite des Anbieters; nach der Dämmerung +20%"
+          "price": "Fahrpreis pro Strecke auf der Seite des Anbieters; nach Einbruch der Dunkelheit +20%"
         },
         "fr": {
           "area": "Partout sur le lac, prise en charge à un débarcadère convenu",
@@ -64,7 +64,7 @@
         "it": {
           "area": "Ovunque sul lago, salita a bordo a un approdo concordato",
           "hours": "Tutto l'anno",
-          "price": "Tariffa per percorso sulla pagina dell'operatore; dopo il tramonto +20%"
+          "price": "Tariffa per percorso sulla pagina dell'operatore; dopo l'imbrunire +20%"
         }
       }
     },
@@ -207,7 +207,7 @@
           "price": "CHF 380–450 de l’heure, au moins une heure"
         },
         "it": {
-          "area": "Da Utoquai a Zurigo verso qualsiasi punto del lago",
+          "area": "Dall'Utoquai di Zurigo verso qualsiasi punto del lago",
           "hours": "MS Rosa in estate e in inverno; lo sloop solo in estate",
           "price": "CHF 380–450 all'ora, minimo un'ora"
         }

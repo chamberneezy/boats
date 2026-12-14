@@ -3,7 +3,7 @@ description: Battelli sul lago di Zugo: giri da Zugo ad Arth, durate delle corse
 ---
 # Lago di Zugo: battelli e orari
 
-Questa guida spiega i battelli sul lago di Zugo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zugo, in tedesco Zugersee, si trova nella Svizzera centrale tra la città di Zugo e i piedi del Rigi, e i suoi battelli collegano Zugo con Cham, Walchwil, Immensee e Arth con giri del lago. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli dell'orario ufficiale.
+Questa guida presenta i battelli sul lago di Zugo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zugo, in tedesco Zugersee, si trova nella Svizzera centrale tra la città di Zugo e le falde del Rigi, e i suoi battelli fanno il giro del lago collegando Zugo con Cham, Walchwil, Immensee e Arth. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli dell'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -25,7 +25,7 @@ A Zugo i battelli partono dall'approdo Zug Bahnhofsteg, a circa 400 m dalla staz
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (inverno, quando non circolano battelli di linea). Sono contati i battelli al giorno in una direzione. Molti battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (inverno, quando non circolano battelli di linea). Sono contati i battelli al giorno in una direzione. Molti battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Le corse della SGZ sono accessibili in sedia a rotelle, con una toilette accessi
 
 ## Biglietti e abbonamenti
 
-Sulle corse di linea la SGZ accetta l'abbonamento generale (AG) e l'abbonamento metà-prezzo, e valgono la Carta Junior e la carta accompagnamento per bambini. Svizzera Turismo indica che la tratta Zugo–Arth è interamente coperta dallo Swiss Travel Pass e dallo Swiss Travel Pass Flex.
+Sulle corse di linea la SGZ accetta l'abbonamento generale (AG) e l'abbonamento metà-prezzo, e valgono la Carta Junior e la Carta Bimbi accompagnati. Svizzera Turismo indica che la tratta Zugo–Arth è interamente coperta dallo Swiss Travel Pass e dallo Swiss Travel Pass Flex.
 
 Tariffe 2026:
 
@@ -80,7 +80,7 @@ Sulle crociere speciali non ci sono tariffe ridotte.
 
 ## Crociere speciali
 
-Oltre all'orario, la SGZ propone crociere speciali tutto l'anno, anche in inverno, quando non ci sono battelli di linea. Esempi recenti dalla sua pagina degli eventi sono il Lightboat, una serata Escape game, una serata di fondue chinoise, i buffet del brunch domenicale, un brunch con Babbo Natale e la New Year's Eve Cruise con cena di gala. Partono da Zug Bahnhofsteg e per lo più terminano all'approdo Zug Schützenmatt, a circa 350 m lungo la riva. Lacus elenca queste crociere speciali, con date, orari e prezzi, nell'app.
+Oltre all'orario, la SGZ propone crociere speciali tutto l'anno, anche in inverno, quando non ci sono battelli di linea. Esempi recenti dalla sua pagina degli eventi sono il Lightboat, una serata Escape game, una serata di fondue chinoise, i buffet del brunch domenicale, un brunch con San Nicolao e la New Year's Eve Cruise con cena di gala. Partono da Zug Bahnhofsteg e per lo più terminano all'approdo Zug Schützenmatt, a circa 350 m lungo la riva. Lacus elenca queste crociere speciali, con date, orari e prezzi, nell'app.
 
 ![Una treccia (Zopf), il pane intrecciato del brunch svizzero](photo:theme-brunch)
 
@@ -95,7 +95,7 @@ Oltre all'orario, la SGZ propone crociere speciali tutto l'anno, anche in invern
 
 - Il lago si trova in tre cantoni: Zugo, Svitto e Lucerna.
 - Il Rigi si innalza direttamente dalla sua riva meridionale.
-- Il fiume Lorze entra nel lago e ne esce.
+- Il fiume Lorze è sia immissario sia emissario del lago.
 
 ## Il lago di Zugo in Lacus
 

@@ -28,7 +28,7 @@ Auf dem Neuenburgersee beginnt oder endet im Fahrplan 2026 jede Strecke in Neuch
 
 Der Murtensee hat zudem eine eigene Rundfahrt ab Murten/Morat, die der Reiseführer zum Murtensee beschreibt.
 
-Die Bielersee-Schifffahrts-Gesellschaft (BSG), die die Schiffe auf dem Bielersee fährt, fährt ausserdem täglich ein Schiff in jede Richtung zwischen Biel/Bienne, Neuchâtel und Murten/Morat. Der Fahrplan der LNM zeigt es neben ihren eigenen Fahrten.
+Die Bielersee-Schifffahrts-Gesellschaft (BSG), die die Schiffe auf dem Bielersee betreibt, führt ausserdem täglich ein Schiff in jede Richtung zwischen Biel/Bienne, Neuchâtel und Murten/Morat. Der Fahrplan der LNM zeigt es neben ihren eigenen Fahrten.
 
 ## Beliebte Fahrten
 
@@ -53,7 +53,7 @@ Die Rundfahrt nach Cudrefin und Portalban fährt nur in eine Richtung, darum err
 
 - **Die drei Seen:** Von Neuchâtel fährt ein Schiff durch den Zihlkanal zum Bielersee und ein anderes durch den Broyekanal nach Murten, so lassen sich an einem Tag alle drei Seen erleben. Der Fahrplan der LNM fasst diese als Ein-Seen-, Zwei-Seen- und Drei-Seen-Fahrten zusammen.
 - **Rundfahrt über den See:** Das Schiff von Neuchâtel hält in Cudrefin und Portalban am Südufer und ist nach 1 Stunde 20 Minuten zurück in Neuchâtel.
-- **St. Petersinsel:** Das Schiff von Neuchâtel nach Biel/Bienne hält in St. Petersinsel Nord am Bielersee, etwa 1 Stunde 35 Minuten nach Neuchâtel.
+- **St. Petersinsel:** Das Schiff von Neuchâtel nach Biel/Bienne hält in St. Petersinsel Nord am Bielersee, etwa 1 Stunde 35 Minuten ab Neuchâtel.
 
 ## Die Schiffe
 
@@ -85,7 +85,7 @@ Die Bedingungen der LNM nennen diese Regeln für ihre Kursschiffe:
 
 Die LNM verkauft Billette online. Ihre Billettschalter sind in Neuchâtel und Murten. Eine Familien-Tageskarte für zwei Erwachsene und bis zu vier Kinder kostet CHF 111 und ist an Bord und an diesen Schaltern erhältlich. Ab 65 können Seniorinnen und Senioren eine Tageskarte für CHF 35 statt CHF 72 kaufen, die nur montags und freitags gilt.
 
-Das Saisonabonnement 3 Lakes+ (Abonnement 3lacs+) gilt auf allen Kursschiffen der LNM und der BSG auf dem Neuenburgersee, dem Murtensee, dem Bielersee und der Aare. Für 2026 kostete es vor dem 2. Mai CHF 189 und ab dem 2. Mai CHF 219. Die Tageskarte der BSG gilt auch auf den Schiffen der LNM.
+Das Saisonabo 3-Seenabo+ (Abonnement 3lacs+) gilt auf allen Kursschiffen der LNM und der BSG auf dem Neuenburgersee, dem Murtensee, dem Bielersee und der Aare. Für 2026 kostete es vor dem 2. Mai CHF 189 und ab dem 2. Mai CHF 219. Die Tageskarte der BSG gilt auch auf den Schiffen der LNM.
 
 [[search]]
 
@@ -132,7 +132,7 @@ Ja. Das direkte Schiff braucht etwa 2 Stunden 25 Minuten und fährt durch den Zi
 Ja, auf den Kursschiffen der LNM. Kinder unter 6 fahren gratis, Kinder von 6 bis 16 zahlen den halben Preis.
 
 **Darf ich mein Velo aufs Schiff mitnehmen?**
-Ja, wenn Platz ist; eine Pflicht zur Mitnahme von Velos gibt es nicht. Ihr Velo laden Sie selbst ein. Es kostet CHF 5 für eine Haltestelle oder CHF 8 für eine Velo-Tageskarte (CHF 5 für Kinder). Faltvelos und Velos in einer Tasche fahren gratis, und der Velo-Pass der SBB gilt.
+Ja, wenn Platz ist; eine Pflicht zur Mitnahme von Velos gibt es nicht. Ihr Velo laden Sie selbst ein. Es kostet CHF 5 bis zur nächsten Station oder CHF 8 für eine Velo-Tageskarte (CHF 5 für Kinder). Faltvelos und Velos in einer Transporthülle fahren gratis, und der Velo-Pass der SBB gilt.
 
 **Muss ich für das Restaurant einen Tisch reservieren?**
 Die LNM empfiehlt für ihre Bordrestaurants eine Reservation und bittet Einzelreisende, ihren Tisch online, per E-Mail oder per Telefon zu reservieren.

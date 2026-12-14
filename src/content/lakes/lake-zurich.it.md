@@ -3,11 +3,11 @@ description: Battelli e orari sul lago di Zurigo: linee ZSG da Zurigo a Rappersw
 ---
 # Lago di Zurigo: battelli e orari
 
-Questa guida spiega i battelli sul lago di Zurigo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zurigo, in tedesco Zürichsee, è un lago lungo e stretto che si estende dalla città di Zurigo fino a Rapperswil e, oltre, all'Obersee, e i suoi battelli collegano la città con i villaggi delle due rive, con l'isola di Ufenau e con il fiume Limmat. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, dall'orario ufficiale.
+Questa guida presenta i battelli sul lago di Zurigo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zurigo, in tedesco Zürichsee, è un lago lungo e stretto che si estende dalla città di Zurigo fino a Rapperswil e, oltre, all'Obersee, e i suoi battelli collegano la città con i villaggi delle due rive, con l'isola di Ufenau e con il fiume Limmat. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
-I battelli di linea sul lago di Zurigo e sulla Limmat sono gestiti da un'unica società, la Zürichsee-Schifffahrtsgesellschaft (ZSG), la società di navigazione del lago di Zurigo. Ha 17 battelli, serve 31 approdi e circola tutti i giorni dell'anno. La ZSG fa parte della comunità dei trasporti di Zurigo (ZVV), quindi sui suoi battelli valgono i normali biglietti a zone ZVV.
+I battelli di linea sul lago di Zurigo e sulla Limmat sono gestiti da un'unica società, la Zürichsee-Schifffahrtsgesellschaft (ZSG), la società di navigazione del lago di Zurigo. Ha 17 battelli, serve 31 approdi ed è in servizio tutti i giorni dell'anno. La ZSG fa parte della comunità dei trasporti di Zurigo (ZVV), quindi sui suoi battelli valgono i normali biglietti a zone ZVV.
 
 L'orario cambia con le stagioni. Per il 2026 i periodi sono:
 
@@ -21,7 +21,7 @@ L'orario cambia con le stagioni. Per il 2026 i periodi sono:
 
 A Zurigo i battelli del lago partono da Bürkliplatz, che ha diversi approdi numerati. Le linee principali della ZSG sono:
 
-- Giri con partenza e arrivo a Bürkliplatz: la mini crociera e la crociera breve sul lago (da circa 1 a 1 ora e mezza) e la crociera lunga sul lago (circa 4 ore e mezza) fino a Rapperswil e ritorno, con fermate agli approdi delle due rive.
+- Giri con partenza e arrivo a Bürkliplatz: la mini crociera e la crociera breve sul lago (da circa 1 ora a 1 ora e mezza) e la crociera lunga sul lago (circa 4 ore e mezza) fino a Rapperswil e ritorno, con fermate agli approdi delle due rive.
 - Da Rapperswil: la crociera sul lago (circa 2 ore), la crociera sull'Obersee fino a Lachen e Schmerikon nei fine settimana e nei giorni festivi, e la navetta per l'isola di Ufenau.
 - Navette da una riva all'altra tra Wädenswil, Männedorf e Stäfa, e tra Thalwil, Erlenbach e Küsnacht.
 - La crociera fluviale sulla Limmat, un giro di circa un'ora con partenza e arrivo al Landesmuseum.
@@ -36,7 +36,7 @@ Lacus mostra solo le corse che circolano con l'orario per acque basse. I dati uf
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 21 ottobre 2026 (orario invernale, con le modifiche per acque basse). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Molti battelli fermano a diversi approdi lungo il percorso e alcuni fanno un giro ad anello, per cui alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 21 ottobre 2026 (orario invernale, con le modifiche per acque basse). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Molti battelli fermano a diversi approdi lungo il percorso e alcuni fanno un giro ad anello, per cui alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -68,14 +68,14 @@ In estate, in un giorno feriale, il primo battello diretto da Bürkliplatz a Rap
 
 La ZSG ha due battelli a vapore a ruote della Belle Époque, entrambi costruiti dalla Escher Wyss:
 
-| Battello a vapore | Costruito |
+| Battello a vapore | Anno di costruzione |
 |---|---|
 | Stadt Zürich | 1909 |
 | Stadt Rapperswil | 1914 |
 
-Lo Stadt Zürich è il battello più vecchio della ZSG. Entrambi i battelli a vapore sono rimasti in servizio grazie all'associazione Aktion pro Raddampfer, fondata nel 1970, ed entrambi circolano ancora regolarmente. I battelli a vapore fanno anche corse di linea. Nella seconda metà di settembre 2026 il piano d'impiego dei battelli pubblicato dalla ZSG metteva lo Stadt Zürich sulla crociera lunga sul lago da Bürkliplatz. Dal 1º al 23 ottobre 2026, fino alla fine del piano pubblicato, tutte le corse di linea sono fatte da motonavi.
+Lo Stadt Zürich è il battello più vecchio della ZSG. Entrambi i battelli a vapore sono rimasti in servizio grazie all'associazione Aktion pro Raddampfer, fondata nel 1970, ed entrambi circolano ancora regolarmente. I battelli a vapore fanno anche corse di linea. Nella seconda metà di settembre 2026 il piano d'impiego dei battelli pubblicato dalla ZSG prevedeva lo Stadt Zürich sulla crociera lunga sul lago da Bürkliplatz. Dal 1º al 23 ottobre 2026, fino alla fine del piano pubblicato, tutte le corse di linea sono effettuate da motonavi.
 
-Tra le motonavi ci sono la Helvetia (1964), la nave ammiraglia della ZSG, la Linth (1952), la prima motonave a tre ponti della Svizzera, la Panta Rhei (2007), costruita per circolare tutto l'anno, e i battelli della classe Albis. La Uetliberg è stata convertita alla propulsione elettrica, e le sue due navi gemelle seguiranno. Lacus mostra per ogni corsa il nome del battello, quando la ZSG lo pubblica, di solito da quattro a cinque giorni prima.
+Tra le motonavi ci sono la Helvetia (1964), la nave ammiraglia della ZSG, la Linth (1952), la prima motonave a tre ponti della Svizzera, la Panta Rhei (2007), costruita per circolare tutto l'anno, e i battelli della classe Albis. L'Uetliberg è stata convertita alla propulsione elettrica, e le sue due navi gemelle seguiranno. Lacus mostra per ogni corsa il nome del battello, quando la ZSG lo pubblica, di solito da quattro a cinque giorni prima.
 
 ## Biglietti e abbonamenti
 
@@ -83,10 +83,10 @@ La ZSG fa parte della comunità dei trasporti di Zurigo (ZVV). Su tutte le linee
 
 - i biglietti a zone ZVV per le zone che attraversi
 - abbonamento generale (AG)
-- Carta Junior e carta accompagnamento per bambini
+- Carta Junior e Carta Bimbi accompagnati
 - Swiss Travel Pass e Swiss Travel Pass Flex
 
-I bambini dai 6 anni in su, i titolari dell'abbonamento metà-prezzo e i cani pagano la tariffa ridotta. Per esempio, la mini crociera sul lago da Bürkliplatz richiede un biglietto singolo per le zone 110 e 140: CHF 7.20 in seconda classe, oppure CHF 3.60 ridotto. La crociera lunga sul lago richiede una carta giornaliera ZVV dalle 9 per tutte le zone: CHF 28.00 in seconda classe o CHF 46.20 in prima. La prima classe c'è solo sulle crociere lunghe sul lago.
+I bambini dai 6 anni in su, i titolari dell'abbonamento metà-prezzo e i cani pagano la tariffa ridotta. Per esempio, la mini crociera sul lago da Bürkliplatz richiede un biglietto singolo per le zone 110 e 140: CHF 7.20 in seconda classe, oppure CHF 3.60 a tariffa ridotta. La crociera lunga sul lago richiede una carta giornaliera ZVV dalle 9 per tutte le zone: CHF 28.00 in seconda classe o CHF 46.20 in prima. La prima classe c'è solo sulle crociere lunghe sul lago.
 
 I biglietti ZVV si vendono online nel ticket shop e nell'app della ZVV, e alla biglietteria della ZSG a Bürkliplatz. Un biglietto elettronico va comprato o attivato prima di salire a bordo. Dal 2025 le crociere sul lago della ZSG si possono comprare anche nell'app della ZVV, alla voce "Zürichsee Schifffahrt ZSG".
 

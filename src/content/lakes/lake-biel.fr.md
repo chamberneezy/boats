@@ -11,10 +11,10 @@ Les bateaux du lac de Bienne sont exploités par la Bielersee-Schifffahrts-Gesel
 
 La BSG exploite quatre lignes :
 
-- **Lac de Bienne :** de Biel/Bienne à Erlach le long de la rive nord, avec arrêts à Tüscherz, Engelberg-Wingreis, Twann, Ligerz, St. Petersinsel Nord et La Neuveville. Un aller simple dure environ 1 heure 20 minutes.
-- **Aar :** de Biel/Bienne à Solothurn sur la rivière, via Nidau, Port, Brügg, Büren, Grenchen et Altreu. Un aller simple dure environ 2 heures 45 minutes.
-- **Deux lacs :** de Biel/Bienne à Neuchâtel, environ 2 heures 30 minutes.
-- **Trois lacs :** de Biel/Bienne à Murten/Morat par le lac de Neuchâtel, environ 4 heures 10 minutes.
+- **Lac de Bienne :** de Biel/Bienne à Erlach le long de la rive nord, avec arrêts à Tüscherz, Engelberg-Wingreis, Twann, Ligerz, St. Petersinsel Nord et La Neuveville. Un aller simple dure environ 1 heure 20 minutes.
+- **Aar :** de Biel/Bienne à Solothurn sur la rivière, via Nidau, Port, Brügg, Büren, Grenchen et Altreu. Un aller simple dure environ 2 heures 45 minutes.
+- **Deux lacs :** de Biel/Bienne à Neuchâtel, environ 2 heures 30 minutes.
+- **Trois lacs :** de Biel/Bienne à Murten/Morat par le lac de Neuchâtel, environ 4 heures 10 minutes.
 
 ![Ligerz, sur la rive nord du lac de Bienne](photo:lake-biel-day)
 
@@ -56,10 +56,10 @@ En été, le premier bateau de Biel/Bienne pour St. Petersinsel Nord part à 08:
 
 ## Combinaisons classiques
 
-- **L’île Saint-Pierre :** prenez le bateau de Biel/Bienne ou d’Erlach jusqu’à St. Petersinsel Nord. L’île est une réserve naturelle, où Jean-Jacques Rousseau a séjourné, avec des plages et des places de grillade. Elle est ouverte toute l’année, et vous pouvez aussi l’atteindre à pied ou à vélo depuis Erlach ; le chemin est accessible en fauteuil roulant. L’hôtel, le restaurant, le self-service et le kiosque de l’île sont fermés jusqu’au 30 avril 2027.
-- **L’Aar jusqu’à Soleure :** le trajet sur la rivière longe des réserves naturelles, passe près des cigognes d’Altreu et de la vieille ville de Büren an der Aare avec son pont en bois, et franchit l’écluse de Port.
-- **Trois lacs :** de Biel/Bienne par le canal de la Thielle, à travers le lac de Neuchâtel puis en remontant le canal de la Broye jusqu’à Murten/Morat. Le bateau fait une pause de presque une heure à Morat, puis repart vers Neuchâtel et Biel/Bienne.
-- **Les gorges de Douanne :** le sentier de la Twannbachschlucht, au-dessus de Twann, est fermé du 21 août 2026 jusqu’au printemps 2027.
+- **L’île Saint-Pierre :** prenez le bateau de Biel/Bienne ou d’Erlach jusqu’à St. Petersinsel Nord. L’île est une réserve naturelle, où Jean-Jacques Rousseau a séjourné, avec des plages et des places de grillade. Elle est ouverte toute l’année, et vous pouvez aussi l’atteindre à pied ou à vélo depuis Erlach ; le chemin est accessible en fauteuil roulant. L’hôtel, le restaurant, le self-service et le kiosque de l’île sont fermés jusqu’au 30 avril 2027.
+- **L’Aar jusqu’à Soleure :** le trajet sur la rivière longe des réserves naturelles, passe près des cigognes d’Altreu et de la vieille ville de Büren an der Aare avec son pont en bois, et franchit l’écluse de Port.
+- **Trois lacs :** de Biel/Bienne par le canal de la Thielle, à travers le lac de Neuchâtel puis en remontant le canal de la Broye jusqu’à Murten/Morat. Le bateau fait une pause de presque une heure à Morat, puis repart vers Neuchâtel et Biel/Bienne.
+- **Les gorges de Douanne :** le sentier de la Twannbachschlucht, au-dessus de Twann, est fermé du 21 août 2026 jusqu’au printemps 2027.
 
 ## Les bateaux
 
@@ -85,19 +85,19 @@ Sur les bateaux de l’horaire de la BSG, ces abonnements et billets suisses son
 
 Les tarifs propres de la BSG :
 
-- Les adultes dès 25 ans paient le plein tarif, et les jeunes de 16 à 24 ans bénéficient de 20 % de réduction.
+- Les adultes dès 25 ans paient le plein tarif, et les jeunes de 16 à 24 ans bénéficient de 20 % de réduction.
 - Les enfants de 6 à 15 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement.
-- Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction.
+- Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction.
 
 La carte journalière de la BSG coûte CHF 78, ou CHF 56 avec l’abonnement demi-tarif, CHF 15 pour les enfants et CHF 111 pour une famille (deux adultes et jusqu’à quatre enfants). Elle est vendue sur tous les bateaux de la BSG et au guichet du débarcadère de Bienne, et elle est aussi valable sur les bateaux de la LNM.
 
-L’abonnement de saison 3 Lacs+ est valable sur tous les bateaux de l’horaire de la BSG et de la LNM sur l’Aar, le lac de Bienne, le lac de Neuchâtel et le lac de Morat. Pour 2026, il coûtait CHF 189 avant le 2 mai et CHF 219 à partir du 2 mai. Il n’est pas valable pour les événements à thème ni sur les bateaux affrétés.
+L’Abonnement 3 Lacs+, un abonnement de saison, est valable sur tous les bateaux de l’horaire de la BSG et de la LNM sur l’Aar, le lac de Bienne, le lac de Neuchâtel et le lac de Morat. Pour 2026, il coûtait CHF 189 avant le 2 mai et CHF 219 à partir du 2 mai. Il n’est pas valable pour les événements à thème ni sur les bateaux affrétés.
 
 [[search]]
 
 ## Croisières spéciales
 
-En plus de l’horaire, la BSG propose des croisières spéciales toute l’année, beaucoup au départ de Biel/Bienne et certaines sur l’Aar au départ de Solothurn. Parmi les exemples récents figurent le bateau fondue de la pleine lune, le bateau raclette sur le lac de Bienne et la croisière de gala de la Saint-Sylvestre. Lacus présente ces croisières spéciales, avec leurs dates et leurs prix, dans l’application.
+En plus de l’horaire, la BSG propose des croisières spéciales toute l’année, beaucoup au départ de Biel/Bienne et certaines sur l’Aar au départ de Solothurn. Parmi les exemples récents figurent le Bateau fondue pleine lune, le Bateau Raclette Lac de Bienne et la Croisière de gala du réveillon du Nouvel An. Lacus présente ces croisières spéciales, avec leurs dates et leurs prix, dans l’application.
 
 ![Une fondue au fromage, telle qu’on la sert sur les bateaux fondue](photo:theme-fondue)
 
@@ -122,28 +122,28 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la BSG, l’exploitant des bateaux ; Lacus relie chaque trajet à la page d’horaire de la BSG sur son site.
 
-**Les bateaux du lac de Bienne circulent-ils en hiver ?**
+**Les bateaux du lac de Bienne circulent-ils en hiver ?**
 Seulement le dimanche. Du 26 octobre au 6 décembre 2026 et du 28 février au 9 avril 2027, deux bateaux partent chaque dimanche de Biel/Bienne pour Erlach et deux reviennent, avec arrêt à St. Petersinsel Nord. Il n’y a pas de bateaux réguliers du 7 décembre 2026 au 27 février 2027.
 
-**Comment aller en bateau à l’île Saint-Pierre ?**
+**Comment aller en bateau à l’île Saint-Pierre ?**
 Prenez un bateau de Biel/Bienne jusqu’à St. Petersinsel Nord, environ 55 minutes, ou d’Erlach, environ 25 minutes. En été, il y a cinq bateaux par jour dans chaque sens.
 
-**Combien de temps dure le trajet en bateau de Bienne à Soleure ?**
+**Combien de temps dure le trajet en bateau de Bienne à Soleure ?**
 Environ 2 heures 45 minutes sur l’Aar. En été, il y a deux bateaux par jour dans chaque sens, mais un seul le lundi.
 
-**Peut-on aller en bateau de Bienne à Morat ?**
-Oui, avec le trajet des trois lacs de la BSG, qui dure environ 4 heures 10 minutes. Il a lieu une fois par jour dans chaque sens, du printemps à l’automne.
+**Peut-on aller en bateau de Bienne à Morat ?**
+Oui, avec la Croisière des Trois-Lacs de la BSG, qui dure environ 4 heures 10 minutes. Le bateau circule une fois par jour dans chaque sens, du printemps à l’automne.
 
-**L’abonnement général (AG) est-il valable sur les bateaux ?**
+**L’abonnement général (AG) est-il valable sur les bateaux ?**
 Oui, sur les bateaux de l’horaire de la BSG. L’abonnement demi-tarif et la Carte Junior sont aussi valables.
 
-**Puis-je emmener mon chien sur le bateau ?**
+**Puis-je emmener mon chien sur le bateau ?**
 Oui. Les chiens paient demi-tarif, et les chiens de moins de 30 cm au garrot voyagent gratuitement dans un contenant adapté. La carte journalière pour chien des CFF est valable.
 
-**Puis-je emmener mon vélo sur le bateau ?**
+**Puis-je emmener mon vélo sur le bateau ?**
 Oui, si le nombre de passagers et la place le permettent. Les vélos ne peuvent pas être réservés, et les poussettes et les fauteuils roulants passent en priorité quand les bateaux sont chargés. Les abonnements et billets vélo des CFF ne sont pas valables, mais la BSG vend sa propre carte journalière vélo.
 
 ---

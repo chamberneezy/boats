@@ -24,11 +24,11 @@ I battelli partono da Murten/Morat. Nell'orario 2026 ci sono due tipi di linea:
 - Un giro del lago: Murten/Morat, Praz, Môtier (Vully), Vallamand, Faoug e ritorno a Murten/Morat, in 1 ora e 15 minuti
 - Attraverso il canale della Broye fino a Neuchâtel, con fermate a Sugiez, Trois-Lacs e La Sauge e, su alcuni battelli, a Praz e Môtier (Vully)
 
-La Bielersee-Schifffahrts-Gesellschaft (BSG), che gestisce i battelli sul lago di Bienne, fa anche un battello al giorno da Murten/Morat attraverso il lago di Neuchâtel fino al lago di Bienne e a Biel/Bienne, e uno di ritorno. La BSG la chiama la gita dei tre laghi.
+La Bielersee-Schifffahrts-Gesellschaft (BSG), che gestisce i battelli sul lago di Bienne, fa circolare anche un battello al giorno da Murten/Morat attraverso il lago di Neuchâtel fino al lago di Bienne e a Biel/Bienne, e uno di ritorno. La BSG chiama questa corsa la gita dei tre laghi.
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti della LNM in un normale giorno feriale d'estate, mercoledì 15 luglio 2026. I numeri sono battelli al giorno in una direzione. Mercoledì 18 novembre 2026, in inverno, non c'è nessun battello di linea, quindi la colonna dell'inverno dice nessuno.
+La tabella mostra i battelli diretti della LNM in un normale giorno feriale d'estate, mercoledì 15 luglio 2026. I numeri sono battelli al giorno in una direzione. Mercoledì 18 novembre 2026, in inverno, non c'è nessun battello di linea, quindi nella colonna dell'inverno figura «nessuno».
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Il giro si fa in un solo senso, quindi Praz è a 15 minuti da Murten/Morat, ma F
 ## Combinazioni classiche
 
 - **Il giro del lago:** il giro da Murten/Morat ferma nei villaggi del Vully e a Faoug e ti riporta a Murten/Morat in 1 ora e 15 minuti.
-- **Due laghi:** il battello da Murten/Morat risale il canale della Broye e attraversa il lago di Neuchâtel fino a Neuchâtel in circa 1 ora e 40 minuti. L'orario della LNM le chiama gite su due laghi.
+- **Due laghi:** il battello da Murten/Morat risale il canale della Broye e attraversa il lago di Neuchâtel fino a Neuchâtel in circa 1 ora e 40 minuti. L'orario della LNM chiama queste corse gite su due laghi.
 - **I tre laghi:** la gita dei tre laghi della BSG va tra Murten/Morat e Biel/Bienne attraverso i canali della Broye e della Zihl. Da Biel/Bienne la corsa fino a Morat dura circa 4 ore e 10 minuti, e il battello resta a Morat per quasi un'ora prima di tornare a Neuchâtel e a Biel/Bienne.
 
 ## I battelli
@@ -69,7 +69,7 @@ Il Fribourg e il Ville d'Yverdon hanno 560 posti ciascuno. Alcune corse hanno un
 
 ## Biglietti e abbonamenti
 
-Le condizioni della LNM danno queste regole per i suoi battelli di linea:
+Le condizioni della LNM prevedono queste regole per i suoi battelli di linea:
 
 - L'abbonamento generale (AG) è valido.
 - I bambini sotto i 6 anni viaggiano gratis, quelli dai 6 ai 16 anni pagano metà prezzo.
@@ -77,7 +77,7 @@ Le condizioni della LNM danno queste regole per i suoi battelli di linea:
 - I gruppi di 10 o più persone hanno il 30% di sconto.
 - I biglietti online si vendono in prima o seconda classe, di sola andata o di andata e ritorno, e valgono per un giorno.
 
-La LNM vende i biglietti online e ha biglietterie a Morat e a Neuchâtel. Una carta giornaliera famiglia per due adulti e fino a quattro bambini costa CHF 111 e si vende a bordo e in quelle biglietterie. Dai 65 anni puoi comprare una carta giornaliera senior a CHF 35 invece di CHF 72, valida solo il lunedì e il venerdì.
+La LNM vende i biglietti online e ha biglietterie a Morat e a Neuchâtel. Una carta giornaliera famiglia per due adulti e fino a quattro bambini costa CHF 111 e si vende a bordo e in quelle biglietterie. Dai 65 anni puoi comprare una carta giornaliera a CHF 35 invece di CHF 72, valida solo il lunedì e il venerdì.
 
 L'abbonamento stagionale 3 Lakes+ (Abonnement 3lacs+) vale su tutti i battelli di linea della LNM e della BSG sul lago di Morat, sul lago di Neuchâtel, sul lago di Bienne e sull'Aar. Per il 2026 costava CHF 189 prima del 2 maggio e CHF 219 dal 2 maggio.
 
@@ -104,17 +104,17 @@ La LNM propone anche crociere speciali, come le crociere brunch e fondue. Quelle
 
 Cerca corse tra due approdi qualsiasi della rete LNM, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Sono compresi gli approdi sul lago di Neuchâtel e quelli sul lago di Bienne serviti dalla LNM. Ogni risultato apre il sito della LNM quando vuoi comprare un biglietto. Lacus mostra il nome del battello di una corsa quando la compagnia lo pubblica; per il lago di Morat non lo fa ancora.
 
-Nell'app Lacus, gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della LNM con date e prezzi.
+Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della LNM con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né nient'altro. Il biglietto lo compri dalla LNM, la compagnia di navigazione, online sul suo sito; Lacus collega ogni corsa a quel sito.
+No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla LNM, la compagnia di navigazione, online sul suo sito; Lacus collega ogni corsa a quel sito.
 
 **I battelli sul lago di Morat circolano in inverno?**
 No. Nel 2026 i battelli di linea circolano dal 10 aprile al 18 ottobre, tutti i giorni dal 19 giugno al 27 settembre e, fuori da quel periodo, da venerdì a domenica e nei giorni festivi.
 
-**Quanto dura il battello da Morat a Neuchâtel?**
+**Quanto dura la corsa in battello da Morat a Neuchâtel?**
 Circa 1 ora e 40 minuti, attraverso il canale della Broye. Nell'estate 2026 ci sono tre battelli diretti al giorno in ogni direzione, e due nei giorni di bassa stagione.
 
 **Quanto dura il giro del lago di Morat?**
@@ -127,7 +127,7 @@ Sì, con la gita dei tre laghi della BSG, un battello al giorno in ogni direzion
 Sì, sui battelli di linea della LNM. I bambini sotto i 6 anni viaggiano gratis e quelli dai 6 ai 16 anni pagano metà prezzo.
 
 **Posso portare la bicicletta sul battello?**
-Sì, se c'è posto; non c'è l'obbligo di trasportare biciclette. La bicicletta la carichi tu. Costa CHF 5 per una fermata, o CHF 8 per una carta giornaliera bici (CHF 5 per i bambini). Le bici pieghevoli e le bici in una borsa viaggiano gratis, e l'abbonamento bici delle FFS è valido.
+Sì, se c'è posto; non c'è l'obbligo di trasportare biciclette. La bicicletta la carichi tu. Costa CHF 5 per una fermata, o CHF 8 per una carta giornaliera bici (CHF 5 per i bambini). Le bici pieghevoli e le bici imballate in una sacca viaggiano gratis, e il pass bici delle FFS è valido.
 
 ---
 

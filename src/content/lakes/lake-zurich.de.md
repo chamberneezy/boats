@@ -3,11 +3,11 @@ description: Schifffahrt auf dem Zürichsee und Fahrplan: ZSG-Strecken von Züri
 ---
 # Zürichsee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Zürichsee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zürichsee ist ein langer, schmaler See, der sich von der Stadt Zürich bis Rapperswil und weiter in den Obersee erstreckt. Seine Schiffe verbinden die Stadt mit den Dörfern an beiden Ufern, mit der Insel Ufenau und mit der Limmat. Lacus bringt jede Anlegestelle und jedes Schiff des Sees in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Zürichsee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zürichsee ist ein langer, schmaler See, der sich von der Stadt Zürich bis Rapperswil und weiter in den Obersee erstreckt. Seine Schiffe verbinden die Stadt mit den Dörfern an beiden Ufern, mit der Insel Ufenau und mit der Limmat. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
-Die Kursschiffe auf dem Zürichsee und auf der Limmat fährt ein Unternehmen: die Zürichsee-Schifffahrtsgesellschaft (ZSG). Sie hat 17 Schiffe, bedient 31 Stege und fährt an jedem Tag des Jahres. Die ZSG gehört zum Zürcher Verkehrsverbund (ZVV), darum gelten auf ihren Schiffen die gewöhnlichen Zonenbillette des ZVV.
+Die Kursschiffe auf dem Zürichsee und auf der Limmat betreibt ein einziges Unternehmen: die Zürichsee-Schifffahrtsgesellschaft (ZSG). Sie hat 17 Schiffe, bedient 31 Stege und fährt an jedem Tag des Jahres. Die ZSG gehört zum Zürcher Verkehrsverbund (ZVV), darum gelten auf ihren Schiffen die gewöhnlichen Zonenbillette des ZVV.
 
 Der Fahrplan wechselt mit den Jahreszeiten. Für 2026 gelten diese Perioden:
 
@@ -30,7 +30,7 @@ Eine Autofähre zwischen Horgen und Meilen betreibt ein eigenes Unternehmen, die
 
 ### Der Niedrigwasser-Fahrplan
 
-Seit dem 19. Oktober 2026 fährt die ZSG einen reduzierten Niedrigwasser-Fahrplan, ohne angekündigtes Ende. Küsnacht und Erlenbach werden nicht bedient. Das Schiff ab Thalwil hält statt in Küsnacht in Küsnacht Goldbach. Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg. Die Grosse Seerundfahrt wird durch eine Rundfahrt von etwa 1¾ Stunden ab Bürkliplatz ersetzt, mit einem Halt entweder in Horgen oder in Meilen. Der Pendelkurs Wädenswil–Stäfa fährt normal. Wegen steiler Rampen rät die ZSG, solange der Niedrigwasser-Fahrplan gilt, davon ab, mit Rollstuhl oder Kinderwagen auf ihre Schiffe zu kommen.
+Seit dem 19. Oktober 2026 fährt die ZSG einen reduzierten Niedrigwasser-Fahrplan, ohne angekündigtes Ende. Küsnacht und Erlenbach werden nicht bedient. Das Schiff von und nach Thalwil hält statt in Küsnacht in Küsnacht Goldbach. Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg. Die Grosse Seerundfahrt wird durch eine Rundfahrt von etwa 1¾ Stunden ab Bürkliplatz ersetzt, mit einem Halt entweder in Horgen oder in Meilen. Der Pendelkurs Wädenswil–Stäfa fährt normal. Wegen steiler Rampen rät die ZSG, solange der Niedrigwasser-Fahrplan gilt, davon ab, ihre Schiffe mit Rollstuhl oder Kinderwagen zu benützen.
 
 Lacus zeigt nur die Fahrten, die nach dem Niedrigwasser-Fahrplan fahren. Die offiziellen Fahrplandaten enthalten nur den Hinweg der neuen Rundfahrt, darum zeigt Lacus das Schiff vom Bürkliplatz nach Horgen oder Meilen, aber nicht den Rückweg.
 
@@ -75,7 +75,7 @@ Die ZSG hat zwei Raddampfer aus der Belle Époque, beide gebaut von Escher Wyss:
 
 Die Stadt Zürich ist das älteste Schiff der ZSG. Beide Dampfer blieben dank dem 1970 gegründeten Verein Aktion pro Raddampfer in Betrieb, und beide fahren noch heute regelmässig. Die Dampfer fahren auch reguläre Kurse. In der zweiten Septemberhälfte 2026 setzte die ZSG laut ihrem veröffentlichten Schiffseinsatz die Stadt Zürich auf der Grossen Seerundfahrt ab Bürkliplatz ein. Vom 1. bis 23. Oktober 2026, dem Ende des veröffentlichten Einsatzplans, fahren Motorschiffe alle regulären Kurse.
 
-Zu den Motorschiffen gehören die Helvetia (1964), das Flaggschiff der ZSG, die Linth (1952), das erste Dreideck-Motorschiff der Schweiz, die Panta Rhei (2007), gebaut für den Einsatz das ganze Jahr, und die Schiffe der Albis-Klasse. Die Uetliberg wurde auf Elektroantrieb umgebaut, ihre beiden Schwesterschiffe sollen folgen. Lacus zeigt bei jeder Fahrt den Namen des Schiffs, sobald die ZSG ihn veröffentlicht, meist vier bis fünf Tage im Voraus.
+Zu den Motorschiffen gehören die Helvetia (1964), das Flaggschiff der ZSG, die Linth (1952), das erste Dreideck-Motorschiff der Schweiz, die Panta Rhei (2007), für den ganzjährigen Einsatz gebaut, und die Schiffe der Albis-Klasse. Die Uetliberg wurde auf Elektroantrieb umgebaut, ihre beiden Schwesterschiffe sollen folgen. Lacus zeigt bei jeder Fahrt den Namen des Schiffs, sobald die ZSG ihn veröffentlicht, meist vier bis fünf Tage im Voraus.
 
 ## Billette und Pässe
 
@@ -86,7 +86,7 @@ Die ZSG gehört zum Zürcher Verkehrsverbund (ZVV). Auf allen Kursstrecken gelte
 - Junior-Karte und Kinder-Mitfahrkarte
 - Swiss Travel Pass und Swiss Travel Pass Flex
 
-Kinder ab 6 Jahren, Reisende mit Halbtax und Hunde zahlen den ermässigten Preis. Für die Mini Seerundfahrt ab Bürkliplatz zum Beispiel braucht es ein Einzelbillett für die Zonen 110 und 140: CHF 7.20 in der 2. Klasse oder CHF 3.60 ermässigt. Für die Grosse Seerundfahrt braucht es einen 9-Uhr-Pass des ZVV für alle Zonen: CHF 28.00 in der 2. Klasse oder CHF 46.20 in der 1. Klasse. Eine 1. Klasse gibt es nur auf den Grossen Seerundfahrten.
+Kinder ab 6 Jahren, Reisende mit Halbtax und Hunde zahlen den ermässigten Preis. Für die Mini Seerundfahrt ab Bürkliplatz zum Beispiel braucht es ein Einzelbillett für die Zonen 110 und 140: CHF 7.20 in der 2. Klasse oder CHF 3.60 ermässigt. Für die Grosse Seerundfahrt braucht es einen 9-Uhr-Tagespass des ZVV für alle Zonen: CHF 28.00 in der 2. Klasse oder CHF 46.20 in der 1. Klasse. Eine 1. Klasse gibt es nur auf den Grossen Seerundfahrten.
 
 Billette des ZVV gibt es online im Ticketshop und in der App des ZVV sowie am Billettschalter der ZSG am Bürkliplatz. Ein E-Ticket müssen Sie vor dem Einsteigen kaufen oder aktivieren. Seit 2025 lassen sich die Seerundfahrten der ZSG auch in der ZVV-App kaufen, unter «Zürichsee Schifffahrt ZSG».
 
@@ -115,14 +115,14 @@ Neben dem Fahrplan bietet die ZSG Themenfahrten an, die sie Erlebnisschiffe nenn
 
 ## Der Zürichsee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis zeigt das Schiff, das fährt, sobald die ZSG es veröffentlicht, und öffnet den Fahrplan des ZVV mit Ihrer Fahrt, wenn Sie ein Billett kaufen möchten. Fahrten von oder nach Küsnacht Goldbach haben keinen Link zum Billett.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis zeigt das eingesetzte Schiff, sobald die ZSG es veröffentlicht, und öffnet den Fahrplan des ZVV mit Ihrer bereits eingetragenen Fahrt, wenn Sie ein Billett kaufen möchten. Fahrten von oder nach Küsnacht Goldbach haben keinen Link zum Billett.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees und sehen die Sonderfahrten aus dem veröffentlichten Schiffseinsatz der ZSG mit Daten, Zeiten und Schiffen.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Auf den Schiffen der ZSG gelten die Tarife des ZVV, darum kaufen Sie ein ZVV-Billett online, zum Beispiel im Ticketshop oder in der App des ZVV. Lacus verlinkt jede Fahrt mit dem Fahrplan des ZVV, die Fahrt schon eingetragen, wo Sie das passende Billett kaufen können.
+Nein. Lacus verkauft keine Billette und auch sonst nichts. Auf den Schiffen der ZSG gelten die Tarife des ZVV, darum kaufen Sie ein ZVV-Billett online, zum Beispiel im Ticketshop oder in der App des ZVV. Lacus verlinkt jede Fahrt mit dem Fahrplan des ZVV, in dem die Fahrt bereits eingetragen ist; dort können Sie das passende Billett kaufen.
 
 **Ist das Schiff auf dem Zürichsee im Swiss Travel Pass inbegriffen?**
 Ja. Swiss Travel Pass und Swiss Travel Pass Flex gelten auf den Kursstrecken der ZSG, auch auf der Fahrt von Zürich nach Rapperswil und zurück. Themenfahrten wie das Chäs-Fondue-Schiff brauchen ein Spezialticket der ZSG.
@@ -147,4 +147,4 @@ Nur wenn Platz ist, denn die ZSG kann die Mitnahme von Velos nicht garantieren. 
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

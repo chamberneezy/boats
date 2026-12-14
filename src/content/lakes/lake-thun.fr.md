@@ -3,11 +3,11 @@ description: Bateaux du lac de Thoune vers Spiez et Interlaken West : durée de
 ---
 # Lac de Thoune : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Thoune et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Thoune, Thunersee en allemand, se trouve dans l’Oberland bernois, entre la ville de Thoune et Interlaken, et ses bateaux réguliers relient les deux en faisant escale à Spiez, à Oberhofen, aux grottes de Saint-Béat et dans d’autres villages riverains. Lacus réunit chaque débarcadère et chaque bateau du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Thoune et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Thoune, Thunersee en allemand, se trouve dans l’Oberland bernois, entre la ville de Thoune et Interlaken, et ses bateaux réguliers relient les deux en faisant escale à Spiez, à Oberhofen, aux grottes de Saint-Béat et dans d’autres villages riverains. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
-Tous les bateaux réguliers de l’horaire sur le lac de Thoune sont exploités par BLS Schifffahrt AG, qui se présente en anglais sous le nom de BLS Lake Cruise et exploite aussi les bateaux du lac de Brienz. BLS exploite les bateaux des deux lacs depuis 1913. Sa flotte du lac de Thoune compte huit bateaux, dont le vapeur à roues Blümlisalp.
+Tous les bateaux réguliers de l’horaire sur le lac de Thoune sont exploités par BLS Schifffahrt AG (en français BLS Navigation SA), qui se présente en anglais sous le nom de BLS Lake Cruise et exploite aussi les bateaux du lac de Brienz. BLS assure la navigation sur les deux lacs depuis 1913. Sa flotte du lac de Thoune compte huit bateaux, dont le vapeur à roues Blümlisalp.
 
 Les bateaux circulent toute l’année sur le lac de Thoune, mais l’horaire change avec les saisons. Pour 2026–27, les périodes sont les suivantes :
 
@@ -47,11 +47,11 @@ En été, le premier bateau de Thun à Interlaken West part à 08:40 et le derni
 
 ## Combinaisons classiques
 
-- **Grottes de Saint-Béat :** le débarcadère Beatushöhlen-Sundlauenen est l’arrêt des grottes, où un chemin éclairé parcourt le monde souterrain du massif du Niederhorn. BLS vend un billet combiné comprenant le bateau et l’entrée des grottes.
-- **Niederhorn :** bateau de Thun à Beatenbucht, puis montée jusqu’au Niederhorn. BLS vend au départ de Thoune un billet combiné aller et retour comprenant le bateau, le bus et le chemin de fer de montagne.
-- **Châteaux :** cinq châteaux se dressent sur les rives du lac : Thoune, Hünegg, Oberhofen, Schadau et Spiez. BLS suggère de combiner une visite avec un trajet en bateau ; le château d’Oberhofen se trouve juste au bord du lac.
-- **Sentier riverain Spiez–Faulensee :** longez la rive à pied de Spiez à Faulensee, puis reprenez le bateau. De Faulensee à Thun, le trajet dure environ 1 heure.
-- **Lac de Brienz :** à Interlaken, prenez le train d’Interlaken West à Interlaken Ost pour les bateaux du lac de Brienz. La carte journalière de BLS pour les deux lacs comprend ce train.
+- **Grottes de Saint-Béat :** le débarcadère Beatushöhlen-Sundlauenen est l’arrêt des grottes, où un chemin éclairé parcourt le monde souterrain du massif du Niederhorn. BLS vend un billet combiné comprenant le bateau et l’entrée des grottes.
+- **Niederhorn :** bateau de Thun à Beatenbucht, puis montée jusqu’au Niederhorn. BLS vend au départ de Thoune un billet combiné aller et retour comprenant le bateau, le bus et le chemin de fer de montagne.
+- **Châteaux :** cinq châteaux se dressent sur les rives du lac : Thoune, Hünegg, Oberhofen, Schadau et Spiez. BLS suggère de combiner une visite avec un trajet en bateau ; le château d’Oberhofen se trouve juste au bord du lac.
+- **Sentier riverain Spiez–Faulensee :** longez la rive à pied de Spiez à Faulensee, puis reprenez le bateau. De Faulensee à Thun, le trajet dure environ 1 heure.
+- **Lac de Brienz :** à Interlaken, prenez le train d’Interlaken West à Interlaken Ost pour les bateaux du lac de Brienz. La carte journalière de BLS pour les deux lacs comprend ce train.
 
 ## Les bateaux
 
@@ -92,7 +92,7 @@ Vous pouvez acheter vos billets à bord, du printemps à l’automne aux guichet
 | Profondeur maximale | 217 m |
 | Altitude du plan d’eau | 558 m au-dessus du niveau de la mer |
 
-- L’Aar y arrive depuis le lac de Brienz et quitte le lac à Thoune.
+- L’Aar s’y jette en venant du lac de Brienz et en ressort à Thoune.
 - Le lac se trouve entièrement dans le canton de Berne, au pied des Alpes bernoises.
 - Thoune et Spiez sont ses principales localités.
 
@@ -104,26 +104,26 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de BLS, la compagnie de navigation, en ligne dans sa boutique ; Lacus relie chaque trajet à la page billets de BLS.
 
-**Les bateaux du lac de Thoune circulent-ils en hiver ?**
+**Les bateaux du lac de Thoune circulent-ils en hiver ?**
 Oui. Les bateaux circulent toute l’année sur le lac de Thoune. Dans l’horaire d’hiver, du 15 novembre 2026 au 21 mars 2027, un bateau par jour circule dans chaque sens entre Thun et Interlaken West, et le dimanche un bateau brunch fait l’aller-retour de Thun à Spiez. Du 13 février au 21 mars 2027, de courts allers-retours de Thun à Spiez circulent aussi du vendredi au dimanche. Les vélos ne sont pas transportés du 1er janvier au 21 mars 2027.
 
-**Le bateau sur le lac de Thoune est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac de Thoune est-il compris dans le Swiss Travel Pass ?**
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex sont valables sur tous les bateaux réguliers de l’horaire, dans la classe du pass.
 
-**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
+**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
 L’AG permet de voyager gratuitement sur tous les bateaux réguliers, dans sa classe. L’abonnement demi-tarif donne 50 % de réduction.
 
-**Combien de temps dure le trajet en bateau de Thoune à Interlaken ?**
+**Combien de temps dure le trajet en bateau de Thoune à Interlaken ?**
 Environ 2 h 10 min de Thun à Interlaken West, avec des arrêts à des débarcadères en route. L’horaire d’été 2026 compte 6 bateaux directs par jour. En hiver, il y en a un.
 
-**Comment passer du bateau du lac de Thoune à celui du lac de Brienz ?**
+**Comment passer du bateau du lac de Thoune à celui du lac de Brienz ?**
 Les bateaux du lac de Thoune s’arrêtent à Interlaken West, et ceux du lac de Brienz partent d’Interlaken Ost. Prenez le train entre les deux gares. La carte journalière de BLS pour les deux lacs le comprend.
 
-**Puis-je emmener mon chien ou mon vélo sur le bateau ?**
-Oui. Les chiens de moins de 30 cm au garrot voyagent gratuitement dans un panier ou un sac adapté. Les autres chiens ont besoin d’un billet pour chien à la moitié du tarif de deuxième classe, au maximum CHF 15 pour une journée ; la carte journalière pour chien des CFF et l’AG pour chien sont aussi valables. Les chiens sont admis à l’intérieur et dans les restaurants. Les vélos sont transportés s’il y a de la place, également à demi-tarif et au maximum CHF 15 par jour ; les cartes journalières Vélo des CFF et les abonnements vélo annuels sont valables. Les places pour vélos ne peuvent pas être réservées.
+**Puis-je emmener mon chien ou mon vélo sur le bateau ?**
+Oui. Les chiens de moins de 30 cm au garrot voyagent gratuitement dans un panier ou un sac adapté. Les autres chiens ont besoin d’un billet pour chien à la moitié du tarif de deuxième classe, au maximum CHF 15 pour une journée ; la carte journalière pour chien des CFF et le passeport chien sont aussi valables. Les chiens sont admis à l’intérieur et dans les restaurants. Les vélos sont transportés s’il y a de la place, également à demi-tarif et au maximum CHF 15 par jour ; les cartes journalières Vélo des CFF et les abonnements vélo annuels sont valables. Les places pour vélos ne peuvent pas être réservées.
 
 ---
 

@@ -3,11 +3,11 @@ description: Bateaux du lac de Brienz d’Interlaken Ost à Iseltwald, Giessbach
 ---
 # Lac de Brienz : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Brienz et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en arrière-saison, et quels billets et abonnements sont valables. Le lac de Brienz, Brienzersee en allemand, est un lac de montagne turquoise de l’Oberland bernois, entre Interlaken et le village de Brienz, et ses bateaux relient les deux aux villages riverains et aux chutes du Giessbach. Contrairement au lac de Thoune, il n’a pas de bateaux au cœur de l’hiver. Lacus réunit chaque débarcadère et chaque bateau du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Brienz et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en arrière-saison, et quels billets et abonnements sont valables. Le lac de Brienz, Brienzersee en allemand, est un lac de montagne turquoise de l’Oberland bernois, entre Interlaken et le village de Brienz, et ses bateaux relient les deux aux villages riverains et aux chutes du Giessbach. Contrairement au lac de Thoune, aucun bateau n’y circule au cœur de l’hiver. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
-Tous les bateaux réguliers de l’horaire sur le lac de Brienz sont exploités par BLS Schifffahrt AG, qui se présente en anglais sous le nom de BLS Lake Cruise et exploite aussi les bateaux du lac de Thoune. Des bateaux relient Interlaken et Brienz depuis 1839, et BLS les exploite depuis 1913. Sa flotte du lac de Brienz compte quatre bateaux, dont le vapeur à roues Lötschberg.
+Tous les bateaux réguliers de l’horaire sur le lac de Brienz sont exploités par BLS Schifffahrt AG (en français BLS Navigation SA), qui se présente en anglais sous le nom de BLS Lake Cruise et exploite aussi les bateaux du lac de Thoune. Des bateaux relient Interlaken et Brienz depuis 1839, et BLS les exploite depuis 1913. Sa flotte du lac de Brienz compte quatre bateaux, dont le vapeur à roues Lötschberg.
 
 Les bateaux circulent du printemps au début du mois de décembre : du 3 avril au 6 décembre 2026, et du 26 mars au 5 décembre 2027. Pour 2026–27, les périodes sont les suivantes :
 
@@ -46,17 +46,17 @@ En été, le premier bateau d’Interlaken Ost à Brienz part à 09:07 et le der
 
 ## Combinaisons classiques
 
-- **Chutes du Giessbach :** les chutes dévalent la paroi rocheuse sur plus de 500 m jusqu’au lac. Depuis le débarcadère de Giessbach, un sentier monte jusqu’aux chutes et passe dessous, et le funiculaire du Giessbach, ouvert en 1879, relie le débarcadère au Grandhotel Giessbach, à environ 100 m au-dessus du lac. BLS le présente comme le plus ancien funiculaire d’Europe. BLS vend aussi un billet combiné comprenant le bateau et le repas de midi à l’hôtel.
-- **D’Iseltwald à Giessbach à pied :** un sentier au bord du lac, à travers la forêt, d’environ une heure et demie, avec le bateau pour l’autre sens. Le débarcadère d’Iseltwald est devenu célèbre grâce à la série coréenne « Crash Landing on You ».
-- **Rothorn de Brienz :** depuis Brienz, le plus ancien chemin de fer à crémaillère à vapeur de Suisse monte au Rothorn.
-- **Bateau et train :** bateau d’Interlaken Ost à Brienz, environ 1 h 15 min, et train de retour vers Interlaken Ost, environ 20 minutes. Un aller-retour en bateau dure environ 3 heures, avec un arrêt de 20 minutes à Brienz.
-- **Lac de Thoune :** à Interlaken, prenez le train d’Interlaken Ost à Interlaken West pour les bateaux du lac de Thoune. La carte journalière de BLS pour les deux lacs comprend ce train.
+- **Chutes du Giessbach :** les chutes dévalent la paroi rocheuse sur plus de 500 m jusqu’au lac. Depuis le débarcadère de Giessbach, un sentier monte jusqu’aux chutes et passe dessous, et le funiculaire du Giessbach, ouvert en 1879, relie le débarcadère au Grandhotel Giessbach, à environ 100 m au-dessus du lac. BLS le présente comme le plus ancien funiculaire d’Europe. BLS vend aussi un billet combiné comprenant le bateau et le repas de midi à l’hôtel.
+- **D’Iseltwald à Giessbach à pied :** un sentier au bord du lac, à travers la forêt, d’environ une heure et demie, avec le bateau pour l’autre sens. Le débarcadère d’Iseltwald est devenu célèbre grâce à la série coréenne « Crash Landing on You ».
+- **Rothorn de Brienz :** depuis Brienz, le plus ancien chemin de fer à crémaillère à vapeur de Suisse monte au Rothorn.
+- **Bateau et train :** bateau d’Interlaken Ost à Brienz, environ 1 h 15 min, et train de retour vers Interlaken Ost, environ 20 minutes. Un aller-retour en bateau dure environ 3 heures, avec un arrêt de 20 minutes à Brienz.
+- **Lac de Thoune :** à Interlaken, prenez le train d’Interlaken Ost à Interlaken West pour les bateaux du lac de Thoune. La carte journalière de BLS pour les deux lacs comprend ce train.
 
 ## Les bateaux
 
 La flotte de BLS sur le lac de Brienz compte quatre bateaux : le vapeur à roues Lötschberg et les bateaux à moteur Brienz, Jungfrau et Interlaken.
 
-Le Lötschberg est un vapeur-salon de la Belle Époque construit en 1914 par Escher Wyss à Zurich, pour 800 passagers au maximum. Il a été mis en service en 1914, mais retiré du service après seulement neuf jours, au déclenchement de la Première Guerre mondiale. Sa restauration en 2000/01 a reçu l’ICOMOS Special Award en 2008. Il circule pendant les mois d’été. Dans le plan d’engagement des bateaux publié par BLS pour 2026, il effectuait deux allers-retours par jour du 23 mai au 27 septembre, tous les jours sauf le lundi et le mardi, au départ d’Interlaken Ost à 11:07 et 14:07 et de Brienz à 12:40 et 15:40, plus le bateau du samedi soir. BLS précise que le plan d’engagement peut changer à court terme.
+Le Lötschberg est un vapeur-salon de la Belle Époque construit en 1914 par Escher Wyss à Zurich, pour 800 passagers au maximum. Il a été mis en service en 1914, mais retiré du service après seulement neuf jours, au déclenchement de la Première Guerre mondiale. Sa restauration en 2000/01 a été distinguée en 2008 par le Special Award de l’ICOMOS. Il circule pendant les mois d’été. Dans le plan d’engagement des bateaux publié par BLS pour 2026, il effectuait deux allers-retours par jour du 23 mai au 27 septembre, tous les jours sauf le lundi et le mardi, au départ d’Interlaken Ost à 11:07 et 14:07 et de Brienz à 12:40 et 15:40, plus le bateau du samedi soir. BLS précise que le plan d’engagement peut changer à court terme.
 
 Tous les bateaux de BLS, sauf l’Interlaken, le plus petit, sont accessibles en fauteuil roulant, avec un accès de plain-pied aux ponts extérieurs et aux restaurants de deuxième classe, et des toilettes accessibles.
 
@@ -101,29 +101,29 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de BLS, la compagnie de navigation, en ligne dans sa boutique ; Lacus relie chaque trajet à la page billets de BLS.
 
-**Les bateaux du lac de Brienz circulent-ils en hiver ?**
+**Les bateaux du lac de Brienz circulent-ils en hiver ?**
 Pas au cœur de l’hiver. La saison 2026 se termine le 6 décembre, et il n’y a pas de bateaux jusqu’au 26 mars 2027. Du 12 octobre au 6 décembre 2026, deux bateaux par jour circulent dans chaque sens entre Interlaken Ost et Brienz.
 
-**Le bateau sur le lac de Brienz est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac de Brienz est-il compris dans le Swiss Travel Pass ?**
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex sont valables sur tous les bateaux réguliers de l’horaire, dans la classe du pass.
 
-**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
+**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
 L’AG permet de voyager gratuitement sur tous les bateaux réguliers, dans sa classe. L’abonnement demi-tarif donne 50 % de réduction.
 
-**Combien de temps dure le trajet en bateau d’Interlaken à Brienz ?**
+**Combien de temps dure le trajet en bateau d’Interlaken à Brienz ?**
 Environ 1 h 15 min depuis Interlaken Ost, avec des arrêts à des débarcadères en route. L’horaire d’été 2026 compte 5 bateaux directs par jour, plus un le samedi soir en été. Dans l’horaire d’automne et d’hiver, il y en a 2.
 
-**Comment aller aux chutes du Giessbach en bateau ?**
+**Comment aller aux chutes du Giessbach en bateau ?**
 Prenez le bateau jusqu’au débarcadère de Giessbach : environ 1 heure depuis Interlaken Ost ou environ 10 minutes depuis Brienz. Depuis le débarcadère, montez à pied jusqu’aux chutes ou prenez le funiculaire jusqu’au Grandhotel Giessbach.
 
-**Quel débarcadère d’Interlaken les bateaux du lac de Brienz utilisent-ils ?**
+**Quel débarcadère d’Interlaken les bateaux du lac de Brienz utilisent-ils ?**
 Interlaken Ost. Interlaken West est le débarcadère du lac de Thoune. Prenez le train entre les deux gares ; la carte journalière de BLS pour les deux lacs le comprend.
 
-**Puis-je emmener mon chien ou mon vélo sur le bateau ?**
-Oui. Les chiens de moins de 30 cm au garrot voyagent gratuitement dans un panier ou un sac adapté. Les autres chiens ont besoin d’un billet pour chien à la moitié du tarif de deuxième classe, au maximum CHF 15 pour une journée ; la carte journalière pour chien des CFF et l’AG pour chien sont aussi valables. Les chiens sont admis à l’intérieur et dans les restaurants. Les vélos sont transportés s’il y a de la place, également à demi-tarif et au maximum CHF 15 par jour ; les cartes journalières Vélo des CFF et les abonnements vélo annuels sont valables. Les places pour vélos ne peuvent pas être réservées.
+**Puis-je emmener mon chien ou mon vélo sur le bateau ?**
+Oui. Les chiens de moins de 30 cm au garrot voyagent gratuitement dans un panier ou un sac adapté. Les autres chiens ont besoin d’un billet pour chien à la moitié du tarif de deuxième classe, au maximum CHF 15 pour une journée ; la carte journalière pour chien des CFF et le passeport chien sont aussi valables. Les chiens sont admis à l’intérieur et dans les restaurants. Les vélos sont transportés s’il y a de la place, également à demi-tarif et au maximum CHF 15 par jour ; les cartes journalières Vélo des CFF et les abonnements vélo annuels sont valables. Les places pour vélos ne peuvent pas être réservées.
 
 ---
 

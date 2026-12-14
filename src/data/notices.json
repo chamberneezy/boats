@@ -25,10 +25,10 @@
           "title": "Niedrigwasser: reduzierter Fahrplan",
           "details": [
             "Seit dem 19. Oktober 2026 fährt die ZSG auf dem Zürichsee einen Niedrigwasser-Fahrplan. Ein Ende ist nicht angekündigt.",
-            "Küsnacht und Erlenbach werden nicht bedient. Das Schiff ab Thalwil hält stattdessen in Küsnacht Goldbach.",
+            "Küsnacht und Erlenbach werden nicht bedient. Das Schiff von und nach Thalwil hält stattdessen in Küsnacht Goldbach.",
             "Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg. Die Grosse Seerundfahrt ist eine Rundfahrt ab Bürkliplatz über Horgen oder Meilen; Lacus zeigt nur den Hinweg, weil der offizielle Fahrplan den Rückweg nicht enthält.",
-            "Für den 1. bis 12. Dezember enthält der offizielle Fahrplan die Niedrigwasser-Zeiten noch nicht, darum können sich die Fahrten ändern, die für diese Tage angezeigt werden.",
-            "Wegen steiler Rampen rät die ZSG davon ab, mit Rollstuhl oder Kinderwagen auf ihre Schiffe zu kommen."
+            "Für die Zeit vom 1. bis 12. Dezember enthält der offizielle Fahrplan die Niedrigwasser-Zeiten noch nicht, darum können sich die für diese Tage angezeigten Fahrten ändern.",
+            "Wegen steiler Rampen rät die ZSG davon ab, ihre Schiffe mit Rollstuhl oder Kinderwagen zu benützen."
           ]
         },
         "fr": {
@@ -75,7 +75,7 @@
           "details": [
             "Wegen Niedrigwasser kann die BLS den Steg in Niederried nicht anfahren. Ein Ende ist nicht angekündigt, und Lacus zeigt die Schiffe ohne den Halt in Niederried.",
             "Eingesetzt wird ein kleineres Schiff, darum ist der Platz beschränkt, und die BLS kann das Einsteigen nicht garantieren.",
-            "In Ringgenberg und Oberried ist das Einsteigen nur über Treppen möglich, also nicht mit dem Rollstuhl. In Iseltwald und Bönigen ist das Einsteigen sehr steil."
+            "In Ringgenberg und Oberried ist das Einsteigen nur über Treppen möglich, also nicht mit dem Rollstuhl. In Iseltwald und Bönigen ist der Einstieg sehr steil."
           ]
         },
         "fr": {
@@ -83,7 +83,7 @@
           "details": [
             "En raison des basses eaux, BLS ne peut pas desservir le débarcadère de Niederried. Aucune date de fin n’a été annoncée, et Lacus affiche les bateaux sans l’arrêt de Niederried.",
             "Les bateaux circulent avec une unité plus petite : la place est donc limitée et BLS ne peut pas garantir l’embarquement.",
-            "À Ringgenberg et à Oberried, vous ne pouvez embarquer que par un escalier, donc pas en fauteuil roulant. L’embarquement à Iseltwald et à Bönigen est très raide."
+            "À Ringgenberg et à Oberried, vous ne pouvez embarquer que par un escalier, donc pas en fauteuil roulant. À Iseltwald et à Bönigen, l’accès à bord est très raide."
           ]
         },
         "it": {
@@ -91,7 +91,7 @@
           "details": [
             "A causa delle acque basse, la BLS non può servire l'approdo di Niederried. Non è stata annunciata una data di fine, e Lacus mostra i battelli senza la fermata di Niederried.",
             "I battelli circolano con un'unità più piccola, quindi i posti sono limitati e la BLS non può garantire l'imbarco.",
-            "A Ringgenberg e Oberried si sale a bordo solo con una scala, quindi non in sedia a rotelle. A Iseltwald e Bönigen l'imbarco è molto ripido."
+            "A Ringgenberg e Oberried si sale a bordo solo tramite scale, quindi non in sedia a rotelle. A Iseltwald e Bönigen l'accesso a bordo è molto ripido."
           ]
         }
       }

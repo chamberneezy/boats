@@ -11,8 +11,8 @@ Les bateaux réguliers du lac de Lugano sont exploités par une seule compagnie,
 
 La SNL divise le lac en deux bassins, chacun avec ses propres lignes au départ de Lugano :
 
-- **Bassin sud :** Lugano–Morcote–Porto Ceresio–Lugano, avec des arrêts à Paradiso, Campione d’Italia, Melide Swissminiatur, Brusino Arsizio et à d’autres débarcadères. Le mercredi et le samedi, deux bateaux par jour continuent jusqu’à Ponte Tresa.
-- **Bassin nord :** Lugano–Gandria–Lugano, avec des arrêts aux débarcadères des grottos, les restaurants typiques du Tessin, et du Musée suisse des douanes. Le mardi et le dimanche, deux bateaux par jour continuent jusqu’à Porlezza, à l’extrémité italienne du lac.
+- **Bassin sud :** Lugano–Morcote–Porto Ceresio–Lugano, avec des arrêts à Paradiso, Campione d’Italia, Melide Swissminiatur, Brusino Arsizio et à d’autres débarcadères. Le mercredi et le samedi, deux bateaux par jour continuent jusqu’à Ponte Tresa.
+- **Bassin nord :** Lugano–Gandria–Lugano, avec des arrêts aux débarcadères des grottos (les restaurants typiques du Tessin) et du Musée suisse des douanes. Le mardi et le dimanche, deux bateaux par jour continuent jusqu’à Porlezza, à l’extrémité italienne du lac.
 
 À Lugano, les bateaux partent de Lugano Centrale, et la plupart s’arrêtent à Paradiso quelques minutes plus tard.
 
@@ -49,10 +49,10 @@ En été, le premier bateau de Lugano Centrale pour Gandria part en semaine à 1
 
 ## Combinaisons classiques
 
-- **Gandria :** l’ancien village de pêcheurs au bout de la ligne du bassin nord au départ de Lugano. Ses bateaux s’arrêtent aussi aux débarcadères des grottos et du Musée suisse des douanes.
-- **Morcote :** un village au bord du bassin sud, avec ses maisons patriciennes et l’église de Santa Maria del Sasso.
-- **Swissminiatur :** le parc de la Suisse miniature à Melide a son propre débarcadère, Melide Swissminiatur, et le parc propose de combiner la visite avec un trajet en bateau.
-- **Giro Grotti :** un circuit du soir au départ de Lugano vers les grottos du bassin nord, du jeudi au samedi entre le 28 mai et le 29 août 2026. Il coûte CHF 20 pour les adultes et CHF 10 pour les enfants de 6 à 15 ans.
+- **Gandria :** l’ancien village de pêcheurs au bout de la ligne du bassin nord au départ de Lugano. Ses bateaux s’arrêtent aussi aux débarcadères des grottos et du Musée suisse des douanes.
+- **Morcote :** un village au bord du bassin sud, avec ses maisons patriciennes et l’église de Santa Maria del Sasso.
+- **Swissminiatur :** le parc de la Suisse miniature à Melide a son propre débarcadère, Melide Swissminiatur, et le parc propose de combiner la visite avec un trajet en bateau.
+- **Giro Grotti :** un circuit du soir au départ de Lugano vers les grottos du bassin nord, du jeudi au samedi entre le 28 mai et le 29 août 2026. Il coûte CHF 20 pour les adultes et CHF 10 pour les enfants de 6 à 15 ans.
 
 ## Les bateaux
 
@@ -101,25 +101,25 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, l’exploitant des bateaux, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà rempli.
+**Puis-je acheter un billet dans Lacus ?**
+Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, l’exploitant des bateaux, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
 
-**Les bateaux du lac de Lugano circulent-ils en hiver ?**
-À peine. L’horaire 2026 se termine le 8 novembre, et il n’y a pas de bateaux de cette date jusqu’au 12 décembre 2026 au moins, où se termine l’horaire dont dispose Lacus. L’hiver dernier, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et les bateaux ont repris dès le 28 février 2026.
+**Les bateaux du lac de Lugano circulent-ils en hiver ?**
+Pratiquement pas. L’horaire 2026 se termine le 8 novembre, et il n’y a ensuite plus de bateaux, au moins jusqu’au 12 décembre 2026, date à laquelle se termine l’horaire dont dispose Lacus. L’hiver dernier, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et les bateaux ont repris dès le 28 février 2026.
 
-**Combien de temps dure le trajet en bateau de Lugano à Gandria ?**
+**Combien de temps dure le trajet en bateau de Lugano à Gandria ?**
 De 30 à 50 minutes environ, selon les arrêts. La plupart des bateaux mettent environ 35 minutes. Un jour de semaine en été, il y a 7 bateaux directs au départ de Lugano Centrale.
 
-**Combien de temps dure le trajet en bateau de Lugano à Morcote ?**
+**Combien de temps dure le trajet en bateau de Lugano à Morcote ?**
 De 50 minutes à 1 heure environ, avec des arrêts en chemin comme Paradiso, Campione et Melide Swissminiatur. Un jour de semaine en été, il y a 6 bateaux directs.
 
-**Le bateau sur le lac de Lugano est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac de Lugano est-il compris dans le Swiss Travel Pass ?**
 Sur la ligne Lugano–Gandria–Lugano, oui, selon Suisse Tourisme. L’AG n’est que partiellement accepté sur le lac de Lugano, avec une réduction au lieu du voyage gratuit sur certains trajets.
 
-**Quels jours les bateaux vont-ils à Porlezza et à Ponte Tresa ?**
+**Quels jours les bateaux vont-ils à Porlezza et à Ponte Tresa ?**
 Les bateaux pour Porlezza circulent le mardi et le dimanche, et ceux pour Ponte Tresa le mercredi et le samedi, pendant la saison principale, du printemps à la mi-octobre. Il y a chaque fois deux bateaux par jour.
 
-**Qu’est-ce que le Giro Grotti ?**
+**Qu’est-ce que le Giro Grotti ?**
 Un bateau du soir au départ de Lugano vers les grottos du bassin nord, aller et retour, du jeudi au samedi entre le 28 mai et le 29 août 2026. Les adultes paient CHF 20 et les enfants de 6 à 15 ans CHF 10.
 
 ---

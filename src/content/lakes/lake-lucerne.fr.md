@@ -3,11 +3,11 @@ description: Bateaux sur le lac des Quatre-Cantons : destinations, durée des t
 ---
 # Lac des Quatre-Cantons : bateaux et horaires
 
-Ce guide présente les bateaux du lac des Quatre-Cantons et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac des Quatre-Cantons, Vierwaldstättersee en allemand, est un lac à plusieurs longs bras en Suisse centrale, et ses bateaux réguliers relient Lucerne aux villages riverains, aux chemins de fer de montagne et à la prairie du Grütli. Lacus réunit chaque débarcadère et chaque bateau du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac des Quatre-Cantons et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac des Quatre-Cantons, Vierwaldstättersee en allemand, est un lac à plusieurs longs bras en Suisse centrale, et ses bateaux réguliers relient Lucerne aux villages riverains, aux chemins de fer de montagne et à la prairie du Grütli. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
-Tous les bateaux réguliers de l’horaire sur le lac des Quatre-Cantons, à l’exception du bac pour voitures Beckenried–Gersau, sont exploités par une seule compagnie, la Schifffahrtsgesellschaft des Vierwaldstättersees (SGV), la compagnie de navigation du lac des Quatre-Cantons. Sa flotte compte cinq bateaux à vapeur à roues historiques et 14 bateaux à moteur.
+Tous les bateaux réguliers de l’horaire sur le lac des Quatre-Cantons, à l’exception du bac pour voitures Beckenried–Gersau, sont exploités par une seule compagnie, la Schifffahrtsgesellschaft des Vierwaldstättersees (SGV), en français Société de navigation du lac des Quatre-Cantons. Sa flotte compte cinq bateaux à vapeur à roues historiques et 14 bateaux à moteur.
 
 Les bateaux circulent toute l’année, mais l’horaire change avec les saisons. Pour 2026–27, les périodes sont les suivantes :
 
@@ -55,16 +55,16 @@ En été, en semaine, le premier bateau de Luzern pour Vitznau part à 08:12 et 
 
 ## Combinaisons classiques
 
-- **Rigi :** le chemin de fer à crémaillère du Rigi part à environ 50 m du débarcadère de Vitznau. Depuis le débarcadère de Weggis, il y a environ 900 m jusqu’au téléphérique de Rigi Kaltbad.
-- **Le Pilate, la Golden Round Trip :** bateau de Luzern (débarcadère 2) à Alpnachstad, chemin de fer à crémaillère jusqu’au sommet du Pilate, puis télécabines et téléphérique pour descendre à Kriens et bus pour revenir à Lucerne, ou le même circuit en sens inverse. Le Pilate la propose de mai à octobre. Le chemin de fer à crémaillère se trouve à environ 200 m du débarcadère d’Alpnachstad.
-- **Bürgenstock :** bateau de Luzern à Kehrsiten-Bürgenstock, puis le funiculaire du Bürgenstock jusqu’au Bürgenstock Resort.
-- **Rütli :** la prairie du Grütli (Rütli en allemand), où selon la tradition la Confédération suisse a été fondée, a son propre débarcadère. Les bateaux y font escale depuis Luzern, Brunnen et Flüelen.
+- **Rigi :** le chemin de fer à crémaillère du Rigi part à environ 50 m du débarcadère de Vitznau. Depuis le débarcadère de Weggis, il y a environ 900 m jusqu’au téléphérique pour Rigi Kaltbad.
+- **Le Pilate, le Circuit d’or :** bateau de Luzern (débarcadère 2) à Alpnachstad, chemin de fer à crémaillère jusqu’au sommet du Pilate, puis télécabines et téléphérique pour descendre à Kriens et bus pour revenir à Lucerne, ou le même circuit en sens inverse. Les chemins de fer du Pilate le proposent de mai à octobre. Le chemin de fer à crémaillère se trouve à environ 200 m du débarcadère d’Alpnachstad.
+- **Bürgenstock :** bateau de Luzern à Kehrsiten-Bürgenstock, puis le funiculaire du Bürgenstock jusqu’au Bürgenstock Resort.
+- **Rütli :** la prairie du Grütli (Rütli en allemand), où selon la tradition la Confédération suisse a été fondée, a son propre débarcadère. Les bateaux s’y rendent depuis Luzern, Brunnen et Flüelen.
 
 ## Les bateaux
 
 Les cinq bateaux à vapeur à roues de la SGV ont été construits entre 1901 et 1928 :
 
-| Vapeur | Premier trajet |
+| Vapeur | Premier voyage |
 |---|---|
 | Uri | 8 mai 1901 |
 | Unterwalden | 18 mai 1902 |
@@ -72,7 +72,7 @@ Les cinq bateaux à vapeur à roues de la SGV ont été construits entre 1901 et
 | Gallia | 23 juillet 1913 |
 | Stadt Luzern | 23 juin 1928 |
 
-Le Stadt Luzern est le navire amiral de la SGV. La plupart des vapeurs ne circulent qu’à la belle saison, du printemps à l’automne. L’Uri et l’Unterwalden ont été adaptés pour l’hiver, avec un restaurant fermé sur le pont supérieur, et assurent aussi un programme festif de vapeurs pendant les fêtes, fin décembre et début janvier.
+Le Stadt Luzern est le navire amiral de la SGV. La plupart des vapeurs ne circulent qu’à la belle saison, du printemps à l’automne. L’Uri et l’Unterwalden ont été adaptés pour l’hiver, avec un restaurant fermé sur le pont supérieur, et effectuent aussi un programme de croisières festives pendant les fêtes, fin décembre et début janvier.
 
 Les vapeurs assurent des trajets réguliers de l’horaire, pas seulement des croisières spéciales. En septembre et en octobre 2026, la SGV a engagé chaque jour au moins un vapeur à roues sur des trajets réguliers. Dans le plan d’engagement des bateaux publié par la SGV pour la période du 19 octobre au 21 décembre 2026, soit l’horaire d’hiver, des bateaux à moteur assurent tous les trajets réguliers, et l’Unterwalden effectue des croisières spéciales certains vendredis et samedis.
 
@@ -126,31 +126,31 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de la SGV, la compagnie de navigation, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
 
-**Faut-il réserver à l’avance un trajet en bateau sur le lac des Quatre-Cantons ?**
+**Faut-il réserver à l’avance un trajet en bateau sur le lac des Quatre-Cantons ?**
 Non. Il n’est pas nécessaire de réserver pour les ponts ouverts, et on ne peut pas y réserver de places. Vous pouvez acheter votre billet à bord sans supplément. Les tables des restaurants de bord peuvent être réservées.
 
-**Le bateau sur le lac des Quatre-Cantons est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac des Quatre-Cantons est-il compris dans le Swiss Travel Pass ?**
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex permettent de voyager gratuitement sur tous les trajets réguliers de l’horaire. La croisière panoramique du Saphir n’est pas comprise, mais le pass donne droit à une réduction.
 
-**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
+**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
 L’AG permet de voyager gratuitement sur tous les trajets réguliers. L’abonnement demi-tarif donne 50 % de réduction.
 
-**Les bateaux du lac des Quatre-Cantons circulent-ils en hiver ?**
+**Les bateaux du lac des Quatre-Cantons circulent-ils en hiver ?**
 Oui. La SGV fait circuler des bateaux tous les jours de l’année, avec un horaire d’hiver réduit du 19 octobre 2026 au 16 avril 2027. Un jour de semaine en hiver, il y a 8 bateaux directs de Luzern à Vitznau et un pour Flüelen, et les bateaux d’hiver sont chauffés.
 
-**Combien de temps dure le trajet en bateau de Luzern à Flüelen ?**
-Environ 2 h 45 min avec un bateau direct, avec des arrêts à des débarcadères tout le long du lac. L’horaire d’été 2026 compte 7 bateaux directs par jour. En hiver, il y en a un.
+**Combien de temps dure le trajet en bateau de Luzern à Flüelen ?**
+Environ 2 h 45 min en bateau direct, avec des arrêts à des débarcadères tout le long du lac. L’horaire d’été 2026 compte 7 bateaux directs par jour. En hiver, il y en a un.
 
-**Combien de temps dure le trajet en bateau de Luzern à Vitznau ?**
+**Combien de temps dure le trajet en bateau de Luzern à Vitznau ?**
 La plupart des bateaux directs mettent environ 1 heure, avec des arrêts à Verkehrshaus, Hertenstein et Weggis. Le bateau le plus rapide de la journée met environ 45 minutes.
 
-**Puis-je emmener mon chien sur le bateau ?**
-Oui. Les petits animaux de moins de 30 cm au garrot voyagent gratuitement dans un contenant adapté. Les autres chiens ont besoin d’un billet pour chien (CHF 10 l’aller simple, CHF 12 l’aller-retour), d’une carte journalière pour chien ou d’un AG pour chien. Les chiens sont admis dans les restaurants lors des trajets réguliers, mais pas lors des croisières à thème. Les chiens guides d’aveugle sont toujours admis.
+**Puis-je emmener mon chien sur le bateau ?**
+Oui. Les petits animaux de moins de 30 cm au garrot voyagent gratuitement dans un contenant adapté. Les autres chiens ont besoin d’un billet pour chien (CHF 10 l’aller simple, CHF 12 l’aller-retour), d’une carte journalière pour chien ou d’un passeport chien. Les chiens sont admis dans les restaurants lors des trajets réguliers, mais pas lors des croisières à thème. Les chiens guides d’aveugle sont toujours admis.
 
-**Puis-je emmener mon vélo sur le bateau ?**
+**Puis-je emmener mon vélo sur le bateau ?**
 Oui, s’il y a de la place. Un billet pour vélo coûte CHF 10 l’aller simple ou CHF 12 l’aller-retour. Les billets et abonnements vélo des CFF et des autres entreprises de transport suisses ne sont pas valables sur le lac des Quatre-Cantons. Les groupes de plus de cinq vélos doivent réserver à l’avance.
 
 ---

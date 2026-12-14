@@ -3,29 +3,29 @@ description: Horaire des bateaux du lac Léman : trajets CGN de Lausanne, Genè
 ---
 # Lac Léman : bateaux et horaires
 
-Ce guide présente les bateaux du lac Léman et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le Léman, ou lac Léman, est partagé entre la Suisse et la France, et ses bateaux relient Genève, Lausanne et la Riviera montreusienne aux localités riveraines des deux rives. Lacus réunit chaque débarcadère et chaque bateau de la CGN sur le lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac Léman et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le Léman, ou lac Léman, est partagé entre la Suisse et la France, et ses bateaux relient Genève, Lausanne et la Riviera montreusienne aux localités des deux rives. Lacus réunit tous les débarcadères et tous les bateaux de la CGN sur le lac dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
 Les bateaux qui circulent le long du Léman et d’une rive à l’autre sont exploités par une seule compagnie, la Compagnie Générale de Navigation sur le lac Léman (CGN). Sa flotte comprend huit bateaux à roues historiques de la Belle Époque. Les petits bateaux du port de Genève appartiennent à une compagnie distincte (voir plus bas).
 
-La CGN propose deux types de service. Les lignes lacustres sont les trajets plus longs le long des rives, surtout du printemps à l’automne. Les lignes CGN-Mobilité sont des liaisons courtes et fréquentes d’une rive à l’autre, qui circulent toute l’année :
+La CGN propose deux types de service. Les lignes touristiques sont les trajets plus longs le long des rives, surtout du printemps à l’automne. Les lignes CGN-Mobilité sont des liaisons courtes et fréquentes d’une rive à l’autre, qui circulent toute l’année :
 
 - N1 : Lausanne-Ouchy – Evian
 - N2 : Lausanne-Ouchy – Thonon
 - N3 : Nyon – Yvoire
-- N4 : Corsier – Bellevue, dans la partie genevoise du lac
+- N4 : Corsier – Bellevue, d’une rive à l’autre à l’extrémité genevoise du lac
 
 L’horaire change avec les saisons. Dans l’horaire 2026, les périodes sont les suivantes :
 
 | Période | Dates |
 |---|---|
-| Lignes lacustres tous les jours | 25 avril – 11 octobre 2026 |
+| Lignes touristiques tous les jours | 25 avril – 11 octobre 2026 |
 | Hiver | 12 octobre – 12 décembre 2026 |
 
-Les lignes lacustres se divisent en trois parties. À l’est, les bateaux relient Lausanne-Ouchy à Lutry, Cully, Vevey, Montreux, Chillon, Villeneuve, Le Bouveret et St-Gingolph. À l’ouest, les bateaux relient Genève à Nyon, Yvoire, Rolle et Morges, et certains continuent jusqu’à Lausanne-Ouchy. Une troisième ligne effectue des allers-retours de Genève Mont-Blanc le long de la rive jusqu’à Bellevue.
+Les lignes touristiques se répartissent en trois secteurs. À l’est, les bateaux relient Lausanne-Ouchy à Lutry, Cully, Vevey, Montreux, Chillon, Villeneuve, Le Bouveret et St-Gingolph. À l’ouest, les bateaux relient Genève à Nyon, Yvoire, Rolle et Morges, et certains continuent jusqu’à Lausanne-Ouchy. Une troisième ligne effectue des allers-retours de Genève Mont-Blanc le long de la rive jusqu’à Bellevue.
 
-À Genève, la plupart des bateaux partent du débarcadère du Mont-Blanc, sur le quai du Mont-Blanc ; quelques-uns utilisent Jardin-Anglais, sur la promenade du Lac, et Eaux-Vives. À Lausanne, le débarcadère se trouve à Ouchy, au bord du lac.
+À Genève, la plupart des bateaux partent du débarcadère du Mont-Blanc, sur le quai du Mont-Blanc ; quelques-uns partent du Jardin-Anglais, sur la promenade du Lac, et des Eaux-Vives. À Lausanne, le débarcadère se trouve à Ouchy, au bord du lac.
 
 Les Mouettes genevoises, les petits bateaux du port de Genève, sont une compagnie distincte. Elles exploitent toute l’année quatre lignes, M1 à M4, entre Molard, Pâquis, Eaux-Vives, Port Noir et De-Chateaubriand, et font partie de la communauté tarifaire genevoise unireso. Lacus les inclut : leurs débarcadères sont dans la même recherche que les bateaux de la CGN.
 
@@ -48,18 +48,18 @@ Le tableau montre les bateaux directs de deux jours de semaine ordinaires : le 
 | Vevey | Montreux | env. 25 min | env. 30 min | 5 | aucun |
 | Montreux | Chillon | env. 10 min | env. 10 min | 4 | aucun |
 
-Les lignes N1, N2 et N4 suivent le même horaire de semaine en été et en hiver : le premier bateau d’Ouchy à Evian part à 04:45 et le dernier à 21:45. N2 et N4 ne circulent que du lundi au vendredi, et N1 compte moins de bateaux le week-end. En hiver, les lignes lacustres ne circulent pas en semaine. Les dimanches d’hiver, des bateaux circulent entre Lausanne-Ouchy, Montreux et Le Bouveret, et un bateau fait l’aller-retour de Genève Mont-Blanc à Nyon.
+Les lignes N1, N2 et N4 suivent le même horaire de semaine en été et en hiver : le premier bateau d’Ouchy à Evian part à 04:45 et le dernier à 21:45. N2 et N4 ne circulent que du lundi au vendredi, et N1 compte moins de bateaux le week-end. En hiver, les lignes touristiques ne circulent pas en semaine. Les dimanches d’hiver, des bateaux circulent entre Lausanne-Ouchy, Montreux et Le Bouveret, et un bateau fait l’aller-retour de Genève Mont-Blanc à Nyon.
 
 [[search]]
 
 ## Combinaisons classiques
 
-- **Château de Chillon :** le château se trouve à environ 2 minutes à pied le long du lac depuis le débarcadère de Chillon. La CGN offre 15 % de réduction sur le billet d’entrée du château si vous le combinez avec un trajet en bateau.
-- **Lavaux :** le Lavaux Express, un petit train touristique qui parcourt les vignes, part du débarcadère de Lutry.
-- **Chaplin’s World :** depuis le débarcadère de Vevey, comptez environ 7 minutes à pied jusqu’à l’arrêt de bus Vevey, Poste, puis prenez le bus 212 jusqu’à l’arrêt Chaplin. La CGN offre 20 % de réduction sur le billet d’entrée combiné avec un trajet en bateau.
-- **Musée Olympique :** à environ 10 minutes à pied le long du lac depuis le débarcadère de Lausanne-Ouchy.
-- **Jet d’eau :** à environ 10 minutes à pied le long du lac depuis le débarcadère du Jardin-Anglais.
-- **La rive française :** Evian, Thonon, Yvoire et Nernier sont en France. Pour entrer en France, les citoyens suisses et de l’UE ont besoin d’une carte d’identité ou d’un passeport valable, et les autres voyageurs peuvent aussi avoir besoin d’un visa.
+- **Château de Chillon :** le château se trouve à environ 2 minutes à pied le long du lac depuis le débarcadère de Chillon. La CGN offre 15 % de réduction sur le billet d’entrée du château si vous le combinez avec un trajet en bateau.
+- **Lavaux :** le Lavaux Express, un petit train touristique qui parcourt les vignes, part du débarcadère de Lutry.
+- **Chaplin’s World :** depuis le débarcadère de Vevey, comptez environ 7 minutes à pied jusqu’à l’arrêt de bus Vevey, Poste, puis prenez le bus 212 jusqu’à l’arrêt Chaplin. La CGN offre 20 % de réduction sur le billet d’entrée combiné avec un trajet en bateau.
+- **Musée Olympique :** à environ 10 minutes à pied le long du lac depuis le débarcadère de Lausanne-Ouchy.
+- **Jet d’eau :** à environ 10 minutes à pied le long du lac depuis le débarcadère du Jardin-Anglais.
+- **La rive française :** Evian, Thonon, Yvoire et Nernier sont en France. Pour entrer en France, les citoyens suisses et de l’UE ont besoin d’une carte d’identité ou d’un passeport valable, et les autres voyageurs peuvent aussi avoir besoin d’un visa.
 
 ## Les bateaux
 
@@ -86,7 +86,7 @@ Sur les bateaux de la CGN, ces billets et abonnements sont valables, sauf lors d
 - Abonnement général (AG)
 - Swiss Travel Pass
 - Cartes journalières émises par les communes suisses
-- Carte Junior et Grandchild Card, pour les enfants de 6 à 16 ans
+- Carte Junior et Carte Petits-enfants, pour les enfants de 6 à 16 ans
 
 L’abonnement demi-tarif donne 50 % de réduction. Les enfants dès 6 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de tarif réduit pour les seniors ni pour les étudiants. Les abonnements régionaux de transports publics, comme Mobilis et unireso, ne sont pas valables sur les bateaux de la CGN.
 
@@ -98,7 +98,7 @@ Les bateaux ont une première et une deuxième classe. La première classe donne
 
 ## Croisières spéciales
 
-En plus de l’horaire, la CGN propose des croisières à thème, comme des soirées avec menu de fête au départ de Genève et des croisières « Flying Santa » au départ de Montreux à la fin de 2026.
+En plus de l’horaire, la CGN propose des croisières à thème, comme des soirées avec menu de fête au départ de Genève et des croisières « Flying Santa » au départ de Montreux fin 2026.
 
 ## Le lac en chiffres
 
@@ -110,7 +110,7 @@ En plus de l’horaire, la CGN propose des croisières à thème, comme des soir
 | Altitude du plan d’eau | 372 m au-dessus du niveau de la mer |
 
 - Il est partagé entre la Suisse et la France et compte parmi les plus grands lacs d’Europe occidentale.
-- Le Rhône y entre à l’extrémité est et quitte le lac à Genève.
+- Le Rhône s’y jette à l’extrémité est et en ressort à Genève.
 - Le château de Chillon se dresse sur un rocher au bord de l’eau, près de Montreux.
 
 ## Le lac Léman dans Lacus
@@ -121,31 +121,31 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de la CGN, la compagnie de navigation, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
 
-**Faut-il réserver à l’avance un trajet en bateau sur le lac Léman ?**
+**Faut-il réserver à l’avance un trajet en bateau sur le lac Léman ?**
 Non. Vous pouvez acheter votre billet à bord ou à un guichet, sans supplément. Les places ne sont pas numérotées : l’achat en ligne ne garantit donc pas une place.
 
-**Le bateau sur le lac Léman est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac Léman est-il compris dans le Swiss Travel Pass ?**
 Oui. La CGN accepte le Swiss Travel Pass sur tous ses trajets, sauf lors des événements.
 
-**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
+**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
 L’AG est valable sur tous les trajets de la CGN, sauf lors des événements. L’abonnement demi-tarif donne 50 % de réduction.
 
-**Les bateaux du lac Léman circulent-ils en hiver ?**
-Oui. Dans l’horaire d’hiver, à partir du 12 octobre 2026, les lignes N continuent de circuler : un jour de semaine en hiver, il y a 15 bateaux de Lausanne-Ouchy à Evian et 13 de Nyon à Yvoire. Les lignes lacustres plus longues ne circulent que le dimanche.
+**Les bateaux du lac Léman circulent-ils en hiver ?**
+Oui. Dans l’horaire d’hiver, à partir du 12 octobre 2026, les lignes N continuent de circuler : un jour de semaine en hiver, il y a 15 bateaux de Lausanne-Ouchy à Evian et 13 de Nyon à Yvoire. Les lignes touristiques, plus longues, ne circulent que le dimanche.
 
-**Combien de temps dure le trajet en bateau de Lausanne à Evian ?**
+**Combien de temps dure le trajet en bateau de Lausanne à Evian ?**
 Environ 35 minutes, sur la ligne N1. En semaine, il y a 15 bateaux par jour dans chaque sens, en été comme en hiver.
 
-**Faut-il un passeport pour le bateau vers Evian ou Yvoire ?**
+**Faut-il un passeport pour le bateau vers Evian ou Yvoire ?**
 Ces débarcadères sont en France. Les citoyens suisses et de l’UE ont besoin d’une carte d’identité ou d’un passeport valable, et les autres voyageurs peuvent aussi avoir besoin d’un visa.
 
-**Puis-je emmener mon chien sur le bateau ?**
+**Puis-je emmener mon chien sur le bateau ?**
 Oui. Les chiens ont en général besoin d’un billet demi-tarif de deuxième classe. Les petits chiens, de 30 cm au garrot au maximum, voyagent gratuitement dans un panier ou un sac.
 
-**Puis-je emmener mon vélo sur le bateau ?**
+**Puis-je emmener mon vélo sur le bateau ?**
 Oui, sur la plupart des trajets. Un billet pour vélo coûte CHF 15 et est valable toute la journée. Les bateaux prennent en général 10 vélos au maximum, et les vélos ne sont pas admis sur certaines croisières.
 
 ---

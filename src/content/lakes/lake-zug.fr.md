@@ -3,7 +3,7 @@ description: Bateaux sur le lac de Zoug : tours du lac de Zoug à Arth, durée 
 ---
 # Lac de Zoug : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Zoug et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zoug, Zugersee en allemand, se trouve en Suisse centrale, entre la ville de Zoug et le pied du Rigi, et ses bateaux relient Zoug à Cham, Walchwil, Immensee et Arth lors de tours du lac. Lacus réunit chaque débarcadère et chaque bateau de l’horaire officiel dans une seule recherche.
+Ce guide présente les bateaux du lac de Zoug et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zoug, Zugersee en allemand, se trouve en Suisse centrale, entre la ville de Zoug et le pied du Rigi, et ses bateaux relient Zoug à Cham, Walchwil, Immensee et Arth lors de tours du lac. Lacus réunit tous les débarcadères et tous les bateaux de l’horaire officiel dans une seule recherche.
 
 ## Comment fonctionnent les bateaux
 
@@ -44,9 +44,9 @@ Le dimanche en été, il y a davantage de bateaux : le dimanche 19 juillet 2026
 
 ## Combinaisons classiques
 
-- **Rigi :** la SGZ suggère de prendre le bateau jusqu’à Arth, puis le train pour monter au Rigi, et de redescendre à pied.
-- **Zugerberg :** on accède à la montagne qui domine Zoug par le funiculaire du Zugerberg, qui monte en huit minutes environ.
-- **Le tour du lac à vélo :** le tour du lac fait 42 km, et la SGZ suggère de raccourcir le parcours par un trajet en bateau. Un billet pour vélo coûte CHF 5 et est valable toute la journée.
+- **Rigi :** la SGZ suggère de prendre le bateau jusqu’à Arth, puis le train pour monter au Rigi, et de redescendre à pied.
+- **Zugerberg :** on accède à la montagne qui domine Zoug par le funiculaire du Zugerberg, qui monte en huit minutes environ.
+- **Le tour du lac à vélo :** le tour du lac fait 42 km, et la SGZ suggère de raccourcir le parcours par un trajet en bateau. Un billet pour vélo coûte CHF 5 et est valable toute la journée.
 
 ## Les bateaux
 
@@ -80,7 +80,7 @@ Il n’y a pas de tarif réduit sur les croisières spéciales.
 
 ## Croisières spéciales
 
-En plus de l’horaire, la SGZ propose des croisières spéciales toute l’année, y compris en hiver, quand aucun bateau régulier ne circule. Parmi les exemples récents de sa page d’événements figurent le Lightboat, une soirée Escape game, une soirée fondue chinoise, des buffets brunch du dimanche, un brunch avec le Père Noël et la croisière de la Saint-Sylvestre avec souper de gala. Elles partent de Zug Bahnhofsteg, et la plupart se terminent au débarcadère Zug Schützenmatt, à environ 350 m le long de la rive. Lacus présente ces croisières spéciales, avec leurs dates, leurs horaires et leurs prix, dans l’application.
+En plus de l’horaire, la SGZ propose des croisières spéciales toute l’année, y compris en hiver, quand aucun bateau régulier ne circule. Parmi les exemples récents présentés sur sa page d’événements figurent le Lightboat, une soirée Escape game, une soirée fondue chinoise, des brunchs en buffet le dimanche, un brunch de la Saint-Nicolas et la croisière de la Saint-Sylvestre avec souper de gala. Elles partent de Zug Bahnhofsteg, et la plupart se terminent au débarcadère Zug Schützenmatt, à environ 350 m le long de la rive. Lacus présente ces croisières spéciales, avec leurs dates, leurs horaires et leurs prix, dans l’application.
 
 ![Une tresse, le pain tressé du brunch suisse](photo:theme-brunch)
 
@@ -95,7 +95,7 @@ En plus de l’horaire, la SGZ propose des croisières spéciales toute l’ann�
 
 - Le lac s’étend sur trois cantons : Zoug, Schwytz et Lucerne.
 - Le Rigi s’élève directement depuis sa rive sud.
-- La Lorze entre dans le lac et en ressort.
+- La Lorze se jette dans le lac et en ressort.
 
 ## Le lac de Zoug dans Lacus
 
@@ -105,29 +105,29 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de la SGZ, la compagnie de navigation, en ligne ou à bord ; Lacus relie chaque trajet à la billetterie en ligne de la SGZ.
 
-**Les bateaux du lac de Zoug circulent-ils en hiver ?**
+**Les bateaux du lac de Zoug circulent-ils en hiver ?**
 Aucun bateau régulier ne circule en hiver. La saison 2026 va du 12 avril au 1er novembre. En hiver, la SGZ ne propose que des croisières spéciales, comme le Lightboat et la croisière de la Saint-Sylvestre.
 
-**Le bateau sur le lac de Zoug est-il compris dans le Swiss Travel Pass ?**
+**Le bateau sur le lac de Zoug est-il compris dans le Swiss Travel Pass ?**
 Oui. Selon Suisse Tourisme, la ligne Zoug–Arth est entièrement couverte par le Swiss Travel Pass et le Swiss Travel Pass Flex. Il n’y a pas de tarif réduit sur les croisières spéciales.
 
-**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
+**Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
 La SGZ accepte les deux sur les trajets réguliers : l’AG pour voyager gratuitement, et l’abonnement demi-tarif pour voyager à moitié prix, par exemple CHF 21.60 au lieu de CHF 43.20 pour le tour du lac.
 
-**Combien de temps dure le trajet en bateau de Zoug à Arth ?**
+**Combien de temps dure le trajet en bateau de Zoug à Arth ?**
 Environ 50 minutes avec le bateau de 09:45, qui passe par Walchwil. Les autres bateaux font le tour par Cham et mettent environ 1 h 15 min à 1 h 40 min.
 
-**Peut-on acheter un billet à bord ?**
+**Peut-on acheter un billet à bord ?**
 Oui. Les billets pour les trajets réguliers sont vendus à bord après le départ. La carte journalière transports publics et bateau n’est pas vendue à bord.
 
-**Puis-je emmener mon chien sur le bateau ?**
-Oui. Un chien paie un tarif forfaitaire de CHF 5, payable à bord, et les abonnements mensuels ou annuels pour chien sont acceptés. Les chiens jusqu’à 30 cm au garrot voyagent gratuitement dans un sac ou un panier. Les chiens doivent être tenus en laisse.
+**Puis-je emmener mon chien sur le bateau ?**
+Oui. Un chien paie un tarif forfaitaire de CHF 5, payable à bord, et les passeports chien mensuels ou annuels sont acceptés. Les chiens jusqu’à 30 cm au garrot voyagent gratuitement dans un sac ou un panier. Les chiens doivent être tenus en laisse.
 
-**Puis-je emmener mon vélo sur le bateau ?**
-Oui, s’il y a de la place. Un billet pour vélo coûte CHF 5 et est valable toute la journée, et les abonnements vélo nationaux et les cartes journalières vélo sont acceptés. Les groupes de plus de cinq vélos doivent s’annoncer la veille.
+**Puis-je emmener mon vélo sur le bateau ?**
+Oui, s’il y a de la place. Un billet pour vélo coûte CHF 5 et est valable toute la journée, et les abonnements vélo nationaux et les cartes journalières vélo sont acceptés. Les groupes de plus de cinq vélos sont priés de s’annoncer la veille.
 
 ---
 

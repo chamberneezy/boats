@@ -3,7 +3,7 @@ description: Battelli sul lago di Thun da Thun a Spiez e Interlaken West: durate
 ---
 # Lago di Thun: battelli e orari
 
-Questa guida spiega i battelli sul lago di Thun e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Thun, in tedesco Thunersee, si trova nell'Oberland bernese tra la città di Thun e Interlaken, e i suoi battelli di linea collegano le due località, con fermate lungo il percorso a Spiez, Oberhofen, alle grotte di San Beato e in altri villaggi sulla riva. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, dall'orario ufficiale.
+Questa guida presenta i battelli sul lago di Thun e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Thun, in tedesco Thunersee, si trova nell'Oberland bernese tra la città di Thun e Interlaken, e i suoi battelli di linea collegano le due località, con fermate lungo il percorso a Spiez, Oberhofen, alle grotte di San Beato e in altri villaggi sulla riva. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -20,7 +20,7 @@ Sul lago di Thun i battelli circolano tutto l'anno, ma l'orario cambia con le st
 | Inizio estate | 6 maggio – 11 giugno 2027 |
 | Estate | 12 giugno – 10 ottobre 2027 |
 
-A Thun i battelli partono dall'approdo accanto alla stazione ferroviaria, su un canale che porta al lago. All'altra estremità, l'approdo Interlaken West si trova vicino alla stazione di Interlaken West, alla fine di un canale navigabile lungo circa 2,75 km costruito negli anni 1890. A Spiez l'approdo è giù in riva al lago, a circa 15 minuti a piedi dalla stazione.
+A Thun i battelli partono dall'approdo accanto alla stazione ferroviaria, su un canale che porta al lago. All'altra estremità, l'approdo Interlaken West si trova vicino alla stazione di Interlaken West, alla fine di un canale navigabile lungo circa 2,75 km costruito negli anni Novanta dell'Ottocento. A Spiez l'approdo è giù in riva al lago, a circa 15 minuti a piedi dalla stazione.
 
 Interlaken ha due approdi su due laghi diversi. I battelli del lago di Thun usano Interlaken West. I battelli del lago di Brienz usano Interlaken Ost, all'altra estremità della città. Nessun battello circola tra i due laghi: tra Interlaken West e Interlaken Ost si prende il treno.
 
@@ -28,7 +28,7 @@ La linea principale percorre il lago in tutta la sua lunghezza, da Thun a Interl
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Le durate si riferiscono al giorno estivo. I battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Le durate si riferiscono al giorno estivo. I battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ In estate il primo battello da Thun a Interlaken West parte alle 08:40 e l'ultim
 ## Combinazioni classiche
 
 - **Grotte di San Beato:** l'approdo Beatushöhlen-Sundlauenen è la fermata per le grotte, dove un sentiero illuminato attraversa il mondo sotterraneo del massiccio del Niederhorn. La BLS vende un biglietto combinato con il battello e l'ingresso alle grotte.
-- **Niederhorn:** battello da Thun a Beatenbucht, poi su fino al Niederhorn. La BLS vende un biglietto combinato da Thun con battello, autobus e ferrovia di montagna, andata e ritorno.
+- **Niederhorn:** battello da Thun a Beatenbucht, poi si sale fino al Niederhorn. La BLS vende un biglietto combinato da Thun con battello, autobus e ferrovia di montagna, andata e ritorno.
 - **Castelli:** sulle rive del lago sorgono cinque castelli: Thun, Hünegg, Oberhofen, Schadau e Spiez. La BLS suggerisce di abbinarne la visita a una corsa in battello; il castello di Oberhofen sorge proprio in riva al lago.
 - **Sentiero lungo il lago Spiez–Faulensee:** cammina lungo la riva da Spiez a Faulensee, poi torna in battello. Da Faulensee a Thun ci vuole circa 1 ora.
 - **Lago di Brienz:** a Interlaken prendi il treno da Interlaken West a Interlaken Ost per i battelli del lago di Brienz. La carta giornaliera della BLS per i due laghi comprende quel treno.
@@ -57,7 +57,7 @@ In estate il primo battello da Thun a Interlaken West parte alle 08:40 e l'ultim
 
 La flotta della BLS sul lago di Thun conta otto battelli: il battello a vapore a ruote Blümlisalp, il battello a vapore a elica Spiez e le motonavi Berner Oberland, Stadt Thun, Bubenberg, Beatus, Schilthorn e Stockhorn.
 
-Il Blümlisalp è un battello a vapore a salone a due ponti della Belle Époque, costruito nel 1906 dalla Escher Wyss di Zurigo, per un massimo di 750 passeggeri. Dopo due decenni fuori servizio, è stato restaurato tra il 1989 e il 1992 con fondi raccolti in tutta la Svizzera dalla cooperativa Vaporama, ed è tornato sul lago il 22 maggio 1992. Circola nei mesi estivi. Nel piano d'impiego dei battelli pubblicato dalla BLS per il 2026, dal 9 maggio all'11 ottobre ha fatto un giro al giorno tra Thun e Interlaken West, con partenza da Thun alle 12:40 e da Interlaken West alle 15:10. La BLS precisa che il piano d'impiego può cambiare con breve preavviso.
+Il Blümlisalp è un piroscafo salone a due ponti della Belle Époque, costruito nel 1906 dalla Escher Wyss di Zurigo, per un massimo di 750 passeggeri. Dopo due decenni fuori servizio, è stato restaurato tra il 1989 e il 1992 con fondi raccolti in tutta la Svizzera dalla cooperativa Vaporama, ed è tornato sul lago il 22 maggio 1992. Circola nei mesi estivi. Nel piano d'impiego dei battelli pubblicato dalla BLS per il 2026, dal 9 maggio all'11 ottobre ha fatto un giro al giorno tra Thun e Interlaken West, con partenza da Thun alle 12:40 e da Interlaken West alle 15:10. La BLS precisa che il piano d'impiego può cambiare con breve preavviso.
 
 Lo Spiez, costruito nel 1901, è il battello a vapore più vecchio della flotta. Non fa corse di linea ed è attualmente fuori servizio.
 
@@ -73,7 +73,7 @@ Sui battelli di linea della BLS con questi biglietti e abbonamenti viaggi gratis
 - carte giornaliere per titolari dell'abbonamento metà-prezzo, carte giornaliere risparmio, carte giornaliere Comune e carte giornaliere per bambini
 - Berner Oberland Pass e Jungfrau Travel Pass
 - pass Eurail e Interrail, con la data inserita
-- Carta Junior e carta accompagnamento per bambini, per i bambini sotto i 16 anni che viaggiano con il titolare della carta
+- Carta Junior e Carta Bimbi accompagnati, per i bambini sotto i 16 anni che viaggiano con il titolare della carta
 
 L'abbonamento metà-prezzo dà il 50% di sconto. I bambini dai 6 ai 15 anni pagano metà prezzo e quelli sotto i 6 anni viaggiano gratis. Non ci sono sconti per gli anziani. Il Tell-Pass non vale. Con un abbonamento o un biglietto di seconda classe, per la prima classe serve un supplemento, che puoi comprare all'approdo o a bordo.
 

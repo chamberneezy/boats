@@ -24,7 +24,7 @@ Les bateaux partent de Murten/Morat. Dans l’horaire 2026, il y a deux types de
 - Un tour du lac : Murten/Morat, Praz, Môtier (Vully), Vallamand, Faoug et retour à Murten/Morat, en 1 heure 15 minutes
 - Par le canal de la Broye jusqu’à Neuchâtel, avec arrêts à Sugiez, Trois-Lacs et La Sauge, et pour certains bateaux à Praz et à Môtier (Vully)
 
-La Bielersee-Schifffahrts-Gesellschaft (BSG), qui exploite les bateaux du lac de Bienne, assure aussi un bateau par jour de Murten/Morat à Biel/Bienne, par le lac de Neuchâtel et le lac de Bienne, et un bateau au retour. La BSG l’appelle le trajet des trois lacs.
+La Bielersee-Schifffahrts-Gesellschaft (BSG), qui exploite les bateaux du lac de Bienne, assure aussi un bateau par jour de Murten/Morat à Biel/Bienne, par le lac de Neuchâtel et le lac de Bienne, et un bateau au retour. La BSG l’appelle la Croisière des Trois-Lacs.
 
 ## Trajets populaires
 
@@ -47,9 +47,9 @@ Le tour du lac se fait dans un seul sens : Praz est à 15 minutes de Murten/Mor
 
 ## Combinaisons classiques
 
-- **Le tour du lac :** au départ de Murten/Morat, le bateau s’arrête dans les villages du Vully et à Faoug, et vous ramène à Murten/Morat en 1 heure 15 minutes.
-- **Deux lacs :** le bateau de Murten/Morat remonte le canal de la Broye et rejoint Neuchâtel à travers le lac de Neuchâtel en environ 1 heure 40 minutes. L’horaire de la LNM les appelle ses croisières 2 lacs.
-- **Les trois lacs :** le trajet des trois lacs de la BSG relie Murten/Morat et Biel/Bienne par les canaux de la Broye et de la Thielle. Depuis Biel/Bienne, le trajet jusqu’à Morat dure environ 4 heures 10 minutes, et le bateau fait une pause de presque une heure à Morat avant de repartir vers Neuchâtel et Biel/Bienne.
+- **Le tour du lac :** au départ de Murten/Morat, le bateau s’arrête dans les villages du Vully et à Faoug, et vous ramène à Murten/Morat en 1 heure 15 minutes.
+- **Deux lacs :** le bateau de Murten/Morat emprunte le canal de la Broye et rejoint Neuchâtel à travers le lac de Neuchâtel en environ 1 heure 40 minutes. Dans l’horaire de la LNM, ces trajets figurent sous le nom de « croisières 2 lacs ».
+- **Les trois lacs :** la Croisière des Trois-Lacs de la BSG relie Murten/Morat et Biel/Bienne par les canaux de la Broye et de la Thielle. Depuis Biel/Bienne, le trajet jusqu’à Morat dure environ 4 heures 10 minutes, et le bateau fait une pause de presque une heure à Morat avant de repartir vers Neuchâtel et Biel/Bienne.
 
 ## Les bateaux
 
@@ -74,12 +74,12 @@ Les conditions de la LNM fixent ces règles pour ses bateaux de l’horaire :
 - L’abonnement général (AG) est valable.
 - Les enfants de moins de 6 ans voyagent gratuitement, et les enfants de 6 à 16 ans paient demi-tarif.
 - Avec la Carte Junior, les enfants de 6 à 16 ans voyagent gratuitement avec un parent.
-- Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction.
+- Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction.
 - Les billets en ligne sont vendus en 1re ou en 2e classe, pour un aller simple ou un aller-retour, et sont valables un jour.
 
 La LNM vend des billets en ligne, et elle a des guichets à Morat et à Neuchâtel. Une carte journalière famille pour deux adultes et jusqu’à quatre enfants coûte CHF 111 ; elle est vendue à bord et à ces guichets. Dès 65 ans, les seniors peuvent acheter une carte journalière à CHF 35 au lieu de CHF 72, valable uniquement le lundi et le vendredi.
 
-L’abonnement de saison 3 Lacs+ (Abonnement 3lacs+) est valable sur tous les bateaux de l’horaire de la LNM et de la BSG sur le lac de Morat, le lac de Neuchâtel, le lac de Bienne et l’Aar. Pour 2026, il coûtait CHF 189 avant le 2 mai et CHF 219 à partir du 2 mai.
+L’Abonnement 3 Lacs+, un abonnement de saison, est valable sur tous les bateaux de l’horaire de la LNM et de la BSG sur le lac de Morat, le lac de Neuchâtel, le lac de Bienne et l’Aar. Pour 2026, il coûtait CHF 189 avant le 2 mai et CHF 219 à partir du 2 mai.
 
 [[search]]
 
@@ -108,25 +108,25 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la LNM, l’exploitant des bateaux, en ligne sur son site ; Lacus relie chaque trajet à ce site.
 
-**Les bateaux du lac de Morat circulent-ils en hiver ?**
+**Les bateaux du lac de Morat circulent-ils en hiver ?**
 Non. En 2026, les bateaux réguliers circulent du 10 avril au 18 octobre : tous les jours du 19 juin au 27 septembre, et en dehors de cette période du vendredi au dimanche et les jours fériés.
 
-**Combien de temps dure le trajet en bateau de Morat à Neuchâtel ?**
+**Combien de temps dure le trajet en bateau de Morat à Neuchâtel ?**
 Environ 1 heure 40 minutes, par le canal de la Broye. En été 2026, il y a trois bateaux directs par jour dans chaque sens, et deux les jours de basse saison.
 
-**Combien de temps dure le tour du lac de Morat ?**
-1 heure 15 minutes de Murten/Morat à Murten/Morat, avec des arrêts à Praz, Môtier (Vully), Vallamand et Faoug.
+**Combien de temps dure le tour du lac de Morat ?**
+1 heure 15 minutes au départ de Murten/Morat, retour compris, avec des arrêts à Praz, Môtier (Vully), Vallamand et Faoug.
 
-**Peut-on aller en bateau de Morat à Biel/Bienne ?**
-Oui, avec le trajet des trois lacs de la BSG, un bateau par jour dans chaque sens en saison. Il passe par le lac de Neuchâtel et le lac de Bienne ; de Biel/Bienne à Morat, il dure environ 4 heures 10 minutes.
+**Peut-on aller en bateau de Morat à Biel/Bienne ?**
+Oui, avec la Croisière des Trois-Lacs de la BSG, un bateau par jour dans chaque sens en saison. Il passe par le lac de Neuchâtel et le lac de Bienne ; de Biel/Bienne à Morat, le trajet dure environ 4 heures 10 minutes.
 
-**L’abonnement général (AG) est-il valable sur les bateaux ?**
+**L’abonnement général (AG) est-il valable sur les bateaux ?**
 Oui, sur les bateaux de l’horaire de la LNM. Les enfants de moins de 6 ans voyagent gratuitement et les enfants de 6 à 16 ans paient demi-tarif.
 
-**Puis-je emmener mon vélo sur le bateau ?**
+**Puis-je emmener mon vélo sur le bateau ?**
 Oui, s’il y a de la place ; la LNM n’a aucune obligation de transporter les vélos. Vous chargez vous-même votre vélo. Cela coûte CHF 5 pour un arrêt, ou CHF 8 pour une carte journalière vélo (CHF 5 pour les enfants). Les vélos pliables et les vélos dans une housse voyagent gratuitement, et l’abonnement vélo des CFF est valable.
 
 ---

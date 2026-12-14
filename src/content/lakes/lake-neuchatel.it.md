@@ -19,7 +19,7 @@ I battelli circolano solo dalla primavera all'autunno. Per il 2026 i periodi son
 
 In inverno non ci sono battelli di linea della LNM. Il 19 ottobre 2026 le date della LNM per il 2027 non erano ancora sul suo sito.
 
-Sul lago di Neuchâtel, ogni linea dell'orario 2026 parte da Neuchâtel, il porto principale, o arriva lì:
+Sul lago di Neuchâtel, ogni linea dell'orario 2026 parte da Neuchâtel, il porto principale, o vi arriva:
 
 - Un giro attraverso il lago fino a Cudrefin e Portalban e ritorno a Neuchâtel
 - Lungo la sponda nord-occidentale fino ad Auvernier, Cortaillod, Bevaix ed Estavayer-le-Lac, con ritorno via Chevroux
@@ -28,11 +28,11 @@ Sul lago di Neuchâtel, ogni linea dell'orario 2026 parte da Neuchâtel, il port
 
 Il lago di Morat ha anche un suo giro da Murten/Morat, descritto nella guida del lago di Morat.
 
-La Bielersee-Schifffahrts-Gesellschaft (BSG), che gestisce i battelli sul lago di Bienne, fa anche un battello al giorno in ogni direzione tra Biel/Bienne, Neuchâtel e Murten/Morat. L'orario della LNM lo mostra accanto alle proprie corse.
+La Bielersee-Schifffahrts-Gesellschaft (BSG), che gestisce i battelli sul lago di Bienne, fa circolare anche un battello al giorno in ogni direzione tra Biel/Bienne, Neuchâtel e Murten/Morat. L'orario della LNM lo mostra accanto alle proprie corse.
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti della LNM in un normale giorno feriale d'estate, mercoledì 15 luglio 2026. I numeri sono battelli al giorno in una direzione. Mercoledì 18 novembre 2026, in inverno, non c'è nessun battello di linea, quindi la colonna dell'inverno dice nessuno.
+La tabella mostra i battelli diretti della LNM in un normale giorno feriale d'estate, mercoledì 15 luglio 2026. I numeri sono battelli al giorno in una direzione. Mercoledì 18 novembre 2026, in inverno, non c'è nessun battello di linea, quindi nella colonna dell'inverno figura «nessuno».
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ La tabella mostra i battelli diretti della LNM in un normale giorno feriale d'es
 | Neuchâtel | St. Petersinsel Nord | circa 1 h 35 min | circa 1 h 35 min | 1 | nessuno |
 | Neuchâtel | Biel/Bienne | circa 2 h 25 min | circa 2 h 25 min | 1 | nessuno |
 
-Il giro verso Cudrefin e Portalban si fa in un solo senso, quindi Cudrefin si raggiunge in 30 minuti all'andata e da Portalban si torna in 30 minuti. In estate l'unico battello per Estavayer-le-Lac parte da Neuchâtel alle 09:05 e l'unico battello per Biel/Bienne alle 11:40. Nei giorni di bassa stagione i battelli sono meno: due in ogni direzione tra Neuchâtel e Murten/Morat, e nessuno per Estavayer-le-Lac. Il battello giornaliero della BSG tra Biel/Bienne, Neuchâtel e Murten/Morat non è contato qui; in Lacus si trova nella ricerca del lago di Bienne.
+Il giro verso Cudrefin e Portalban si fa in un solo senso, quindi Cudrefin si raggiunge in 30 minuti all'andata e da Portalban si torna in 30 minuti. In estate l'unico battello per Estavayer-le-Lac parte da Neuchâtel alle 09:05 e l'unico battello per Biel/Bienne alle 11:40. Nei giorni di bassa stagione ci sono meno battelli: due in ogni direzione tra Neuchâtel e Murten/Morat, e nessuno per Estavayer-le-Lac. Il battello giornaliero della BSG tra Biel/Bienne, Neuchâtel e Murten/Morat non è contato qui; in Lacus si trova nella ricerca del lago di Bienne.
 
 [[search]]
 
@@ -75,7 +75,7 @@ Alcune corse hanno un ristorante a bordo, per cui si consiglia la prenotazione, 
 
 ## Biglietti e abbonamenti
 
-Le condizioni della LNM danno queste regole per i suoi battelli di linea:
+Le condizioni della LNM prevedono queste regole per i suoi battelli di linea:
 
 - L'abbonamento generale (AG) è valido.
 - I bambini sotto i 6 anni viaggiano gratis, quelli dai 6 ai 16 anni pagano metà prezzo.
@@ -83,7 +83,7 @@ Le condizioni della LNM danno queste regole per i suoi battelli di linea:
 - I gruppi di 10 o più persone hanno il 30% di sconto.
 - I biglietti online si vendono in prima o seconda classe, di sola andata o di andata e ritorno, e valgono per un giorno.
 
-La LNM vende i biglietti online. Le sue biglietterie sono a Neuchâtel e a Morat. Una carta giornaliera famiglia per due adulti e fino a quattro bambini costa CHF 111 e si vende a bordo e in quelle biglietterie. Dai 65 anni puoi comprare una carta giornaliera senior a CHF 35 invece di CHF 72, valida solo il lunedì e il venerdì.
+La LNM vende i biglietti online. Le sue biglietterie sono a Neuchâtel e a Morat. Una carta giornaliera famiglia per due adulti e fino a quattro bambini costa CHF 111 e si vende a bordo e in quelle biglietterie. Dai 65 anni puoi comprare una carta giornaliera a CHF 35 invece di CHF 72, valida solo il lunedì e il venerdì.
 
 L'abbonamento stagionale 3 Lakes+ (Abonnement 3lacs+) vale su tutti i battelli di linea della LNM e della BSG sul lago di Neuchâtel, sul lago di Morat, sul lago di Bienne e sull'Aar. Per il 2026 costava CHF 189 prima del 2 maggio e CHF 219 dal 2 maggio. Anche la carta giornaliera della BSG vale sui battelli della LNM.
 
@@ -112,27 +112,27 @@ Oltre all'orario, la LNM propone crociere speciali, molte da Neuchâtel e alcune
 
 Cerca corse tra due approdi qualsiasi della rete LNM, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Sono compresi gli approdi sul lago di Morat e quelli sul lago di Bienne serviti dalla LNM. Ogni risultato apre il sito della LNM quando vuoi comprare un biglietto. Lacus mostra il nome del battello di una corsa quando la compagnia lo pubblica; per il lago di Neuchâtel non lo fa ancora.
 
-Nell'app Lacus, gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della LNM con date e prezzi.
+Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della LNM con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né nient'altro. Il biglietto lo compri dalla LNM, la compagnia di navigazione, online sul suo sito; Lacus collega ogni corsa a quel sito.
+No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla LNM, la compagnia di navigazione, online sul suo sito; Lacus collega ogni corsa a quel sito.
 
 **I battelli sul lago di Neuchâtel circolano in inverno?**
 No. Nel 2026 i battelli di linea circolano dal 10 aprile al 18 ottobre, tutti i giorni dal 19 giugno al 27 settembre e, fuori da quel periodo, da venerdì a domenica e nei giorni festivi. Le crociere speciali della LNM, come la crociera fondue, continuano fino a dicembre.
 
-**Quanto dura il battello da Neuchâtel a Morat?**
+**Quanto dura la corsa in battello da Neuchâtel a Morat?**
 Circa 1 ora e 35 minuti, attraverso il canale della Broye. Nell'estate 2026 ci sono tre battelli diretti al giorno in ogni direzione, e due nei giorni di bassa stagione.
 
 **Posso andare in battello da Neuchâtel a Biel/Bienne?**
-Sì. Il battello diretto impiega circa 2 ore e 25 minuti e passa per il canale della Thielle e lungo il lago di Bienne. La LNM ne fa uno al giorno in ogni direzione, e la BSG un altro.
+Sì. Il battello diretto impiega circa 2 ore e 25 minuti e passa per il canale della Thielle e lungo il lago di Bienne. La LNM ne fa circolare uno al giorno in ogni direzione, e la BSG un altro.
 
 **L'abbonamento generale (AG) è valido sui battelli?**
 Sì, sui battelli di linea della LNM. I bambini sotto i 6 anni viaggiano gratis e quelli dai 6 ai 16 anni pagano metà prezzo.
 
 **Posso portare la bicicletta sul battello?**
-Sì, se c'è posto; non c'è l'obbligo di trasportare biciclette. La bicicletta la carichi tu. Costa CHF 5 per una fermata, o CHF 8 per una carta giornaliera bici (CHF 5 per i bambini). Le bici pieghevoli e le bici in una borsa viaggiano gratis, e l'abbonamento bici delle FFS è valido.
+Sì, se c'è posto; non c'è l'obbligo di trasportare biciclette. La bicicletta la carichi tu. Costa CHF 5 per una fermata, o CHF 8 per una carta giornaliera bici (CHF 5 per i bambini). Le bici pieghevoli e le bici imballate in una sacca viaggiano gratis, e il pass bici delle FFS è valido.
 
 **Devo prenotare un tavolo per il ristorante?**
 La LNM consiglia la prenotazione per i suoi ristoranti a bordo e chiede ai singoli viaggiatori di prenotare il tavolo online, per e-mail o per telefono.

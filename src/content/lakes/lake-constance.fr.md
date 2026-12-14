@@ -1,5 +1,5 @@
 ---
-description: Horaire des bateaux sur le lac de Constance : trajets entre Constance, Mainau, Meersburg, Lindau, Bregenz et Romanshorn, durées, été et hiver, billets et abonnements.
+description: Horaire des bateaux du lac de Constance : Constance, Mainau, Meersburg, Lindau, Bregenz et Romanshorn, durées, bateaux d’été et d’hiver, billets et abonnements.
 ---
 # Lac de Constance : bateaux et horaires
 
@@ -11,7 +11,7 @@ Plusieurs compagnies exploitent les bateaux, et elles travaillent ensemble au se
 
 - **Bodensee-Schiffsbetriebe (BSB)**, basée à Constance, en Allemagne, assure la plupart des trajets sur la rive allemande, de Constance et d’Überlingen jusqu’à Lindau et Bregenz, ainsi que sur l’Untersee entre Radolfzell et Reichenau. Sa flotte compte 14 bateaux.
 - **Vorarlberg Lines**, basée à Bregenz, en Autriche, assure des trajets de Bregenz le long de la rive allemande jusqu’à Meersburg, Mainau et Constance.
-- **Schweizerische Bodensee-Schifffahrt (SBS)**, basée à Romanshorn, dessert la rive suisse de Rorschach à Meersburg via Romanshorn et Kreuzlingen, ainsi que les lignes qui relient l’autre rive du lac, vers Lindau, Langenargen, Immenstaad et Hagnau.
+- **Schweizerische Bodensee-Schifffahrt (SBS)**, basée à Romanshorn, dessert la rive suisse de Rorschach à Meersburg via Romanshorn et Kreuzlingen, et exploite les lignes vers l’autre rive du lac : Lindau, Langenargen, Immenstaad et Hagnau.
 - La BSB et la SBS exploitent ensemble le **ferry pour voitures entre Friedrichshafen et Romanshorn**, qui prend aussi les piétons et les vélos.
 
 La BSB et Vorarlberg Lines indiquent leurs prix en euros, la SBS en francs suisses.
@@ -55,30 +55,30 @@ La dernière ligne correspond au ferry pour voitures, qui quitte Romanshorn tout
 
 ## Combinaisons classiques
 
-- **Mainau :** l’île aux fleurs a son propre débarcadère, desservi par des bateaux de Constance, de Meersburg et d’Unteruhldingen. De Pâques à octobre, la BSB vend des billets combinés comprenant le bateau aller et retour et l’entrée de l’île. Les vélos ne peuvent pas être emmenés à Mainau.
-- **Meersburg et Unteruhldingen :** les billets combinés de la BSB comprennent aussi le château de Meersburg (Burg Meersburg) et le musée des palafittes (Pfahlbauten) d’Unteruhldingen.
-- **Pfänder :** depuis Bregenz, les billets combinés de la BSB comprennent aussi la Pfänderbahn, le téléphérique qui monte au Pfänder.
-- **Passer la frontière :** le ferry et les bateaux de la SBS relient la Suisse à l’Allemagne et à l’Autriche. Pour tout trajet vers l’Allemagne ou l’Autriche, emportez un passeport ou une carte d’identité valable, aussi pour les enfants.
+- **Mainau :** l’île aux fleurs a son propre débarcadère, desservi par des bateaux de Constance, de Meersburg et d’Unteruhldingen. De Pâques à octobre, la BSB vend des billets combinés comprenant le bateau aller et retour et l’entrée de l’île. Les vélos ne peuvent pas être emmenés à Mainau.
+- **Meersburg et Unteruhldingen :** les billets combinés de la BSB comprennent aussi le château de Meersburg (Burg Meersburg) et le musée des palafittes (Pfahlbauten) d’Unteruhldingen.
+- **Pfänder :** depuis Bregenz, les billets combinés de la BSB comprennent aussi la Pfänderbahn, le téléphérique qui monte au Pfänder.
+- **Passer la frontière :** le ferry et les bateaux de la SBS relient la Suisse à l’Allemagne et à l’Autriche. Pour tout trajet vers l’Allemagne ou l’Autriche, emportez un passeport ou une carte d’identité valable, aussi pour les enfants.
 
 ## Les bateaux
 
-L’horaire imprimé de la VSU liste les bateaux de la BSB, de Vorarlberg Lines et de la SBS. Ceux de la BSB comprennent le Stuttgart, le München et l’Überlingen, chacun pour environ 1000 passagers, et le Graf Zeppelin, qui a un ascenseur entre ses ponts. Vorarlberg Lines exploite le Sonnenkönigin, le Vorarlberg et l’Austria, son plus grand bateau, pour 1200 passagers. Les bateaux de la SBS comprennent le St. Gallen, le Thurgau et le Zürich, qui ont une cuisine de bord et naviguent entre Meersburg, Kreuzlingen, Romanshorn, Rorschach et Lindau. La SBS possède aussi les ferries Romanshorn et Euregia.
+L’horaire imprimé de la VSU liste les bateaux de la BSB, de Vorarlberg Lines et de la SBS. Parmi ceux de la BSB figurent le Stuttgart, le München et l’Überlingen, d’une capacité d’environ 1000 passagers chacun, et le Graf Zeppelin, qui a un ascenseur entre ses ponts. Vorarlberg Lines exploite le Sonnenkönigin, le Vorarlberg et l’Austria, son plus grand bateau, pour 1200 passagers. Parmi les bateaux de la SBS figurent le St. Gallen, le Thurgau et le Zürich, qui ont une cuisine de bord et naviguent entre Meersburg, Kreuzlingen, Romanshorn, Rorschach et Lindau. La SBS possède aussi les ferries Romanshorn et Euregia.
 
 Les bateaux réguliers de l’horaire sont des bateaux à moteur. La BSB a remplacé ses derniers bateaux à vapeur par des bateaux à moteur en 1967. Le bateau à vapeur à roues Hohentwiel, lancé à Friedrichshafen le 11 janvier 1913, est le seul du lac. Il est exploité séparément par Historische Schifffahrt Bodensee, basée à Hard, en Autriche, pour ses propres excursions, hors horaire.
 
-La BSB ne publie pas quel bateau assure quel trajet, car les bateaux changent à court terme en raison de locations et pour des raisons d’exploitation.
+La BSB ne publie pas quel bateau assure quel trajet, car les bateaux sont changés à bref délai en raison d’affrètements et pour des raisons d’exploitation.
 
 ## Billets et abonnements
 
 Chaque compagnie vend ses propres billets, et il n’existe pas de tarif unique pour tout le lac.
 
-- **Bateaux allemands et autrichiens (BSB, Vorarlberg Lines) :** sur Constance–Bregenz et Constance–Überlingen, il existe des cartes journalières par zones qui permettent de monter et de descendre aussi souvent que vous le souhaitez pendant la journée. Les billets achetés en ligne sont valables toute la journée, pas seulement sur le bateau choisi. Les billets simple course sur ces lignes ne permettent pas d’interrompre le trajet.
-- **Bateaux suisses (SBS) :** la carte journalière SBS est valable sur toutes les lignes de la SBS, mais pas sur le ferry ni sur les trajets à thème.
-- **Enfants :** les enfants de moins de 6 ans voyagent gratuitement et ceux de 6 à 15 ans paient demi-tarif. La carte journalière pour enfants du lac de Constance couvre tous les enfants d’une famille qui voyagent avec un parent ou un grand-parent. Il n’y a pas de réductions pour les seniors.
+- **Bateaux allemands et autrichiens (BSB, Vorarlberg Lines) :** sur les lignes Constance–Bregenz et Constance–Überlingen, il existe des cartes journalières par zones qui permettent de monter et de descendre aussi souvent que vous le souhaitez pendant la journée. Les billets achetés en ligne sont valables toute la journée, pas seulement sur le bateau choisi. Les billets simple course sur ces lignes ne permettent pas d’interrompre le trajet.
+- **Bateaux suisses (SBS) :** la carte journalière SBS est valable sur toutes les lignes de la SBS, mais pas sur le ferry ni sur les trajets à thème.
+- **Enfants :** les enfants de moins de 6 ans voyagent gratuitement et ceux de 6 à 15 ans paient demi-tarif. La carte journalière pour enfants du lac de Constance (Bodensee-Kinderkarte) couvre tous les enfants d’une famille qui voyagent avec un parent ou un grand-parent. Il n’y a pas de réductions pour les seniors.
 
-Les abonnements suisses ne sont que partiellement valables. Les CFF classent le lac de Constance parmi les lacs où l’AG n’est « accepté que partiellement ». Selon la SBS, l’AG, l’AG d’un jour et les cartes journalières Commune donnent droit au voyage gratuit sur la rive suisse jusqu’à Kreuzlingen et sur le ferry, et à 50 % de réduction vers Mainau, Meersburg, Bregenz, Lindau, Wasserburg, Langenargen et sur les lignes vers Hagnau et Immenstaad. L’abonnement demi-tarif donne 50 % de réduction sur tous les bateaux de la SBS et sur le ferry. La Carte Junior est valable sur toutes les lignes de la SBS. L’AG et le demi-tarif ne sont pas valables sur les trajets à thème de la SBS.
+Les abonnements suisses ne sont que partiellement valables. Les CFF classent le lac de Constance parmi les lacs où l’AG est « accepté en partie ». Selon la SBS, l’AG, les cartes journalières CFF et les cartes journalières Commune donnent droit au voyage gratuit sur la rive suisse jusqu’à Kreuzlingen et sur le ferry, et à 50 % de réduction vers Mainau, Meersburg, Bregenz, Lindau, Wasserburg, Langenargen et sur les lignes vers Hagnau et Immenstaad. L’abonnement demi-tarif donne 50 % de réduction sur tous les bateaux de la SBS et sur le ferry. La Carte Junior est valable sur toutes les lignes de la SBS. L’AG et le demi-tarif ne sont pas valables sur les trajets à thème de la SBS.
 
-Abonnements régionaux : le Bodensee Ticket pour le train, le bus et le ferry donne droit au voyage gratuit sur le ferry et à 25 % de réduction sur les bateaux de la SBS. La VSU Saison-Card est un abonnement de saison pour tout le lac et le Rhin, sauf les deux ferries pour voitures. Le Deutschland-Ticket n’est valable ni sur les bateaux de la BSB, ni sur aucun bateau de la VSU, ni sur le ferry Friedrichshafen–Romanshorn.
+Abonnements régionaux : le Bodensee Ticket pour le train, le bus et le ferry donne droit au voyage gratuit sur le ferry et à 25 % de réduction sur les bateaux de la SBS. La VSU Saison-Card est un abonnement de saison pour tout le lac et le Rhin, sauf les deux ferries pour voitures. Le Deutschland-Ticket n’est valable ni sur les bateaux de la BSB, ni sur aucun bateau de la VSU, ni sur le ferry Friedrichshafen–Romanshorn.
 
 Vous pouvez acheter votre billet à bord. Sur les bateaux de la BSB, vous pouvez payer en espèces, et par carte seulement là où il y a du réseau mobile. Sur les bateaux de la SBS et au guichet de Romanshorn, vous pouvez aussi payer avec TWINT. La BSB vend des billets en ligne, et la SBS vend les billets du ferry et les trajets à thème dans sa boutique en ligne.
 
@@ -111,29 +111,29 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de l’exploitant des bateaux : en ligne auprès de la BSB (Bodensee-Schiffsbetriebe), ou à bord. Lacus relie chaque trajet à la page d’horaire de la BSB, où vous trouvez le trajet et achetez le billet ; le trajet n’y est pas prérempli.
 
-**Faut-il réserver à l’avance un trajet en bateau sur le lac de Constance ?**
+**Faut-il réserver à l’avance un trajet en bateau sur le lac de Constance ?**
 Non. Vous pouvez acheter votre billet à bord ou au débarcadère. Les places ne sont normalement pas réservées sur les bateaux réguliers. Les groupes de 10 personnes ou plus devraient s’annoncer à l’avance.
 
-**Le bateau est-il compris dans l’abonnement général (AG) ou l’abonnement demi-tarif ?**
-En partie. Selon la SBS, l’AG donne droit au voyage gratuit sur la rive suisse jusqu’à Kreuzlingen et sur le ferry Friedrichshafen–Romanshorn, et à 50 % de réduction sur les trajets vers Mainau, Meersburg, Lindau et Bregenz. L’abonnement demi-tarif donne 50 % de réduction sur les bateaux de la SBS et sur le ferry.
+**Le bateau est-il compris dans l’abonnement général (AG) ou l’abonnement demi-tarif ?**
+En partie. Selon la SBS, l’AG donne droit au voyage gratuit sur la rive suisse jusqu’à Kreuzlingen et sur le ferry Friedrichshafen–Romanshorn, et à 50 % de réduction sur les trajets vers Mainau, Meersburg, Lindau et Bregenz. L’abonnement demi-tarif donne 50 % de réduction sur les bateaux de la SBS et sur le ferry.
 
-**Les bateaux du lac de Constance circulent-ils en hiver ?**
+**Les bateaux du lac de Constance circulent-ils en hiver ?**
 Seul le ferry Friedrichshafen–Romanshorn circule toute l’année. En 2026, les bateaux réguliers se sont arrêtés le 18 octobre. Un jour de semaine en hiver, le ferry quitte Romanshorn 16 fois, toutes les heures de 05:22 à 20:22.
 
-**Combien de temps dure le trajet en bateau de Constance à Mainau ?**
+**Combien de temps dure le trajet en bateau de Constance à Mainau ?**
 Environ 30 minutes avec le bateau le plus rapide. En été 2026, il y avait 10 bateaux directs par jour ; six d’entre eux s’arrêtent à Meersburg en chemin et mettent environ 1 heure.
 
-**Combien de temps dure le trajet en bateau de Constance à Bregenz ?**
+**Combien de temps dure le trajet en bateau de Constance à Bregenz ?**
 Environ 3 h 40 min avec un bateau direct, qui s’arrête à des débarcadères tout le long de la rive allemande. En haute saison 2026, il y avait 2 bateaux directs par jour.
 
-**Faut-il un passeport ?**
+**Faut-il un passeport ?**
 Oui : pour tout trajet vers l’Allemagne ou l’Autriche, emportez un passeport ou une carte d’identité valable, aussi pour les enfants.
 
-**Puis-je emmener mon chien ou mon vélo sur le bateau ?**
-Les chiens voyagent gratuitement sur les bateaux réguliers de la BSB et de la SBS et sur le ferry, mais pas sur les trajets à thème. Les vélos ont besoin d’un billet vélo et sont pris s’il y a de la place ; ils ne peuvent pas être emmenés à Mainau.
+**Puis-je emmener mon chien ou mon vélo sur le bateau ?**
+Les chiens voyagent gratuitement sur les bateaux réguliers de la BSB et de la SBS et sur le ferry, mais pas sur les trajets à thème. Les vélos nécessitent un billet vélo et sont acceptés s’il y a de la place ; ils ne peuvent pas être emmenés à Mainau.
 
 ---
 

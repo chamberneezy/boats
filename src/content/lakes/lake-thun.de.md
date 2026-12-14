@@ -1,13 +1,13 @@
 ---
-description: Schifffahrt auf dem Thunersee von Thun nach Spiez und Interlaken West: Fahrzeiten, Schiffe pro Tag im Sommer und Winter, der Dampfer Blümlisalp, Billette und Pässe.
+description: Schifffahrt auf dem Thunersee von Thun nach Spiez und Interlaken West: Fahrzeiten, Schiffe pro Tag im Sommer und Winter, Dampfer Blümlisalp, Billette und Pässe.
 ---
 # Thunersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Thunersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Thunersee liegt im Berner Oberland zwischen der Stadt Thun und Interlaken. Seine Kursschiffe verbinden die beiden und halten unterwegs in Spiez, in Oberhofen, bei den St. Beatus-Höhlen und in weiteren Dörfern am Ufer. Lacus bringt jede Anlegestelle und jedes Schiff des Sees in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Thunersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Thunersee liegt im Berner Oberland zwischen der Stadt Thun und Interlaken. Seine Kursschiffe verbinden die beiden und halten unterwegs in Spiez, in Oberhofen, bei den St. Beatus-Höhlen und in weiteren Dörfern am Ufer. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
-Alle Kursschiffe auf dem Thunersee fährt die BLS Schifffahrt AG, die auch die Schiffe auf dem Brienzersee fährt. Die BLS betreibt die Schiffe auf beiden Seen seit 1913. Ihre Flotte auf dem Thunersee zählt acht Schiffe, darunter den Raddampfer Blümlisalp.
+Alle Kursschiffe auf dem Thunersee werden von der BLS Schifffahrt AG betrieben, die auch die Schiffe auf dem Brienzersee betreibt. Die BLS betreibt die Schiffe auf beiden Seen seit 1913. Ihre Flotte auf dem Thunersee zählt acht Schiffe, darunter den Raddampfer Blümlisalp.
 
 Die Schiffe fahren auf dem Thunersee das ganze Jahr, aber der Fahrplan wechselt mit den Jahreszeiten. Für 2026–27 gelten diese Perioden:
 
@@ -92,7 +92,7 @@ Billette kaufen Sie an Bord, vom Frühling bis in den Herbst an den Billettschal
 | Grösste Tiefe | 217 m |
 | Höhe des Seespiegels | 558 m ü. M. |
 
-- Die Aare fliesst aus dem Brienzersee in den See und verlässt ihn bei Thun.
+- Die Aare fliesst aus dem Brienzersee in den Thunersee und verlässt ihn bei Thun.
 - Der See liegt ganz im Kanton Bern, am Fuss der Berner Alpen.
 - Thun und Spiez sind seine wichtigsten Orte.
 
@@ -123,8 +123,8 @@ Etwa 2 h 10 min von Thun nach Interlaken West, mit Halten an Stegen unterwegs. I
 Die Schiffe auf dem Thunersee enden in Interlaken West, die Schiffe auf dem Brienzersee beginnen in Interlaken Ost. Zwischen den beiden Bahnhöfen nehmen Sie den Zug. Die Tageskarte der BLS für beide Seen enthält ihn.
 
 **Darf ich meinen Hund oder mein Velo aufs Schiff mitnehmen?**
-Ja. Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Korb oder einer Tasche gratis. Andere Hunde brauchen ein Hundebillett zum halben Preis der 2. Klasse, höchstens CHF 15 für einen Tag; die Hunde-Tageskarte der SBB und das Hunde-GA gelten auch. Hunde dürfen ins Schiffsinnere und in die Restaurants. Velos fahren mit, wenn Platz ist, ebenfalls zum halben Preis und für höchstens CHF 15 pro Tag; Velo-Tageskarten der SBB und Velo-Jahrespässe gelten. Veloplätze lassen sich nicht reservieren.
+Ja. Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Korb oder einer Tasche gratis. Andere Hunde brauchen ein Hundebillett zum halben Preis der 2. Klasse, höchstens CHF 15 für einen Tag; die Hunde-Tageskarte der SBB und das Hunde-GA gelten auch. Hunde dürfen ins Schiffsinnere und in die Restaurants. Velos fahren mit, wenn Platz ist, ebenfalls zum halben Preis und für höchstens CHF 15 pro Tag; Velo-Tageskarten und Velo-Pässe der SBB gelten. Veloplätze lassen sich nicht reservieren.
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

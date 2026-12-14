@@ -1,13 +1,13 @@
 ---
-description: Schifffahrt auf dem Brienzersee ab Interlaken Ost nach Iseltwald, Giessbach und Brienz: Fahrzeiten, Schiffe pro Tag, Saison April bis Dezember, Billette und Pässe.
+description: Schifffahrt auf dem Brienzersee ab Interlaken Ost nach Iseltwald, Giessbach und Brienz: Fahrzeiten, Schiffe pro Tag, Saison April–Dezember, Billette und Pässe.
 ---
 # Brienzersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Brienzersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und in der Nachsaison fahren und welche Billette und Pässe gelten. Der Brienzersee ist ein türkisfarbener Bergsee im Berner Oberland zwischen Interlaken und dem Dorf Brienz. Seine Schiffe verbinden die beiden mit Dörfern am Ufer und mit den Giessbachfällen. Anders als auf dem Thunersee fahren hier mitten im Winter keine Schiffe. Lacus bringt jede Anlegestelle und jedes Schiff des Sees in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Brienzersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und in der Nachsaison fahren und welche Billette und Pässe gelten. Der Brienzersee ist ein türkisfarbener Bergsee im Berner Oberland zwischen Interlaken und dem Dorf Brienz. Seine Schiffe verbinden die beiden mit Dörfern am Ufer und mit den Giessbachfällen. Anders als auf dem Thunersee fahren hier mitten im Winter keine Schiffe. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
-Alle Kursschiffe auf dem Brienzersee fährt die BLS Schifffahrt AG, die auch die Schiffe auf dem Thunersee fährt. Seit 1839 verbinden Schiffe Interlaken und Brienz, und seit 1913 betreibt sie die BLS. Ihre Flotte auf dem Brienzersee zählt vier Schiffe, darunter den Raddampfer Lötschberg.
+Alle Kursschiffe auf dem Brienzersee werden von der BLS Schifffahrt AG betrieben, die auch die Schiffe auf dem Thunersee betreibt. Seit 1839 verbinden Schiffe Interlaken und Brienz, und seit 1913 betreibt sie die BLS. Ihre Flotte auf dem Brienzersee zählt vier Schiffe, darunter den Raddampfer Lötschberg.
 
 Die Schiffe fahren vom Frühling bis Anfang Dezember: vom 3. April bis 6. Dezember 2026 und vom 26. März bis 5. Dezember 2027. Für 2026–27 gelten diese Perioden:
 
@@ -24,7 +24,7 @@ Die Stege in Interlaken Ost und Brienz liegen wenige Gehminuten von den gleichna
 
 Interlaken hat zwei Stege an zwei verschiedenen Seen. Die Schiffe auf dem Brienzersee nutzen Interlaken Ost, die Schiffe auf dem Thunersee Interlaken West am anderen Ende des Orts. Zwischen den beiden Seen fährt kein Schiff: Zwischen Interlaken Ost und Interlaken West nehmen Sie den Zug.
 
-Es gibt eine Strecke, über den ganzen See von Interlaken Ost nach Brienz, in etwa 1 h 15 min. Die Schiffe halten in Bönigen, Iseltwald und Giessbach, einige auch in Ringgenberg, Niederried oder Oberried am Brienzersee; nicht jedes Schiff hält also an jedem Steg.
+Es gibt nur eine Strecke, über den ganzen See von Interlaken Ost nach Brienz, in etwa 1 h 15 min. Die Schiffe halten in Bönigen, Iseltwald und Giessbach, einige auch in Ringgenberg, Niederried oder Oberried am Brienzersee; nicht jedes Schiff hält also an jedem Steg.
 
 ## Beliebte Fahrten
 
@@ -47,7 +47,7 @@ Im Sommer fährt das erste Schiff von Interlaken Ost nach Brienz um 09:07, das l
 ## Klassische Kombinationen
 
 - **Giessbachfälle:** Die Fälle stürzen über mehr als 500 m die Felswand hinunter in den See. Vom Steg Giessbach führt ein Weg hinauf zu den Fällen und unter ihnen hindurch, und die 1879 eröffnete Giessbachbahn fährt vom Steg zum Grandhotel Giessbach, etwa 100 m über dem See. Die BLS nennt sie die älteste Standseilbahn Europas. Die BLS verkauft auch ein Kombibillett mit Schiff und Mittagessen im Hotel.
-- **Zu Fuss von Iseltwald nach Giessbach:** ein Uferweg durch den Wald, etwa anderthalb Stunden, und für den anderen Weg das Schiff. Der Steg von Iseltwald wurde durch die koreanische Serie «Crash Landing on You» bekannt.
+- **Zu Fuss von Iseltwald nach Giessbach:** ein Uferweg durch den Wald, etwa anderthalb Stunden, und für die andere Richtung das Schiff. Der Steg von Iseltwald wurde durch die koreanische Serie «Crash Landing on You» bekannt.
 - **Brienz Rothorn:** Von Brienz fährt die älteste Dampf-Zahnradbahn der Schweiz aufs Rothorn.
 - **Schiff und Zug:** mit dem Schiff von Interlaken Ost nach Brienz, etwa 1 h 15 min, und mit dem Zug zurück nach Interlaken Ost, etwa 20 Minuten. Eine Rundfahrt mit dem Schiff dauert etwa 3 Stunden, mit 20 Minuten Aufenthalt in Brienz.
 - **Thunersee:** In Interlaken nehmen Sie den Zug von Interlaken Ost nach Interlaken West zu den Schiffen auf dem Thunersee. Die Tageskarte der BLS für beide Seen enthält diesen Zug.
@@ -56,9 +56,9 @@ Im Sommer fährt das erste Schiff von Interlaken Ost nach Brienz um 09:07, das l
 
 Die Flotte der BLS auf dem Brienzersee zählt vier Schiffe: den Raddampfer Lötschberg und die Motorschiffe Brienz, Jungfrau und Interlaken.
 
-Die Lötschberg ist ein Salondampfer aus der Belle Époque, 1914 von Escher Wyss in Zürich gebaut, für bis zu 800 Passagiere. Sie kam 1914 in Dienst, wurde aber schon nach neun Tagen stillgelegt, als der Erste Weltkrieg ausbrach. Ihre Restaurierung 2000/01 erhielt 2008 den ICOMOS Special Award. Sie fährt in den Sommermonaten. Im veröffentlichten Schiffseinsatz der BLS für 2026 fuhr sie vom 23. Mai bis 27. September jeden Tag ausser montags und dienstags zwei Rundfahrten pro Tag, ab Interlaken Ost um 11:07 und 14:07 und ab Brienz um 12:40 und 15:40, dazu das Abendschiff am Samstag. Die BLS weist darauf hin, dass sich der Schiffseinsatz kurzfristig ändern kann.
+Die Lötschberg ist ein Salondampfer aus der Belle Époque, 1914 von Escher Wyss in Zürich gebaut, für bis zu 800 Passagiere. Sie kam 1914 in Dienst, wurde aber schon nach neun Tagen stillgelegt, als der Erste Weltkrieg ausbrach. Ihre Restaurierung 2000/01 erhielt 2008 den ICOMOS Special Award. Sie fährt in den Sommermonaten. Im veröffentlichten Schiffseinsatz der BLS für 2026 fuhr sie vom 23. Mai bis 27. September täglich ausser montags und dienstags zwei Rundfahrten, ab Interlaken Ost um 11:07 und 14:07 und ab Brienz um 12:40 und 15:40, dazu das Abendschiff am Samstag. Die BLS weist darauf hin, dass sich der Schiffseinsatz kurzfristig ändern kann.
 
-Alle Schiffe der BLS ausser der Interlaken, dem kleinsten, sind rollstuhlgängig, mit stufenlosem Zugang zu den Aussendecks und den Restaurants der 2. Klasse und mit einem rollstuhlgängigen WC.
+Alle Schiffe der BLS ausser der Interlaken, dem kleinsten Schiff, sind rollstuhlgängig, mit stufenlosem Zugang zu den Aussendecks und den Restaurants der 2. Klasse und mit einem rollstuhlgängigen WC.
 
 ## Billette und Pässe
 
@@ -90,7 +90,7 @@ Billette kaufen Sie an Bord, vom Frühling bis in den Herbst an den Billettschal
 | Höhe des Seespiegels | 564 m ü. M. |
 
 - Für seine Grösse ist er sehr tief: 260 m an der tiefsten Stelle.
-- Flüsse aus den Gletschern tragen feines Gesteinsmehl in den See, das dem Wasser seine türkise Farbe gibt.
+- Flüsse aus den Gletschern tragen feines Gesteinsmehl in den See, das dem Wasser seine Türkisfarbe gibt.
 - Die Giessbachfälle stürzen an seinem Südufer zum See hinunter.
 
 ## Der Brienzersee in Lacus
@@ -123,8 +123,8 @@ Fahren Sie mit dem Schiff zum Steg Giessbach: etwa 1 Stunde ab Interlaken Ost od
 Interlaken Ost. Interlaken West ist der Steg für den Thunersee. Zwischen den beiden Bahnhöfen nehmen Sie den Zug; die Tageskarte der BLS für beide Seen enthält ihn.
 
 **Darf ich meinen Hund oder mein Velo aufs Schiff mitnehmen?**
-Ja. Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Korb oder einer Tasche gratis. Andere Hunde brauchen ein Hundebillett zum halben Preis der 2. Klasse, höchstens CHF 15 für einen Tag; die Hunde-Tageskarte der SBB und das Hunde-GA gelten auch. Hunde dürfen ins Schiffsinnere und in die Restaurants. Velos fahren mit, wenn Platz ist, ebenfalls zum halben Preis und für höchstens CHF 15 pro Tag; Velo-Tageskarten der SBB und Velo-Jahrespässe gelten. Veloplätze lassen sich nicht reservieren.
+Ja. Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Korb oder einer Tasche gratis. Andere Hunde brauchen ein Hundebillett zum halben Preis der 2. Klasse, höchstens CHF 15 für einen Tag; die Hunde-Tageskarte der SBB und das Hunde-GA gelten auch. Hunde dürfen ins Schiffsinnere und in die Restaurants. Velos fahren mit, wenn Platz ist, ebenfalls zum halben Preis und für höchstens CHF 15 pro Tag; Velo-Tageskarten und Velo-Pässe der SBB gelten. Veloplätze lassen sich nicht reservieren.
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

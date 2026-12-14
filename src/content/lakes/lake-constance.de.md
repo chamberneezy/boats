@@ -9,7 +9,7 @@ Dieser Reiseführer erklärt die Schifffahrt auf dem Bodensee und ihren Fahrplan
 
 Mehrere Unternehmen fahren die Schiffe. Sie arbeiten als VSU zusammen, die Vereinigten Schifffahrtsunternehmen für den Bodensee und Rhein:
 
-- **Bodensee-Schiffsbetriebe (BSB)** mit Sitz in Konstanz, Deutschland, fahren die meisten Fahrten am deutschen Ufer, von Konstanz und Überlingen bis Lindau und Bregenz, und auf dem Untersee zwischen Radolfzell und Reichenau. Ihre Flotte umfasst 14 Schiffe.
+- **Bodensee-Schiffsbetriebe (BSB)** mit Sitz in Konstanz, Deutschland, betreiben die meisten Kurse am deutschen Ufer, von Konstanz und Überlingen bis Lindau und Bregenz, und auf dem Untersee zwischen Radolfzell und Reichenau. Ihre Flotte umfasst 14 Schiffe.
 - **Vorarlberg Lines** mit Sitz in Bregenz, Österreich, fährt von Bregenz dem deutschen Ufer entlang nach Meersburg, Mainau und Konstanz.
 - **Schweizerische Bodensee-Schifffahrt (SBS)** mit Sitz in Romanshorn fährt am Schweizer Ufer von Rorschach über Romanshorn und Kreuzlingen nach Meersburg und quer über den See nach Lindau, Langenargen, Immenstaad und Hagnau.
 - BSB und SBS betreiben gemeinsam die **Autofähre zwischen Friedrichshafen und Romanshorn**, die auch Fussgänger und Velos mitnimmt.
@@ -64,21 +64,21 @@ Die letzte Zeile ist die Autofähre. Sie fährt an Wochentagen im Sommer wie im 
 
 Der gedruckte Fahrplan der VSU führt die Schiffe der BSB, von Vorarlberg Lines und der SBS auf. Zu den Schiffen der BSB gehören die Stuttgart, die München und die Überlingen für je etwa 1000 Fahrgäste sowie die Graf Zeppelin, die einen Lift zwischen den Decks hat. Vorarlberg Lines fährt die Sonnenkönigin, die Vorarlberg und die Austria, ihr grösstes Schiff, für 1200 Fahrgäste. Zu den Schiffen der SBS gehören die St. Gallen, die Thurgau und die Zürich, die eine Bordküche haben und zwischen Meersburg, Kreuzlingen, Romanshorn, Rorschach und Lindau fahren. Der SBS gehören zudem die Fähren Romanshorn und Euregia.
 
-Die Kursschiffe sind Motorschiffe. Die BSB ersetzten ihre letzten Dampfer 1967 durch Motorschiffe. Der Raddampfer Hohentwiel, der am 11. Januar 1913 in Friedrichshafen vom Stapel lief, ist der einzige auf dem See. Er wird separat von der Historischen Schifffahrt Bodensee mit Sitz in Hard, Österreich, für eigene Ausflugsfahrten betrieben, nicht im Fahrplan.
+Die Kursschiffe sind Motorschiffe. Die BSB ersetzten ihre letzten Dampfer 1967 durch Motorschiffe. Der Raddampfer Hohentwiel, der am 11. Januar 1913 in Friedrichshafen vom Stapel lief, ist der einzige auf dem See. Er wird separat von der Historischen Schifffahrt Bodensee mit Sitz in Hard, Österreich, für eigene Ausflugsfahrten betrieben und fährt nicht im Fahrplan.
 
-Die BSB veröffentlichen nicht, welches Schiff welche Fahrt fährt, weil die Schiffe wegen Charterfahrten und aus betrieblichen Gründen kurzfristig wechseln.
+Die BSB veröffentlichen nicht, welches Schiff auf welcher Fahrt eingesetzt wird, weil die Schiffe wegen Charterfahrten und aus betrieblichen Gründen kurzfristig wechseln.
 
 ## Billette und Pässe
 
 Jedes Unternehmen verkauft seine eigenen Billette, einen gemeinsamen Tarif für den ganzen See gibt es nicht.
 
-- **Deutsche und österreichische Schiffe (BSB, Vorarlberg Lines):** Auf Konstanz–Bregenz und Konstanz–Überlingen gibt es Zonen-Tagestickets, mit denen Sie am selben Tag beliebig oft ein- und aussteigen können. Online gekaufte Billette gelten den ganzen Tag, nicht nur auf dem gewählten Schiff. Einzelbillette auf diesen Strecken erlauben keine Fahrtunterbrechung.
+- **Deutsche und österreichische Schiffe (BSB, Vorarlberg Lines):** Auf den Strecken Konstanz–Bregenz und Konstanz–Überlingen gibt es Zonen-Tagestickets, mit denen Sie am selben Tag beliebig oft ein- und aussteigen können. Online gekaufte Billette gelten den ganzen Tag, nicht nur auf dem gewählten Schiff. Einzelbillette auf diesen Strecken erlauben keine Fahrtunterbrechung.
 - **Schweizer Schiffe (SBS):** Die SBS-Tageskarte gilt auf allen Strecken der SBS, aber nicht auf der Fähre und nicht auf Themenfahrten.
-- **Kinder:** Kinder unter 6 fahren gratis, Kinder von 6 bis 15 zahlen den halben Preis. Mit der Bodensee-Kinderkarte fahren alle Kinder einer Familie in Begleitung eines Elternteils oder Grosselternteils. Ermässigungen für Seniorinnen und Senioren gibt es nicht.
+- **Kinder:** Kinder unter 6 fahren gratis, Kinder von 6 bis 15 zahlen den halben Preis. Die Bodensee-Kinderkarte gilt für alle Kinder einer Familie, die mit einem Elternteil oder Grosselternteil reisen. Ermässigungen für Seniorinnen und Senioren gibt es nicht.
 
-Schweizer Abonnemente gelten nur teilweise. Die SBB führen den Bodensee unter den Seen, auf denen das GA «nur teilweise anerkannt» wird. Laut SBS gelten GA, Tages-GA und Tageskarte Gemeinde für die Gratisfahrt am Schweizer Ufer bis Kreuzlingen und auf der Fähre und geben 50 % Ermässigung nach Mainau, Meersburg, Bregenz, Lindau, Wasserburg, Langenargen und auf den Strecken nach Hagnau und Immenstaad. Das Halbtax gibt 50 % Ermässigung auf allen Schiffen der SBS und auf der Fähre. Die Junior-Karte gilt auf allen Strecken der SBS. GA und Halbtax gelten nicht auf Themenfahrten der SBS.
+Schweizer Abonnemente gelten nur teilweise. Die SBB zählen den Bodensee zu den Seen, auf denen das GA «nur teilweise akzeptiert» wird. Laut SBS berechtigen GA, Tages-GA und Tageskarte Gemeinde zur Gratisfahrt am Schweizer Ufer bis Kreuzlingen und auf der Fähre und geben 50 % Ermässigung nach Mainau, Meersburg, Bregenz, Lindau, Wasserburg, Langenargen und auf den Strecken nach Hagnau und Immenstaad. Das Halbtax gibt 50 % Ermässigung auf allen Schiffen der SBS und auf der Fähre. Die Junior-Karte gilt auf allen Strecken der SBS. GA und Halbtax gelten nicht auf Themenfahrten der SBS.
 
-Regionale Pässe: Das Bodensee Ticket für Bahn, Bus und Fähre gilt für die Gratisfahrt auf der Fähre und gibt 25 % Ermässigung auf die Schiffe der SBS. Die VSU Saison-Card ist ein Saisonabonnement für den ganzen See und den Rhein, ausser für die beiden Autofähren. Das Deutschland-Ticket gilt nicht auf den Schiffen der BSB, auf keinem Schiff der VSU und nicht auf der Fähre Friedrichshafen–Romanshorn.
+Regionale Pässe: Das Bodensee Ticket für Bahn, Bus und Fähre berechtigt zur Gratisfahrt auf der Fähre und gibt 25 % Ermässigung auf die Schiffe der SBS. Die VSU Saison-Card ist ein Saisonabonnement für den ganzen See und den Rhein, ausser für die beiden Autofähren. Das Deutschland-Ticket gilt weder auf den Schiffen der BSB noch auf anderen Schiffen der VSU noch auf der Fähre Friedrichshafen–Romanshorn.
 
 Billette können Sie an Bord kaufen. Auf den Schiffen der BSB zahlen Sie bar, mit Karte nur, wo es Mobilfunkempfang gibt. Auf den Schiffen der SBS und am Schalter in Romanshorn können Sie auch mit TWINT zahlen. Die BSB verkaufen Billette online, die SBS verkauft Fährbillette und Themenfahrten in ihrem Onlineshop.
 
@@ -86,9 +86,9 @@ Billette können Sie an Bord kaufen. Auf den Schiffen der BSB zahlen Sie bar, mi
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet Vorarlberg Lines Sonderfahrten an, etwa Brunches, Dinners und Silvesterabende. Beispiele aus jüngster Zeit sind die Fondue-Fahrt, der Weihnachtsbrunch, das Nikolausschiff, die Silvestergala auf der MS Sonnenkönigin und die ABBA-Dinnershow auf dem Bodensee. Lacus zeigt die Sonderfahrten von Vorarlberg Lines mit Daten und Preisen in der App.
+Neben dem Fahrplan bietet Vorarlberg Lines Sonderfahrten an, etwa Brunches, Dinners und Silvesterabende. Beispiele aus jüngster Zeit sind das Fondue-Schiff, der Weihnachts-Brunch, das Nikolaus-Schiff, die Silvestergala auf der MS Sonnenkönigin und die ABBA Dinner Show auf dem Bodensee. Lacus zeigt die Sonderfahrten von Vorarlberg Lines mit Daten und Preisen in der App.
 
-![Ein Käsefondue, wie es auf den Fondue-Fahrten serviert wird](photo:theme-fondue)
+![Ein Käsefondue, wie es auf den Fondue-Schiffen serviert wird](photo:theme-fondue)
 
 ## Der See in Zahlen
 
@@ -105,7 +105,7 @@ Neben dem Fahrplan bietet Vorarlberg Lines Sonderfahrten an, etwa Brunches, Dinn
 
 ## Der Bodensee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplanseite der BSB, eines der Schifffahrtsunternehmen des Sees, wenn Sie ein Billett kaufen möchten. Auf dem Bodensee zeigt Lacus keine Schiffsnamen, weil die Unternehmen nicht veröffentlichen, welches Schiff welche Fahrt fährt.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplanseite der BSB, eines der Schifffahrtsunternehmen des Sees, wenn Sie ein Billett kaufen möchten. Auf dem Bodensee zeigt Lacus keine Schiffsnamen, weil die Unternehmen nicht veröffentlichen, welches Schiff auf welcher Fahrt eingesetzt wird.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees und sehen die Sonderfahrten von Vorarlberg Lines mit Daten und Preisen.
 
@@ -118,7 +118,7 @@ Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Si
 Nein. Ihr Billett können Sie an Bord oder am Steg kaufen. Auf den Kursschiffen werden Plätze normalerweise nicht reserviert. Gruppen ab 10 Personen sollten sich im Voraus anmelden.
 
 **Gilt das GA oder das Halbtax auf dem Schiff?**
-Teilweise. Laut SBS gilt das GA für die Gratisfahrt am Schweizer Ufer bis Kreuzlingen und auf der Fähre Friedrichshafen–Romanshorn und gibt 50 % Ermässigung auf Fahrten nach Mainau, Meersburg, Lindau und Bregenz. Das Halbtax gibt 50 % Ermässigung auf die Schiffe der SBS und die Fähre.
+Teilweise. Laut SBS berechtigt das GA zur Gratisfahrt am Schweizer Ufer bis Kreuzlingen und auf der Fähre Friedrichshafen–Romanshorn und gibt 50 % Ermässigung auf Fahrten nach Mainau, Meersburg, Lindau und Bregenz. Das Halbtax gibt 50 % Ermässigung auf die Schiffe der SBS und die Fähre.
 
 **Fahren die Schiffe auf dem Bodensee im Winter?**
 Nur die Fähre Friedrichshafen–Romanshorn fährt das ganze Jahr. 2026 stellten die Kursschiffe den Betrieb am 18. Oktober ein. An einem Wochentag im Winter fährt die Fähre 16-mal in Romanshorn ab, jede Stunde von 05:22 bis 20:22.

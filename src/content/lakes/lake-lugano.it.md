@@ -25,7 +25,7 @@ I battelli non circolano tutto l'anno. Per il 2026 i periodi sono:
 | Autunno | 19 ottobre – 1° novembre 2026 |
 | Tardo autunno | 2 – 8 novembre 2026 |
 
-Dopo l'8 novembre 2026 non ci sono battelli nell'orario di cui dispone Lacus, che arriva fino al 12 dicembre 2026. Nell'inverno 2025–26 alcuni giri circolarono la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e un orario ridotto iniziò il 28 febbraio 2026.
+Dopo l'8 novembre 2026 non ci sono battelli nell'orario di cui dispone Lacus, che arriva fino al 12 dicembre 2026. Nell'inverno 2025–26 ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e il 28 febbraio 2026 è entrato in vigore un orario ridotto.
 
 ## Corse più richieste
 
@@ -97,20 +97,20 @@ Oltre all'orario, la SNL organizza eventi a bordo, come cene a tema a San Silves
 
 Cerca corse tra due approdi qualsiasi del lago, sulla sponda svizzera e su quella italiana, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre il negozio online della SNL con la tua corsa già inserita quando vuoi comprare un biglietto. Le corse da o per Cima, Gandria Confine, Oria, Osteno, Porlezza e S. Mamete non hanno un link al negozio, perché il negozio della SNL non elenca quegli approdi.
 
-Nell'app Lacus, gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
+Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né nient'altro. Il biglietto lo compri dalla SNL, la compagnia di navigazione, nel suo negozio online; Lacus collega ogni corsa a quel negozio, con la corsa già inserita.
+No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla SNL, la compagnia di navigazione, nel suo negozio online; Lacus collega ogni corsa a quel negozio, con la corsa già inserita.
 
 **I battelli sul lago di Lugano circolano in inverno?**
-Quasi per niente. L'orario 2026 finisce l'8 novembre, e da quel giorno non ci sono battelli almeno fino al 12 dicembre 2026, dove finisce l'orario di cui dispone Lacus. Lo scorso inverno alcuni giri circolarono la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e i battelli ripresero dal 28 febbraio 2026.
+Quasi mai. L'orario 2026 finisce l'8 novembre, e da quel giorno non ci sono battelli almeno fino al 12 dicembre 2026, data in cui finisce l'orario di cui dispone Lacus. Lo scorso inverno ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e i battelli hanno ripreso a circolare dal 28 febbraio 2026.
 
-**Quanto dura il battello da Lugano a Gandria?**
+**Quanto dura la corsa in battello da Lugano a Gandria?**
 Da circa 30 a 50 minuti, a seconda delle fermate. La maggior parte dei battelli impiega circa 35 minuti. In un giorno feriale d'estate ci sono 7 battelli diretti da Lugano Centrale.
 
-**Quanto dura il battello da Lugano a Morcote?**
+**Quanto dura la corsa in battello da Lugano a Morcote?**
 Da circa 50 minuti a 1 ora, con fermate lungo il percorso come Paradiso, Campione e Melide Swissminiatur. In un giorno feriale d'estate ci sono 6 battelli diretti.
 
 **Il battello sul lago di Lugano è compreso nello Swiss Travel Pass?**

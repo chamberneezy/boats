@@ -51,9 +51,9 @@ La boucle vers Cudrefin et Portalban se fait dans un seul sens : Cudrefin est d
 
 ## Combinaisons classiques
 
-- **Les trois lacs :** depuis Neuchâtel, un bateau rejoint le lac de Bienne par le canal de la Thielle et un autre Morat par le canal de la Broye ; une journée peut donc réunir les trois lacs. L’horaire de la LNM les regroupe en croisières 1 lac, 2 lacs et 3 lacs.
-- **Le tour du lac :** le bateau de Neuchâtel s’arrête à Cudrefin et à Portalban, sur la rive sud, et revient à Neuchâtel en 1 heure 20 minutes.
-- **L’île Saint-Pierre :** le bateau de Neuchâtel à Biel/Bienne s’arrête à St. Petersinsel Nord, sur le lac de Bienne, à environ 1 heure 35 minutes de Neuchâtel.
+- **Les trois lacs :** depuis Neuchâtel, un bateau rejoint le lac de Bienne par le canal de la Thielle et un autre Morat par le canal de la Broye ; une journée peut donc réunir les trois lacs. L’horaire de la LNM les regroupe en croisières 1 lac, 2 lacs et 3 lacs.
+- **La boucle à travers le lac :** le bateau de Neuchâtel s’arrête à Cudrefin et à Portalban, sur la rive sud, et revient à Neuchâtel en 1 heure 20 minutes.
+- **L’île Saint-Pierre :** le bateau de Neuchâtel à Biel/Bienne s’arrête à St. Petersinsel Nord, sur le lac de Bienne, à environ 1 heure 35 minutes de Neuchâtel.
 
 ## Les bateaux
 
@@ -80,12 +80,12 @@ Les conditions de la LNM fixent ces règles pour ses bateaux de l’horaire :
 - L’abonnement général (AG) est valable.
 - Les enfants de moins de 6 ans voyagent gratuitement, et les enfants de 6 à 16 ans paient demi-tarif.
 - Avec la Carte Junior, les enfants de 6 à 16 ans voyagent gratuitement avec un parent.
-- Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction.
+- Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction.
 - Les billets en ligne sont vendus en 1re ou en 2e classe, pour un aller simple ou un aller-retour, et sont valables un jour.
 
 La LNM vend des billets en ligne. Ses guichets se trouvent à Neuchâtel et à Morat. Une carte journalière famille pour deux adultes et jusqu’à quatre enfants coûte CHF 111 ; elle est vendue à bord et à ces guichets. Dès 65 ans, les seniors peuvent acheter une carte journalière à CHF 35 au lieu de CHF 72, valable uniquement le lundi et le vendredi.
 
-L’abonnement de saison 3 Lacs+ (Abonnement 3lacs+) est valable sur tous les bateaux de l’horaire de la LNM et de la BSG sur le lac de Neuchâtel, le lac de Morat, le lac de Bienne et l’Aar. Pour 2026, il coûtait CHF 189 avant le 2 mai et CHF 219 à partir du 2 mai. La carte journalière de la BSG est aussi valable sur les bateaux de la LNM.
+L’Abonnement 3 Lacs+, un abonnement de saison, est valable sur tous les bateaux de l’horaire de la LNM et de la BSG sur le lac de Neuchâtel, le lac de Morat, le lac de Bienne et l’Aar. Pour 2026, il coûtait CHF 189 avant le 2 mai et CHF 219 à partir du 2 mai. La carte journalière de la BSG est aussi valable sur les bateaux de la LNM.
 
 [[search]]
 
@@ -116,25 +116,25 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 
 ## Questions fréquentes
 
-**Puis-je acheter un billet dans Lacus ?**
+**Puis-je acheter un billet dans Lacus ?**
 Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la LNM, l’exploitant des bateaux, en ligne sur son site ; Lacus relie chaque trajet à ce site.
 
-**Les bateaux du lac de Neuchâtel circulent-ils en hiver ?**
+**Les bateaux du lac de Neuchâtel circulent-ils en hiver ?**
 Non. En 2026, les bateaux réguliers circulent du 10 avril au 18 octobre : tous les jours du 19 juin au 27 septembre, et en dehors de cette période du vendredi au dimanche et les jours fériés. Les croisières spéciales de la LNM, comme la croisière Fondue, continuent jusqu’en décembre.
 
-**Combien de temps dure le trajet en bateau de Neuchâtel à Morat ?**
+**Combien de temps dure le trajet en bateau de Neuchâtel à Morat ?**
 Environ 1 heure 35 minutes, par le canal de la Broye. En été 2026, il y a trois bateaux directs par jour dans chaque sens, et deux les jours de basse saison.
 
-**Peut-on aller en bateau de Neuchâtel à Biel/Bienne ?**
+**Peut-on aller en bateau de Neuchâtel à Biel/Bienne ?**
 Oui. Le bateau direct met environ 2 heures 25 minutes ; il passe par le canal de la Thielle, puis longe le lac de Bienne. La LNM en assure un par jour dans chaque sens, et la BSG un autre.
 
-**L’abonnement général (AG) est-il valable sur les bateaux ?**
+**L’abonnement général (AG) est-il valable sur les bateaux ?**
 Oui, sur les bateaux de l’horaire de la LNM. Les enfants de moins de 6 ans voyagent gratuitement et les enfants de 6 à 16 ans paient demi-tarif.
 
-**Puis-je emmener mon vélo sur le bateau ?**
+**Puis-je emmener mon vélo sur le bateau ?**
 Oui, s’il y a de la place ; la LNM n’a aucune obligation de transporter les vélos. Vous chargez vous-même votre vélo. Cela coûte CHF 5 pour un arrêt, ou CHF 8 pour une carte journalière vélo (CHF 5 pour les enfants). Les vélos pliables et les vélos dans une housse voyagent gratuitement, et l’abonnement vélo des CFF est valable.
 
-**Faut-il réserver une table au restaurant ?**
+**Faut-il réserver une table au restaurant ?**
 La LNM recommande de réserver pour ses restaurants à bord et demande aux voyageurs individuels de réserver leur table en ligne, par e-mail ou par téléphone.
 
 ---

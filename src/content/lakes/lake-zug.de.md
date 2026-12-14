@@ -3,11 +3,11 @@ description: Schifffahrt auf dem Zugersee: Rundfahrten von Zug nach Arth, Fahrze
 ---
 # Zugersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Zugersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zugersee liegt in der Zentralschweiz zwischen der Stadt Zug und dem Fuss der Rigi. Seine Schiffe verbinden Zug auf Rundfahrten über den See mit Cham, Walchwil, Immensee und Arth. Lacus bringt jede Anlegestelle und jedes Schiff aus dem offiziellen Fahrplan in eine Suche.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Zugersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zugersee liegt in der Zentralschweiz zwischen der Stadt Zug und dem Fuss der Rigi. Seine Schiffe verbinden Zug auf Rundfahrten über den See mit Cham, Walchwil, Immensee und Arth. Lacus vereint alle Anlegestellen und alle Schiffe aus dem offiziellen Fahrplan in einer einzigen Suche.
 
 ## So funktioniert die Schifffahrt
 
-Die Schiffe auf dem Zugersee fährt ein Unternehmen: die Schifffahrtsgesellschaft für den Zugersee AG (SGZ), bekannt als Zugersee Schifffahrt. Sie gehört zum selben Unternehmensverbund wie die Zugerland Verkehrsbetriebe, das Busunternehmen von Zug, und die Zugerbergbahn.
+Die Schiffe auf dem Zugersee betreibt ein einziges Unternehmen: die Schifffahrtsgesellschaft für den Zugersee AG (SGZ), bekannt als Zugersee Schifffahrt. Sie gehört zur selben Unternehmensgruppe wie die Zugerland Verkehrsbetriebe, das Busunternehmen von Zug, und die Zugerbergbahn.
 
 Die Schiffe fahren nur vom Frühling bis in den Herbst. 2026 dauert die Saison vom 12. April bis 1. November. Jedes reguläre Schiff gehört zu einer Rundfahrt von Zug nach Arth am See am Südende des Sees und zurück, mit Halten an einigen Stegen unterwegs. Die SGZ veröffentlicht diese Rundfahrten mit ihren Zeiten ab Zug und zurück in Zug:
 
@@ -57,17 +57,17 @@ Die Flottenseite der SGZ beschreibt zwei Motorschiffe:
 | MS Rigi | 20. April 1992 |
 | MS Zug | 2. Mai 2003 |
 
-Die MS Zug ist das Flaggschiff. Sie ist 45,6 m lang, wurde von der ÖSWAG in Linz (Österreich) gebaut und gewann 2004 den iF Design Award. Die MS Rigi wurde 2011 renoviert und ihr Innenraum 2024 modernisiert. Die kleine MS Schwan, 2001 getauft, fährt Gruppen bis 40 Personen auf Charterfahrten.
+Die MS Zug ist das Flaggschiff. Sie ist 45,6 m lang, wurde von der ÖSWAG in Linz (Österreich) gebaut und gewann 2004 den iF Design Award. Die MS Rigi wurde 2011 renoviert und ihr Innenraum 2024 modernisiert. Die kleine MS Schwan, 2001 getauft, befördert auf Charterfahrten Gruppen von bis zu 40 Personen.
 
 Die Fahrten der SGZ sind rollstuhlgängig, mit einem rollstuhlgängigen WC an Bord, und die MS Zug hat einen Lift aufs Oberdeck. Von den Stegen stuft Pro Infirmis Risch und Buonas als wenig geeignet oder ungeeignet zum Einsteigen ein. Lacus zeigt den Namen des Schiffs nur dort, wo das Unternehmen ihn veröffentlicht, und für den Zugersee zeigt es keinen.
 
 ## Billette und Pässe
 
-Auf regulären Fahrten anerkennt die SGZ das GA und das Halbtax, und die Junior-Karte und die Kinder-Mitfahrkarte gelten. Laut Schweiz Tourismus ist die Strecke Zug–Arth mit dem Swiss Travel Pass und dem Swiss Travel Pass Flex vollständig gedeckt.
+Auf regulären Fahrten anerkennt die SGZ das GA und das Halbtax, und die Junior-Karte und die Kinder-Mitfahrkarte gelten. Laut Schweiz Tourismus ist die Strecke Zug–Arth im Swiss Travel Pass und im Swiss Travel Pass Flex vollständig inbegriffen.
 
 Preise 2026:
 
-- Seerundfahrt Zug–Arth–Zug: CHF 43.20, mit Halbtax und für Kinder von 6 bis 16 Jahren CHF 21.60
+- Grosse Rundfahrt Zugersee, Zug–Arth–Zug: CHF 43.20, mit Halbtax und für Kinder von 6 bis 16 Jahren CHF 21.60
 - Tageskarte Zugersee: CHF 47.00, ermässigt CHF 23.50
 - Tagespass für den öffentlichen Verkehr und das Schiff, für alle Zonen des Zuger Tarifverbunds und die Schiffe auf dem Zuger- und dem Ägerisee: CHF 49.00, ermässigt CHF 25.50. Er wird nicht an Bord verkauft.
 - Kinder von 1 bis 5 Jahren fahren gratis
@@ -80,7 +80,7 @@ Auf Sonderfahrten gibt es keine Ermässigungen.
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet die SGZ das ganze Jahr Sonderfahrten an, auch im Winter, wenn keine regulären Schiffe fahren. Zu den jüngsten Beispielen auf ihrer Veranstaltungsseite gehören das Lightboat, ein Escape-Game-Abend, ein Fondue-Chinoise-Abend, Brunchbuffets am Sonntag, ein Samichlaus-Brunch und die Silvesterfahrt mit Galadinner. Sie fahren am Steg Zug Bahnhofsteg ab, und die meisten enden am Steg Zug Schützenmatt, etwa 350 m dem Ufer entlang. Lacus zeigt diese Sonderfahrten mit Daten, Zeiten und Preisen in der App.
+Neben dem Fahrplan bietet die SGZ das ganze Jahr Sonderfahrten an, auch im Winter, wenn keine regulären Schiffe fahren. Zu den jüngsten Beispielen auf ihrer Veranstaltungsseite gehören das Lichterschiff, ein Escape-Game-Abend, ein Fondue-Chinoise-Abend, Brunchbuffets am Sonntag, ein Samichlausbrunch und die Silvesterfahrt mit Galadinner. Sie fahren am Steg Zug Bahnhofsteg ab, und die meisten enden am Steg Zug Schützenmatt, etwa 350 m dem Ufer entlang. Lacus zeigt diese Sonderfahrten mit Daten, Zeiten und Preisen in der App.
 
 ![Ein Zopf, das geflochtene Brot eines Schweizer Brunchs](photo:theme-brunch)
 
@@ -94,7 +94,7 @@ Neben dem Fahrplan bietet die SGZ das ganze Jahr Sonderfahrten an, auch im Winte
 | Höhe des Seespiegels | 413 m ü. M. |
 
 - Der See liegt in drei Kantonen: Zug, Schwyz und Luzern.
-- Die Rigi steigt direkt von seinem Südufer auf.
+- Die Rigi erhebt sich direkt über seinem Südufer.
 - Die Lorze fliesst in den See hinein und auch wieder hinaus.
 
 ## Der Zugersee in Lacus
@@ -109,13 +109,13 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der SGZ, der Schifffahrtsgesellschaft, online oder an Bord; Lacus verlinkt jede Fahrt mit dem Onlineshop der SGZ.
 
 **Fahren die Schiffe auf dem Zugersee im Winter?**
-Im Winter fahren keine regulären Schiffe. Die Saison 2026 dauert vom 12. April bis 1. November. Im Winter bietet die SGZ nur Sonderfahrten an, etwa das Lightboat und die Silvesterfahrt.
+Im Winter fahren keine regulären Schiffe. Die Saison 2026 dauert vom 12. April bis 1. November. Im Winter bietet die SGZ nur Sonderfahrten an, etwa das Lichterschiff und die Silvesterfahrt.
 
 **Ist das Schiff auf dem Zugersee im Swiss Travel Pass inbegriffen?**
-Ja. Laut Schweiz Tourismus ist die Strecke Zug–Arth mit dem Swiss Travel Pass und dem Swiss Travel Pass Flex vollständig gedeckt. Auf Sonderfahrten gibt es keine Ermässigungen.
+Ja. Laut Schweiz Tourismus ist die Strecke Zug–Arth im Swiss Travel Pass und im Swiss Travel Pass Flex vollständig inbegriffen. Auf Sonderfahrten gibt es keine Ermässigungen.
 
 **Gilt das GA oder das Halbtax auf dem Schiff?**
-Die SGZ anerkennt auf regulären Fahrten beide: das GA für die Gratisfahrt und das Halbtax für den halben Preis, zum Beispiel CHF 21.60 statt CHF 43.20 für die Seerundfahrt.
+Die SGZ anerkennt auf regulären Fahrten beide: das GA für die Gratisfahrt und das Halbtax für den halben Preis, zum Beispiel CHF 21.60 statt CHF 43.20 für die Grosse Rundfahrt.
 
 **Wie lange dauert die Schifffahrt von Zug nach Arth?**
 Etwa 50 Minuten mit dem Schiff um 09:45, das über Walchwil fährt. Die anderen Schiffe fahren den Umweg über Cham und brauchen etwa 1 h 15 min bis 1 h 40 min.
@@ -124,11 +124,11 @@ Etwa 50 Minuten mit dem Schiff um 09:45, das über Walchwil fährt. Die anderen 
 Ja. Billette für reguläre Fahrten werden nach der Abfahrt an Bord verkauft. Der Tagespass für den öffentlichen Verkehr und das Schiff wird nicht an Bord verkauft.
 
 **Darf ich meinen Hund aufs Schiff mitnehmen?**
-Ja. Ein Hund zahlt pauschal CHF 5, zu bezahlen an Bord, und Hunde-Monats- und -Jahresabonnemente werden anerkannt. Hunde bis 30 cm Schulterhöhe fahren in einer Tasche oder einem Korb gratis. Hunde müssen an der Leine geführt werden.
+Ja. Für einen Hund zahlen Sie an Bord pauschal CHF 5; der Hunde-Pass für einen Monat oder ein Jahr wird anerkannt. Hunde bis 30 cm Schulterhöhe fahren in einer Tasche oder einem Korb gratis. Hunde müssen an der Leine geführt werden.
 
 **Darf ich mein Velo aufs Schiff mitnehmen?**
-Ja, wenn Platz ist. Ein Velobillett kostet CHF 5 und gilt den ganzen Tag, und nationale Velopässe und Velo-Tageskarten werden anerkannt. Gruppen mit mehr als fünf Velos sollten sich am Vortag anmelden.
+Ja, wenn Platz ist. Ein Velobillett kostet CHF 5 und gilt den ganzen Tag, und nationale Velo-Pässe und Velo-Tageskarten werden anerkannt. Gruppen mit mehr als fünf Velos sollten sich am Vortag anmelden.
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

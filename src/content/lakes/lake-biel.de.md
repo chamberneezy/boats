@@ -11,8 +11,8 @@ Die Schiffe auf dem Bielersee fährt die Bielersee-Schifffahrts-Gesellschaft (BS
 
 Die BSG fährt vier Strecken:
 
-- **Bielersee:** Biel/Bienne bis Erlach dem Nordufer entlang, mit Halten in Tüscherz, Engelberg-Wingreis, Twann, Ligerz, St. Petersinsel Nord und La Neuveville. Eine Richtung dauert etwa 1 Stunde 20 Minuten.
-- **Aare:** Biel/Bienne bis Solothurn auf dem Fluss, über Nidau, Port, Brügg, Büren, Grenchen und Altreu. Eine Richtung dauert etwa 2 Stunden 45 Minuten.
+- **Bielersee:** Biel/Bienne bis Erlach dem Nordufer entlang, mit Halten in Tüscherz, Engelberg-Wingreis, Twann, Ligerz, St. Petersinsel Nord und La Neuveville. Die einfache Fahrt dauert etwa 1 Stunde 20 Minuten.
+- **Aare:** Biel/Bienne bis Solothurn auf dem Fluss, über Nidau, Port, Brügg, Büren, Grenchen und Altreu. Die einfache Fahrt dauert etwa 2 Stunden 45 Minuten.
 - **Zwei Seen:** Biel/Bienne bis Neuchâtel, etwa 2 Stunden 30 Minuten.
 - **Drei Seen:** Biel/Bienne bis Murten/Morat über den Neuenburgersee, etwa 4 Stunden 10 Minuten.
 
@@ -30,9 +30,9 @@ Die Schiffe fahren das ganze Jahr, im Winter aber nur sonntags. Für 2026–27 g
 | Sommer | 1. Mai – 3. Oktober 2027 |
 | Herbst | 4. Oktober – 24. Oktober 2027 |
 
-Zwischen dem 7. Dezember 2026 und dem 27. Februar 2027 fahren keine Kursschiffe. In Solothurn, Murten und Biel/Bienne endet jede Fahrt, und alle Fahrgäste verlassen das Schiff, auch wenn sie mit einem anderen Schiff der BSG weiterfahren.
+Zwischen dem 7. Dezember 2026 und dem 27. Februar 2027 fahren keine Kursschiffe. In Solothurn, Murten und Biel/Bienne endet jede Fahrt, und alle Fahrgäste müssen das Schiff verlassen, auch wenn sie mit einem anderen Schiff der BSG weiterfahren.
 
-Die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), die die Schiffe auf dem Neuenburgersee und dem Murtensee fährt, fährt in ihrer Saison ebenfalls täglich ein Schiff in jede Richtung zwischen Neuchâtel und Biel/Bienne. In Lacus finden Sie es in der Suche zum Neuenburgersee.
+Die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), die die Schiffe auf dem Neuenburgersee und dem Murtensee betreibt, führt in ihrer Saison ebenfalls täglich ein Schiff in jede Richtung zwischen Neuchâtel und Biel/Bienne. In Lacus finden Sie es in der Suche zum Neuenburgersee.
 
 ## Beliebte Fahrten
 
@@ -56,9 +56,9 @@ Im Sommer fährt das erste Schiff von Biel/Bienne nach St. Petersinsel Nord um 0
 
 ## Klassische Kombinationen
 
-- **St. Petersinsel:** Fahren Sie mit dem Schiff von Biel/Bienne oder von Erlach nach St. Petersinsel Nord. Die Insel ist ein Naturschutzgebiet, in dem einst Jean-Jacques Rousseau wohnte, mit Badestränden und Feuerstellen. Sie ist das ganze Jahr zugänglich, und Sie erreichen sie von Erlach aus auch zu Fuss oder mit dem Velo; der Weg ist rollstuhlgängig. Hotel, Restaurant, Selbstbedienung und Kiosk auf der Insel sind bis 30. April 2027 geschlossen.
-- **Auf der Aare nach Solothurn:** Die Flussfahrt führt an Naturschutzgebieten vorbei, an den Störchen von Altreu und an der Altstadt von Büren an der Aare mit ihrer Holzbrücke, und durch die Schleuse in Port.
-- **Drei Seen:** von Biel/Bienne durch den Zihlkanal, über den Neuenburgersee und den Broyekanal hinauf nach Murten/Morat. Das Schiff hält in Murten fast eine Stunde und fährt dann zurück nach Neuchâtel und Biel/Bienne.
+- **St. Petersinsel:** Fahren Sie mit dem Schiff von Biel/Bienne oder von Erlach nach St. Petersinsel Nord. Die Insel ist ein Naturschutzgebiet, in dem einst Jean-Jacques Rousseau wohnte, mit Badestränden und Feuerstellen. Sie ist das ganze Jahr zugänglich, und Sie erreichen sie von Erlach aus auch zu Fuss oder mit dem Velo; der Weg ist rollstuhlgängig. Hotel, Restaurant, Selbstbedienungsrestaurant und Kiosk auf der Insel sind bis 30. April 2027 geschlossen.
+- **Auf der Aare nach Solothurn:** Die Flussfahrt führt an Naturschutzgebieten, an den Störchen von Altreu und an der Altstadt von Büren an der Aare mit ihrer Holzbrücke vorbei und durch die Schleuse in Port.
+- **Drei Seen:** von Biel/Bienne durch den Zihlkanal, über den Neuenburgersee und durch den Broyekanal hinauf nach Murten/Morat. Das Schiff hält in Murten fast eine Stunde und fährt dann zurück nach Neuchâtel und Biel/Bienne.
 - **Die Twannbachschlucht:** Der Weg durch die Twannbachschlucht oberhalb von Twann ist vom 21. August 2026 bis zum Frühling 2027 gesperrt.
 
 ## Die Schiffe
@@ -91,7 +91,7 @@ Die eigenen Tarife der BSG:
 
 Die Tageskarte der BSG kostet CHF 78, mit Halbtax CHF 56, für Kinder CHF 15 und für Familien (zwei Erwachsene und bis zu vier Kinder) CHF 111. Sie ist auf jedem Schiff der BSG und am Billettschalter beim Steg in Biel erhältlich und gilt auch auf den Schiffen der LNM.
 
-Das Saisonabonnement 3 Lakes+ gilt auf allen Kursschiffen der BSG und der LNM auf der Aare, dem Bielersee, dem Neuenburgersee und dem Murtensee. Für 2026 kostete es vor dem 2. Mai CHF 189 und ab dem 2. Mai CHF 219. Auf Themenanlässen und Charterschiffen gilt es nicht.
+Das Saisonabo 3-Seenabo+ gilt auf allen Kursschiffen der BSG und der LNM auf der Aare, dem Bielersee, dem Neuenburgersee und dem Murtensee. Für 2026 kostete es vor dem 2. Mai CHF 189 und ab dem 2. Mai CHF 219. Bei Themenanlässen und auf Charterschiffen gilt es nicht.
 
 [[search]]
 
@@ -144,7 +144,7 @@ Ja, auf den Kursschiffen der BSG. Auch das Halbtax und die Junior-Karte gelten.
 Ja. Hunde zahlen den halben Preis, und Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Behälter gratis. Die Hunde-Tageskarte der SBB gilt.
 
 **Darf ich mein Velo aufs Schiff mitnehmen?**
-Ja, wenn wenig genug Fahrgäste an Bord sind und genug Platz ist. Velos lassen sich nicht reservieren, und Kinderwagen und Rollstühle haben auf vollen Schiffen Vorrang. Velo-Pässe und Velobillette der SBB gelten nicht, aber die BSG verkauft eine eigene Velo-Tageskarte.
+Ja, wenn nicht zu viele Fahrgäste an Bord sind und genug Platz ist. Velos lassen sich nicht reservieren, und Kinderwagen und Rollstühle haben auf vollen Schiffen Vorrang. Velo-Pässe und Velobillette der SBB gelten nicht, aber die BSG verkauft eine eigene Velo-Tageskarte.
 
 ---
 

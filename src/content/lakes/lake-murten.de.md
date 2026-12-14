@@ -24,7 +24,7 @@ Die Schiffe legen in Murten/Morat ab. Im Fahrplan 2026 gibt es zwei Arten von St
 - Eine Rundfahrt auf dem See: Murten/Morat, Praz, Môtier (Vully), Vallamand, Faoug und zurück nach Murten/Morat, in 1 Stunde 15 Minuten
 - Durch den Broyekanal nach Neuchâtel, mit Halten in Sugiez, Trois-Lacs und La Sauge, auf manchen Schiffen auch in Praz und Môtier (Vully)
 
-Die Bielersee-Schifffahrts-Gesellschaft (BSG), die die Schiffe auf dem Bielersee fährt, fährt ausserdem täglich ein Schiff von Murten/Morat über den Neuenburgersee zum Bielersee und nach Biel/Bienne und eines zurück. Die BSG nennt sie die Drei-Seen-Fahrt.
+Die Bielersee-Schifffahrts-Gesellschaft (BSG), die die Schiffe auf dem Bielersee betreibt, führt ausserdem täglich ein Schiff von Murten/Morat über den Neuenburgersee zum Bielersee und nach Biel/Bienne und eines zurück. Die BSG nennt diese Verbindung Drei-Seen-Fahrt.
 
 ## Beliebte Fahrten
 
@@ -48,7 +48,7 @@ Die Rundfahrt fährt nur in eine Richtung, darum liegt Praz 15 Minuten von Murte
 ## Klassische Kombinationen
 
 - **Rund um den See:** Die Rundfahrt ab Murten/Morat hält in den Dörfern des Vully und in Faoug und bringt Sie nach 1 Stunde 15 Minuten zurück nach Murten/Morat.
-- **Zwei Seen:** Das Schiff von Murten/Morat fährt den Broyekanal hinauf und über den Neuenburgersee in etwa 1 Stunde 40 Minuten nach Neuchâtel. Der Fahrplan der LNM nennt diese Fahrten ihre Zwei-Seen-Fahrten.
+- **Zwei Seen:** Das Schiff von Murten/Morat fährt den Broyekanal hinauf und über den Neuenburgersee in etwa 1 Stunde 40 Minuten nach Neuchâtel. Im Fahrplan der LNM heissen diese Fahrten Zwei-Seen-Fahrten.
 - **Die drei Seen:** Die Drei-Seen-Fahrt der BSG verbindet Murten/Morat und Biel/Bienne durch den Broyekanal und den Zihlkanal. Von Biel/Bienne nach Murten dauert die Fahrt etwa 4 Stunden 10 Minuten, und das Schiff hält in Murten fast eine Stunde, bevor es zurück nach Neuchâtel und Biel/Bienne fährt.
 
 ## Die Schiffe
@@ -79,7 +79,7 @@ Die Bedingungen der LNM nennen diese Regeln für ihre Kursschiffe:
 
 Die LNM verkauft Billette online und hat Billettschalter in Murten und Neuchâtel. Eine Familien-Tageskarte für zwei Erwachsene und bis zu vier Kinder kostet CHF 111 und ist an Bord und an diesen Schaltern erhältlich. Ab 65 können Seniorinnen und Senioren eine Tageskarte für CHF 35 statt CHF 72 kaufen, die nur montags und freitags gilt.
 
-Das Saisonabonnement 3 Lakes+ (Abonnement 3lacs+) gilt auf allen Kursschiffen der LNM und der BSG auf dem Murtensee, dem Neuenburgersee, dem Bielersee und der Aare. Für 2026 kostete es vor dem 2. Mai CHF 189 und ab dem 2. Mai CHF 219.
+Das Saisonabo 3-Seenabo+ (Abonnement 3lacs+) gilt auf allen Kursschiffen der LNM und der BSG auf dem Murtensee, dem Neuenburgersee, dem Bielersee und der Aare. Für 2026 kostete es vor dem 2. Mai CHF 189 und ab dem 2. Mai CHF 219.
 
 [[search]]
 
@@ -127,7 +127,7 @@ Ja, mit der Drei-Seen-Fahrt der BSG, in der Saison ein Schiff pro Tag in jede Ri
 Ja, auf den Kursschiffen der LNM. Kinder unter 6 fahren gratis, Kinder von 6 bis 16 zahlen den halben Preis.
 
 **Darf ich mein Velo aufs Schiff mitnehmen?**
-Ja, wenn Platz ist; eine Pflicht zur Mitnahme von Velos gibt es nicht. Ihr Velo laden Sie selbst ein. Es kostet CHF 5 für eine Haltestelle oder CHF 8 für eine Velo-Tageskarte (CHF 5 für Kinder). Faltvelos und Velos in einer Tasche fahren gratis, und der Velo-Pass der SBB gilt.
+Ja, wenn Platz ist; eine Pflicht zur Mitnahme von Velos gibt es nicht. Ihr Velo laden Sie selbst ein. Es kostet CHF 5 bis zur nächsten Station oder CHF 8 für eine Velo-Tageskarte (CHF 5 für Kinder). Faltvelos und Velos in einer Transporthülle fahren gratis, und der Velo-Pass der SBB gilt.
 
 ---
 

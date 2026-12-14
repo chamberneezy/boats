@@ -1,5 +1,5 @@
 ---
-description: Orari dei battelli sul lago di Costanza: corse tra Costanza, Mainau, Meersburg, Lindau, Bregenz e Romanshorn, durate, estate e inverno, biglietti e abbonamenti.
+description: Orari dei battelli sul lago di Costanza: corse tra Costanza, Mainau, Meersburg, Lindau, Bregenz e Romanshorn, durate, battelli in estate e in inverno, biglietti e abbonamenti.
 ---
 # Lago di Costanza: battelli e orari
 
@@ -29,7 +29,7 @@ A parte il traghetto, i battelli circolano solo dalla primavera all'autunno. Per
 
 La linea più lunga va lungo la sponda tedesca da Costanza a Bregenz, con fermate a Meersburg, Hagnau, Immenstaad, Friedrichshafen, Langenargen, Kressbronn, Nonnenhorn, Wasserburg e Lindau. I battelli sull'Überlinger See collegano Costanza con Meersburg, Mainau, Unteruhldingen, Dingelsdorf e Überlingen. I battelli della SBS seguono la sponda svizzera da Kreuzlingen via Romanshorn e Arbon fino a Rorschach, e attraversano il lago verso Lindau e Langenargen. Nel 2026 la BSB ha sospeso fino a nuovo avviso i battelli sull'Untersee tra Radolfzell e Reichenau a causa delle acque basse.
 
-Due altri servizi sul lago non sono nei dati d'orario che Lacus usa. Il traghetto tra Konstanz-Staad e Meersburg, gestito dagli Stadtwerke Konstanz, impiega circa 15 minuti e circola tutto l'anno. I battelli da Kreuzlingen e Costanza lungo l'Untersee e il Reno fino a Stein am Rhein e Sciaffusa sono gestiti dalla Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
+Altri due servizi sul lago non sono nei dati d'orario che Lacus usa. Il traghetto per auto tra Konstanz-Staad e Meersburg, gestito dagli Stadtwerke Konstanz, impiega circa 15 minuti e circola tutto l'anno. I battelli da Kreuzlingen e Costanza lungo l'Untersee e il Reno fino a Stein am Rhein e Sciaffusa sono gestiti dalla Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
 
 ## Corse più richieste
 
@@ -64,7 +64,7 @@ L'ultima riga è il traghetto, che parte da Romanshorn ogni ora dalle 05:22 alle
 
 L'orario stampato della VSU elenca le navi di BSB, Vorarlberg Lines e SBS. Tra quelle della BSB ci sono la Stuttgart, la München e la Überlingen, ciascuna per circa 1000 passeggeri, e la Graf Zeppelin, che ha un ascensore tra i ponti. La Vorarlberg Lines fa navigare la Sonnenkönigin, la Vorarlberg e la Austria, la sua nave più grande, per 1200 passeggeri. Tra le navi della SBS ci sono la St. Gallen, la Thurgau e la Zürich, che hanno una cucina di bordo e navigano tra Meersburg, Kreuzlingen, Romanshorn, Rorschach e Lindau. La SBS possiede anche i traghetti Romanshorn ed Euregia.
 
-I battelli di linea sono motonavi. La BSB ha sostituito i suoi ultimi piroscafi con motonavi nel 1967. Il piroscafo a ruote Hohentwiel, varato a Friedrichshafen l'11 gennaio 1913, è l'unico sul lago. È gestito a parte dalla Historische Schifffahrt Bodensee, con sede a Hard in Austria, per le sue gite, non per l'orario di linea.
+I battelli di linea sono motonavi. La BSB ha sostituito i suoi ultimi piroscafi con motonavi nel 1967. Il piroscafo a ruote Hohentwiel, varato a Friedrichshafen l'11 gennaio 1913, è l'unico sul lago. È gestito a parte dalla Historische Schifffahrt Bodensee, con sede a Hard in Austria, per le sue gite, non nell'orario di linea.
 
 La BSB non pubblica quale nave fa quale corsa, perché le navi cambiano con poco preavviso per noleggi e per motivi di servizio.
 
@@ -76,7 +76,7 @@ Ogni compagnia vende i propri biglietti, e non esiste una tariffa unica per tutt
 - **Battelli svizzeri (SBS):** la carta giornaliera della SBS vale su tutte le linee della SBS, ma non sul traghetto né sulle corse a tema.
 - **Bambini:** sotto i 6 anni viaggiano gratis, dai 6 ai 15 anni pagano metà prezzo. La carta giornaliera per bambini del Bodensee copre tutti i bambini di una famiglia che viaggiano con un genitore o un nonno. Non ci sono sconti per gli anziani.
 
-Gli abbonamenti svizzeri valgono solo in parte. Le FFS elencano il lago di Costanza tra i laghi dove l'abbonamento generale (AG) è "accettato solo in parte". Secondo la SBS, l'AG, l'AG giornaliero e le carte giornaliere Comune danno diritto al viaggio gratuito sulla sponda svizzera fino a Kreuzlingen e sul traghetto, e al 50% di sconto verso Mainau, Meersburg, Bregenz, Lindau, Wasserburg, Langenargen e sulle linee per Hagnau e Immenstaad. L'abbonamento metà-prezzo dà il 50% di sconto su tutti i battelli della SBS e sul traghetto. La Carta Junior vale su tutte le linee della SBS. AG e metà-prezzo non valgono sulle corse a tema della SBS.
+Gli abbonamenti svizzeri valgono solo in parte. Le FFS elencano il lago di Costanza tra i laghi dove l'abbonamento generale (AG) è «accettato solo in parte». Secondo la SBS, l'AG, l'AG giornaliero e le carte giornaliere Comune danno diritto al viaggio gratuito sulla sponda svizzera fino a Kreuzlingen e sul traghetto, e al 50% di sconto verso Mainau, Meersburg, Bregenz, Lindau, Wasserburg, Langenargen e sulle linee per Hagnau e Immenstaad. L'abbonamento metà-prezzo dà il 50% di sconto su tutti i battelli della SBS e sul traghetto. La Carta Junior vale su tutte le linee della SBS. AG e metà-prezzo non valgono sulle corse a tema della SBS.
 
 Abbonamenti regionali: il Bodensee Ticket per treno, bus e traghetto dà diritto al viaggio gratuito sul traghetto e al 25% di sconto sui battelli della SBS. La VSU Saison-Card è un abbonamento stagionale per tutto il lago e il Reno, esclusi i due traghetti per auto. Il Deutschland-Ticket non vale sui battelli della BSB, su nessun battello della VSU né sul traghetto Friedrichshafen–Romanshorn.
 
@@ -107,12 +107,12 @@ Oltre all'orario, la Vorarlberg Lines propone crociere speciali come brunch, cen
 
 Cerca corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina dell'orario della BSB, una delle compagnie del lago, quando vuoi comprare un biglietto. Lacus non mostra i nomi dei battelli sul lago di Costanza, perché le compagnie non pubblicano quale battello fa quale corsa.
 
-Nell'app Lacus, gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della Vorarlberg Lines con date e prezzi.
+Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della Vorarlberg Lines con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né nient'altro. Il biglietto lo compri dalla compagnia di navigazione: online dalla BSB (Bodensee-Schiffsbetriebe) oppure a bordo. Lacus collega ogni corsa alla pagina dell'orario della BSB, dove trovi la corsa e compri il biglietto; la corsa non è già inserita.
+No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla compagnia di navigazione: online dalla BSB (Bodensee-Schiffsbetriebe) oppure a bordo. Lacus collega ogni corsa alla pagina dell'orario della BSB, dove trovi la corsa e compri il biglietto; la corsa non viene inserita automaticamente.
 
 **Devo prenotare in anticipo una corsa in battello sul lago di Costanza?**
 No. Puoi comprare il biglietto a bordo o all'approdo. Sui battelli di linea di solito i posti non si prenotano. I gruppi di 10 o più persone dovrebbero annunciarsi in anticipo.
@@ -123,10 +123,10 @@ In parte. Secondo la SBS, l'AG dà diritto al viaggio gratuito sulla sponda sviz
 **I battelli sul lago di Costanza circolano in inverno?**
 Solo il traghetto Friedrichshafen–Romanshorn circola tutto l'anno. Nel 2026 i battelli di linea si sono fermati il 18 ottobre. In un giorno feriale d'inverno il traghetto parte da Romanshorn 16 volte, ogni ora dalle 05:22 alle 20:22.
 
-**Quanto dura il battello da Costanza a Mainau?**
+**Quanto dura la corsa in battello da Costanza a Mainau?**
 Circa 30 minuti con il battello più veloce. Nell'estate 2026 c'erano 10 battelli diretti al giorno; sei di questi fermano a Meersburg lungo il percorso e impiegano circa 1 ora.
 
-**Quanto dura il battello da Costanza a Bregenz?**
+**Quanto dura la corsa in battello da Costanza a Bregenz?**
 Circa 3 h 40 min con un battello diretto, che ferma agli approdi lungo tutta la sponda tedesca. Nell'alta stagione 2026 c'erano 2 battelli diretti al giorno.
 
 **Mi serve il passaporto?**

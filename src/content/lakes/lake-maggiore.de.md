@@ -7,7 +7,7 @@ Dieser Reiseführer erklärt die Schifffahrt auf dem Lago Maggiore und ihren Fah
 
 ## So funktioniert die Schifffahrt
 
-Am Schweizer Ende des Lago Maggiore fährt die Schiffe in Lacus die Società Navigazione del Lago di Lugano (SNL), die Schifffahrtsgesellschaft des Luganersees, die ihre Fahrpläne auf ihrer Website Lake Locarno veröffentlicht. Sie betreibt zwei Angebote:
+Die Schiffe, die Lacus am Schweizer Ende des Lago Maggiore zeigt, fährt die Società Navigazione del Lago di Lugano (SNL), die Schifffahrtsgesellschaft des Luganersees. Die Fahrpläne dieser Schiffe veröffentlicht sie auf ihrer Website Lake Locarno. Sie betreibt zwei Angebote:
 
 - **Linie 351, Locarno–Magadino:** eine kurze Linie quer über das obere Ende des Sees. Sie fährt das ganze Jahr, vom frühen Morgen bis zum frühen Abend, und gehört zum Tarifverbund Arcobaleno (Comunità tariffale Arcobaleno). Im Sommerfahrplan halten manche Schiffe auch in Tenero.
 - **Die touristische Linie:** Schiffe von Locarno nach Ascona, zu den Brissago-Inseln und nach Brissago, auf manchen Fahrten mit Halten in San Nazzaro, Vira, Gerra und Porto Ronco. 2026 fährt sie vom 18. März bis 8. November jeden Tag.
@@ -42,7 +42,7 @@ Die Tabelle zeigt direkte Schiffe an zwei gewöhnlichen Wochentagen: Mittwoch, 1
 | Brissago | Isole di Brissago | ca. 10 min | ca. 10 min | 5 | keine |
 | Isole di Brissago | Locarno | ca. 40 min | ca. 1 h | 5 | keine |
 
-Im Sommer fährt das erste touristische Schiff von Locarno zu den Brissago-Inseln an einem Wochentag um 09:20, das letzte um 16:20. Im Winter fährt nur die Linie 351: Das erste Schiff von Locarno nach Magadino fährt um 06:15, das letzte um 18:55. An einem Dienstag oder Sonntag im Sommer fährt ein direktes Schiff von Locarno nach Cannobio, ab 09:40, an 10:50, und drei fahren in etwa 20 Minuten von Brissago nach Cannobio.
+Im Sommer fährt das erste touristische Schiff von Locarno zu den Brissago-Inseln an einem Wochentag um 09:20, das letzte um 16:20. Im Winter fährt nur die Linie 351: Das erste Schiff von Locarno nach Magadino fährt um 06:15, das letzte um 18:55. An einem Dienstag oder Sonntag im Sommer fährt ein direktes Schiff von Locarno nach Cannobio, mit Abfahrt um 09:40 und Ankunft um 10:50, und drei fahren in etwa 20 Minuten von Brissago nach Cannobio.
 
 [[search]]
 
@@ -92,10 +92,10 @@ Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Si
 Nein. Lacus umfasst nur die Schiffe der SNL am Schweizer Ende des Sees, dazu Cannobio. Die Schiffe auf dem italienischen Teil des Sees, nach Stresa und zu den Borromäischen Inseln, fährt Navigazione Laghi, und sie sind nicht in Lacus.
 
 **Wie komme ich mit dem Schiff auf die Brissago-Inseln?**
-Nehmen Sie die touristische Linie ab Locarno, Ascona oder Brissago. Ab Ascona dauert die Fahrt etwa 15 Minuten, an einem Wochentag im Sommer mit 8 direkten Schiffen. Ab Locarno dauert sie 45 bis 65 Minuten, mit 5 direkten Schiffen. Schiffe und Garten sind vom 18. März bis 8. November 2026 in Betrieb.
+Nehmen Sie die touristische Linie ab Locarno, Ascona oder Brissago. Ab Ascona dauert die Fahrt etwa 15 Minuten, an einem Wochentag im Sommer mit 8 direkten Schiffen. Ab Locarno dauert sie 45 bis 65 Minuten, mit 5 direkten Schiffen. Die Schiffe fahren vom 18. März bis 8. November 2026, und so lange ist auch der Garten geöffnet.
 
 **Fahren die Schiffe auf dem Lago Maggiore im Winter?**
-Teilweise. Die Linie 351 zwischen Locarno und Magadino fährt das ganze Jahr, an einem Wochentag im Winter mit 12 Schiffen pro Tag in jede Richtung. Die touristische Linie nach Ascona und zu den Brissago-Inseln endet nach dem 8. November und fährt im Winterfahrplan nicht.
+Teilweise. Die Linie 351 zwischen Locarno und Magadino fährt das ganze Jahr, an einem Wochentag im Winter mit 12 Schiffen pro Tag in jede Richtung. Die touristische Linie nach Ascona und zu den Brissago-Inseln fährt nach dem 8. November nicht mehr, auch nicht im Winterfahrplan.
 
 **Wie lange dauert die Schifffahrt von Locarno nach Ascona?**
 Je nach Halten etwa 30 bis 50 Minuten. Die meisten Schiffe brauchen etwa 35 Minuten und halten in San Nazzaro, manche auch in Vira und Gerra. An einem Wochentag im Sommer fahren 5 direkte Schiffe.
@@ -104,7 +104,7 @@ Je nach Halten etwa 30 bis 50 Minuten. Die meisten Schiffe brauchen etwa 35 Minu
 Ja, dienstags und sonntags vom 29. März bis 8. November 2026. Ein direktes Schiff pro Tag fährt um 09:40 in Locarno ab, und drei fahren ab Brissago und brauchen etwa 20 Minuten.
 
 **Darf ich mein Velo aufs Schiff mitnehmen?**
-Nicht auf der Linie 351 zwischen Locarno und Tenero, wo keine Velos mitfahren. Für die übrigen Fahrten nennen die Fahrpläne der SNL keine Regel.
+Nicht auf der Linie 351 zwischen Locarno und Tenero, wo keine Velos befördert werden. Für die übrigen Fahrten nennen die Fahrpläne der SNL keine Regel.
 
 ---
 

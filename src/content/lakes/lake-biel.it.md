@@ -32,7 +32,7 @@ I battelli circolano tutto l'anno, ma in inverno solo la domenica. Per il 2026�
 
 Tra il 7 dicembre 2026 e il 27 febbraio 2027 non ci sono battelli di linea. A Soletta, a Morat e a Biel/Bienne ogni corsa finisce e tutti i passeggeri scendono dal battello, anche se proseguono con un altro battello della BSG.
 
-Anche la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), che gestisce i battelli sul lago di Neuchâtel e sul lago di Morat, fa un battello al giorno in ogni direzione tra Neuchâtel e Biel/Bienne durante la sua stagione. In Lacus si trova nella ricerca del lago di Neuchâtel.
+Anche la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), che gestisce i battelli sul lago di Neuchâtel e sul lago di Morat, fa circolare un battello al giorno in ogni direzione tra Neuchâtel e Biel/Bienne durante la sua stagione. In Lacus si trova nella ricerca del lago di Neuchâtel.
 
 ## Corse più richieste
 
@@ -56,7 +56,7 @@ In estate il primo battello da Biel/Bienne a St. Petersinsel Nord parte alle 08:
 
 ## Combinazioni classiche
 
-- **Isola di San Pietro:** prendi il battello da Biel/Bienne o da Erlach fino a St. Petersinsel Nord. L'isola è una riserva naturale, dove un tempo soggiornò Jean-Jacques Rousseau, con spiagge e posti per grigliare. È aperta tutto l'anno e puoi raggiungerla anche a piedi o in bicicletta da Erlach; il sentiero è accessibile in sedia a rotelle. L'albergo, il ristorante, il self-service e il chiosco sull'isola sono chiusi fino al 30 aprile 2027.
+- **Isola di San Pietro:** prendi il battello da Biel/Bienne o da Erlach fino a St. Petersinsel Nord. L'isola è una riserva naturale, dove un tempo soggiornò Jean-Jacques Rousseau, con spiagge e aree per grigliate. È aperta tutto l'anno e puoi raggiungerla anche a piedi o in bicicletta da Erlach; il sentiero è accessibile in sedia a rotelle. L'albergo, il ristorante, il self-service e il chiosco sull'isola sono chiusi fino al 30 aprile 2027.
 - **L'Aar fino a Soletta:** la corsa sul fiume passa accanto a riserve naturali, alle cicogne di Altreu e al centro storico di Büren an der Aare con il suo ponte di legno, e attraversa la chiusa di Port.
 - **Tre laghi:** da Biel/Bienne attraverso il canale della Zihl, poi sul lago di Neuchâtel e su per il canale della Broye fino a Murten/Morat. Il battello resta a Morat per quasi un'ora, poi torna a Neuchâtel e a Biel/Bienne.
 - **La gola di Twann:** il sentiero della Twannbachschlucht sopra Twann è chiuso dal 21 agosto 2026 fino alla primavera 2027.
@@ -81,7 +81,7 @@ Il Petersinsel è il battello di linea più grande della Regione dei Tre Laghi. 
 
 ## Biglietti e abbonamenti
 
-Sui battelli di linea della BSG valgono questi abbonamenti e biglietti svizzeri: l'abbonamento generale (AG), l'abbonamento metà-prezzo, le carte giornaliere FFS, la Carta Junior e la Carta Nipotini, l'AG Night, la carta giornaliera per cani e le carte giornaliere Comune. Non valgono i biglietti e gli abbonamenti Libero, né l'abbonamento bici, la carta giornaliera bici e i biglietti bici delle FFS.
+Sui battelli di linea della BSG valgono questi abbonamenti e biglietti svizzeri: l'abbonamento generale (AG), l'abbonamento metà-prezzo, le carte giornaliere FFS, la Carta Junior e la Carta Bimbi accompagnati, l'AG Night, la carta giornaliera per cani e le carte giornaliere Comune. Non valgono i biglietti e gli abbonamenti Libero, né il pass bici, né la carta giornaliera bici, né i biglietti bici delle FFS.
 
 Le tariffe proprie della BSG:
 
@@ -89,9 +89,9 @@ Le tariffe proprie della BSG:
 - I bambini dai 6 ai 15 anni pagano metà prezzo, quelli sotto i 6 anni viaggiano gratis.
 - I gruppi di 10 o più persone hanno il 30% di sconto.
 
-La carta giornaliera della BSG costa CHF 78, oppure CHF 56 con l'abbonamento metà-prezzo, CHF 15 per i bambini e CHF 111 per una famiglia (due adulti e fino a quattro bambini). Si vende su ogni battello della BSG e alla biglietteria dell'approdo di Bienne, e vale anche sui battelli della LNM.
+La carta giornaliera della BSG costa CHF 78, oppure CHF 56 con l'abbonamento metà-prezzo, CHF 15 per i bambini e CHF 111 per una famiglia (due adulti e fino a quattro bambini). Si vende su ogni battello della BSG e alla biglietteria dell'approdo di Biel/Bienne, e vale anche sui battelli della LNM.
 
-L'abbonamento stagionale 3 Lakes+ vale su tutti i battelli di linea della BSG e della LNM sull'Aar, sul lago di Bienne, sul lago di Neuchâtel e sul lago di Morat. Per il 2026 costava CHF 189 prima del 2 maggio e CHF 219 dal 2 maggio. Non vale per gli eventi a tema né sui battelli noleggiati.
+L'abbonamento stagionale 3 Lakes+ vale su tutti i battelli di linea della BSG e della LNM sull'Aar, sul lago di Bienne, sul lago di Neuchâtel e sul lago di Morat. Per il 2026 costava CHF 189 prima del 2 maggio e CHF 219 dal 2 maggio. Non vale né per gli eventi a tema né per i battelli noleggiati.
 
 [[search]]
 
@@ -118,12 +118,12 @@ Oltre all'orario, la BSG propone crociere speciali durante tutto l'anno, molte d
 
 Cerca corse tra due approdi qualsiasi della BSG, sul lago di Bienne, sull'Aar e oltre fino a Neuchâtel e Murten/Morat, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina dell'orario della BSG quando vuoi comprare un biglietto. Lacus mostra il nome del battello di una corsa quando la compagnia lo pubblica; per il lago di Bienne non lo fa ancora.
 
-Nell'app Lacus, gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della BSG con date e prezzi.
+Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della BSG con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né nient'altro. Il biglietto lo compri dalla BSG, la compagnia di navigazione; Lacus collega ogni corsa alla pagina dell'orario sul sito della BSG.
+No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla BSG, la compagnia di navigazione; Lacus collega ogni corsa alla pagina dell'orario sul sito della BSG.
 
 **I battelli sul lago di Bienne circolano in inverno?**
 Solo la domenica. Dal 26 ottobre al 6 dicembre 2026 e dal 28 febbraio al 9 aprile 2027, ogni domenica due battelli vanno da Biel/Bienne a Erlach e due tornano, con fermata a St. Petersinsel Nord. Dal 7 dicembre 2026 al 27 febbraio 2027 non ci sono battelli di linea.
@@ -131,7 +131,7 @@ Solo la domenica. Dal 26 ottobre al 6 dicembre 2026 e dal 28 febbraio al 9 april
 **Come arrivo all'isola di San Pietro in battello?**
 Prendi un battello da Biel/Bienne fino a St. Petersinsel Nord, circa 55 minuti, oppure da Erlach, circa 25 minuti. In estate ci sono cinque battelli al giorno in ogni direzione.
 
-**Quanto dura il battello da Bienne a Soletta?**
+**Quanto dura la corsa in battello da Bienne a Soletta?**
 Circa 2 ore e 45 minuti sull'Aar. In estate ci sono due battelli al giorno in ogni direzione, ma il lunedì solo uno.
 
 **Posso andare in battello da Bienne a Morat?**
@@ -141,10 +141,10 @@ Sì, con la gita dei tre laghi della BSG, che dura circa 4 ore e 10 minuti. Circ
 Sì, sui battelli di linea della BSG. Valgono anche l'abbonamento metà-prezzo e la Carta Junior.
 
 **Posso portare il mio cane sul battello?**
-Sì. I cani pagano metà prezzo, e quelli fino a 30 cm al garrese viaggiano gratis in un contenitore adatto. La carta giornaliera per cani delle FFS è valida.
+Sì. I cani pagano metà prezzo, e quelli alti meno di 30 cm al garrese viaggiano gratis in un contenitore adatto. La carta giornaliera per cani delle FFS è valida.
 
 **Posso portare la bicicletta sul battello?**
-Sì, se i passeggeri sono pochi e c'è abbastanza posto. Le biciclette non si possono prenotare, e quando i battelli sono pieni hanno la precedenza carrozzine e sedie a rotelle. Gli abbonamenti e i biglietti bici delle FFS non valgono, ma la BSG vende una sua carta giornaliera bici.
+Sì, se i passeggeri sono pochi e c'è abbastanza posto. Le biciclette non si possono prenotare, e quando i battelli sono affollati hanno la precedenza carrozzine e sedie a rotelle. Il pass bici e i biglietti bici delle FFS non valgono, ma la BSG vende una sua carta giornaliera bici.
 
 ---
 

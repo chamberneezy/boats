@@ -3,7 +3,7 @@ description: Battelli sul lago di Brienz da Interlaken Ost a Iseltwald, Giessbac
 ---
 # Lago di Brienz: battelli e orari
 
-Questa guida spiega i battelli sul lago di Brienz e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e nella stagione tarda e quali biglietti e abbonamenti valgono. Il lago di Brienz, in tedesco Brienzersee, è un lago di montagna color turchese nell'Oberland bernese, tra Interlaken e il villaggio di Brienz, e i suoi battelli collegano le due località con i villaggi sulla riva e con le cascate del Giessbach. A differenza del lago di Thun, in pieno inverno non ha battelli. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, dall'orario ufficiale.
+Questa guida presenta i battelli sul lago di Brienz e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e a fine stagione e quali biglietti e abbonamenti valgono. Il lago di Brienz, in tedesco Brienzersee, è un lago di montagna color turchese nell'Oberland bernese, tra Interlaken e il villaggio di Brienz, e i suoi battelli collegano le due località con i villaggi sulla riva e con le cascate del Giessbach. A differenza del lago di Thun, in pieno inverno non ha battelli. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -20,7 +20,7 @@ I battelli circolano dalla primavera all'inizio di dicembre: dal 3 aprile al 6 d
 | Estate | 15 maggio – 10 ottobre 2027 |
 | Autunno e inverno | 11 ottobre – 5 dicembre 2027 |
 
-Gli approdi di Interlaken Ost e di Brienz si trovano a pochi minuti a piedi dalle stazioni ferroviarie con lo stesso nome.
+Gli approdi di Interlaken Ost e di Brienz si trovano a pochi minuti a piedi dalle omonime stazioni ferroviarie.
 
 Interlaken ha due approdi su due laghi diversi. I battelli del lago di Brienz usano Interlaken Ost. I battelli del lago di Thun usano Interlaken West, all'altra estremità della città. Nessun battello circola tra i due laghi: tra Interlaken Ost e Interlaken West si prende il treno.
 
@@ -28,7 +28,7 @@ C'è una sola linea, lungo tutto il lago da Interlaken Ost a Brienz, in circa 1 
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario autunnale e invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Le durate si riferiscono al giorno estivo. I battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario autunnale e invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Le durate si riferiscono al giorno estivo. I battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ In estate il primo battello da Interlaken Ost a Brienz parte alle 09:07 e l'ulti
 
 - **Cascate del Giessbach:** le cascate scendono per più di 500 m lungo la parete rocciosa fino al lago. Dall'approdo di Giessbach un sentiero sale alle cascate e passa sotto di esse, e la funicolare del Giessbach, aperta nel 1879, va dall'approdo al Grandhotel Giessbach, circa 100 m sopra il lago. La BLS la definisce la funicolare più antica d'Europa. Vende anche un biglietto combinato con il battello e il pranzo all'hotel.
 - **A piedi da Iseltwald a Giessbach:** un sentiero lungo il lago attraverso il bosco, circa un'ora e mezza, con il battello per l'altra direzione. L'approdo di Iseltwald è diventato famoso grazie alla serie coreana «Crash Landing on You».
-- **Brienz Rothorn:** da Brienz la più antica ferrovia a vapore a cremagliera della Svizzera sale fino al Rothorn.
+- **Brienzer Rothorn:** da Brienz la più antica ferrovia a vapore a cremagliera della Svizzera sale fino al Rothorn.
 - **Battello e treno:** battello da Interlaken Ost a Brienz, circa 1 h 15 min, e treno per tornare a Interlaken Ost, circa 20 minuti. Un giro in battello, andata e ritorno, dura circa 3 ore, con una sosta di 20 minuti a Brienz.
 - **Lago di Thun:** a Interlaken prendi il treno da Interlaken Ost a Interlaken West per i battelli del lago di Thun. La carta giornaliera della BLS per i due laghi comprende quel treno.
 
@@ -56,7 +56,7 @@ In estate il primo battello da Interlaken Ost a Brienz parte alle 09:07 e l'ulti
 
 La flotta della BLS sul lago di Brienz conta quattro battelli: il battello a vapore a ruote Lötschberg e le motonavi Brienz, Jungfrau e Interlaken.
 
-Il Lötschberg è un battello a vapore a salone della Belle Époque costruito nel 1914 dalla Escher Wyss di Zurigo, per un massimo di 800 passeggeri. È entrato in servizio nel 1914, ma è stato ritirato dal servizio dopo soli nove giorni, quando scoppiò la Prima guerra mondiale. Il suo restauro nel 2000/01 ha vinto nel 2008 lo ICOMOS Special Award. Circola nei mesi estivi. Nel piano d'impiego dei battelli pubblicato dalla BLS per il 2026, dal 23 maggio al 27 settembre ha fatto due giri al giorno, tutti i giorni tranne il lunedì e il martedì, con partenza da Interlaken Ost alle 11:07 e alle 14:07 e da Brienz alle 12:40 e alle 15:40, più il battello serale del sabato. La BLS precisa che il piano d'impiego può cambiare con breve preavviso.
+Il Lötschberg è un piroscafo salone della Belle Époque costruito nel 1914 dalla Escher Wyss di Zurigo, per un massimo di 800 passeggeri. È entrato in servizio nel 1914, ma è stato ritirato dal servizio dopo soli nove giorni, quando scoppiò la Prima guerra mondiale. Il suo restauro nel 2000/01 ha vinto nel 2008 l'ICOMOS Special Award. Circola nei mesi estivi. Nel piano d'impiego dei battelli pubblicato dalla BLS per il 2026, dal 23 maggio al 27 settembre ha fatto due giri al giorno, tutti i giorni tranne il lunedì e il martedì, con partenza da Interlaken Ost alle 11:07 e alle 14:07 e da Brienz alle 12:40 e alle 15:40, più il battello serale del sabato. La BLS precisa che il piano d'impiego può cambiare con breve preavviso.
 
 Tutti i battelli della BLS tranne l'Interlaken, il più piccolo, sono accessibili in sedia a rotelle, con accesso in piano ai ponti esterni e ai ristoranti di seconda classe, e una toilette accessibile.
 
@@ -70,13 +70,13 @@ Sui battelli di linea della BLS con questi biglietti e abbonamenti viaggi gratis
 - carte giornaliere per titolari dell'abbonamento metà-prezzo, carte giornaliere risparmio, carte giornaliere Comune e carte giornaliere per bambini
 - Berner Oberland Pass e Jungfrau Travel Pass
 - pass Eurail e Interrail, con la data inserita
-- Carta Junior e carta accompagnamento per bambini, per i bambini sotto i 16 anni che viaggiano con il titolare della carta
+- Carta Junior e Carta Bimbi accompagnati, per i bambini sotto i 16 anni che viaggiano con il titolare della carta
 
 L'abbonamento metà-prezzo dà il 50% di sconto. I bambini dai 6 ai 15 anni pagano metà prezzo e quelli sotto i 6 anni viaggiano gratis. Non ci sono sconti per gli anziani. Il Tell-Pass non vale. Con un abbonamento o un biglietto di seconda classe, per la prima classe serve un supplemento, che puoi comprare all'approdo o a bordo.
 
 Nel 2026 la BLS vende due carte giornaliere. La carta giornaliera per il solo lago di Brienz costa CHF 75 in seconda classe e CHF 112 in prima classe, oppure CHF 37.50 e CHF 56 con l'abbonamento metà-prezzo. La carta giornaliera per i due laghi costa CHF 83 e CHF 125, oppure CHF 41.50 e CHF 62.50 con l'abbonamento metà-prezzo, e comprende il treno tra Interlaken Ost e Interlaken West e gli autobus di Interlaken. Il giorno del tuo compleanno la BLS ti regala una carta giornaliera di prima classe se mostri una carta d'identità o un passaporto.
 
-Puoi comprare i biglietti a bordo, dalla primavera all'autunno alle biglietterie della BLS agli approdi di Interlaken Ost e Brienz, online nel negozio della BLS e nella maggior parte delle biglietterie dei trasporti pubblici in Svizzera. A bordo puoi pagare in franchi svizzeri o in euro, con TWINT o con carta. La BLS propone anche crociere a tema, come i battelli della colazione e degli hamburger; l'AG, l'abbonamento metà-prezzo e il Seepass non valgono su queste crociere.
+Puoi comprare i biglietti a bordo, dalla primavera all'autunno alle biglietterie della BLS agli approdi di Interlaken Ost e Brienz, online nel negozio della BLS e nella maggior parte delle biglietterie dei trasporti pubblici in Svizzera. A bordo puoi pagare in franchi svizzeri o in euro, con TWINT o con carta. La BLS propone anche crociere a tema, come i battelli della colazione e i battelli burger; l'AG, l'abbonamento metà-prezzo e il Seepass non valgono su queste crociere.
 
 [[search]]
 

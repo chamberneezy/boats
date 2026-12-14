@@ -1,9 +1,9 @@
 ---
-description: Battelli sul lago dei Quattro Cantoni: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno, i battelli a vapore e quali biglietti valgono.
+description: Battelli sul lago dei Quattro Cantoni: destinazioni, durate, frequenza in estate e in inverno, battelli a vapore a ruote, biglietti e abbonamenti validi.
 ---
 # Lago dei Quattro Cantoni: battelli e orari
 
-Questa guida spiega i battelli sul lago dei Quattro Cantoni e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago dei Quattro Cantoni, in tedesco Vierwaldstättersee, è un lago con diversi lunghi bracci nella Svizzera centrale, e i suoi battelli di linea collegano Lucerna con i villaggi sulla riva, con le ferrovie di montagna e con il prato del Rütli. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, dall'orario ufficiale.
+Questa guida presenta i battelli sul lago dei Quattro Cantoni e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago dei Quattro Cantoni, in tedesco Vierwaldstättersee, è un lago con diversi lunghi bracci nella Svizzera centrale, e i suoi battelli di linea collegano Lucerna con i villaggi sulla riva, con le ferrovie di montagna e con il prato del Rütli. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -28,11 +28,11 @@ A Lucerna i battelli partono dal lungolago di fronte alla stazione ferroviaria. 
 
 La linea regolare più lunga va da Luzern lungo tutto il lago fino a Flüelen, all'estremità meridionale. Lungo il percorso ferma a Weggis, Vitznau, Beckenried, Gersau, Treib, Brunnen e al Rütli. Linee più corte vanno a sud-ovest verso Hergiswil, Stansstad e Alpnachstad, a nord-est verso Küssnacht am Rigi e dall'altra parte del lago verso Kehrsiten-Bürgenstock.
 
-Un traghetto per auto collega Beckenried e Gersau attraverso il lago in circa 20 minuti. Trasporta anche passeggeri a piedi e biciclette. Non lo gestisce la SGV, ma una società a sé, la Autofähre Vierwaldstättersee. Circola all'incirca ogni ora dalla primavera all'autunno e si ferma per l'inverno. La stagione 2027 va dal 26 marzo al 10 ottobre 2027. I biglietti per il traghetto si vendono solo a bordo.
+Un traghetto per auto collega Beckenried e Gersau attraverso il lago in circa 20 minuti. Trasporta anche passeggeri a piedi e biciclette. Non lo gestisce la SGV, ma una società a sé, l'Autofähre Vierwaldstättersee. Circola all'incirca ogni ora dalla primavera all'autunno e si ferma per l'inverno. La stagione 2027 va dal 26 marzo al 10 ottobre 2027. I biglietti per il traghetto si vendono solo a bordo.
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Molti battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). Sono contati i battelli al giorno in una direzione; al ritorno sono più o meno altrettanti. Molti battelli fermano a diversi approdi lungo il percorso, per cui alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ In estate, in un giorno feriale, il primo battello da Luzern a Vitznau parte all
 ## Combinazioni classiche
 
 - **Rigi:** la ferrovia a cremagliera del Rigi parte a circa 50 m dall'approdo di Vitznau. Dall'approdo di Weggis ci sono circa 900 m fino alla funivia per Rigi Kaltbad.
-- **Pilatus, il Golden Round Trip:** battello da Luzern (approdo 2) ad Alpnachstad, ferrovia a cremagliera fino in cima al Pilatus, poi cabinovia e funivia giù fino a Kriens e autobus per tornare a Lucerna, oppure lo stesso giro al contrario. Il Pilatus lo propone da maggio a ottobre. La ferrovia a cremagliera si trova a circa 200 m dall'approdo di Alpnachstad.
+- **Pilatus, il Circuito dorato (Golden Round Trip):** battello da Luzern (approdo 2) ad Alpnachstad, ferrovia a cremagliera fino in cima al Pilatus, poi cabinovia e funivia giù fino a Kriens e autobus per tornare a Lucerna, oppure lo stesso giro al contrario. Il Pilatus lo propone da maggio a ottobre. La ferrovia a cremagliera si trova a circa 200 m dall'approdo di Alpnachstad.
 - **Bürgenstock:** battello da Luzern a Kehrsiten-Bürgenstock, poi la funicolare del Bürgenstock fino al Bürgenstock Resort.
 - **Rütli:** il prato dove, secondo la tradizione, fu fondata la Confederazione Svizzera ha un approdo tutto suo. I battelli vi fermano sulle corse da Luzern, Brunnen e Flüelen.
 
@@ -72,11 +72,11 @@ I cinque battelli a vapore a ruote della SGV furono costruiti tra il 1901 e il 1
 | Gallia | 23 luglio 1913 |
 | Stadt Luzern | 23 giugno 1928 |
 
-Lo Stadt Luzern è la nave ammiraglia della SGV. La maggior parte dei battelli a vapore circola solo nei mesi più caldi, dalla primavera all'autunno. L'Uri e l'Unterwalden sono stati adattati per l'inverno, con un ristorante chiuso sul ponte superiore, e durante le feste di fine dicembre e inizio gennaio fanno anche un programma festivo di corse a vapore.
+Lo Stadt Luzern è la nave ammiraglia della SGV. La maggior parte dei battelli a vapore circola solo nei mesi più caldi, dalla primavera all'autunno. L'Uri e l'Unterwalden sono stati adattati per l'inverno, con un ristorante chiuso sul ponte superiore, e durante le feste di fine dicembre e inizio gennaio propongono anche un programma festivo di corse in battello a vapore.
 
-I battelli a vapore fanno anche corse di linea, non solo crociere speciali. A settembre e ottobre 2026 la SGV ha messo ogni giorno almeno un battello a vapore a ruote su corse di linea. Nel piano d'impiego dei battelli pubblicato dalla SGV per il periodo dal 19 ottobre al 21 dicembre 2026, l'orario invernale, tutte le corse di linea sono fatte da motonavi, e l'Unterwalden fa crociere speciali in alcuni venerdì e sabati.
+I battelli a vapore fanno anche corse di linea, non solo crociere speciali. A settembre e ottobre 2026 la SGV ha impiegato ogni giorno almeno un battello a vapore a ruote in corse di linea. Nel piano d'impiego dei battelli pubblicato dalla SGV per il periodo dal 19 ottobre al 21 dicembre 2026, l'orario invernale, tutte le corse di linea sono effettuate da motonavi, e l'Unterwalden effettua crociere speciali alcuni venerdì e sabati.
 
-Tra le 14 motonavi ci sono la Diamant, la Bürgenstock, la Saphir, la Europa, la Gotthard e la piccola Rütli elettrica. Tutti i battelli della SGV tranne la Rütli sono interamente accessibili in sedia a rotelle e hanno una toilette accessibile. Sulla Diamant un ascensore porta alla prima classe sul ponte superiore. Lacus mostra per ogni corsa il nome del battello, quando la SGV lo pubblica.
+Tra le 14 motonavi ci sono la Diamant, la Bürgenstock, la Saphir, l'Europa, la Gotthard e la piccola Rütli elettrica. Tutti i battelli della SGV tranne la Rütli sono interamente accessibili in sedia a rotelle e hanno una toilette accessibile. Sulla Diamant un ascensore porta alla prima classe sul ponte superiore. Lacus mostra per ogni corsa il nome del battello, quando la SGV lo pubblica.
 
 ## Biglietti e abbonamenti
 
@@ -95,7 +95,7 @@ La crociera panoramica sullo yacht Saphir è un'eccezione: richiede un biglietto
 
 Puoi comprare il biglietto a bordo senza supplemento, ma fallo subito dopo essere salito. La SGV ha biglietterie tutto l'anno ai suoi approdi di Lucerna e Weggis, e dalla primavera all'autunno anche a Vitznau e Brunnen. I biglietti si vendono anche online, e un biglietto comprato online si può mostrare come codice QR sul telefono. A bordo puoi pagare in franchi svizzeri o in euro, con TWINT o con carta.
 
-Un biglietto di percorso ti permette di scendere e risalire lungo il tragitto. Per esempio, con un biglietto Luzern–Rütli–Luzern puoi interrompere la corsa a qualsiasi approdo, purché resti sullo stesso percorso.
+Un biglietto di percorso ti permette di scendere e risalire lungo il tragitto. Per esempio, con un biglietto Luzern–Rütli–Luzern puoi interrompere il viaggio a qualsiasi approdo, purché resti sullo stesso percorso.
 
 [[search]]
 
@@ -148,7 +148,7 @@ Circa 2 h 45 min con un battello diretto, con fermate agli approdi lungo tutto i
 La maggior parte dei battelli diretti impiega circa 1 ora, con fermate a Verkehrshaus, Hertenstein e Weggis. Il battello più veloce della giornata impiega circa 45 minuti.
 
 **Posso portare il cane sul battello?**
-Sì. Gli animali piccoli, fino a 30 cm al garrese, viaggiano gratis in un contenitore adatto. Gli altri cani hanno bisogno di un biglietto per cani (CHF 10 solo andata, CHF 12 andata e ritorno), di una carta giornaliera per cani o di un AG per cani. Sulle corse di linea i cani sono ammessi nei ristoranti, sulle crociere a tema no. I cani guida sono sempre ammessi.
+Sì. Gli animali piccoli, sotto i 30 cm al garrese, viaggiano gratis in un contenitore adatto. Gli altri cani hanno bisogno di un biglietto per cani (CHF 10 solo andata, CHF 12 andata e ritorno), di una carta giornaliera per cani o di un AG per cani. Sulle corse di linea i cani sono ammessi nei ristoranti, sulle crociere a tema no. I cani guida sono sempre ammessi.
 
 **Posso portare la bicicletta sul battello?**
 Sì, se c'è posto. Un biglietto per la bicicletta costa CHF 10 solo andata o CHF 12 andata e ritorno. I biglietti e gli abbonamenti per biciclette delle FFS e di altre imprese di trasporto svizzere non valgono sul lago dei Quattro Cantoni. I gruppi con più di cinque biciclette devono prenotare in anticipo.
