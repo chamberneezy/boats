@@ -10,9 +10,12 @@
 //                                                   impressions, click rate, position (default 28 days)
 //   node deploy/site/search-engines.mjs sitemaps   the sitemaps Google has, and what it read
 //
-// Google: Search Console API with a service account's access, borrowed through this machine's own
-// gcloud sign-in (impersonation): no key file exists anywhere. The account is a user of the
-// https://lacusapp.ch/ property in Search Console. Google has no "please index this" for ordinary
+// Google: Search Console API with the owner's own Google sign-in on this machine (owner, 2026-12-14),
+// made once with
+//   gcloud auth application-default login --scopes=https://www.googleapis.com/auth/webmasters,https://www.googleapis.com/auth/cloud-platform
+// The owner owns the https://lacusapp.ch/ property, so nothing in Search Console needs changing.
+// (A service account was tried first: Search Console's "Add user" refuses it with "email not found".)
+// The sign-in stays in gcloud's own folder on this machine, never in this repo. Google has no "please index this" for ordinary
 // pages (its Indexing API is for job postings and livestreams only): the sitemap is the way.
 // IndexNow: the key is the public file landing/public/<key>.txt, served at lacusapp.ch/<key>.txt.
 // Nothing here sends anything but the site's own public addresses.
@@ -24,7 +27,8 @@ import { join } from 'node:path';
 const ROOT = new URL('../..', import.meta.url).pathname;
 const SITE = 'https://lacusapp.ch/';
 const HOST = 'lacusapp.ch';
-const SERVICE_ACCOUNT = process.env.SEARCH_CONSOLE_SA ?? 'search-console@lacus-app-509713.iam.gserviceaccount.com';
+// Quota and billing for the API calls go to Lacus's one project, where the API is enabled.
+const QUOTA_PROJECT = 'lacus-app-509713';
 const GSC = 'https://searchconsole.googleapis.com';
 const site = encodeURIComponent(SITE);
 
@@ -40,7 +44,7 @@ let token;
 function googleToken() {
   token ??= execFileSync(
     'gcloud',
-    ['auth', 'print-access-token', `--impersonate-service-account=${SERVICE_ACCOUNT}`, '--scopes=https://www.googleapis.com/auth/webmasters'],
+    ['auth', 'application-default', 'print-access-token'],
     { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
   ).trim();
   return token;
@@ -49,7 +53,11 @@ function googleToken() {
 async function google(method, path, body) {
   const response = await fetch(GSC + path, {
     method,
-    headers: { Authorization: `Bearer ${googleToken()}`, 'Content-Type': 'application/json' },
+    headers: {
+      Authorization: `Bearer ${googleToken()}`,
+      'x-goog-user-project': QUOTA_PROJECT,
+      'Content-Type': 'application/json',
+    },
     body: body ? JSON.stringify(body) : undefined,
   });
   const text = await response.text();
@@ -91,10 +99,13 @@ async function notify() {
 async function index() {
   const urls = await sitemapUrls();
   console.log(`${pad('Address', 42)} ${pad('Verdict', 8)} ${pad('Coverage', 40)} Last crawl`);
+  // Google takes about 7 s per address, so ask 8 at a time (its limit is 600 a minute), print in order.
+  const inspect = (url) => google('POST', '/v1/urlInspection/index:inspect', { inspectionUrl: url, siteUrl: SITE, languageCode: 'en' });
+  const results = [];
+  for (let i = 0; i < urls.length; i += 8) results.push(...(await Promise.all(urls.slice(i, i + 8).map(inspect))));
   const counts = {};
-  for (const url of urls) {
-    const { inspectionResult } = await google('POST', '/v1/urlInspection/index:inspect', { inspectionUrl: url, siteUrl: SITE, languageCode: 'en' });
-    const status = inspectionResult?.indexStatusResult ?? {};
+  for (const [i, url] of urls.entries()) {
+    const status = results[i].inspectionResult?.indexStatusResult ?? {};
     counts[status.verdict] = (counts[status.verdict] ?? 0) + 1;
     const canonical = status.googleCanonical && status.googleCanonical !== url ? `  (Google's canonical: ${short(status.googleCanonical)})` : '';
     console.log(`${pad(short(url), 42)} ${pad(status.verdict ?? '-', 8)} ${pad(status.coverageState ?? '-', 40)} ${status.lastCrawlTime?.slice(0, 10) ?? '-'}${canonical}`);
@@ -137,8 +148,8 @@ if (!commands[command]) {
 try {
   await commands[command]();
 } catch (error) {
-  if (/impersonat|iam\.serviceAccounts|getAccessToken|gcloud/i.test(error.message)) {
-    console.error(`No Search Console access through ${SERVICE_ACCOUNT}: it must exist, you need "Service Account Token Creator" on it, and it must be a user of ${SITE} in Search Console.`);
+  if (/application-default|gcloud|HTTP 40[13]/i.test(error.message)) {
+    console.error(`No Search Console access for ${SITE}. Sign in once on this machine with the Google account that owns the property:\n  gcloud auth application-default login --scopes=https://www.googleapis.com/auth/webmasters,https://www.googleapis.com/auth/cloud-platform`);
   }
   console.error(error.message);
   process.exit(1);
