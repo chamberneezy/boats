@@ -35,7 +35,9 @@ export const foldName = (name: string): string =>
 export function pierResolver(pkg: TimetablePackage): (name: string) => string | null {
   const byName = new Map<string, Set<string>>();
   for (const stop of pkg.stops) {
-    for (const n of [stop.name, stop.shortName]) {
+    // A two-language name ("Murten/Morat", "Biel/Bienne") is also known by each half: LNM writes "Morat".
+    const halves = stop.shortName.includes('/') ? stop.shortName.split('/') : [];
+    for (const n of [stop.name, stop.shortName, ...halves]) {
       const key = foldName(n);
       if (!byName.has(key)) byName.set(key, new Set());
       byName.get(key)!.add(stop.id);

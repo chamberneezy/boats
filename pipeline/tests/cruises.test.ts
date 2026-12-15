@@ -68,6 +68,13 @@ test('an ambiguous stop name resolves to no pier rather than a guess', () => {
   assert.equal(pierResolver(twins)('Horgen Autoquai'), '2');
 });
 
+test('a two-language pier is found by either of its names', () => {
+  const murten = { ...timetable, stops: [stop('1', 'Murten/Morat (Schiff/bateau)', 'Murten/Morat')] };
+  assert.equal(pierResolver(murten)('Morat'), '1');
+  assert.equal(pierResolver(murten)('Murten'), '1');
+  assert.equal(pierResolver(murten)('Murten/Morat'), '1');
+});
+
 for (const [lakeId, file] of Object.entries(CRUISE_SOURCES)) {
   const out = join(import.meta.dirname, '..', 'out', lakeId);
   const ready = existsSync(join(out, 'manifest.json'));

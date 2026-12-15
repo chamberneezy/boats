@@ -201,12 +201,14 @@
       {"id": "8504559", "name": "Bevaix", "fullName": "Bevaix (bateau)"},
       {"id": "8504371", "name": "Biel/Bienne", "fullName": "Biel/Bienne (Schiff/bateau)"},
       {"id": "8504563", "name": "Chevroux"},
+      {"id": "8504556", "name": "Concise", "fullName": "Concise (bateau)"},
       {"id": "8530793", "name": "Cortaillod", "fullName": "Cortaillod (bateau)"},
       {"id": "8504561", "name": "Cudrefin"},
       {"id": "8504378", "name": "Erlach", "fullName": "Erlach (Schiff)"},
       {"id": "8504564", "name": "Estavayer-le-Lac", "fullName": "Estavayer-le-Lac (bateau)"},
       {"id": "8530821", "name": "Faoug", "fullName": "Faoug débarcadère"},
       {"id": "8504554", "name": "Gorgier-Chez-le-Bart"},
+      {"id": "8504557", "name": "Grandson", "fullName": "Grandson (bateau)"},
       {"id": "8504808", "name": "Hauterive NE", "fullName": "Hauterive NE débarcadère"},
       {"id": "8504377", "name": "La Neuveville", "fullName": "La Neuveville (bateau)"},
       {"id": "8504571", "name": "La Sauge", "fullName": "La Sauge (bateau)"},
@@ -226,7 +228,9 @@
       {"id": "8504567", "name": "Thielle-Wavre"},
       {"id": "8504499", "name": "Trois-Lacs", "fullName": "Trois-Lacs (camping)"},
       {"id": "8504374", "name": "Twann", "fullName": "Twann (Schiff)"},
-      {"id": "8504575", "name": "Vallamand"}
+      {"id": "8504575", "name": "Vallamand"},
+      {"id": "8504243", "name": "Vaumarcus", "fullName": "Vaumarcus débarcadère"},
+      {"id": "8504558", "name": "Yverdon-les-Bains", "fullName": "Yverdon-les-Bains (bateau)"}
     ],
     "lake-lugano": [
       {"id": "8505650", "name": "Bissone"},
@@ -271,6 +275,7 @@
       {"id": "8505571", "name": "Vira (Gambarogno)"}
     ],
     "lake-constance": [
+      {"id": "8506467", "name": "Altenrhein", "fullName": "Altenrhein Schifflände"},
       {"id": "8530834", "name": "Altnau", "fullName": "Altnau (See)"},
       {"id": "8506110", "name": "Arbon", "fullName": "Arbon (See)"},
       {"id": "8530720", "name": "Bottighofen", "fullName": "Bottighofen (See)"},
@@ -295,8 +300,10 @@
       {"id": "8014652", "name": "Nonnenhorn", "fullName": "Nonnenhorn Hafen"},
       {"id": "1101805", "name": "Radolfzell", "fullName": "Radolfzell (Bodensee)"},
       {"id": "1101894", "name": "Reichenau", "fullName": "Reichenau (See)"},
+      {"id": "8506442", "name": "Rheineck", "fullName": "Rheineck Schifflände"},
       {"id": "8506112", "name": "Romanshorn", "fullName": "Romanshorn (See)"},
       {"id": "8506113", "name": "Rorschach", "fullName": "Rorschach Hafen (See)"},
+      {"id": "8530830", "name": "Staad SG", "fullName": "Staad SG Hafenmole"},
       {"id": "8099998", "name": "Überlingen", "fullName": "Überlingen Hafen"},
       {"id": "8014608", "name": "Unteruhldingen", "fullName": "Unteruhldingen (Bodensee)"},
       {"id": "8530835", "name": "Uttwil", "fullName": "Uttwil (See)"},
