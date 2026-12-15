@@ -21,7 +21,20 @@ export function feedFromFile(zipPath: string): Feed {
   return { zipPath, name: basename(zipPath, '.zip'), downloaded: false };
 }
 
-export async function fetchLatestFeed(year = new Date().getFullYear()): Promise<Feed> {
+/**
+ * The Swiss timetable year a day belongs to. Each year's timetable starts on the Sunday after the
+ * second Saturday of December (14 Dec 2025, 13 Dec 2026) and is its own dataset, so from that day
+ * the next year's feed is the one to use. The calendar year was used until 2026-12-15, which kept
+ * publishing the 2026 feed (valid only to 17 Dec) after the change.
+ */
+export function timetableYear(date = new Date()): number {
+  const year = date.getUTCFullYear();
+  const firstSaturday = 1 + ((6 - new Date(Date.UTC(year, 11, 1)).getUTCDay() + 7) % 7);
+  const change = Date.UTC(year, 11, firstSaturday + 8);
+  return date.getTime() >= change ? year + 1 : year;
+}
+
+export async function fetchLatestFeed(year = timetableYear()): Promise<Feed> {
   const permalink = `https://data.opentransportdata.swiss/en/dataset/timetable-${year}-gtfs2020/permalink`;
   const redirect = await fetch(permalink, { redirect: 'manual', signal: AbortSignal.timeout(30_000) });
   const location = redirect.headers.get('location');
