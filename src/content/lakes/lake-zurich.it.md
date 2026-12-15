@@ -61,7 +61,7 @@ In estate, in un giorno feriale, il primo battello diretto da Bürkliplatz a Rap
 
 - **Rapperswil e lo zoo per bambini:** lo zoo per bambini Knie si trova a circa dieci minuti a piedi dall'approdo di Rapperswil. Se compri l'ingresso allo zoo alla biglietteria di Bürkliplatz o sul battello, paghi il prezzo per gruppi.
 - **Ufenau:** l'isola vicino a Rapperswil ha un approdo tutto suo. La navetta da Rapperswil impiega circa 15 minuti, e in estate ci sono battelli anche da Pfäffikon.
-- **La Limmat e il lago:** la crociera fluviale parte dal Landesmuseum, scende la Limmat fino a Bürkliplatz e al lago e poi torna indietro.
+- **La Limmat e il lago:** la crociera fluviale parte dal Landesmuseum, risale la Limmat fino a Bürkliplatz e al lago e poi torna indietro.
 - **Zürich Card:** per un soggiorno da uno a tre giorni, la Zürich Card include la mini crociera sul lago, la crociera breve sul lago o una crociera fluviale su un battello della Limmat, oltre a tram, autobus e treni in città e nella regione.
 
 ## I battelli

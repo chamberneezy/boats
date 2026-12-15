@@ -45,7 +45,7 @@ The round trip runs in one direction only, so Praz is 15 minutes from Murten/Mor
 ## Classic combinations
 
 - **Round the lake:** the round trip from Murten/Morat calls at the villages of the Vully and at Faoug, and brings you back to Murten/Morat in 1 hour 15 minutes.
-- **Two lakes:** the boat from Murten/Morat goes up the Broye canal and across Lake Neuchâtel to Neuchâtel in about 1 hour 40 minutes. LNM's timetable calls these its two-lake trips.
+- **Two lakes:** the boat from Murten/Morat goes through the Broye canal and across Lake Neuchâtel to Neuchâtel in about 1 hour 40 minutes. LNM's timetable calls these its two-lake trips.
 - **The three lakes:** BSG's three-lakes trip runs between Murten/Morat and Biel/Bienne through the Broye and Zihl canals. From Biel/Bienne the trip to Murten takes about 4 hours 10 minutes, and the boat stops in Murten for almost an hour before it goes back to Neuchâtel and Biel/Bienne.
 
 ## The boats

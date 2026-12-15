@@ -48,7 +48,7 @@ Im Sommer fährt das erste touristische Schiff von Locarno zu den Brissago-Insel
 
 ## Klassische Kombinationen
 
-- **Die Brissago-Inseln:** Auf den Inseln vor Brissago liegt ein botanischer Garten. Er ist vom 18. März bis 8. November 2026 jeden Tag geöffnet, an denselben Tagen, an denen die touristischen Schiffe fahren, und die Inseln liegen etwa 20 Minuten Schifffahrt von Ascona entfernt.
+- **Die Brissago-Inseln:** Auf den Inseln vor Brissago liegt ein botanischer Garten. Er ist vom 18. März bis 8. November 2026 jeden Tag geöffnet, an denselben Tagen, an denen die touristischen Schiffe fahren, und die Inseln liegen etwa 15 Minuten Schifffahrt von Ascona entfernt.
 - **Locarno und Ascona:** Die touristische Linie verbindet die beiden Orte, auf manchen Fahrten mit Halten in San Nazzaro, Vira und Gerra.
 - **Cannobio:** Dienstags und sonntags fahren die Schiffe von Brissago und Locarno über die Grenze nach Cannobio in Italien.
 

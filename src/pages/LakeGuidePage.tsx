@@ -70,7 +70,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
             rel="noreferrer"
             className="absolute right-3 top-3 font-body text-[11px] text-chalk/80 no-underline [text-shadow:0_1px_3px_rgba(0,0,0,0.7)]"
           >
-            {t.photo}: {photo.author}, {photo.license}
+            {t.photo}{t.colon} {photo.author}, {photo.license}
           </a>
         )}
       </div>
@@ -93,7 +93,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
           {/* The same guide in other languages: for readers, and for search engines to find them. */}
           {otherVersions.length > 0 && (
             <p className="m-0 mt-4 font-body text-sm text-stone-grey">
-              {t.alsoIn}:{' '}
+              {t.alsoIn}{t.colon}{' '}
               {otherVersions.map((version, i) => (
                 <span key={version.lang}>
                   {i > 0 && ' · '}

@@ -48,7 +48,7 @@ Die Rundfahrt fährt nur in eine Richtung, darum liegt Praz 15 Minuten von Murte
 ## Klassische Kombinationen
 
 - **Rund um den See:** Die Rundfahrt ab Murten/Morat hält in den Dörfern des Vully und in Faoug und bringt Sie nach 1 Stunde 15 Minuten zurück nach Murten/Morat.
-- **Zwei Seen:** Das Schiff von Murten/Morat fährt den Broyekanal hinauf und über den Neuenburgersee in etwa 1 Stunde 40 Minuten nach Neuchâtel. Im Fahrplan der LNM heissen diese Fahrten Zwei-Seen-Fahrten.
+- **Zwei Seen:** Das Schiff von Murten/Morat fährt durch den Broyekanal und über den Neuenburgersee in etwa 1 Stunde 40 Minuten nach Neuchâtel. Im Fahrplan der LNM heissen diese Fahrten Zwei-Seen-Fahrten.
 - **Die drei Seen:** Die Drei-Seen-Fahrt der BSG verbindet Murten/Morat und Biel/Bienne durch den Broyekanal und den Zihlkanal. Von Biel/Bienne nach Murten dauert die Fahrt etwa 4 Stunden 10 Minuten, und das Schiff hält in Murten fast eine Stunde, bevor es zurück nach Neuchâtel und Biel/Bienne fährt.
 
 ## Die Schiffe

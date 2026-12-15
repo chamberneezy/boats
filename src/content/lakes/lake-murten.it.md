@@ -48,7 +48,7 @@ Il giro si fa in un solo senso, quindi Praz è a 15 minuti da Murten/Morat, ma F
 ## Combinazioni classiche
 
 - **Il giro del lago:** il giro da Murten/Morat ferma nei villaggi del Vully e a Faoug e ti riporta a Murten/Morat in 1 ora e 15 minuti.
-- **Due laghi:** il battello da Murten/Morat risale il canale della Broye e attraversa il lago di Neuchâtel fino a Neuchâtel in circa 1 ora e 40 minuti. L'orario della LNM chiama queste corse gite su due laghi.
+- **Due laghi:** il battello da Murten/Morat percorre il canale della Broye e attraversa il lago di Neuchâtel fino a Neuchâtel in circa 1 ora e 40 minuti. L'orario della LNM chiama queste corse gite su due laghi.
 - **I tre laghi:** la gita dei tre laghi della BSG va tra Murten/Morat e Biel/Bienne attraverso i canali della Broye e della Zihl. Da Biel/Bienne la corsa fino a Morat dura circa 4 ore e 10 minuti, e il battello resta a Morat per quasi un'ora prima di tornare a Neuchâtel e a Biel/Bienne.
 
 ## I battelli

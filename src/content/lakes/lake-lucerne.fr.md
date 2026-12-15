@@ -87,7 +87,7 @@ Sur tous les trajets réguliers de l’horaire de la SGV, ces billets et abonnem
 - Tell-Pass / Lucerne Travel Pass
 - Lake Lucerne Pass (l’abonnement annuel de la SGV)
 - Cartes journalières achetées avec l’abonnement demi-tarif, et cartes journalières Commune
-- Carte Junior, pour les enfants de moins de 16 ans voyageant avec un parent titulaire de la carte
+- Carte Junior, pour les enfants de 6 à 15 ans voyageant avec un parent
 
 L’abonnement demi-tarif et les pass Interrail et Eurail donnent 50 % de réduction. Les enfants de 6 à 16 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors.
 

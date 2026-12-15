@@ -65,12 +65,11 @@ Die Fahrten der SGZ sind rollstuhlgängig, mit einem rollstuhlgängigen WC an Bo
 
 Auf regulären Fahrten anerkennt die SGZ das GA und das Halbtax, und die Junior-Karte und die Kinder-Mitfahrkarte gelten. Laut Schweiz Tourismus ist die Strecke Zug–Arth im Swiss Travel Pass und im Swiss Travel Pass Flex vollständig inbegriffen.
 
-Preise 2026:
+Preise 2027 (Tarifblatt der SGZ):
 
-- Grosse Rundfahrt Zugersee, Zug–Arth–Zug: CHF 43.20, mit Halbtax und für Kinder von 6 bis 16 Jahren CHF 21.60
-- Tageskarte Zugersee: CHF 47.00, ermässigt CHF 23.50
-- Tagespass für den öffentlichen Verkehr und das Schiff, für alle Zonen des Zuger Tarifverbunds und die Schiffe auf dem Zuger- und dem Ägerisee: CHF 49.00, ermässigt CHF 25.50. Er wird nicht an Bord verkauft.
-- Kinder von 1 bis 5 Jahren fahren gratis
+- Grosse Rundfahrt Zugersee, Zug–Arth–Zug: CHF 44.80, mit Halbtax und für Kinder von 6 bis 16 Jahren CHF 22.40
+- Tageskarte Zugersee: CHF 49.00, ermässigt CHF 24.50
+- Kinder unter 6 Jahren fahren gratis
 
 Für eine einzelne Fahrt zwischen zwei Stegen können Sie Ihr Billett zum Streckentarif an Bord kaufen; die Crew verkauft die Billette nach der Abfahrt. Die SGZ verkauft Billette auch online. Gruppen ab 10 Personen erhalten auf regulären Fahrten 30 % Ermässigung und müssen reservieren.
 
@@ -115,13 +114,13 @@ Im Winter fahren keine regulären Schiffe. Die Saison 2026 dauert vom 12. April 
 Ja. Laut Schweiz Tourismus ist die Strecke Zug–Arth im Swiss Travel Pass und im Swiss Travel Pass Flex vollständig inbegriffen. Auf Sonderfahrten gibt es keine Ermässigungen.
 
 **Gilt das GA oder das Halbtax auf dem Schiff?**
-Die SGZ anerkennt auf regulären Fahrten beide: das GA für die Gratisfahrt und das Halbtax für den halben Preis, zum Beispiel CHF 21.60 statt CHF 43.20 für die Grosse Rundfahrt.
+Die SGZ anerkennt auf regulären Fahrten beide: das GA für die Gratisfahrt und das Halbtax für den halben Preis, zum Beispiel CHF 22.40 statt CHF 44.80 für die Grosse Rundfahrt.
 
 **Wie lange dauert die Schifffahrt von Zug nach Arth?**
 Etwa 50 Minuten mit dem Schiff um 09:45, das über Walchwil fährt. Die anderen Schiffe fahren den Umweg über Cham und brauchen etwa 1 h 15 min bis 1 h 40 min.
 
 **Kann ich das Billett an Bord kaufen?**
-Ja. Billette für reguläre Fahrten werden nach der Abfahrt an Bord verkauft. Der Tagespass für den öffentlichen Verkehr und das Schiff wird nicht an Bord verkauft.
+Ja. Billette für reguläre Fahrten werden nach der Abfahrt an Bord verkauft.
 
 **Darf ich meinen Hund aufs Schiff mitnehmen?**
 Ja. Für einen Hund zahlen Sie an Bord pauschal CHF 5; der Hunde-Pass für einen Monat oder ein Jahr wird anerkannt. Hunde bis 30 cm Schulterhöhe fahren in einer Tasche oder einem Korb gratis. Hunde müssen an der Leine geführt werden.

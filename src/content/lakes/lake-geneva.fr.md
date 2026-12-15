@@ -86,7 +86,7 @@ Sur les bateaux de la CGN, ces billets et abonnements sont valables, sauf lors d
 - Abonnement général (AG)
 - Swiss Travel Pass
 - Cartes journalières émises par les communes suisses
-- Carte Junior et Carte Petits-enfants, pour les enfants de 6 à 16 ans
+- Carte Junior et Carte Enfant accompagné, pour les enfants de 6 à 16 ans
 
 L’abonnement demi-tarif donne 50 % de réduction. Les enfants dès 6 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de tarif réduit pour les seniors ni pour les étudiants. Les abonnements régionaux de transports publics, comme Mobilis et unireso, ne sont pas valables sur les bateaux de la CGN.
 

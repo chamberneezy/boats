@@ -87,7 +87,7 @@ Su tutte le corse di linea della SGV con questi biglietti e abbonamenti viaggi g
 - Tell-Pass / Lucerne Travel Pass
 - Lake Lucerne Pass (l'abbonamento annuale della SGV)
 - carte giornaliere acquistate con l'abbonamento metà-prezzo e carte giornaliere Comune
-- Carta Junior, per i bambini sotto i 16 anni che viaggiano con un genitore che ne possiede una
+- Carta Junior, per i bambini dai 6 ai 15 anni che viaggiano con un genitore
 
 Danno il 50% di sconto: l'abbonamento metà-prezzo e i pass Interrail ed Eurail. I bambini dai 6 ai 16 anni pagano metà prezzo e quelli sotto i 6 anni viaggiano gratis. Non ci sono sconti per gli anziani.
 

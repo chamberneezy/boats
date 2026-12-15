@@ -65,12 +65,11 @@ Les trajets de la SGZ sont accessibles en fauteuil roulant, avec des toilettes a
 
 Sur les trajets réguliers, la SGZ accepte l’abonnement général (AG) et l’abonnement demi-tarif, et la Carte Junior et la Carte Enfant accompagné sont valables. Selon Suisse Tourisme, la ligne Zoug–Arth est entièrement couverte par le Swiss Travel Pass et le Swiss Travel Pass Flex.
 
-Tarifs 2026 :
+Tarifs 2027 (grille tarifaire de la SGZ) :
 
-- Tour du lac, Zoug–Arth–Zoug : CHF 43.20, ou CHF 21.60 avec l’abonnement demi-tarif et pour les enfants de 6 à 16 ans
-- Carte journalière du lac de Zoug : CHF 47.00, ou CHF 23.50 en tarif réduit
-- Carte journalière transports publics et bateau, pour toutes les zones de la communauté tarifaire zougoise et les bateaux des lacs de Zoug et d’Ägeri : CHF 49.00, ou CHF 25.50 en tarif réduit. Elle n’est pas vendue à bord.
-- Les enfants de 1 à 5 ans voyagent gratuitement
+- Tour du lac, Zoug–Arth–Zoug : CHF 44.80, ou CHF 22.40 avec l’abonnement demi-tarif et pour les enfants de 6 à 16 ans
+- Carte journalière du lac de Zoug : CHF 49.00, ou CHF 24.50 en tarif réduit
+- Les enfants de moins de 6 ans voyagent gratuitement
 
 Pour un trajet simple entre deux débarcadères, vous pouvez acheter votre billet à bord au tarif du parcours ; l’équipage vend les billets après le départ. La SGZ vend aussi des billets en ligne. Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction sur les trajets réguliers et doivent réserver.
 
@@ -115,13 +114,13 @@ Aucun bateau régulier ne circule en hiver. La saison 2026 va du 12 avril au 1er
 Oui. Selon Suisse Tourisme, la ligne Zoug–Arth est entièrement couverte par le Swiss Travel Pass et le Swiss Travel Pass Flex. Il n’y a pas de tarif réduit sur les croisières spéciales.
 
 **Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
-La SGZ accepte les deux sur les trajets réguliers : l’AG pour voyager gratuitement, et l’abonnement demi-tarif pour voyager à moitié prix, par exemple CHF 21.60 au lieu de CHF 43.20 pour le tour du lac.
+La SGZ accepte les deux sur les trajets réguliers : l’AG pour voyager gratuitement, et l’abonnement demi-tarif pour voyager à moitié prix, par exemple CHF 22.40 au lieu de CHF 44.80 pour le tour du lac.
 
 **Combien de temps dure le trajet en bateau de Zoug à Arth ?**
 Environ 50 minutes avec le bateau de 09:45, qui passe par Walchwil. Les autres bateaux font le tour par Cham et mettent environ 1 h 15 min à 1 h 40 min.
 
 **Peut-on acheter un billet à bord ?**
-Oui. Les billets pour les trajets réguliers sont vendus à bord après le départ. La carte journalière transports publics et bateau n’est pas vendue à bord.
+Oui. Les billets pour les trajets réguliers sont vendus à bord après le départ.
 
 **Puis-je emmener mon chien sur le bateau ?**
 Oui. Un chien paie un tarif forfaitaire de CHF 5, payable à bord, et les passeports chien mensuels ou annuels sont acceptés. Les chiens jusqu’à 30 cm au garrot voyagent gratuitement dans un sac ou un panier. Les chiens doivent être tenus en laisse.

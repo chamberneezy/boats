@@ -58,7 +58,7 @@ In summer, the first direct boat from Bürkliplatz to Rapperswil on a weekday le
 
 - **Rapperswil and the children's zoo:** Knie's children's zoo is about a ten-minute walk from the Rapperswil pier. If you buy the zoo admission at the Bürkliplatz ticket office or on the boat, you pay the group price.
 - **Ufenau:** the island near Rapperswil has its own pier. The shuttle from Rapperswil takes about 15 minutes, and in summer boats also run from Pfäffikon.
-- **The Limmat and the lake:** the river cruise starts at the Landesmuseum and runs down the Limmat to Bürkliplatz and the lake before returning.
+- **The Limmat and the lake:** the river cruise starts at the Landesmuseum and goes up the Limmat to Bürkliplatz and the lake before returning.
 - **Zürich Card:** for a stay of one to three days, the Zürich Card includes the mini lake cruise, the short lake cruise or a river cruise on a Limmat boat, along with trams, buses and trains in the city and region.
 
 ## The boats

@@ -45,7 +45,7 @@ In summer, the first tourist boat from Locarno to the Brissago Islands on a week
 
 ## Classic combinations
 
-- **The Brissago Islands:** the islands off Brissago hold a botanical garden. It is open every day from 18 March to 8 November 2026, the same days the tourist boats run, and the islands are about 20 minutes by boat from Ascona.
+- **The Brissago Islands:** the islands off Brissago hold a botanical garden. It is open every day from 18 March to 8 November 2026, the same days the tourist boats run, and the islands are about 15 minutes by boat from Ascona.
 - **Locarno and Ascona:** the two towns are linked by the tourist line, with stops at San Nazzaro, Vira and Gerra on some trips.
 - **Cannobio:** on Tuesdays and Sundays, the boats from Brissago and Locarno go over the border to Cannobio, in Italy.
 

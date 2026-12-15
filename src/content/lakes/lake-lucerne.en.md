@@ -84,7 +84,7 @@ On all of SGV's regular timetable trips, these tickets and passes are valid for 
 - Tell-Pass / Lucerne Travel Pass
 - Lake Lucerne Pass (SGV's annual pass)
 - Day tickets bought with the Half Fare travelcard, and municipal day tickets
-- Junior Card, for children under 16 travelling with a parent who holds one
+- Junior Card, for children aged 6 to 15 travelling with a parent
 
 These give 50% off: the Half Fare travelcard, Interrail and Eurail passes. Children aged 6 to 16 pay half price, and children under 6 travel free. There are no discounts for seniors.
 

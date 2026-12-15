@@ -83,7 +83,7 @@ On CGN's boats, these tickets and passes are valid, except on events:
 - GA travelcard
 - Swiss Travel Pass
 - Day passes issued by Swiss municipalities
-- Junior Card and Grandchild Card, for children aged 6 to 16
+- Junior Card and Children's Co-Travelcard, for children aged 6 to 16
 
 The Half Fare travelcard gives 50% off. Children aged 6 and over pay half price, and children under 6 travel free. There are no reduced fares for seniors or students. Regional public transport passes, such as Mobilis and unireso, are not valid on CGN's boats.
 

@@ -62,12 +62,11 @@ SGZ's trips are wheelchair accessible, with a wheelchair-accessible toilet on bo
 
 On regular trips, SGZ accepts the GA travelcard and the Half Fare travelcard, and the Junior Card and the Children's Co-Travelcard are valid. Switzerland Tourism says the Zug–Arth route is fully covered by the Swiss Travel Pass and the Swiss Travel Pass Flex.
 
-Fares in 2026:
+Fares in 2027 (SGZ’s fare sheet):
 
-- Around-the-lake trip, Zug–Arth–Zug: CHF 43.20, or CHF 21.60 with the Half Fare travelcard and for children aged 6 to 16
-- Lake Zug day ticket: CHF 47.00, or CHF 23.50 reduced
-- Day pass for public transport and boat, for all zones of the Zug fare network and the boats on Lake Zug and Lake Ägeri: CHF 49.00, or CHF 25.50 reduced. It is not sold on board.
-- Children aged 1 to 5 travel free
+- Around-the-lake trip, Zug–Arth–Zug: CHF 44.80, or CHF 22.40 with the Half Fare travelcard and for children aged 6 to 16
+- Lake Zug day ticket: CHF 49.00, or CHF 24.50 reduced
+- Children under 6 travel free
 
 For a single trip between two piers, you can buy your ticket on board at the route fare; the crew sells tickets after departure. SGZ also sells tickets online. Groups of 10 or more get 30% off on regular trips and must book.
 
@@ -112,13 +111,13 @@ No regular boats run in winter. The 2026 season runs from 12 April to 1 November
 Yes. According to Switzerland Tourism, the Zug–Arth route is fully covered by the Swiss Travel Pass and the Swiss Travel Pass Flex. There are no reduced fares on special cruises.
 
 **Is the boat included in the GA travelcard or the Half Fare travelcard?**
-SGZ accepts both on regular trips: the GA for free travel, and the Half Fare travelcard for half price, for example CHF 21.60 instead of CHF 43.20 for the trip around the lake.
+SGZ accepts both on regular trips: the GA for free travel, and the Half Fare travelcard for half price, for example CHF 22.40 instead of CHF 44.80 for the trip around the lake.
 
 **How long is the boat from Zug to Arth?**
 About 50 minutes on the 09:45 boat, which goes by Walchwil. The other boats go round by Cham and take about 1 h 15 min to 1 h 40 min.
 
 **Can I buy a ticket on board?**
-Yes. Tickets for regular trips are sold on board after departure. The day pass for public transport and boat is not sold on board.
+Yes. Tickets for regular trips are sold on board after departure.
 
 **Can I take my dog on the boat?**
 Yes. A dog pays a flat fare of CHF 5, paid on board, and monthly or annual dog passes are accepted. Dogs up to 30 cm at the shoulder travel free in a bag or basket. Dogs must be kept on a lead.

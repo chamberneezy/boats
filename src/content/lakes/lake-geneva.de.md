@@ -86,7 +86,7 @@ Auf den Schiffen der CGN gelten diese Billette und Pässe, ausser bei Veranstalt
 - GA
 - Swiss Travel Pass
 - Tageskarten Gemeinde
-- Junior-Karte und Enkel-Karte, für Kinder von 6 bis 16 Jahren
+- Junior-Karte und Kinder-Mitfahrkarte, für Kinder von 6 bis 16 Jahren
 
 Mit dem Halbtax gibt es 50 % Ermässigung. Kinder ab 6 Jahren zahlen den halben Preis, Kinder unter 6 fahren gratis. Ermässigungen für Seniorinnen und Senioren oder für Studierende gibt es nicht. Regionale Abonnemente des öffentlichen Verkehrs wie Mobilis und unireso gelten auf den Schiffen der CGN nicht.
 

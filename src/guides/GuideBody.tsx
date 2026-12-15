@@ -82,7 +82,7 @@ export function GuideBody({ blocks, lakeId, lakeName, lang = 'en' }: { blocks: G
                 <img src={homePhoto(key)} alt={alt} loading="lazy" className="block aspect-[16/9] w-full object-cover" />
                 {credit && (
                   <figcaption className="bg-surface-card px-4 py-2 font-body text-[12px] text-stone-grey">
-                    {alt}. {t.photo}:{' '}
+                    {alt}. {t.photo}{t.colon}{' '}
                     <a href={credit.sourceUrl} target="_blank" rel="noreferrer" className="text-inherit">
                       {credit.author}
                     </a>

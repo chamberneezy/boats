@@ -65,12 +65,11 @@ Le corse della SGZ sono accessibili in sedia a rotelle, con una toilette accessi
 
 Sulle corse di linea la SGZ accetta l'abbonamento generale (AG) e l'abbonamento metà-prezzo, e valgono la Carta Junior e la Carta Bimbi accompagnati. Svizzera Turismo indica che la tratta Zugo–Arth è interamente coperta dallo Swiss Travel Pass e dallo Swiss Travel Pass Flex.
 
-Tariffe 2026:
+Tariffe 2027 (foglio tariffe della SGZ):
 
-- Giro del lago, Zugo–Arth–Zugo: CHF 43.20, oppure CHF 21.60 con l'abbonamento metà-prezzo e per i bambini dai 6 ai 16 anni
-- Carta giornaliera del lago di Zugo: CHF 47.00, oppure CHF 23.50 ridotta
-- Carta giornaliera per trasporti pubblici e battello, per tutte le zone della comunità tariffale di Zugo e i battelli del lago di Zugo e del lago di Ägeri: CHF 49.00, oppure CHF 25.50 ridotta. Non si vende a bordo.
-- I bambini da 1 a 5 anni viaggiano gratis
+- Giro del lago, Zugo–Arth–Zugo: CHF 44.80, oppure CHF 22.40 con l'abbonamento metà-prezzo e per i bambini dai 6 ai 16 anni
+- Carta giornaliera del lago di Zugo: CHF 49.00, oppure CHF 24.50 ridotta
+- I bambini sotto i 6 anni viaggiano gratis
 
 Per una corsa semplice tra due approdi puoi comprare il biglietto a bordo alla tariffa di percorso; l'equipaggio vende i biglietti dopo la partenza. La SGZ vende i biglietti anche online. I gruppi di 10 o più persone hanno il 30% di sconto sulle corse di linea e devono prenotare.
 
@@ -115,13 +114,13 @@ In inverno non circolano battelli di linea. La stagione 2026 va dal 12 aprile al
 Sì. Secondo Svizzera Turismo, la tratta Zugo–Arth è interamente coperta dallo Swiss Travel Pass e dallo Swiss Travel Pass Flex. Sulle crociere speciali non ci sono tariffe ridotte.
 
 **Il battello è incluso nell'abbonamento generale (AG) o nell'abbonamento metà-prezzo?**
-Sulle corse di linea la SGZ accetta entrambi: l'AG per viaggiare gratis e l'abbonamento metà-prezzo per pagare metà prezzo, per esempio CHF 21.60 invece di CHF 43.20 per il giro del lago.
+Sulle corse di linea la SGZ accetta entrambi: l'AG per viaggiare gratis e l'abbonamento metà-prezzo per pagare metà prezzo, per esempio CHF 22.40 invece di CHF 44.80 per il giro del lago.
 
 **Quanto dura la corsa in battello da Zugo ad Arth?**
 Circa 50 minuti con il battello delle 09:45, che passa da Walchwil. Gli altri battelli fanno il giro passando da Cham e impiegano da circa 1 h 15 min a 1 h 40 min.
 
 **Posso comprare il biglietto a bordo?**
-Sì. I biglietti per le corse di linea si vendono a bordo dopo la partenza. La carta giornaliera per trasporti pubblici e battello non si vende a bordo.
+Sì. I biglietti per le corse di linea si vendono a bordo dopo la partenza.
 
 **Posso portare il cane sul battello?**
 Sì. Un cane paga una tariffa fissa di CHF 5, da pagare a bordo, e si accettano gli abbonamenti mensili o annuali per cani. I cani fino a 30 cm al garrese viaggiano gratis in una borsa o in un cesto. I cani vanno tenuti al guinzaglio.

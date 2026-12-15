@@ -48,7 +48,7 @@ En été, le premier bateau touristique de Locarno pour les îles de Brissago pa
 
 ## Combinaisons classiques
 
-- **Les îles de Brissago :** les îles situées au large de Brissago abritent un jardin botanique. Il est ouvert tous les jours du 18 mars au 8 novembre 2026, aux mêmes dates que les bateaux touristiques, et les îles sont à environ 20 minutes de bateau d’Ascona.
+- **Les îles de Brissago :** les îles situées au large de Brissago abritent un jardin botanique. Il est ouvert tous les jours du 18 mars au 8 novembre 2026, aux mêmes dates que les bateaux touristiques, et les îles sont à environ 15 minutes de bateau d’Ascona.
 - **Locarno et Ascona :** les deux localités sont reliées par la ligne touristique, avec des arrêts à San Nazzaro, Vira et Gerra sur certains trajets.
 - **Cannobio :** le mardi et le dimanche, les bateaux de Brissago et de Locarno passent la frontière jusqu’à Cannobio, en Italie.
 

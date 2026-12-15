@@ -48,7 +48,7 @@ In estate, in un giorno feriale, il primo battello turistico da Locarno alle Iso
 
 ## Combinazioni classiche
 
-- **Le Isole di Brissago:** le isole davanti a Brissago ospitano un parco botanico. È aperto tutti i giorni dal 18 marzo all'8 novembre 2026, negli stessi giorni in cui circolano i battelli turistici, e le isole sono a circa 20 minuti di battello da Ascona.
+- **Le Isole di Brissago:** le isole davanti a Brissago ospitano un parco botanico. È aperto tutti i giorni dal 18 marzo all'8 novembre 2026, negli stessi giorni in cui circolano i battelli turistici, e le isole sono a circa 15 minuti di battello da Ascona.
 - **Locarno e Ascona:** le due località sono collegate dalla linea turistica, che su alcune corse ferma a San Nazzaro, Vira e Gerra.
 - **Cannobio:** il martedì e la domenica i battelli da Brissago e da Locarno passano il confine fino a Cannobio, in Italia.
 

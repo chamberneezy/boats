@@ -87,7 +87,7 @@ Auf allen regulären Kursen der SGV fahren Sie mit diesen Billetten und Pässen 
 - Tell-Pass
 - Lake Lucerne Pass (das Jahresabonnement der SGV)
 - Tageskarten zum Halbtax und Tageskarten Gemeinde
-- Junior-Karte, für Kinder unter 16 in Begleitung eines Elternteils mit Junior-Karte
+- Junior-Karte, für Kinder von 6 bis 15 Jahren in Begleitung eines Elternteils
 
 50 % Ermässigung gibt es mit dem Halbtax sowie mit Interrail- und Eurail-Pässen. Kinder von 6 bis 16 Jahren zahlen den halben Preis, Kinder unter 6 fahren gratis. Ermässigungen für Seniorinnen und Senioren gibt es nicht.
 

@@ -87,7 +87,7 @@ Uf allne normale Kurs vo de SGV fahrsch mit dene Billett und Abos gratis:
 - Tell-Pass
 - Lake Lucerne Pass (s Johresabo vo de SGV)
 - Tageskarte zum Halbtax und Tageskarte Gemeinde
-- Junior-Karte, för Chind under 16, wo mit emne Elterteil mit Junior-Karte underwägs sind
+- Junior-Karte, för Chind vo 6 bis 15, wo mit emne Elterteil underwägs sind
 
 50 % billiger fahrsch mit em Halbtax und mit Interrail- und Eurail-Päss. Chind vo 6 bis 16 zahled de halb Priis, Chind under 6 fahred gratis. Rabatt för Seniorinne und Seniore git s keine.
 
