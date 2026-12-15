@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-15T11:45:10.230Z",
+   "fetchedAt": "2026-12-15T11:53:48.822Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1707,7 +1707,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-14T23:15:42.916Z",
+   "fetchedAt": "2026-12-15T11:53:51.253Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1848,7 +1848,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-14T23:16:12.711Z",
+   "fetchedAt": "2026-12-15T11:54:16.559Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -13406,7 +13406,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-14T23:17:21.398Z",
+   "fetchedAt": "2026-12-15T11:55:30.679Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14439,6 +14439,39 @@
         {
          "pier": "Bregenz",
          "time": "22:30"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vlines:disco-fox-ship-1",
+     "url": "https://www.vorarlberg-lines.at/en/cruises/dance-cruises/disco-fox-ship-1",
+     "title": {
+      "en": "Disco Fox Ship"
+     },
+     "description": {
+      "en": "You’ve got music in your blood and your dance shoes ready? Disco-Fox and West Coast Swing are exactly your style? Then jump aboard to “the” dance party on the Lake of Constance. Dance to your heart’s content on two dance floors to the hot rhythms of DJ \"Sigi\". Optional: Buffet booking within the entry ticket."
+     },
+     "price": {
+      "amount": 41,
+      "currency": "EUR"
+     },
+     "departures": [
+      {
+       "date": "2027-08-21",
+       "from": "Bregenz",
+       "depart": "20:30",
+       "to": "Bregenz",
+       "arrive": "23:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "20:30"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "23:30"
         }
        ]
       }
@@ -15836,7 +15869,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-14T23:18:13.644Z",
+   "fetchedAt": "2026-12-15T11:56:25.259Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
