@@ -176,7 +176,7 @@
       "id": "zurich-seetaxi",
       "lakeId": "lake-zurich",
       "name": "Seetaxi Zürichsee",
-      "area": "From Utoquai in Zurich to anywhere on the lake",
+      "area": "From Stadthausquai or Utoquai in Zurich to anywhere on the lake",
       "piers": "all",
       "oneEndAt": [
         "8503651",
@@ -185,7 +185,7 @@
         "8505332",
         "8503681"
       ],
-      "hours": "MS Rosa summer and winter; the sloop in summer only",
+      "hours": "MS Rosa summer and winter; the Sloep in summer only",
       "price": "CHF 380–450 per hour, at least one hour",
       "capacity": 12,
       "phone": "+41797753244",
@@ -194,21 +194,21 @@
         "online": false
       },
       "source": "https://www.lago-zuerich.ch/wassertaxi/",
-      "updated": "2026-11-14",
+      "updated": "2026-12-14",
       "i18n": {
         "de": {
-          "area": "Vom Utoquai in Zürich überallhin auf dem See",
-          "hours": "MS Rosa im Sommer und im Winter; die Schaluppe nur im Sommer",
+          "area": "Vom Stadthausquai oder Utoquai in Zürich überallhin auf dem See",
+          "hours": "MS Rosa im Sommer und im Winter; die Sloep nur im Sommer",
           "price": "CHF 380–450 pro Stunde, mindestens eine Stunde"
         },
         "fr": {
-          "area": "De l’Utoquai, à Zurich, vers n’importe quel point du lac",
-          "hours": "MS Rosa en été et en hiver ; le sloop en été seulement",
+          "area": "Du Stadthausquai ou de l’Utoquai, à Zurich, vers n’importe quel point du lac",
+          "hours": "MS Rosa en été et en hiver ; la Sloep en été seulement",
           "price": "CHF 380–450 de l’heure, au moins une heure"
         },
         "it": {
-          "area": "Dall'Utoquai di Zurigo verso qualsiasi punto del lago",
-          "hours": "MS Rosa in estate e in inverno; lo sloop solo in estate",
+          "area": "Dallo Stadthausquai o dall'Utoquai di Zurigo verso qualsiasi punto del lago",
+          "hours": "MS Rosa in estate e in inverno; la Sloep solo in estate",
           "price": "CHF 380–450 all'ora, minimo un'ora"
         }
       }

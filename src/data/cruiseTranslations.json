@@ -207,11 +207,11 @@
       "it": "Brunch di San Nicolao"
     },
     "Festival of Lights · Neuchâtel ↔ Murten · With a meal": {
-      "de": "Licht-Festival · Neuchâtel ↔ Murten · Mit Essen",
+      "de": "Lichtfestival · Neuenburg ↔ Murten · Mit Essen",
       "it": "Festival delle luci · Neuchâtel ↔ Morat · Con pasto"
     },
     "Festival of Lights · Neuchâtel ↔ Murten · Without a meal": {
-      "de": "Licht-Festival · Neuchâtel ↔ Murten · Ohne Essen",
+      "de": "Lichtfestival · Neuenburg ↔ Murten · Ohne Essen",
       "it": "Festival delle luci · Neuchâtel ↔ Morat · Senza pasto"
     },
     "New Year's Eve gala cruise": {
@@ -458,7 +458,7 @@
       "it": "Clubbing di luna piena"
     },
     "Valentine's Day cruise · Neuchâtel": {
-      "de": "Valentinsfahrt · Neuchâtel",
+      "de": "Valentinstag-Fahrt · Neuenburg",
       "it": "Crociera di San Valentino · Neuchâtel"
     },
     "Farmers' brunch on Lake Biel": {
@@ -534,6 +534,202 @@
       "de": "Ländlerschiff mit Zmorge",
       "fr": "Bateau de musique folklorique avec petit-déjeuner",
       "it": "Battello della musica popolare svizzera con colazione"
+    },
+    "Advent brunch": {
+      "fr": "Brunch de l’Avent",
+      "it": "Brunch dell'Avvento"
+    },
+    "Chateaubriand boat": {
+      "fr": "Bateau Chateaubriand",
+      "it": "Battello chateaubriand"
+    },
+    "Fondue boat on the Aare": {
+      "fr": "Bateau Fondue Aar",
+      "it": "Battello fondue sull'Aar"
+    },
+    "Children's boat with Pumpelpitz": {
+      "fr": "Bateau des enfants avec Pumpelpitz",
+      "it": "Battello dei bambini con Pumpelpitz"
+    },
+    "Metzgete boat on the Aare": {
+      "fr": "Bateau Bouchoyade Aar",
+      "it": "Battello Metzgete sull'Aar"
+    },
+    "Mussels boat on the Aare": {
+      "fr": "Bateau Moules Aar",
+      "it": "Battello delle cozze sull'Aar"
+    },
+    "Oktoberfest boat": {
+      "fr": "Bateau Fête de la bière",
+      "it": "Battello Oktoberfest"
+    },
+    "Raclette boat on the Aare": {
+      "fr": "Bateau Raclette Aar",
+      "it": "Battello raclette sull'Aar"
+    },
+    "St Nicholas cruise": {
+      "fr": "Croisière de la Saint-Nicolas",
+      "it": "Crociera di San Nicolao"
+    },
+    "Church service on the lake": {
+      "fr": "Culte sur le lac",
+      "it": "Funzione religiosa sul lago"
+    },
+    "Sunday brunch": {
+      "fr": "Brunch du dimanche",
+      "it": "Brunch domenicale"
+    },
+    "Brunch cruise · Neuchâtel": {
+      "de": "Brunch-Fahrt · Neuenburg",
+      "it": "Crociera brunch · Neuchâtel"
+    },
+    "Sauerkraut cruise · Neuchâtel": {
+      "de": "Choucroute-Fahrt · Neuenburg",
+      "it": "Crociera choucroute · Neuchâtel"
+    },
+    "Fondue cruise · Neuchâtel": {
+      "de": "Fondue-Fahrt · Neuenburg",
+      "it": "Crociera fondue · Neuchâtel"
+    },
+    "Halloween cruise · Neuchâtel": {
+      "de": "Halloween-Fahrt · Neuenburg",
+      "it": "Crociera di Halloween · Neuchâtel"
+    },
+    "Bernese literature boat (in German)": {
+      "fr": "Bärner Literaturschiff (uniquement en allemand)",
+      "it": "Battello letterario bernese (in tedesco)"
+    },
+    "BBQ boat on the Aare": {
+      "fr": "Bateau BBQ Aar",
+      "it": "Battello BBQ sull'Aar"
+    },
+    "BBQ boat on Lake Biel": {
+      "fr": "Bateau BBQ Lac de Bienne",
+      "it": "Battello BBQ sul lago di Bienne"
+    },
+    "Burger boat on the Aare": {
+      "fr": "Bateau Burger Aar",
+      "it": "Battello burger sull'Aar"
+    },
+    "Burger boat on Lake Biel": {
+      "fr": "Bateau Burger Lac de Bienne",
+      "it": "Battello burger sul lago di Bienne"
+    },
+    "Canal 3 party boat": {
+      "fr": "Bateau party Canal 3",
+      "it": "Battello party Canal 3"
+    },
+    "DinnerKrimi – der Käse Killer (in German)": {
+      "fr": "DinnerKrimi - der Käse Killer (uniquement en allemand)",
+      "it": "DinnerKrimi – der Käse Killer (in tedesco)"
+    },
+    "Excursion to the bird paradise of St. Petersinsel (in German)": {
+      "fr": "Exkursion Vogelparadies St. Petersinsel (uniquement en allemand)",
+      "it": "Escursione al paradiso degli uccelli dell'isola di San Pietro (in tedesco)"
+    },
+    "Excursion to the wild island on Lake Biel (in German)": {
+      "fr": "Exkursion Wilde Insel am Bielersee (uniquement en allemand)",
+      "it": "Escursione all'isola selvaggia sul lago di Bienne (in tedesco)"
+    },
+    "Fajita boat on the Aare": {
+      "fr": "Bateau fajitas sur l’Aar",
+      "it": "Battello fajita sull'Aar"
+    },
+    "Fajita boat on Lake Biel": {
+      "fr": "Bateau fajitas Lac de Bienne",
+      "it": "Battello fajita sul lago di Bienne"
+    },
+    "Fish feast on the Aare": {
+      "fr": "Folie de poisson Aar",
+      "it": "Delizie di pesce sull'Aar"
+    },
+    "Fish feast on Lake Biel": {
+      "fr": "Folie de poisson Lac de Bienne",
+      "it": "Delizie di pesce sul lago di Bienne"
+    },
+    "George & Band": {
+      "fr": "George & Band",
+      "it": "George & Band"
+    },
+    "Hot stone boat on the Aare": {
+      "fr": "Bateau pierre chaude Aar",
+      "it": "Battello della pietra calda sull'Aar"
+    },
+    "Children take the helm": {
+      "fr": "Enfants à la barre",
+      "it": "Bambini al timone"
+    },
+    "Classical brunch concert": {
+      "fr": "Brunch musique classique",
+      "it": "Brunch con concerto di musica classica"
+    },
+    "Line dance boat": {
+      "fr": "Bateau Line Dance",
+      "it": "Battello line dance"
+    },
+    "Mediterranean evening on the Aare": {
+      "fr": "Soirée méditerranéenne Aar",
+      "it": "Serata mediterranea sull'Aar"
+    },
+    "Mediterranean evening on Lake Biel": {
+      "fr": "Soirée méditerranéenne Lac de Bienne",
+      "it": "Serata mediterranea sul lago di Bienne"
+    },
+    "Mussels boat on Lake Biel": {
+      "fr": "Bateau Moules Lac de Bienne",
+      "it": "Battello delle cozze sul lago di Bienne"
+    },
+    "Mother's Day brunch on the Aare": {
+      "fr": "Brunch Fête des Mères Aar",
+      "it": "Brunch per la festa della mamma sull'Aar"
+    },
+    "Mother's Day brunch on Lake Biel": {
+      "fr": "Brunch de la Fête des Mères sur le lac de Bienne",
+      "it": "Brunch per la festa della mamma sul lago di Bienne"
+    },
+    "Chicken wings boat on the Aare": {
+      "fr": "Bateau Ailes de poulet Aar",
+      "it": "Battello delle ali di pollo sull'Aar"
+    },
+    "Chicken wings boat on Lake Biel": {
+      "fr": "Bateau Ailes de poulet Lac de Bienne",
+      "it": "Battello delle ali di pollo sul lago di Bienne"
+    },
+    "Salsa boat": {
+      "fr": "Bateau Salsa",
+      "it": "Battello salsa"
+    },
+    "Swiss evening on Lake Biel": {
+      "fr": "Soirée Suisse Lac de Bienne",
+      "it": "Serata svizzera sul lago di Bienne"
+    },
+    "Games boat on the Aare": {
+      "fr": "Bateau-jeux Aar",
+      "it": "Battello dei giochi sull'Aar"
+    },
+    "Sushi boat on the Aare": {
+      "fr": "Bateau Sushi Aar",
+      "it": "Battello sushi sull'Aar"
+    },
+    "Sushi boat on Lake Biel": {
+      "fr": "Bateau Sushi Lac de Bienne",
+      "it": "Battello sushi sul lago di Bienne"
+    },
+    "Tanznacht40": {
+      "fr": "Danse 40+",
+      "it": "Tanznacht40"
+    },
+    "Thai boat on the Aare": {
+      "fr": "Bateau Thaï Aar",
+      "it": "Battello thailandese sull'Aar"
+    },
+    "Thai boat on Lake Biel": {
+      "fr": "Bateau Thaï Lac de Bienne",
+      "it": "Battello thailandese sul lago di Bienne"
+    },
+    "VIP day": {
+      "fr": "VIP-Day",
+      "it": "VIP Day"
     }
   },
   "descriptions": {
@@ -933,9 +1129,9 @@
       "de": "Am Sonntag, 14. Februar 2027, wird die Liebe auf dem Wasser gefeiert.\n\nWarum tauschen Sie dieses Jahr nicht das gewohnte Restaurant gegen den Neuenburgersee?\n\nGehen Sie an Bord einer zweistündigen Abendfahrt und teilen Sie einen besonderen Moment in sanfter, romantischer Atmosphäre.\n\nZu diesem Anlass bereitet die Küchenbrigade ein raffiniertes Drei-Gang-Menü zu, mit einem Amuse-Bouche zum Teilen vorweg. Von der Vorspeise bis zum Dessert müssen Sie nur den Moment geniessen und sich treiben lassen, im wörtlichen wie im übertragenen Sinn.\n\nEine Überraschung für Ihre bessere Hälfte, ein besonderes Datum zum Feiern oder einfach der Wunsch, gemeinsam auf den See hinauszufahren? Dieser Abend ist für Sie.",
       "it": "Domenica 14 febbraio 2027 l'amore si festeggia sull'acqua.\n\nQuest'anno, perché non scambiare il solito ristorante con il lago di Neuchâtel?\n\nSali a bordo per una crociera serale di due ore e condividi un momento speciale in un ambiente soffuso e romantico.\n\nPer l'occasione, la cucina dell'equipaggio prepara un raffinato menu di tre portate, preceduto da un amuse-bouche da condividere. Dall'antipasto al dessert, non devi far altro che goderti il momento e lasciarti trasportare, in tutti i sensi.\n\nUna sorpresa per la persona che ami, una data speciale da festeggiare o semplicemente la voglia di evadere insieme sul lago? Questa serata fa per te."
     },
-    "The event that warms the heart of winter. In January, the old town of Murten dresses in light for an 11th edition true to its name: poetic, spectacular and immersive. As every year, the experience would not be complete without its trip on the lake.\n\nLNM welcomes you on board again for a trip from one lake to the other. A quiet moment, away from the bustle, over a fine cheese fondue served on the way there in a cosy setting.\n\nThen the medieval town comes into view. As the boat nears the shore, the festival's huge projections and art installations appear. You see the lit-up town from the deck, where the view is at its best, before joining the bustle of its lanes.": {
+    "The event that warms the heart of winter. In January, the old town of Murten dresses in light for an 11th edition true to its reputation: poetic, spectacular and immersive. As every year, the experience would not be complete without its trip on the lake.\n\nLNM welcomes you on board again for a trip from one lake to the other. A quiet moment, away from the bustle, over a fine cheese fondue served on the way there in a cosy setting.\n\nThen the medieval town comes into view. As the boat nears the shore, the festival's huge projections and art installations appear. You see the lit-up town from the deck, where the view is at its best, before joining the bustle of its lanes.": {
       "de": "Der Anlass, der das Herz des Winters wärmt. Im Januar hüllt sich die Altstadt von Murten in Licht, für eine 11. Ausgabe, die ihrem Ruf gerecht wird: poetisch, spektakulär und immersiv. Wie jedes Jahr wäre das Erlebnis nicht vollständig ohne die Fahrt auf dem See.\n\nDie LNM lädt Sie wieder an Bord ein, für eine Fahrt von einem See zum anderen. Ein ruhiger Moment fern vom Trubel, bei einem feinen Käsefondue, das auf der Hinfahrt in gemütlicher Umgebung serviert wird.\n\nDann zeichnet sich die mittelalterliche Stadt ab. Wenn sich das Schiff dem Ufer nähert, erscheinen die riesigen Projektionen und Kunstinstallationen des Festivals. Vom Deck aus, wo die Aussicht am schönsten ist, sehen Sie die beleuchtete Stadt, bevor Sie sich ins Treiben ihrer Gassen begeben.",
-      "it": "L'evento che scalda il cuore dell'inverno. A gennaio la città vecchia di Morat si veste di luce per un'11ª edizione all'altezza del suo nome: poetica, spettacolare e immersiva. Come ogni anno, l'esperienza non sarebbe completa senza la sua corsa sul lago.\n\nLa LNM ti accoglie di nuovo a bordo per una corsa da un lago all'altro. Un momento tranquillo, lontano dalla frenesia, con una buona fondue di formaggio servita all'andata in un ambiente accogliente.\n\nPoi appare la città medievale. Mentre il battello si avvicina alla riva, compaiono le enormi proiezioni e le installazioni artistiche del festival. Vedi la città illuminata dal ponte, dove la vista è migliore, prima di unirti alla vita delle sue vie."
+      "it": "L'evento che scalda il cuore dell'inverno. A gennaio la città vecchia di Morat si veste di luce per un'11ª edizione fedele alla sua fama: poetica, spettacolare e immersiva. Come ogni anno, l'esperienza non sarebbe completa senza la sua corsa sul lago.\n\nLa LNM ti accoglie di nuovo a bordo per una corsa da un lago all'altro. Un momento tranquillo, lontano dalla frenesia, con una buona fondue di formaggio servita all'andata in un ambiente accogliente.\n\nPoi appare la città medievale. Mentre il battello si avvicina alla riva, compaiono le enormi proiezioni e le installazioni artistiche del festival. Vedi la città illuminata dal ponte, dove la vista è migliore, prima di unirti alla vita delle sue vie."
     },
     "On board, the Bielersee Buebe set the mood with Swiss accordion and double bass. Enjoy a hearty farmer's brunch with braided bread, fried bacon, sausages, cheese and much more.": {
       "fr": "À bord, les Bielersee Buebe mettent l’ambiance avec accordéon schwyzois et contrebasse. Savourez un copieux brunch paysan avec tresse, lard grillé, saucisses, fromage et bien plus encore.",
@@ -1000,6 +1196,210 @@
       "de": "Frühstücksfahrt auf dem Vierwaldstättersee mit Schweizer Volksmusik live. Geben Sie an Bord Ihre Musikwünsche für Radio Central & Eviva ab.",
       "fr": "Croisière petit-déjeuner sur le lac des Quatre-Cantons avec musique folklorique suisse live. À bord, transmettez vos demandes musicales pour Radio Central & Eviva.",
       "it": "Crociera con colazione sul lago dei Quattro Cantoni con musica popolare svizzera dal vivo. A bordo puoi inviare le tue richieste musicali per Radio Central & Eviva."
+    },
+    "Let the winter atmosphere enchant you and enjoy the Advent brunch on board our boat. On a scenic scheduled trip, a generous brunch buffet awaits with everything you could wish for: homemade rösti, fine cheese and meat specialities, and Bircher muesli. Perfect for a relaxing break in the run-up to Christmas.": {
+      "fr": "Laissez-vous envoûter par l’ambiance hivernale et savourez le brunch de l’Avent à bord de notre bateau. Lors d’une course régulière pittoresque, un copieux buffet de brunch vous attend avec tout ce dont vous pouvez rêver : röstis maison, délicieuses spécialités de fromage et de viande, et birchermüesli. Parfait pour une pause tranquille avant Noël.",
+      "it": "Lasciati incantare dall'atmosfera invernale e goditi il brunch dell'Avvento a bordo del nostro battello. Durante una pittoresca corsa di linea ti aspetta un ricco buffet di brunch con tutto ciò che si può desiderare: rösti fatti in casa, squisite specialità di formaggi e di carne e birchermüesli. Perfetto per una pausa rilassante nel periodo prima di Natale."
+    },
+    "Our catering team serves a chateaubriand platter with potato gratin and a selection of vegetables. A house salad with our own dressing comes first as a starter.": {
+      "fr": "Notre équipe de restauration vous sert un plateau de chateaubriand avec un gratin de pommes de terre et un assortiment de légumes. En entrée, une salade maison avec notre propre sauce.",
+      "it": "Il nostro team di ristorazione ti serve un piatto di chateaubriand con gratin di patate e un assortimento di verdure. Come antipasto, un'insalata della casa con il nostro condimento."
+    },
+    "Enjoy a cheese fondue with bread, potatoes, fruit and pickled vegetables in a convivial atmosphere. The view of the Aare's banks makes the trip a memorable experience. The fondue trip can also be booked as a private boat.": {
+      "fr": "Savourez une fondue au fromage avec du pain, des pommes de terre, des fruits et des légumes au vinaigre dans une ambiance conviviale. La vue sur les rives de l’Aar fait de cette croisière une expérience inoubliable. La croisière fondue peut aussi être réservée comme bateau privé.",
+      "it": "Gusta una fondue al formaggio con pane, patate, frutta e sottaceti in un'atmosfera conviviale. La vista sulle rive dell'Aar rende la gita un'esperienza indimenticabile. La gita con fondue si può prenotare anche come battello privato."
+    },
+    "Experience a traditional Metzgete in a rather different setting, on the boat. Our on-board kitchen serves the classic meat dishes with a choice of sides, while you enjoy the view of the autumn shores.": {
+      "fr": "Vivez une bouchoyade traditionnelle (Metzgete) dans un cadre un peu différent : à bord du bateau. Notre cuisine de bord vous sert les grands classiques de la viande avec un choix d’accompagnements, tandis que vous profitez de la vue sur les rives automnales.",
+      "it": "Vivi una Metzgete tradizionale (la festa della mazza) in un ambiente un po' diverso: a bordo del battello. La nostra cucina di bordo serve i classici piatti di carne con contorni a scelta, mentre ti godi la vista sulle rive autunnali."
+    },
+    "On his way through Switzerland, Samichlaus (St Nicholas) has swapped his reindeer sleigh for the boat and brought plenty of sweets. Children who already know their little rhyme can recite it to him, and he rewards them with sweets.": {
+      "fr": "En route à travers la Suisse, le Samichlaus (saint Nicolas) a échangé son traîneau à rennes contre le bateau et a apporté plein de friandises. Les enfants qui connaissent déjà leur petit poème peuvent le lui réciter, et il les récompense avec des friandises.",
+      "it": "Nel suo viaggio attraverso la Svizzera, il Samichlaus (San Nicolao) ha scambiato la slitta con le renne con il battello e ha portato tanti dolciumi. I bambini che sanno già la loro filastrocca possono recitargliela, e lui li ricompensa con i dolciumi."
+    },
+    "The two well-known churches on the left shore of Lake Biel, in the vineyards above Ligerz and in the middle of Twann, catch the eye on every trip and are landmarks of the region. The Reformed parish Pilgerweg Bielersee, to which they belong, and the Catholic church of Lyss-Seeland invite you to a church service on the lake.": {
+      "fr": "Les deux églises bien connues de la rive gauche du lac de Bienne, dans les vignes au-dessus de Ligerz et au cœur de Twann, attirent le regard à chaque trajet et sont des emblèmes de la région. La paroisse réformée Pilgerweg Bielersee, dont elles font partie, et l’Église catholique de Lyss-Seeland vous invitent à un culte sur le lac.",
+      "it": "Le due note chiese sulla riva sinistra del lago di Bienne, tra i vigneti sopra Ligerz e nel centro di Twann, attirano lo sguardo a ogni corsa e sono simboli della regione. La parrocchia riformata Pilgerweg Bielersee, a cui appartengono, e la Chiesa cattolica di Lyss-Seeland ti invitano a una funzione religiosa sul lago."
+    },
+    "End the year with a festive menu on board, then welcome the new year with a glass of sparkling wine at midnight at the boat landing in Solothurn.": {
+      "fr": "Terminez l’année avec un menu de fête à bord, puis accueillez la nouvelle année avec une coupe de mousseux à minuit au débarcadère de Solothurn.",
+      "it": "Chiudi l'anno con un menu festivo a bordo, poi accogli l'anno nuovo con un bicchiere di spumante a mezzanotte all'approdo di Solothurn."
+    },
+    "Settle in on board for a peaceful loop of more than two hours on Lake Neuchâtel, as the quiet winter shores unfold along the way.\n\nTo round it off, the brunch cruise offers a generous buffet that brings together savoury dishes (cold cuts, gravlax salmon, rösti) and sweet treats (pastries, pancakes, petits fours).\n\nAn exclusive experience, on only two dates in November.": {
+      "de": "Machen Sie es sich an Bord bequem für eine ruhige Rundfahrt von über zwei Stunden auf dem Neuenburgersee, während die stillen Winterufer an Ihnen vorbeiziehen.\n\nAls Höhepunkt bietet die Brunch-Fahrt ein grosszügiges Buffet mit Salzigem (Aufschnitt, Gravlax-Lachs, Rösti) und Süssem (Gipfeli und Gebäck, Pancakes, Petits Fours).\n\nEin exklusives Erlebnis, nur an zwei Daten im November.",
+      "it": "Mettiti comodo a bordo per un tranquillo giro di oltre due ore sul lago di Neuchâtel, mentre le rive silenziose dell'inverno scorrono lungo il percorso.\n\nPer completare il tutto, la crociera brunch offre un ricco buffet che unisce piatti salati (salumi, salmone gravlax, rösti) e dolci (cornetti e viennoiserie, pancake, pasticcini).\n\nUn'esperienza esclusiva, solo in due date a novembre."
+    },
+    "On 29 November, slip away for a lunchtime cruise from Neuchâtel.\n\nSettle in and enjoy an authentic homemade choucroute (sauerkraut with meats), carefully prepared by our kitchen team. A generous, comforting stop, followed by a delicate iced nougat to savour while you look out at the shores.": {
+      "de": "Gönnen Sie sich am 29. November über Mittag eine kulinarische Fahrt ab Neuchâtel.\n\nMachen Sie es sich bequem und geniessen Sie ein echtes hausgemachtes Sauerkraut mit Fleisch (Choucroute), sorgfältig zubereitet von unserem Küchenteam. Eine grosszügige, wohltuende Pause, gefolgt von einem feinen Nougat glacé, den Sie mit Blick auf die Ufer geniessen.",
+      "it": "Il 29 novembre concediti una crociera all'ora di pranzo con partenza da Neuchâtel.\n\nMettiti comodo e gusta un'autentica choucroute fatta in casa (crauti con carni), preparata con cura dalla nostra brigata di cucina. Una sosta generosa e confortante, seguita da un delicato nougat glacé da gustare ammirando le rive."
+    },
+    "Treat yourself to a truly indulgent break.\n\nOn four dates in December, set off from Neuchâtel for a lunch break out of time. Settle in on board and glide along the snowy shores while you share an authentic three-course menu.\n\nFor young and old: a crisp salad, a creamy half-and-half fondue made with Gruyère from Sainte-Croix, and a meringue with double cream to finish.\n\nWarmth, local flavours and relaxation guaranteed.": {
+      "de": "Gönnen Sie sich eine richtig genussvolle Pause.\n\nAn vier Daten im Dezember fahren Sie ab Neuchâtel zu einer Mittagspause fern vom Alltag. Machen Sie es sich an Bord bequem und gleiten Sie den verschneiten Ufern entlang, während Sie ein echtes Drei-Gang-Menü teilen.\n\nFür Gross und Klein: ein knackiger Salat, ein cremiges Fondue moitié-moitié mit Gruyère aus Sainte-Croix und zum Abschluss Meringues mit Doppelrahm.\n\nWärme, regionale Küche und Entspannung garantiert.",
+      "it": "Concediti una pausa davvero golosa.\n\nIn quattro date di dicembre, parti da Neuchâtel per una pausa pranzo fuori dal tempo. Mettiti comodo a bordo e scivola lungo le rive innevate condividendo un autentico menu di tre portate.\n\nPer grandi e piccini: un'insalata croccante, una cremosa fondue moitié-moitié con Gruyère di Sainte-Croix e, per finire, una meringa con doppia panna.\n\nCalore, sapori del territorio e relax garantiti."
+    },
+    "The event that warms the heart of winter. In January, Murten's old town dresses in light for an 11th edition true to its reputation: poetic, spectacular and immersive. As every year, the experience includes its trip across the lakes.\n\nLNM invites you on board again for a crossing from one lake to the other. A calm moment away from the bustle, with a cheese fondue served on the way out in a cosy setting.\n\nThen the medieval town comes into view. As you near the shore, the festival's large projections and art installations appear. You see the illuminated town from the deck, where the view is best, before joining the lively streets.": {
+      "de": "Der Anlass, der das Herz des Winters wärmt. Im Januar hüllt sich die Altstadt von Murten in Licht, für eine 11. Ausgabe, die ihrem Ruf gerecht wird: poetisch, spektakulär und immersiv. Wie jedes Jahr gehört zum Erlebnis die Fahrt über die Seen.\n\nDie LNM lädt Sie wieder an Bord ein, für eine Fahrt von einem See zum anderen. Ein ruhiger Moment fern vom Trubel, mit einem Käsefondue, das auf der Hinfahrt in gemütlicher Umgebung serviert wird.\n\nDann zeichnet sich die mittelalterliche Stadt ab. Wenn Sie sich dem Ufer nähern, erscheinen die grossen Projektionen und Kunstinstallationen des Festivals. Vom Deck aus, wo die Aussicht am schönsten ist, sehen Sie die beleuchtete Stadt, bevor Sie sich ins lebhafte Treiben der Gassen begeben.",
+      "it": "L'evento che scalda il cuore dell'inverno. A gennaio la città vecchia di Morat si veste di luce per un'11ª edizione fedele alla sua fama: poetica, spettacolare e immersiva. Come ogni anno, l'esperienza comprende la corsa da un lago all'altro.\n\nLa LNM ti invita di nuovo a bordo per una corsa da un lago all'altro. Un momento di calma lontano dalla frenesia, con una fondue di formaggio servita all'andata in un ambiente accogliente.\n\nPoi appare la città medievale. Avvicinandoti alla riva compaiono le grandi proiezioni e le installazioni artistiche del festival. Vedi la città illuminata dal ponte, dove la vista è migliore, prima di unirti alla vita delle sue vie."
+    },
+    "Book a front-row seat for the Swiss National Day. On board you have the best view of the fireworks in Neuchâtel, with music from the quartet Donschti Oergeler. A delicious three-course menu rounds off Switzerland's birthday.": {
+      "fr": "Réservez une place aux premières loges pour la fête nationale suisse. À bord, vous profitez de la meilleure vue sur le feu d’artifice de Neuchâtel, au son du quatuor Donschti Oergeler. Un délicieux menu en trois services vient couronner l’anniversaire de la Suisse.",
+      "it": "Prenota un posto in prima fila per la festa nazionale svizzera. A bordo hai la vista migliore sui fuochi d'artificio di Neuchâtel, al suono del quartetto Donschti Oergeler. Un gustoso menu di tre portate corona il compleanno della Svizzera."
+    },
+    "Drift through the lovely lake landscape and enjoy a fine breakfast with readings by the Bernese authors Saskia van Wijnkoop, Sunil Mann and Bruno Lüscher. The event is hosted by Teres Liechti Gertsch. It is organised by the Berner Schriftsteller:innen Verein (Bernese writers' association), with generous support from the City of Biel and Energie Service Biel.": {
+      "fr": "Laissez-vous porter par le beau paysage lacustre et savourez un bon petit-déjeuner en écoutant des lectures de l’autrice bernoise Saskia van Wijnkoop et des auteurs bernois Sunil Mann et Bruno Lüscher. L’événement est animé par Teres Liechti Gertsch. Il est organisé par le Berner Schriftsteller:innen Verein (association bernoise d’écrivaines et d’écrivains), avec le généreux soutien de la Ville de Bienne et d’Energie Service Biel.",
+      "it": "Lasciati cullare dal bel paesaggio lacustre e goditi una buona colazione con le letture dell'autrice bernese Saskia van Wijnkoop e degli autori bernesi Sunil Mann e Bruno Lüscher. L'evento è moderato da Teres Liechti Gertsch. È organizzato dal Berner Schriftsteller:innen Verein (associazione bernese di scrittrici e scrittori), con il generoso sostegno della Città di Bienne e di Energie Service Biel."
+    },
+    "Choose your meat, grilled fresh on the boat, with a large salad buffet on the side. The trip along the Aare takes you through picturesque scenery, and the sunset on the riverbank makes for an unforgettable atmosphere.": {
+      "fr": "Choisissez votre viande, grillée à la minute sur le bateau, avec un grand buffet de salades en accompagnement. La croisière le long de l’Aar vous emmène à travers des paysages pittoresques, et le coucher de soleil sur les rives crée une ambiance inoubliable.",
+      "it": "Scegli la tua carne, grigliata al momento sul battello, con un grande buffet di insalate come contorno. La gita lungo l'Aar ti porta tra paesaggi pittoreschi e il tramonto sulla riva del fiume crea un'atmosfera indimenticabile."
+    },
+    "Choose your meat, grilled fresh on the boat, with a large salad buffet on the side. A trip into the sunset rounds off the evening.": {
+      "fr": "Choisissez votre viande, grillée à la minute sur le bateau, avec un grand buffet de salades en accompagnement. Une croisière au soleil couchant vient clore la soirée.",
+      "it": "Scegli la tua carne, grigliata al momento sul battello, con un grande buffet di insalate come contorno. Una gita verso il tramonto completa la serata."
+    },
+    "A burger evening with a special backdrop. As the Aare's scenery drifts by, you put together your burger just the way you like it. Fine ingredients, good company and a boat trip round off the evening.": {
+      "fr": "Une soirée burger dans un cadre exceptionnel. Tandis que le paysage de l’Aar défile sous vos yeux, composez votre burger selon vos envies. Des ingrédients de qualité, une bonne compagnie et une croisière viennent parachever la soirée.",
+      "it": "Una serata burger in una cornice speciale. Mentre il paesaggio dell'Aar ti scorre davanti, componi il tuo burger proprio come piace a te. Ingredienti di qualità, buona compagnia e una gita in battello completano la serata."
+    },
+    "Lake Biel becomes the backdrop for your burger evening. Put together your burger just as you like and spend an evening on the water that brings together good food, a boat trip and views of the lake.": {
+      "fr": "Le lac de Bienne sert de décor à votre soirée burger. Composez votre burger selon vos envies et passez une soirée sur l’eau qui réunit bonne cuisine, croisière et vue sur le lac.",
+      "it": "Il lago di Bienne fa da cornice alla tua serata burger. Componi il tuo burger come preferisci e vivi una serata sull'acqua che unisce buon cibo, gita in battello e vista sul lago."
+    },
+    "On board, the «Trio Guido Frei» sets the mood with Swiss accordion and double bass. Enjoy a hearty farmer's brunch with rösti, fried bacon and egg, sausages, cheese and much more.": {
+      "fr": "À bord, le « Trio Guido Frei » met l’ambiance avec accordéon schwyzois et contrebasse. Savourez un copieux brunch paysan avec rösti, lard grillé et œuf au plat, saucisses, fromage et bien plus encore.",
+      "it": "A bordo il «Trio Guido Frei» crea l'atmosfera con lo Schwyzerörgeli e il contrabbasso. Goditi un ricco brunch contadino con rösti, pancetta e uovo fritti, salsicce, formaggio e molto altro."
+    },
+    "For everyone over 20, our boat turns into a dance palace. Try our cocktails at the bar on board, dance towards the sunset and party to the best music mix from our Canal 3 DJs.": {
+      "fr": "Pour tous les plus de 20 ans, notre bateau se transforme en palais de la danse. Goûtez nos cocktails au bar du bateau, dansez face au soleil couchant et faites la fête sur les meilleurs mix de nos DJ de Canal 3.",
+      "it": "Per tutti gli over 20 il nostro battello si trasforma in una sala da ballo. Assaggia i nostri cocktail al bar di bordo, balla verso il tramonto e fai festa con il miglior mix musicale dei nostri DJ di Canal 3."
+    },
+    "A sumptuous meal for the palate and an amusing crime case for the mind. DinnerKrimi is the fun combination of experiential dining and interactive theatre. Enjoy culinary highlights and help crack an exciting, fast-paced and witty crime story.": {
+      "fr": "Un festin pour le palais, une enquête pleine d’humour pour l’esprit. DinnerKrimi, c’est l’alliance ludique d’une expérience gastronomique et du théâtre interactif. Savourez des temps forts culinaires et aidez à résoudre une enquête policière captivante, rythmée et drôle.",
+      "it": "Un pasto sontuoso per il palato e un divertente caso criminale per lo spirito. DinnerKrimi è la combinazione spassosa di gastronomia esperienziale e teatro interattivo. Goditi i momenti culinari più belli e aiuta a risolvere un giallo avvincente, incalzante e divertente."
+    },
+    "St. Petersinsel and the whole Lake Biel region are an important habitat for birds of all kinds. On this ornithological walk you get to know the typical bird species of St. Petersinsel. We look at the challenges birds face today and learn more about bird migration and how best to support and encourage Switzerland's birdlife.": {
+      "fr": "L’île Saint-Pierre et toute la région du lac de Bienne sont un habitat important pour les oiseaux de toutes sortes. Lors de cette promenade ornithologique, découvrez les espèces d’oiseaux typiques de l’île Saint-Pierre. Nous nous penchons sur les défis que rencontrent aujourd’hui les oiseaux et en apprenons davantage sur la migration et sur la meilleure façon de soutenir et de favoriser l’avifaune en Suisse.",
+      "it": "L'isola di San Pietro e tutta la regione del lago di Bienne sono un habitat importante per uccelli di ogni tipo. In questa passeggiata ornitologica conosci le specie di uccelli tipiche dell'isola di San Pietro. Ci occupiamo delle sfide che gli uccelli affrontano oggi e scopriamo di più sulla migrazione e su come sostenere e favorire al meglio l'avifauna in Svizzera."
+    },
+    "Immerse yourself in the fascinating plant and animal life of St. Petersinsel. On a guided walk we explore its varied habitats together and get to know species typical of the region. An experience for nature lovers and explorers.": {
+      "fr": "Plongez dans la fascinante faune et flore de l’île Saint-Pierre. Lors d’une promenade guidée, nous découvrons ensemble ses habitats variés et apprenons à connaître des espèces typiques de la région. Une expérience pour les amoureux de la nature et les explorateurs.",
+      "it": "Immergiti nell'affascinante mondo animale e vegetale dell'isola di San Pietro. Durante una passeggiata guidata scopriamo insieme i suoi diversi habitat e conosciamo specie tipiche della regione. Un'esperienza per gli amanti della natura e gli esploratori."
+    },
+    "Let Tex-Mex cooking carry you away and put together your own fajitas. Three different kinds and a range of sides are on offer.": {
+      "fr": "Laissez-vous emporter par la cuisine tex-mex et composez vous-même vos fajitas. Trois variantes différentes et divers accompagnements vous sont proposés.",
+      "it": "Lasciati conquistare dalla cucina tex-mex e componi da te le tue fajitas. Hai a disposizione tre varianti diverse e vari contorni."
+    },
+    "Let Tex-Mex cooking enchant you and create your own fajita combination. Choose from three delicious kinds and enjoy a selection of fresh sides, all in a unique atmosphere with a view of picturesque Lake Biel.": {
+      "fr": "Laissez-vous séduire par la cuisine tex-mex et créez votre propre combinaison de fajitas. Choisissez parmi trois délicieuses variantes et savourez un choix d’accompagnements frais, le tout dans une ambiance unique avec vue sur le pittoresque lac de Bienne.",
+      "it": "Lasciati incantare dalla cucina tex-mex e crea la tua combinazione di fajitas. Scegli tra tre gustose varianti e goditi una selezione di contorni freschi, il tutto in un'atmosfera unica con vista sul pittoresco lago di Bienne."
+    },
+    "Let our on-board kitchen treat you to a delicious fish menu and enjoy the evening atmosphere along the banks of the Aare.": {
+      "fr": "Laissez notre cuisine de bord vous régaler d’un délicieux menu de poisson et profitez de l’ambiance du soir le long des rives de l’Aar.",
+      "it": "Lasciati viziare dalla nostra cucina di bordo con un gustoso menu di pesce e goditi l'atmosfera serale lungo le rive dell'Aar."
+    },
+    "As the boat glides quietly and leisurely across Lake Biel into the sunset, you are treated to a fine fish menu on board.": {
+      "fr": "Tandis que le bateau glisse tranquillement sur le lac de Bienne vers le soleil couchant, vous vous régalez à bord d’un menu de poisson raffiné.",
+      "it": "Mentre il battello scivola tranquillo sul lago di Bienne verso il tramonto, a bordo ti viene servito un raffinato menu di pesce."
+    },
+    "Hear the greatest hits of the well-known Seeland rock star, who sings in Swiss German, against the backdrop of his home region. His show on the boat is a tradition and has delighted audiences for years.": {
+      "fr": "Vivez les plus grands succès de la célèbre rock star seelandaise, qui chante en dialecte alémanique, dans le décor de sa région. Son concert à bord est une tradition et enthousiasme le public depuis des années.",
+      "it": "Vivi i più grandi successi della nota rockstar del Seeland che canta in dialetto svizzero tedesco, nella cornice della sua terra. Il suo concerto sul battello è una tradizione ed entusiasma il pubblico da anni."
+    },
+    "Come on board and let our on-board kitchen treat you. Five different kinds of meat await, which you cook yourself on the hot stone. Chips are served on the side.": {
+      "fr": "Montez à bord et laissez-vous régaler par notre cuisine de bord. Cinq sortes de viande vous attendent, à griller vous-même sur la pierre chaude. Des pommes frites sont servies en accompagnement.",
+      "it": "Sali a bordo e lasciati viziare dalla nostra cucina di bordo. Ti aspettano cinque diversi tipi di carne da cuocere da te sulla pietra calda. Come contorno vengono servite patatine fritte."
+    },
+    "A child's dream: to be captain for once. Our skipper is happy to hand over the wheel and gives your children aged 5 and up a unique experience. As a souvenir, your child receives a free BSG knot set.": {
+      "fr": "Un rêve d’enfant : être capitaine une fois dans sa vie. Notre pilote cède volontiers la barre et offre à vos enfants dès 5 ans une expérience unique. En souvenir, votre enfant reçoit gratuitement un set de nœuds BSG.",
+      "it": "Un sogno da bambini: essere capitano almeno una volta. Chi guida il battello cede volentieri il timone e regala ai tuoi bambini dai 5 anni in su un'esperienza unica. Come ricordo, il tuo bambino riceve gratis un set di nodi BSG."
+    },
+    "With his children's songs and stories, Simu Fankhauser takes us into the world of the forest goblin «Pumpelpitz». Join us for an exciting, musical and entertaining trip on the Aare.": {
+      "fr": "Avec ses chansons et ses histoires pour enfants, Simu Fankhauser nous emmène dans le monde du lutin des bois « Pumpelpitz ». Accompagnez-nous pour une croisière passionnante, musicale et divertissante sur l’Aar.",
+      "it": "Con le sue canzoni e storie per bambini, Simu Fankhauser ci porta nel mondo del folletto del bosco «Pumpelpitz». Unisciti a noi per un'emozionante gita in battello sull'Aar, piena di musica e divertimento."
+    },
+    "Duo Vivace takes you into the rich world of sound of the mandolin and guitar. Look forward to elegant ensemble playing and a musical journey from the 18th century to today's repertoire.": {
+      "fr": "Le Duo Vivace vous emmène à la découverte de l’univers sonore aux multiples facettes de la mandoline et de la guitare. Appréciez un jeu d’ensemble raffiné et un voyage musical du XVIIIe siècle au répertoire contemporain.",
+      "it": "Il Duo Vivace ti porta nel variegato mondo sonoro del mandolino e della chitarra. Preparati a un'elegante intesa musicale e a un viaggio dal Settecento al repertorio contemporaneo."
+    },
+    "With the Side Step Biel dance school, you line dance on the boat's dance floor and enjoy refreshing drinks at the bar on board. The event is mainly for advanced dancers who want to enjoy their passion at a high level. Beginners are welcome too, but should note that no special workshops are offered and the level of dancing is fairly demanding.": {
+      "fr": "Avec l’école de danse Side Step Bienne, dansez la line dance sur la piste du bateau et savourez des boissons rafraîchissantes au bar de bord. L’événement s’adresse principalement aux danseuses et danseurs avancés qui souhaitent vivre leur passion à un niveau élevé. Les débutants sont aussi les bienvenus, mais doivent savoir qu’aucun atelier spécifique n’est proposé et que le niveau de danse est plutôt exigeant.",
+      "it": "Con la scuola di ballo Side Step Biel balli line dance sulla pista del battello e ti godi drink rinfrescanti al bar di bordo. L'evento si rivolge soprattutto a ballerini esperti che vogliono vivere la loro passione ad alto livello. Anche i principianti sono i benvenuti, ma devono sapere che non sono previsti workshop specifici e che il livello di ballo è piuttosto impegnativo."
+    },
+    "As the sun slowly sets and the boat travels leisurely along the summery banks of the Aare, our on-board kitchen delights you with a fine four-course Mediterranean menu.": {
+      "fr": "Alors que le soleil se couche peu à peu et que le bateau glisse tranquillement le long des rives estivales de l’Aar, notre cuisine de bord vous enchante avec un menu méditerranéen raffiné en quatre services.",
+      "it": "Mentre il sole tramonta lentamente e il battello scivola tranquillo lungo le rive estive dell'Aar, la nostra cucina di bordo ti incanta con un raffinato menu mediterraneo di quattro portate."
+    },
+    "The delicious four-course menu takes you on a journey through the south. As Lake Biel glitters in the light of the setting sun, it starts to feel like a holiday.": {
+      "fr": "Un délicieux menu en quatre services vous emmène en voyage dans le Sud. Tandis que le lac de Bienne scintille à la lumière du soleil couchant, un air de vacances s’installe.",
+      "it": "Il gustoso menu di quattro portate ti porta in viaggio attraverso il Sud. Mentre il lago di Bienne scintilla alla luce del sole al tramonto, ti senti già in vacanza."
+    },
+    "Three kinds of mussels, served in the typical black pot with that French classic, the baguette, bring a touch of the seaside to this trip.": {
+      "fr": "Les trois variantes de moules, servies dans la traditionnelle marmite noire et accompagnées de ce classique français qu’est la baguette, donnent à cette croisière un air de bord de mer.",
+      "it": "Tre varianti di cozze, servite nella tipica pentola nera con il classico francese, la baguette, danno a questa gita un tocco di mare."
+    },
+    "A touch of the seaside on Lake Biel. Three kinds of mussels, served in the typical black pot and accompanied by that French classic, the baguette.": {
+      "fr": "Un air de bord de mer sur le lac de Bienne. Trois variantes de moules, servies dans la typique marmite noire et accompagnées de ce classique français qu’est la baguette.",
+      "it": "Un tocco di mare sul lago di Bienne. Tre varianti di cozze, servite nella tipica pentola nera e accompagnate dal classico francese, la baguette."
+    },
+    "Enjoy time with your mum over a generous brunch buffet and a lovely view of the banks of the Aare. Nothing stands in the way of a relaxed Sunday.": {
+      "fr": "Profitez d’un moment avec votre maman autour d’un copieux buffet de brunch, avec une vue magnifique sur les rives de l’Aar. Plus rien ne s’oppose à un dimanche agréable.",
+      "it": "Goditi del tempo con la tua mamma davanti a un ricco buffet di brunch e con una splendida vista sulle rive dell'Aar. Così niente ti impedisce di passare una domenica rilassante."
+    },
+    "Surprise your mum with a relaxed boat trip on Lake Biel, with views of its unique shores. There is also a fine brunch buffet to enjoy, with something for every taste.": {
+      "fr": "Surprenez votre maman avec une agréable croisière sur le lac de Bienne, avec vue sur ses rives uniques. Un buffet de brunch raffiné vous attend, avec de quoi satisfaire tous les goûts.",
+      "it": "Sorprendi la tua mamma con una piacevole gita in battello sul lago di Bienne, con vista sulle sue rive uniche. Vi aspetta anche un raffinato buffet di brunch, con qualcosa per tutti i gusti."
+    },
+    "«O’zapft is!» (the keg is tapped) is the call on the Oktoberfest boat. The Austrian party musician Luis Alpin is on board to get everyone in high spirits. On the trip you can enjoy typical Oktoberfest specialities. An evening full of music, fun and culinary highlights.": {
+      "fr": "« O’zapft is ! » : la fête de la bière bavaroise s’invite sur le bateau. Le musicien d’ambiance autrichien Luis Alpin est à bord pour mettre une ambiance endiablée. Pendant la croisière, vous goûtez aux spécialités typiques de l’Oktoberfest. Une soirée pleine de musique, de bonne humeur et de moments gourmands.",
+      "it": "«O'zapft is!» (la botte è spillata) sul battello dell'Oktoberfest. A bordo c'è il musicista austriaco Luis Alpin, che crea un'atmosfera di grande allegria. Durante la gita puoi gustare le specialità tipiche dell'Oktoberfest. Una serata piena di musica, divertimento e delizie culinarie."
+    },
+    "Let our on-board kitchen treat you to tasty chicken wings in a spicy sauce. A relaxed boat trip and the view of the Aare's banks round off the evening.": {
+      "fr": "Laissez notre cuisine de bord vous régaler de délicieuses ailes de poulet à la sauce piquante. Une croisière tranquille et la vue sur les rives de l’Aar viennent compléter la soirée.",
+      "it": "Lasciati viziare dalla nostra cucina di bordo con gustose ali di pollo in salsa piccante. Una gita tranquilla in battello e la vista sulle rive dell'Aar completano la serata."
+    },
+    "Let our on-board kitchen treat you to tasty chicken wings in a spicy sauce. A relaxed boat trip and the view of the shores of Lake Biel round off the evening.": {
+      "fr": "Laissez notre cuisine de bord vous régaler de délicieuses ailes de poulet à la sauce piquante. Une croisière tranquille et la vue sur les rives du lac de Bienne viennent compléter la soirée.",
+      "it": "Lasciati viziare dalla nostra cucina di bordo con gustose ali di pollo in salsa piccante. Una gita tranquilla in battello e la vista sulle rive del lago di Bienne completano la serata."
+    },
+    "Dance to the rhythms of Latin America: spend an unforgettable evening of hot rhythms and cool drinks with us and the dance school Salsa in Biel. Singles and couples are both very welcome.": {
+      "fr": "Dansez sur les rythmes d’Amérique latine et vivez avec nous et l’école de danse Salsa Bienne une soirée inoubliable, entre rythmes endiablés et boissons fraîches. Célibataires comme couples sont les bienvenus.",
+      "it": "Balla sui ritmi dell'America latina e vivi con noi e con la scuola di ballo Salsa in Biel una serata indimenticabile tra ritmi caldi e drink freschi. Single e coppie sono i benvenuti."
+    },
+    "Spend the Swiss National Day in a unique atmosphere on Lake Biel. An authentic Swiss three-course menu awaits you.": {
+      "fr": "Passez la fête nationale dans une ambiance unique sur le lac de Bienne. Un authentique menu suisse en trois services vous attend.",
+      "it": "Trascorri la festa nazionale in un'atmosfera unica sul lago di Bienne. Ti aspetta un autentico menu svizzero di tre portate."
+    },
+    "Start your Sunday together with family and friends. Our brunch buffet has something for every taste. In between, relax on the outer deck of our solar catamaran and enjoy the unique shores.": {
+      "fr": "Commencez votre dimanche en famille et entre amis. Notre buffet de brunch satisfait tous les goûts. Entre deux assiettes, détendez-vous sur le pont extérieur de notre catamaran solaire et admirez des rives exceptionnelles.",
+      "it": "Inizia la domenica in compagnia di famiglia e amici. Il nostro buffet di brunch soddisfa tutti i gusti. Tra un piatto e l'altro rilassati sul ponte esterno del nostro catamarano solare e goditi i paesaggi unici delle rive."
+    },
+    "On a relaxed trip along the Aare, you can try out and get to know new and familiar board games. If you like, the experts from the game shop «Spielhimmel» will explain the games to you. The game boat is suitable for all players aged 8 and up.": {
+      "fr": "Au fil d’une croisière tranquille sur l’Aar, vous pouvez tester et découvrir des jeux de société nouveaux et bien connus. Si vous le souhaitez, les spécialistes du magasin de jeux « Spielhimmel » vous expliquent les jeux. Le bateau-jeux convient aux joueuses et joueurs dès 8 ans.",
+      "it": "Durante una tranquilla gita sull'Aar puoi provare e scoprire giochi da tavolo nuovi e conosciuti. Se vuoi, gli esperti del negozio di giochi «Spielhimmel» ti spiegano i giochi. Il battello dei giochi è adatto a giocatori dagli 8 anni in su."
+    },
+    "You have never eaten so exotically on the Aare. Pick your favourite sushi from the extensive sushi buffet and enjoy.": {
+      "fr": "Jamais vous n’aurez mangé de manière aussi exotique sur l’Aar. Choisissez vos sushis préférés parmi le généreux buffet de sushis et régalez-vous.",
+      "it": "Sull'Aar non hai mai mangiato in modo così esotico. Scegli i tuoi sushi preferiti dal ricco buffet di sushi e buon appetito."
+    },
+    "You have never eaten so exotically on Lake Biel. Pick your favourite sushi from the extensive sushi buffet and enjoy.": {
+      "fr": "Jamais vous n’aurez mangé de manière aussi exotique sur le lac de Bienne. Choisissez vos sushis préférés parmi le généreux buffet de sushis et régalez-vous.",
+      "it": "Sul lago di Bienne non hai mai mangiato in modo così esotico. Scegli i tuoi sushi preferiti dal ricco buffet di sushi e buon appetito."
+    },
+    "Tanznacht40 stands for an unforgettable, carefree evening for everyone aged 40 and over. Join us to dance, chat and make new acquaintances. Whether you enjoy a drink at the bar on board or rock the dance floor, with friends, single or as a couple, everyone is very welcome. Booking required.": {
+      "fr": "Tanznacht40, c’est la promesse d’une soirée inoubliable et insouciante pour toutes et tous dès 40 ans. Retrouvez-nous pour danser, discuter et faire de nouvelles rencontres. Que vous savouriez un verre au bar du bateau ou que vous vous déchaîniez sur la piste de danse, entre amis, en solo ou en couple, tout le monde est le bienvenu. Réservation obligatoire.",
+      "it": "Tanznacht40 è sinonimo di una serata indimenticabile e spensierata per tutti dai 40 anni in su. Vieni a trovarci per ballare, chiacchierare e fare nuove conoscenze. Che tu ti goda un drink al bar di bordo o ti scateni sulla pista da ballo, con gli amici, da single o in coppia, sono tutti i benvenuti. Prenotazione obbligatoria."
+    },
+    "On a wonderful evening trip on the Aare, you enjoy a three-course Thai menu. Let yourself be carried away to an exotic world and forget everyday life for a while.": {
+      "fr": "Lors d’une magnifique croisière du soir sur l’Aar, savourez un menu thaï en trois services. Laissez-vous emmener dans un monde exotique et oubliez le quotidien un instant.",
+      "it": "Durante una splendida crociera serale sull'Aar ti godi un menu thailandese di tre portate. Lasciati trasportare in un mondo esotico e dimentica per un momento la vita di tutti i giorni."
+    },
+    "Enjoy a culinary journey on Lake Biel. With a colourful three-course menu, the Thai boat promises a culinary highlight on the evening trip.": {
+      "fr": "Vivez un voyage culinaire sur le lac de Bienne. Avec un menu coloré en trois services, le bateau thaï vous promet un moment gourmand d’exception lors de la croisière du soir.",
+      "it": "Vivi un viaggio culinario sul lago di Bienne. Con un colorato menu di tre portate, il battello thailandese promette un momento culinario speciale durante la crociera serale."
+    },
+    "Discover the world of sailors and spend an unforgettable day with our crew out on the water. You see all the work on board up close and talk with the crew. After a break in picturesque Murten, the boat heads back through the Broye and Zihl canals towards Biel harbour.": {
+      "fr": "Découvrez l’univers des marins et passez une journée inoubliable avec notre équipage au large. Vous suivez de près toutes les étapes du travail à bord et échangez avec l’équipage. Après une pause dans la pittoresque ville de Morat, le bateau rentre par les canaux de la Broye et de la Thielle en direction du port de Bienne.",
+      "it": "Scopri il mondo dei marinai e trascorri una giornata indimenticabile al largo con il nostro equipaggio. Segui da vicino tutto il lavoro di bordo e scambi due parole con l'equipaggio. Dopo la pausa nella pittoresca Morat, si torna verso il porto di Bienne attraverso i canali della Broye e della Thielle."
     }
   }
 }

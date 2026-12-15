@@ -86,15 +86,24 @@ const amount = (s) => {
 };
 
 // --- BSG ------------------------------------------------------------------------------------------
-// Every event page has a "Diese Fahrt" box (route kind, departure pier, "HH:MM - HH:MM") and a
-// "Daten" list ("So., 18.10.2026", sold-out dates marked). Events return to their departure pier.
+// Site rebuilt 2026-12-14: an event lives at /events/<category>/<slug> (themenfahrten, regionale-anlaesse).
+// Its "Fahrtinformationen" list has the route kind, the departure pier, "HH:MM – HH:MM Uhr" and the
+// price; a calendar per month marks each day it runs ("Durchführungsdatum"); "Nächste Daten" marks a
+// sold-out day ("19:30 Uhr, ausgebucht"). Events return to their departure pier. A page without the
+// list (the wine festivals: no boat of their own) is skipped, as before.
 const BSG = 'https://www.bielersee.ch';
+const GERMAN_MONTHS = ['januar', 'februar', 'märz', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'dezember'];
+const germanDate = (day, month, year) => {
+  const m = GERMAN_MONTHS.indexOf(month.toLowerCase());
+  return m < 0 ? null : ddmmyyyy(day, String(m + 1), year);
+};
 async function readBsg() {
   const index = await fetchText(`${BSG}/events`);
-  const slugs = [...new Set([...index.matchAll(/href="(?:https:\/\/www\.bielersee\.ch)?\/events\/event\/([a-z0-9-]+)/g)].map((m) => m[1]))];
+  const paths = [...new Set([...index.matchAll(/href="(?:https:\/\/www\.bielersee\.ch)?(\/events\/[a-z0-9-]+\/[a-z0-9-]+)"/g)].map((m) => m[1]))];
   const cruises = [];
-  for (const slug of slugs) {
-    const url = `${BSG}/events/event/${slug}`;
+  for (const path of paths) {
+    const url = `${BSG}${path}`;
+    const slug = path.split('/').pop();
     // The index keeps linking an event for a while after its page is taken down (the Oktoberfest
     // boat, 2026-10-10): skip that event instead of failing the whole lake.
     const html = await fetchText(url).catch((error) => {
@@ -102,22 +111,35 @@ async function readBsg() {
       throw error;
     });
     if (html === null) continue;
-    const box = /<h4>Diese Fahrt<\/h4>(.*?)<\/ul>/s.exec(html)?.[1];
-    if (!box) continue;
-    const pier = text(/icon-Small_Abfahrtsort">(.*?)<\/span>/s.exec(box)?.[1] ?? '');
-    const time = /icon-Small_Uhrzeit">\s*(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})/.exec(box);
+    const info = /id="fahrtinformationen-inhalt"[^>]*>(.*?)<\/dl>/s.exec(html)?.[1];
+    if (!info) continue;
+    const field = (name) => text(new RegExp(`<dt[^>]*>\\s*${name}\\s*</dt>\\s*<dd[^>]*>(.*?)</dd>`, 's').exec(info)?.[1] ?? '');
+    const pier = field('Abfahrtsort');
+    // The page's own text ("Ort und Zeit": "Abfahrt Biel um 19:00 Uhr", "Ankunft Biel um 22:00 Uhr";
+    // the prices under "Preis") has what the list leaves out: most events give their times only there.
+    const prose = /<div class="prose">(.*?)<\/div>/s.exec(html)?.[1] ?? '';
+    const lines = decode(prose.replace(/<br\s*\/?>|<\/p>|<\/li>/g, '\n').replace(/<[^>]+>/g, ' ')).split('\n').map((l) => l.replace(/\s+/g, ' ').trim());
+    const at = (word) => lines.map((l) => new RegExp(`^${word}\\b.*?(\\d{1,2})[:.](\\d{2})`).exec(l)).find(Boolean);
+    const span = /(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})/.exec(field('Zeit'));
+    const [departs, arrives] = [at('Abfahrt'), at('Ankunft')];
+    const time = span ?? (departs && arrives ? [null, departs[1], departs[2], arrives[1], arrives[2]] : null);
     const title = text(/<h1[^>]*>(.*?)<\/h1>/s.exec(html)?.[1] ?? '') || text(/<title>(.*?)<\/title>/s.exec(html)?.[1] ?? '').split('|')[0].trim();
-    const price = amount(text(/class="price-show">(.*?)<\/div>/s.exec(html)?.[1] ?? ''));
-    const datesBlock = /accordion-title-link-text">Daten<\/span>.*?<ul class="list-normal">(.*?)<\/ul>/s.exec(html)?.[1] ?? '';
+    // The full fare: the first "CHF" line under "Preis(e)" in the text; the list's "ab CHF 44.50" is the
+    // children's fare, so it is used only when it isn't a "from" price.
+    const fareAt = lines.findIndex((l) => /^Preise?\b/.test(l));
+    const fare = fareAt < 0 ? undefined : lines.slice(fareAt, fareAt + 4).find((l) => /CHF\s*\d/.test(l));
+    const listed = field('Preis');
+    const price = fare ? amount(fare.slice(fare.indexOf('CHF'))) : /^ab\b/i.test(listed) ? null : amount(listed);
     if (!pier || !time || !title) continue;
-    const departures = [...datesBlock.matchAll(/<li([^>]*)>(.*?)<\/li>/gs)].flatMap(([, attrs, li]) => {
-      const d = /(\d{1,2})\.(\d{1,2})\.(\d{4})/.exec(text(li));
-      if (!d) return [];
-      return [{ date: ddmmyyyy(d[1], d[2], d[3]), from: pier, depart: hhmm(time[1], time[2]), to: pier, arrive: hhmm(time[3], time[4]), ...(/sold_out/.test(attrs) ? { soldOut: true } : {}) }];
-    });
-    // The page's own introduction: the first paragraph under its subtitle ("Geniessen Sie zum
-    // Jahresabschluss ein festliches Menü an Board…"); the menu and the terms follow in an accordion.
-    const description = text(/class="content-side-left">.*?<p>(.*?)<\/p>/s.exec(html)?.[1] ?? '');
+    const soldOut = new Set([...html.matchAll(/<li>\s*[^<]*?(\d{1,2})\.\s+(\p{L}+)\s+(\d{4})\s*<span[^>]*>[^<]*ausgebucht/gu)].map((m) => germanDate(m[1], m[2], m[3])));
+    const dates = [...html.matchAll(/<caption[^>]*>\s*(\p{L}+)\s+(\d{4})\s*<\/caption>(.*?)<\/table>/gsu)].flatMap(([, month, year, table]) =>
+      [...table.matchAll(/>\s*(\d{1,2})\s*<span class="sr-only">, Durchführungsdatum<\/span>/g)].map((m) => germanDate(m[1], month, year)));
+    const departures = [...new Set(dates)].filter(Boolean).sort().map((date) =>
+      ({ date, from: pier, depart: hhmm(time[1], time[2]), to: pier, arrive: hhmm(time[3], time[4]), ...(soldOut.has(date) ? { soldOut: true } : {}) }));
+    // The page's own introduction: its first paragraph, or the text under the opening bold line
+    // ("<strong>Buurebrunch Aare</strong><br>An Bord sorgt…<br><br>"); prices and the menu follow.
+    const intro = /^\s*<p>(.*?)<\/p>/s.exec(prose)?.[1] ?? /^\s*<strong>.*?<\/strong>(.*?)(?:<br\s*\/?>\s*<br\s*\/?>|<strong>)/s.exec(prose)?.[1] ?? '';
+    const description = text(intro);
     if (departures.length) cruises.push({ id: `bsg:${slug}`, url, title: { de: title }, ...(description ? { description: { de: description } } : {}), ...(price ? { price: { amount: price, currency: 'CHF' } } : {}), departures });
   }
   return { source: `${BSG}/events`, cruises };

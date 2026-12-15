@@ -12,14 +12,13 @@
         "Since 19 October 2026, ZSG has run a low-water timetable on Lake Zurich. No end date has been announced.",
         "Küsnacht and Erlenbach are not served. The Thalwil boat calls at Küsnacht Goldbach instead.",
         "The short lake cruise runs only between Bürkliplatz and Kilchberg. The long lake cruise is a round trip from Bürkliplatz via Horgen or Meilen; Lacus shows only the way out, because the official timetable doesn't have the way back.",
-        "For 1 to 12 December, the official timetable doesn't have the low-water times yet, so trips shown for those days may change.",
         "Because of steep ramps, ZSG advises against bringing wheelchairs or pushchairs on its boats."
       ],
       "source": {
         "name": "ZSG traffic conditions",
         "url": "https://www.zsg.ch/en/traffic-conditions/"
       },
-      "updated": "2026-10-19",
+      "updated": "2026-12-15",
       "i18n": {
         "de": {
           "title": "Niedrigwasser: reduzierter Fahrplan",
@@ -27,7 +26,6 @@
             "Seit dem 19. Oktober 2026 fährt die ZSG auf dem Zürichsee einen Niedrigwasser-Fahrplan. Ein Ende ist nicht angekündigt.",
             "Küsnacht und Erlenbach werden nicht bedient. Das Schiff von und nach Thalwil hält stattdessen in Küsnacht Goldbach.",
             "Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg. Die Grosse Seerundfahrt ist eine Rundfahrt ab Bürkliplatz über Horgen oder Meilen; Lacus zeigt nur den Hinweg, weil der offizielle Fahrplan den Rückweg nicht enthält.",
-            "Für die Zeit vom 1. bis 12. Dezember enthält der offizielle Fahrplan die Niedrigwasser-Zeiten noch nicht, darum können sich die für diese Tage angezeigten Fahrten ändern.",
             "Wegen steiler Rampen rät die ZSG davon ab, ihre Schiffe mit Rollstuhl oder Kinderwagen zu benützen."
           ]
         },
@@ -37,7 +35,6 @@
             "Depuis le 19 octobre 2026, la ZSG applique un horaire de basses eaux sur le lac de Zurich. Aucune date de fin n’a été annoncée.",
             "Küsnacht et Erlenbach ne sont pas desservis. Le bateau de Thalwil s’arrête à la place à Küsnacht Goldbach.",
             "Le petit tour du lac circule seulement entre Bürkliplatz et Kilchberg. Le grand tour du lac est un aller-retour depuis Bürkliplatz via Horgen ou Meilen ; Lacus affiche seulement l’aller, car l’horaire officiel ne contient pas le retour.",
-            "Du 1er au 12 décembre, l’horaire officiel ne contient pas encore les heures de basses eaux : les trajets affichés pour ces jours peuvent donc changer.",
             "En raison de rampes raides, la ZSG déconseille de monter à bord de ses bateaux avec un fauteuil roulant ou une poussette."
           ]
         },
@@ -47,7 +44,6 @@
             "Dal 19 ottobre 2026 la ZSG applica sul lago di Zurigo un orario per acque basse. Non è stata annunciata una data di fine.",
             "Küsnacht ed Erlenbach non sono servite. Il battello di Thalwil ferma invece a Küsnacht Goldbach.",
             "La crociera breve sul lago circola solo tra Bürkliplatz e Kilchberg. La crociera lunga sul lago è un giro con partenza e arrivo a Bürkliplatz, via Horgen o Meilen; Lacus mostra solo l'andata, perché l'orario ufficiale non contiene il ritorno.",
-            "Per i giorni dal 1° al 12 dicembre l'orario ufficiale non contiene ancora gli orari per acque basse, quindi le corse mostrate per quei giorni possono cambiare.",
             "A causa delle rampe ripide, la ZSG sconsiglia di salire sui suoi battelli con sedie a rotelle o passeggini."
           ]
         }
