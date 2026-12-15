@@ -2,16 +2,168 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-13T20:16:48.650Z",
+   "fetchedAt": "2026-12-15T11:45:10.230Z",
    "cruises": [
     {
+     "id": "bsg:1-august-fahrt",
+     "url": "https://www.bielersee.ch/events/themenfahrten/1-august-fahrt",
+     "title": {
+      "de": "1. August-Fahrt"
+     },
+     "description": {
+      "de": "Buchen Sie einen Logenplatz für den Schweizer Nationalfeiertag! An Bord haben Sie den besten Ausblick auf das Feuerwerk in Neuenburg begleitet vom Quartett Donschti Oergeler. Abgerundet wird der Geburtstag der Schweiz mit einem leckeren Drei-Gang-Menü."
+     },
+     "price": {
+      "amount": 108,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-01",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "00:30"
+      }
+     ]
+    },
+    {
+     "id": "bsg:baerner-literaturschiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/baerner-literaturschiff",
+     "title": {
+      "de": "Bärner Literaturschiff"
+     },
+     "description": {
+      "de": "Lassen Sie sich in der schönen Seelandschaft treiben und geniessen Sie bei einem feinen Frühstück Lesungen der Berner Autorin Saskia van Wijnkoop sowie der Berner Autoren Sunil Mann und Bruno Lüscher. Moderiert wird der Anlass von Teres Liechti Gertsch. Die Organisation obliegt dem Berner Schriftsteller:innen Verein, mit der grosszügigen Unterstützung durch die Stadt Biel und von Energie Service Biel."
+     },
+     "price": {
+      "amount": 37,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-01",
+       "from": "Biel/Bienne",
+       "depart": "10:00",
+       "to": "Biel/Bienne",
+       "arrive": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:bbq-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/bbq-schiff-aare",
+     "title": {
+      "de": "BBQ-Schiff Aare"
+     },
+     "description": {
+      "de": "Frisch auf dem Schiff grilliert können Sie Ihr Fleisch auswählen. Als Beilage steht ein grosses Salatbuffet bereit. Die Schifffahrt entlang der Aare führt Sie durch malerische Landschaften, und der Sonnenuntergang am Flussufer sorgt für eine unvergessliche Atmosphäre."
+     },
+     "price": {
+      "amount": 46,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-21",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:bbq-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/bbq-schiff-bielersee",
+     "title": {
+      "de": "BBQ-Schiff Bielersee"
+     },
+     "description": {
+      "de": "Frisch auf dem Schiff grilliert können Sie Ihr Fleisch auswählen. Als Beilage steht ein grosses Salatbuffet bereit. Die Schifffahrt in den Sonnenuntergang rundet den Abend ab."
+     },
+     "price": {
+      "amount": 46,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-24",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
+     "id": "bsg:burger-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/burger-schiff-aare",
+     "title": {
+      "de": "Burger-Schiff Aare"
+     },
+     "description": {
+      "de": "Ein Burgerabend mit besonderer Kulisse. Während die Landschaft der Aare vorbeizieht, stellen Sie Ihren Burger ganz nach Ihrem Geschmack zusammen. Feine Zutaten, gute Gesellschaft und eine Schifffahrt runden den Abend ab."
+     },
+     "price": {
+      "amount": 32,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-06-30",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-08-04",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:burger-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/burger-schiff-bielersee",
+     "title": {
+      "de": "Burger-Schiff Bielersee"
+     },
+     "description": {
+      "de": "Der Bielersee wird zur Kulisse für Ihren Burgerabend. Stellen Sie Ihren Burger nach Lust und Laune zusammen und erleben Sie einen Abend auf dem Wasser, bei dem feines Essen, Schifffahrt und Seeblick zusammenkommen."
+     },
+     "price": {
+      "amount": 32,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-03",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      },
+      {
+       "date": "2027-08-07",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
      "id": "bsg:buurebrunch-aare",
-     "url": "https://www.bielersee.ch/events/event/buurebrunch-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/buurebrunch-aare",
      "title": {
       "de": "Buurebrunch Aare"
      },
      "description": {
-      "de": "An Bord sorgt das Trio «Guido Frei» mit Schwyzerörgeli und Kontrabass für Stimmung. Geniessen Sie dazu einen feinen Buurebrunch mit Rösti, gebratenem Speck und Spiegelei, Würsten, Käse und vielem mehr."
+      "de": "An Bord sorgt das «Trio Guido Frei» mit Schwyzerörgeli und Kontrabass für Stimmung. Geniessen Sie dazu einen feinen Buurebrunch mit Rösti, gebratenem Speck und Spiegelei, Würsten, Käse und vielem mehr."
      },
      "price": {
       "amount": 89,
@@ -29,7 +181,7 @@
     },
     {
      "id": "bsg:buurebrunch-bielersee",
-     "url": "https://www.bielersee.ch/events/event/buurebrunch-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/buurebrunch-bielersee",
      "title": {
       "de": "Buurebrunch Bielersee"
      },
@@ -51,8 +203,498 @@
      ]
     },
     {
+     "id": "bsg:canal-3-party-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/canal-3-party-schiff",
+     "title": {
+      "de": "Canal 3 Party-Schiff"
+     },
+     "description": {
+      "de": "Für alle über 20 Jahre verwandelt sich unser Schiff in einen Tanzpalast. Testen Sie unsere Cocktails an der Schiffsbar, tanzen Sie dem Sonnenuntergang entgegen und feiern Sie zum besten Musik-Mix von unseren Canal 3 DJs."
+     },
+     "price": {
+      "amount": 35,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-14",
+       "from": "Biel/Bienne",
+       "depart": "20:00",
+       "to": "Biel/Bienne",
+       "arrive": "23:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:dinnerkrimi-der-kaese-killer",
+     "url": "https://www.bielersee.ch/events/themenfahrten/dinnerkrimi-der-kaese-killer",
+     "title": {
+      "de": "DinnerKrimi - der Käse Killer"
+     },
+     "description": {
+      "de": "Für den Gaumen ein lukullisches Mahl, für das Gemüt ein witziger Kriminalfall. DinnerKrimi ist die spassige Kombination von Erlebnisgastronomie und interaktivem Theater. Geniessen Sie kulinarische Höhepunkte und helfen Sie mit, einen spannenden, rasanten und witzigen Krimi aufzuklären."
+     },
+     "price": {
+      "amount": 150,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-03-18",
+       "from": "Biel/Bienne",
+       "depart": "18:30",
+       "to": "Biel/Bienne",
+       "arrive": "22:30"
+      }
+     ]
+    },
+    {
+     "id": "bsg:exkursion-vogelparadies-st-petersinsel",
+     "url": "https://www.bielersee.ch/events/themenfahrten/exkursion-vogelparadies-st-petersinsel",
+     "title": {
+      "de": "Exkursion Vogelparadies St. Petersinsel"
+     },
+     "description": {
+      "de": "Die St. Petersinsel und die gesamte Bielerseeregion ist für Vögel aller Art ein wichtiger Lebensraum. Lernen Sie auf diesem ornithologischen Spaziergang die typischen Vogelarten der St. Petersinsel kennen. Wir beschäftigen uns mit den heutigen Herausforderungen der Vögel, erfahren mehr über den Vogelzug und wie wir die Vogelwelt in der Schweiz am besten unterstützen und fördern können."
+     },
+     "price": {
+      "amount": 115,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-09-18",
+       "from": "Biel/Bienne",
+       "depart": "06:45",
+       "to": "Biel/Bienne",
+       "arrive": "10:15"
+      }
+     ]
+    },
+    {
+     "id": "bsg:exkursion-wilde-insel-am-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/exkursion-wilde-insel-am-bielersee",
+     "title": {
+      "de": "Exkursion Wilde Insel am Bielersee"
+     },
+     "description": {
+      "de": "Tauchen Sie ein in die faszinierende Tier- und Pflanzenwelt auf der St. Petersinsel. Auf einem geführten Spaziergang entdecken wir gemeinsam die vielfältigen Lebensräume und lernen typische Arten der Region kennen. Ein Erlebnis für Naturfreundinnen und Entdecker."
+     },
+     "price": {
+      "amount": 115,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-06-26",
+       "from": "Biel/Bienne",
+       "depart": "06:45",
+       "to": "Biel/Bienne",
+       "arrive": "10:15"
+      }
+     ]
+    },
+    {
+     "id": "bsg:fajita-schiff-auf-der-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/fajita-schiff-auf-der-aare",
+     "title": {
+      "de": "Fajita-Schiff auf der Aare"
+     },
+     "description": {
+      "de": "Lassen Sie sich in die Tex-Mex-Küche entführen und stellen Sie sich Ihre Fajitas selber zusammen. Drei verschiedene Variationen und diverse Beilagen stehen Ihnen zur Verfügung."
+     },
+     "price": {
+      "amount": 42,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-28",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-09-01",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:fajita-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/fajita-schiff-bielersee",
+     "title": {
+      "de": "Fajita-Schiff Bielersee"
+     },
+     "description": {
+      "de": "Lassen Sie sich von der Tex-Mex-Küche verzaubern und kreieren Sie Ihre eigene Fajita-Kombination. Wählen Sie aus drei köstlichen Variationen und geniessen Sie dazu eine Auswahl an frischen Beilagen – und das alles in einer einzigartigen Atmosphäre mit Blick auf den malerischen Bielersee."
+     },
+     "price": {
+      "amount": 42,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-31",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      },
+      {
+       "date": "2027-09-04",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
+     "id": "bsg:fisch-genuss-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/fisch-genuss-aare",
+     "title": {
+      "de": "Fisch-Genuss Aare"
+     },
+     "description": {
+      "de": "Lassen Sie sich von der Bordgastronomie mit einem köstlichen Fisch-Menü verwöhnen und geniessen Sie die Abendstimmung entlang des Aare-Ufers."
+     },
+     "price": {
+      "amount": 46,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-14",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:fisch-genuss-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/fisch-genuss-bielersee",
+     "title": {
+      "de": "Fisch-Genuss Bielersee"
+     },
+     "description": {
+      "de": "Während das Schiff ruhig und gemütlich über den Bielersee in den Sonnenuntergang gleitet, werden Sie an Bord mit einem auserlesenen Fisch-Menü verwöhnt."
+     },
+     "price": {
+      "amount": 46,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-17",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
+     "id": "bsg:george-band",
+     "url": "https://www.bielersee.ch/events/themenfahrten/george-band",
+     "title": {
+      "de": "George & Band"
+     },
+     "description": {
+      "de": "Erleben Sie die grössten Erfolge des bekannten Mundart-Rockstars aus dem Seeland vor heimischer Kulisse. Sein Auftritt auf dem Schiff hat Tradition und begeistert das Publikum seit Jahren."
+     },
+     "price": {
+      "amount": 63,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-06-10",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:30"
+      }
+     ]
+    },
+    {
+     "id": "bsg:heisser-stein-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/heisser-stein-schiff-aare",
+     "title": {
+      "de": "Heisser-Stein-Schiff Aare"
+     },
+     "description": {
+      "de": "Kommen Sie an Bord und lassen Sie sich von unserer Bordgastronomie kulinarisch verwöhnen. Auf Sie warten fünf verschiedene Fleischsorten, die Sie auf dem heissen Stein selbst zubereiten können. Als Beilage werden Pommes Frites serviert."
+     },
+     "price": {
+      "amount": 78,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-07",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-06-04",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-07-02",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-08-06",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-09-03",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-10-01",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:kindern-das-kommando",
+     "url": "https://www.bielersee.ch/events/themenfahrten/kindern-das-kommando",
+     "title": {
+      "de": "Kindern das Kommando"
+     },
+     "description": {
+      "de": "Ein Kindertraum – einmal im Leben Kapitän:in! Unser:e Schiffsführer:in gibt das Steuer gerne einmal aus der Hand und ermöglicht Ihrem Nachwuchs ab 5 Jahren ein einmaliges Erlebnis. Als Souvenir erhält Ihr Kind kostenlos ein BSG-Knotenset."
+     },
+     "departures": [
+      {
+       "date": "2027-05-05",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-05-19",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-06-02",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-06-16",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-06-30",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-07-14",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-07-28",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-08-11",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-08-25",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-09-08",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      },
+      {
+       "date": "2027-09-22",
+       "from": "Biel/Bienne",
+       "depart": "15:35",
+       "to": "Biel/Bienne",
+       "arrive": "18:15"
+      }
+     ]
+    },
+    {
+     "id": "bsg:kinderschiff-mit-pumpelpitz",
+     "url": "https://www.bielersee.ch/events/themenfahrten/kinderschiff-mit-pumpelpitz",
+     "title": {
+      "de": "Kinderschiff mit Pumpelpitz"
+     },
+     "description": {
+      "de": "Simu Fankhauser entführt uns mit seinen Kinderliedern und Geschichten in die Welt des Waldkobolds „Pumpelpitz“. Begleiten Sie uns auf eine aufregende, musikalische und unterhaltsame Schifffahrt auf der Aare."
+     },
+     "price": {
+      "amount": 18,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-10-20",
+       "from": "Solothurn",
+       "depart": "16:15",
+       "to": "Solothurn",
+       "arrive": "18:15"
+      }
+     ]
+    },
+    {
+     "id": "bsg:klassik-brunchkonzert",
+     "url": "https://www.bielersee.ch/events/themenfahrten/klassik-brunchkonzert",
+     "title": {
+      "de": "Klassik Brunchkonzert"
+     },
+     "description": {
+      "de": "Das Duo Vivace entführt Sie in die facettenreiche Klangwelt von Mandoline und Gitarre. Freuen Sie sich auf ein elegantes Zusammenspiel und eine musikalische Reise vom 18. Jahrhundert bis zum zeitgenössischen Repetoire."
+     },
+     "price": {
+      "amount": 92,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-02",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:line-dance-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/line-dance-schiff",
+     "title": {
+      "de": "Line-Dance-Schiff"
+     },
+     "description": {
+      "de": "Mit der Tanzschule Side Step Biel tanzen Sie Line Dance auf dem Schiffsparkett und geniessen erfrischende Drinks an der Bordbar. Der Event richtet sich hauptsächlich an fortgeschrittene Tänzer, die ihre Leidenschaft auf hohem Niveau ausleben möchten. Anfänger sind ebenfalls willkommen, sollten jedoch beachten, dass keine speziellen Workshops angeboten werden und das Tanzniveau eher anspruchsvoll ist."
+     },
+     "price": {
+      "amount": 42,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-06-03",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-08-05",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "22:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:mediterraner-abend-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/mediterraner-abend-aare",
+     "title": {
+      "de": "Mediterraner-Abend Aare"
+     },
+     "description": {
+      "de": "Während die Sonne langsam untergeht und das Schiff gemütlich am sommerlichen Aare-Ufer entlangfährt. Verzaubert Sie die Bordgastronomie mit einem auserlesenen Vier-Gang-Menü aus dem Mediterranen Raum."
+     },
+     "price": {
+      "amount": 48,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-25",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:mediterraner-abend-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/mediterraner-abend-bielersee",
+     "title": {
+      "de": "Mediterraner-Abend Bielersee"
+     },
+     "description": {
+      "de": "Das köstliche Vier-Gang-Menü nimmt Sie mit auf eine Reise durch den Süden. Während der Bielersee im Licht der untergehenden Sonne glitzert, kommen Feriengefühle auf."
+     },
+     "price": {
+      "amount": 48,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-28",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
      "id": "bsg:mexikanischer-abend-aare",
-     "url": "https://www.bielersee.ch/events/event/mexikanischer-abend-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/mexikanischer-abend-aare",
      "title": {
       "de": "Mexikanischer-Abend Aare"
      },
@@ -75,7 +717,7 @@
     },
     {
      "id": "bsg:mexikanischer-abend-bielersee",
-     "url": "https://www.bielersee.ch/events/event/mexikanischer-abend-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/mexikanischer-abend-bielersee",
      "title": {
       "de": "Mexikanischer-Abend Bielersee"
      },
@@ -97,8 +739,123 @@
      ]
     },
     {
+     "id": "bsg:moules-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/moules-schiff-aare",
+     "title": {
+      "de": "Moules-Schiff Aare"
+     },
+     "description": {
+      "de": "Die drei Variationen von Muscheln, welche im typischen schwarzen Kochtopf und mit dem französischen Klassiker, dem Baguette serviert werden, verleihen dieser Fahrt ein Hauch Meeres-Gefühle."
+     },
+     "price": {
+      "amount": 82,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-10-14",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "22:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:moules-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/moules-schiff-bielersee",
+     "title": {
+      "de": "Moules-Schiff Bielersee"
+     },
+     "description": {
+      "de": "Ein Hauch Meeres-Feeling auf dem Bielersee. Drei Variationen von Muscheln, serviert im typischen schwarzen Kochtopf. Begleitet wird die Delikatesse vom französischen Klassiker, dem Baguette."
+     },
+     "price": {
+      "amount": 82,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-09-30",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "22:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:muttertags-brunch-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/muttertags-brunch-aare",
+     "title": {
+      "de": "Muttertags-Brunch Aare"
+     },
+     "description": {
+      "de": "Geniessen Sie die Zeit mit Ihrem Mami bei einem reichhaltigen Brunchbuffet und herrlicher Aussicht auf das Ufer der Aare. Einem gemütlichen Sonntag steht somit nichts mehr im Weg."
+     },
+     "price": {
+      "amount": 80,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-09",
+       "from": "Solothurn",
+       "depart": "11:00",
+       "to": "Solothurn",
+       "arrive": "14:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:muttertags-brunch-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/muttertags-brunch-bielersee",
+     "title": {
+      "de": "Muttertags-Brunch Bielersee"
+     },
+     "description": {
+      "de": "Überraschen Sie Ihr Mami mit einer gemütlichen Schifffahrt auf dem Bielersee mit Blick auf die einmalige Uferlandschaft. Dazu gibt es ein auserlesenes Brunchbuffet zu geniessen bei dem alle Geschmäcker auf Ihre Rechnung kommen!"
+     },
+     "price": {
+      "amount": 80,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-09",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:oktoberfest-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/oktoberfest-schiff",
+     "title": {
+      "de": "Oktoberfest-Schiff"
+     },
+     "description": {
+      "de": "«O’zapft is!» heisst es auf dem Oktoberfest-Schiff. Mit an Bord ist der österreichische Stimmungsmusiker Luis Alpin, der für ausgelassene Stimmung sorgt. Auf der Fahrt gibt es typische Oktoberfest-Spezialitäten zu geniessen. Ein Abend voller Musik, Spass und kulinarischer Highlights."
+     },
+     "price": {
+      "amount": 45,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-10-08",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "23:00"
+      }
+     ]
+    },
+    {
      "id": "bsg:osterbrunch-aare",
-     "url": "https://www.bielersee.ch/events/event/osterbrunch-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/osterbrunch-aare",
      "title": {
       "de": "Osterbrunch Aare"
      },
@@ -121,7 +878,7 @@
     },
     {
      "id": "bsg:osterbrunch-bielersee",
-     "url": "https://www.bielersee.ch/events/event/osterbrunch-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/osterbrunch-bielersee",
      "title": {
       "de": "Osterbrunch Bielersee"
      },
@@ -150,8 +907,54 @@
      ]
     },
     {
+     "id": "bsg:pouletfluegeli-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/pouletfluegeli-schiff-aare",
+     "title": {
+      "de": "Pouletflügeli-Schiff Aare"
+     },
+     "description": {
+      "de": "Lassen Sie sich von unserer Bordgastronomie mit feinen Pouletflügeli an einer pikanten Sauce verwöhnen. Die gemütliche Schifffahrt und den Blick auf die Uferlandschaft der Aare runden den Abend ab."
+     },
+     "price": {
+      "amount": 27,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-09-15",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:pouletfluegeli-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/pouletfluegeli-schiff-bielersee",
+     "title": {
+      "de": "Pouletflügeli-Schiff Bielersee"
+     },
+     "description": {
+      "de": "Lassen Sie sich von unserer Bordgastronomie mit feinen Pouletflügeli an einer pikanten Sauce verwöhnen. Die gemütliche Schifffahrt und den Blick auf die Uferlandschaft des Bielersee runden den Abend ab."
+     },
+     "price": {
+      "amount": 27,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-09-18",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
      "id": "bsg:raclette-schiff-bielersee",
-     "url": "https://www.bielersee.ch/events/event/raclette-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/raclette-schiff-bielersee",
      "title": {
       "de": "Raclette-Schiff Bielersee"
      },
@@ -173,13 +976,66 @@
      ]
     },
     {
+     "id": "bsg:salsa-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/salsa-schiff",
+     "title": {
+      "de": "Salsa-Schiff"
+     },
+     "description": {
+      "de": "Tanzen zu den Rhythmen Lateinamerikas, erleben Sie mit uns und der Tanzschule Salsa in Biel einen unvergesslichen Abend mit heissen Rhythmen und kühlen Drinks. Sowohl Singles als auch Paare sind herzlich willkommen."
+     },
+     "price": {
+      "amount": 39,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-10",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-09-11",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "22:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:schweizer-abend-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/schweizer-abend-bielersee",
+     "title": {
+      "de": "Schweizer-Abend Bielersee"
+     },
+     "description": {
+      "de": "Verbringen Sie den Nationalfeiertag in einer einmaligen Atmosphäre auf dem Bielersee. Auf Sie wartet ein authentisches & schweizerisches Drei-Gang-Menü."
+     },
+     "price": {
+      "amount": 80,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-01",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "22:00"
+      }
+     ]
+    },
+    {
      "id": "bsg:silvester-chateaubriand-schiff",
-     "url": "https://www.bielersee.ch/events/event/silvester-chateaubriand-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-chateaubriand-schiff",
      "title": {
       "de": "Silvester Chateaubriand-Schiff"
      },
      "description": {
-      "de": "Geniessen Sie zum Jahresabschluss eine Chateaubriand-Platte an Board und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli im Chalet des Restaurant Joran."
+      "de": "Geniessen Sie zum Jahresabschluss eine Chateaubriand-Platte an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli im Chalet des Restaurants Joran."
      },
      "price": {
       "amount": 99,
@@ -191,13 +1047,14 @@
        "from": "Biel/Bienne",
        "depart": "19:45",
        "to": "Biel/Bienne",
-       "arrive": "23:30"
+       "arrive": "23:30",
+       "soldOut": true
       }
      ]
     },
     {
      "id": "bsg:silvester-fondue-chinoise-schiff",
-     "url": "https://www.bielersee.ch/events/event/silvester-fondue-chinoise-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-fondue-chinoise-schiff",
      "title": {
       "de": "Silvester Fondue-Chinoise-Schiff"
      },
@@ -221,7 +1078,7 @@
     },
     {
      "id": "bsg:silvester-gala-fahrt",
-     "url": "https://www.bielersee.ch/events/event/silvester-gala-fahrt",
+     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-gala-fahrt",
      "title": {
       "de": "Silvester Gala-Fahrt"
      },
@@ -238,18 +1095,19 @@
        "from": "Biel/Bienne",
        "depart": "19:30",
        "to": "Biel/Bienne",
-       "arrive": "01:30"
+       "arrive": "01:30",
+       "soldOut": true
       }
      ]
     },
     {
      "id": "bsg:silvester-schiff-aare",
-     "url": "https://www.bielersee.ch/events/event/silvester-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-schiff-aare",
      "title": {
       "de": "Silvester-Schiff Aare"
      },
      "description": {
-      "de": "Lassen Sie das Jahr bei einem köstlichen Fondue-Chinoise auf dem Schiff ausklingen und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli an der Schiffländte in Solothurn."
+      "de": "Geniessen Sie zum Jahresabschluss ein festliches Menü an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli an der Schiffländte in Solothurn."
      },
      "price": {
       "amount": 99,
@@ -261,13 +1119,242 @@
        "from": "Solothurn",
        "depart": "19:45",
        "to": "Solothurn",
-       "arrive": "23:30"
+       "arrive": "23:30",
+       "soldOut": true
+      }
+     ]
+    },
+    {
+     "id": "bsg:sonntags-brunch",
+     "url": "https://www.bielersee.ch/events/themenfahrten/sonntags-brunch",
+     "title": {
+      "de": "Sonntags-Brunch"
+     },
+     "description": {
+      "de": "Beginnen Sie den Sonntag gemeinsam mit Familie und Freunden. An unserem Brunchbuffet kommen alle Geschmäcker auf Ihre Rechnung! Entspannen Sie sich dazwischen auf dem Aussendeck unseres Solarkatamarans und geniessen Sie die einmaligen Uferlandschaften."
+     },
+     "price": {
+      "amount": 80,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-04-11",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-04-18",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-04-25",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-05-16",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-05-23",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-05-30",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-06-06",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-06-13",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-06-20",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-06-27",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-07-04",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-07-11",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-07-18",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-07-25",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-08-01",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-08-08",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-08-15",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-08-22",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-08-29",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-09-05",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-09-12",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-09-19",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-09-26",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-10-03",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-10-10",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-10-17",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      },
+      {
+       "date": "2027-10-24",
+       "from": "Biel/Bienne",
+       "depart": "11:00",
+       "to": "Biel/Bienne",
+       "arrive": "14:00"
+      }
+     ]
+    },
+    {
+     "id": "bsg:spielschiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/spielschiff-aare",
+     "title": {
+      "de": "Spielschiff Aare"
+     },
+     "description": {
+      "de": "Auf einer gemütlichen Aare-Fahrt hast du die Möglichkeit neue und altbekannte Gesellschaftsspiele zu testen und kennenzulernen. Wenn du möchtest, kannst du dir die Spiele von den Profis des Spieleladens «Spielhimmel» erklären lassen. Geeignet ist das Spielschiff für alle Spielerinnen und Spieler ab 8 Jahren."
+     },
+     "price": {
+      "amount": 65,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-04-25",
+       "from": "Solothurn",
+       "depart": "11:00",
+       "to": "Solothurn",
+       "arrive": "14:30"
       }
      ]
     },
     {
      "id": "bsg:spielschiff-bielersee",
-     "url": "https://www.bielersee.ch/events/event/spielschiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/spielschiff-bielersee",
      "title": {
       "de": "Spielschiff Bielersee"
      },
@@ -289,13 +1376,163 @@
      ]
     },
     {
+     "id": "bsg:sushi-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/sushi-schiff-aare",
+     "title": {
+      "de": "Sushi-Schiff Aare"
+     },
+     "description": {
+      "de": "So exotisch haben Sie auf der Aare noch nie gegessen. Wählen Sie Ihre Lieblings-Sushi aus dem umfangreichen Sushi-Buffet aus und lassen Sie es sich schmecken."
+     },
+     "price": {
+      "amount": 56,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-11",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-09-08",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:sushi-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/sushi-schiff-bielersee",
+     "title": {
+      "de": "Sushi-Schiff Bielersee"
+     },
+     "description": {
+      "de": "So exotisch haben Sie auf dem Bielersee noch nie gegessen. Wählen Sie Ihre Lieblings-Sushi aus dem umfangreichen Sushi-Buffet aus und lassen Sie es sich schmecken."
+     },
+     "price": {
+      "amount": 56,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-14",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      },
+      {
+       "date": "2027-09-11",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
+     "id": "bsg:tanznacht40",
+     "url": "https://www.bielersee.ch/events/themenfahrten/tanznacht40",
+     "title": {
+      "de": "Tanznacht40"
+     },
+     "description": {
+      "de": "Tanznacht40 steht für einen unvergesslichen und unbeschwerten Abend für alle ab 40 Jahren. Treffen Sie sich bei uns, um zu tanzen, plaudern und neue Bekanntschaften zu schliessen. Ob Sie an der Schiffsbar einen Drink geniessen oder auf der Tanzfläche rocken, sei es mit Freunden, als Single oder als Paar – alle sind herzlich willkommen! Reservation erforderlich."
+     },
+     "price": {
+      "amount": 41,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-16",
+       "from": "Biel/Bienne",
+       "depart": "20:00",
+       "to": "Biel/Bienne",
+       "arrive": "23:30"
+      },
+      {
+       "date": "2027-08-27",
+       "from": "Biel/Bienne",
+       "depart": "20:00",
+       "to": "Biel/Bienne",
+       "arrive": "23:30"
+      }
+     ]
+    },
+    {
+     "id": "bsg:thai-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/thai-schiff-aare",
+     "title": {
+      "de": "Thai-Schiff Aare"
+     },
+     "description": {
+      "de": "Während einer wunderbaren Abendfahrt auf der Aare kommen Sie in den Genuss eines thailändischen Drei-Gang-Menüs. Lassen Sie sich in eine exotische Welt entführen und den Alltag für einen Moment vergessen."
+     },
+     "price": {
+      "amount": 59,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-07",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      },
+      {
+       "date": "2027-08-18",
+       "from": "Solothurn",
+       "depart": "19:00",
+       "to": "Solothurn",
+       "arrive": "21:20"
+      }
+     ]
+    },
+    {
+     "id": "bsg:thai-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/thai-schiff-bielersee",
+     "title": {
+      "de": "Thai-Schiff Bielersee"
+     },
+     "description": {
+      "de": "Erleben Sie eine kulinarische Reise auf dem Bielersee. Das Thai-Schiff verspricht mit einem bunten Drei-Gang-Menü ein kulinarisches Highlight auf der Abendfahrt. ."
+     },
+     "price": {
+      "amount": 59,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-10",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      },
+      {
+       "date": "2027-08-21",
+       "from": "Biel/Bienne",
+       "depart": "19:00",
+       "to": "Biel/Bienne",
+       "arrive": "21:40"
+      }
+     ]
+    },
+    {
      "id": "bsg:treberwurst-schiff-aare",
-     "url": "https://www.bielersee.ch/events/event/treberwurst-schiff-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/treberwurst-schiff-aare",
      "title": {
       "de": "Treberwurst-Schiff Aare"
      },
      "description": {
-      "de": "Die original Twanner Treberwurst ist eine lokale Spezialität aus dem Weinbaugebiet des Bielersees. Als Beilage servieren wir Ihnen einen Kartoffel-Lauch-Gratin und ein Dessert als süssen Abschluss. Gerne empfehlen wir Ihnen den passenden Wein aus der Region zum Menü."
+      "de": "Die originale Twanner Treberwurst ist eine lokale Spezialität aus dem Weinbaugebiet des Bielersees. Als Beilage servieren wir Ihnen einen Kartoffel-Lauch-Gratin und ein Dessert als süssen Abschluss. Gerne empfehlen wir Ihnen den passenden Wein aus der Region zum Menü."
      },
      "price": {
       "amount": 69,
@@ -313,12 +1550,12 @@
     },
     {
      "id": "bsg:treberwurst-schiff-bielersee",
-     "url": "https://www.bielersee.ch/events/event/treberwurst-schiff-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/treberwurst-schiff-bielersee",
      "title": {
       "de": "Treberwurst-Schiff Bielersee"
      },
      "description": {
-      "de": "Die original Twanner Treberwurst ist eine lokale Spezialität aus dem Weinbaugebiet des Bielersees. Diese auf dem Schiff mit Blick auf die wunderschöne Uferlandschaft zu geniessen, ist ein besonderes Erlebnis. Als Beilage servieren wir Ihnen einen Kartoffel-Lauch-Gratin und ein Dessert als süssen Abschluss. Gerne empfehlen wir Ihnen den passenden Wein aus der Region zum Menü."
+      "de": "Die originale Twanner Treberwurst ist eine lokale Spezialität aus dem Weinbaugebiet des Bielersees. Diese auf dem Schiff mit Blick auf die wunderschöne Uferlandschaft zu geniessen, ist ein besonderes Erlebnis. Als Beilage servieren wir Ihnen einen Kartoffel-Lauch-Gratin und ein Dessert als süssen Abschluss. Gerne empfehlen wir Ihnen den passenden Wein aus der Region zum Menü."
      },
      "price": {
       "amount": 69,
@@ -336,7 +1573,7 @@
     },
     {
      "id": "bsg:valentinsfahrt-aare",
-     "url": "https://www.bielersee.ch/events/event/valentinsfahrt-aare",
+     "url": "https://www.bielersee.ch/events/themenfahrten/valentinsfahrt-aare",
      "title": {
       "de": "Valentinsfahrt Aare"
      },
@@ -359,7 +1596,7 @@
     },
     {
      "id": "bsg:valentinsfahrt-bielersee",
-     "url": "https://www.bielersee.ch/events/event/valentinsfahrt-bielersee",
+     "url": "https://www.bielersee.ch/events/themenfahrten/valentinsfahrt-bielersee",
      "title": {
       "de": "Valentinsfahrt Bielersee"
      },
@@ -381,13 +1618,50 @@
      ]
     },
     {
-     "id": "bsg:vollmond-fondue-schiff-1",
-     "url": "https://www.bielersee.ch/events/event/vollmond-fondue-schiff-1",
+     "id": "bsg:vip-day",
+     "url": "https://www.bielersee.ch/events/themenfahrten/vip-day",
+     "title": {
+      "de": "VIP-Day"
+     },
+     "description": {
+      "de": "Entdecken Sie die Welt der Nautiker und verbringen Sie einen unvergesslichen Tag mit unserer Mannschaft auf hoher See. Sie erleben hautnah alle Arbeitsabläufe und tauschen sich mit der Crew aus. Nach der Pause im malerischen Murten geht es zurück durch den Broye- und Zihlkanal Richtung Bieler Hafen."
+     },
+     "price": {
+      "amount": 550,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-06-23",
+       "from": "Biel/Bienne",
+       "depart": "09:30",
+       "to": "Biel/Bienne",
+       "arrive": "18:30"
+      },
+      {
+       "date": "2027-07-19",
+       "from": "Biel/Bienne",
+       "depart": "09:30",
+       "to": "Biel/Bienne",
+       "arrive": "18:30"
+      },
+      {
+       "date": "2027-08-26",
+       "from": "Biel/Bienne",
+       "depart": "09:30",
+       "to": "Biel/Bienne",
+       "arrive": "18:30"
+      }
+     ]
+    },
+    {
+     "id": "bsg:vollmond-fondue-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/vollmond-fondue-schiff",
      "title": {
       "de": "Vollmond-Fondue-Schiff"
      },
      "description": {
-      "de": "Geniessen Sie ein leckeres Käsefondue mit Blick auf den Vollmond. Ruhig und schwerelos gleiten Sie über den Bielersee, bis der Vollmond in greifbarer Nähe ist. Unsere Schiffsgastronomie verwöhnt Sie dazu mit allem was zu einem guten Käsefondue gehört."
+      "de": "Geniessen Sie ein leckeres Käsefondue mit Blick auf den Vollmond. Ruhig und schwerelos gleiten Sie über den Bielersee, bis der Vollmond in greifbarer Nähe ist. Unsere Schiffsgastronomie verwöhnt Sie dazu mit allem was zu einem guten Käse-Fondue gehört."
      },
      "price": {
       "amount": 68,
@@ -412,7 +1686,7 @@
     },
     {
      "id": "bsg:winzer-schiff",
-     "url": "https://www.bielersee.ch/events/event/winzer-schiff",
+     "url": "https://www.bielersee.ch/events/themenfahrten/winzer-schiff",
      "title": {
       "de": "Winzer-Schiff"
      },
@@ -423,9 +1697,9 @@
       {
        "date": "2027-04-04",
        "from": "Biel/Bienne",
-       "depart": "09:30",
+       "depart": "12:05",
        "to": "Biel/Bienne",
-       "arrive": "12:10"
+       "arrive": "14:45"
       }
      ]
     }
