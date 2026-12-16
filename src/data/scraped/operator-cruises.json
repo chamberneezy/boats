@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-15T11:53:48.822Z",
+   "fetchedAt": "2026-12-16T01:30:14.816Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1029,102 +1029,6 @@
      ]
     },
     {
-     "id": "bsg:silvester-chateaubriand-schiff",
-     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-chateaubriand-schiff",
-     "title": {
-      "de": "Silvester Chateaubriand-Schiff"
-     },
-     "description": {
-      "de": "Geniessen Sie zum Jahresabschluss eine Chateaubriand-Platte an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli im Chalet des Restaurants Joran."
-     },
-     "price": {
-      "amount": 99,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Biel/Bienne",
-       "depart": "19:45",
-       "to": "Biel/Bienne",
-       "arrive": "23:30",
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "bsg:silvester-fondue-chinoise-schiff",
-     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-fondue-chinoise-schiff",
-     "title": {
-      "de": "Silvester Fondue-Chinoise-Schiff"
-     },
-     "description": {
-      "de": "Lassen Sie das Jahr bei einem köstlichen Fondue-Chinoise auf dem Schiff ausklingen und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli im Chalet des Restaurants Joran."
-     },
-     "price": {
-      "amount": 99,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Biel/Bienne",
-       "depart": "19:45",
-       "to": "Biel/Bienne",
-       "arrive": "23:30",
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "bsg:silvester-gala-fahrt",
-     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-gala-fahrt",
-     "title": {
-      "de": "Silvester Gala-Fahrt"
-     },
-     "description": {
-      "de": "Lassen Sie die Korken auf dem Schiff knallen und feiern Sie den Start ins 2027. Der DJ sorgt für die passende Musik an Bord. Unser Gastro-Team verwöhnt Sie mit einem auserlesenen Fünf-Gang-Menü."
-     },
-     "price": {
-      "amount": 162,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Biel/Bienne",
-       "depart": "19:30",
-       "to": "Biel/Bienne",
-       "arrive": "01:30",
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "bsg:silvester-schiff-aare",
-     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-schiff-aare",
-     "title": {
-      "de": "Silvester-Schiff Aare"
-     },
-     "description": {
-      "de": "Geniessen Sie zum Jahresabschluss ein festliches Menü an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli an der Schiffländte in Solothurn."
-     },
-     "price": {
-      "amount": 99,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Solothurn",
-       "depart": "19:45",
-       "to": "Solothurn",
-       "arrive": "23:30",
-       "soldOut": true
-      }
-     ]
-    },
-    {
      "id": "bsg:sonntags-brunch",
      "url": "https://www.bielersee.ch/events/themenfahrten/sonntags-brunch",
      "title": {
@@ -1707,7 +1611,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-15T11:53:51.253Z",
+   "fetchedAt": "2026-12-16T01:30:19.009Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1848,7 +1752,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-15T11:54:16.559Z",
+   "fetchedAt": "2026-12-16T01:30:47.230Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -13406,7 +13310,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-15T11:55:30.679Z",
+   "fetchedAt": "2026-12-16T01:31:50.917Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -15412,6 +15316,73 @@
      ]
     },
     {
+     "id": "vlines:nicholas-ship-1",
+     "url": "https://www.vorarlberg-lines.at/en/cruises/cruises/nicholas-ship-1",
+     "title": {
+      "en": "Nicholas Ship"
+     },
+     "description": {
+      "en": "Families can get in the mood for a contemplative time with a romantic St. Nicholas trip on the comfortably heated motor ship \"Vorarlberg\". While the ship sails from the port of Bregenz to Lochauer Kaiserstrand, you can enjoy the view. In Lochau, Nikolaus climbs up with servant Rupprecht, from where he goes from salon to salon to read a magical Christmas story. At the same time, Magic Paul begins the entertaining magic demonstrations in another salon. The impressive winter scenery of the places on the lake and especially of the Lindau harbor, which is illuminated for Christmas, as well as the beautifully decorated ship contribute to the fact that young and old feel comfortable on board. A quiet, leisurely trip on board the ship with an atmospheric program. Gastronomy with small snacks on the ship."
+     },
+     "price": {
+      "amount": 24,
+      "currency": "EUR"
+     },
+     "departures": [
+      {
+       "date": "2027-12-03",
+       "from": "Bregenz",
+       "depart": "15:00",
+       "to": "Bregenz",
+       "arrive": "17:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "15:00"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "17:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-12-04",
+       "from": "Bregenz",
+       "depart": "15:00",
+       "to": "Bregenz",
+       "arrive": "17:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "15:00"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "17:30"
+        }
+       ]
+      },
+      {
+       "date": "2027-12-05",
+       "from": "Bregenz",
+       "depart": "15:00",
+       "to": "Bregenz",
+       "arrive": "17:30",
+       "stops": [
+        {
+         "pier": "Bregenz",
+         "time": "15:00"
+        },
+        {
+         "pier": "Bregenz",
+         "time": "17:30"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "vlines:oktoberfest-ship-1",
      "url": "https://www.vorarlberg-lines.at/en/cruises/pleasure-cruises/oktoberfest-ship-1",
      "title": {
@@ -15869,7 +15840,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-15T11:56:25.259Z",
+   "fetchedAt": "2026-12-16T01:32:38.192Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -15971,515 +15942,6 @@
      ]
     },
     {
-     "id": "sgv:breakfast-cruise",
-     "url": "https://webshop.lakelucerne.ch/en/stories/breakfast-cruise",
-     "title": {
-      "en": "Breakfast cruise"
-     },
-     "description": {
-      "en": "Cozy breakfast cruise on Lake Lucerne departing from Lucerne. 2-hour morning round trip with a fine breakfast selection. Book online now."
-     },
-     "price": {
-      "amount": 72,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-04-18",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-04-25",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-02",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-06",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-09",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-16",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-17",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-23",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-30",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-06",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-13",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-20",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-27",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-04",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-11",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-18",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-25",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-01",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-08",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-15",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-22",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-29",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-09-05",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-09-12",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-09-19",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-09-26",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-10-03",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-10-10",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      },
-      {
-       "date": "2027-10-17",
-       "from": "Luzern",
-       "depart": "09:00",
-       "to": "Luzern",
-       "arrive": "10:53",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "10:53"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "sgv:brunch-cruise",
      "url": "https://webshop.lakelucerne.ch/en/stories/brunch-cruise",
      "title": {
@@ -16511,548 +15973,6 @@
       ]
      },
      "departures": []
-    },
-    {
-     "id": "sgv:brunch-steamer",
-     "url": "https://webshop.lakelucerne.ch/en/stories/brunch-steamer",
-     "title": {
-      "en": "Brunch Steamer"
-     },
-     "description": {
-      "en": "Brunch on a historic steamboat on Lake Lucerne departing from Lucerne. Varied buffet in an elegant, nostalgic setting. Book online now."
-     },
-     "price": {
-      "amount": 120.5,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-05-23",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-05-30",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-06",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-13",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-20",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-27",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-04",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-11",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-18",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-25",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-08",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-15",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-22",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-29",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      },
-      {
-       "date": "2027-09-05",
-       "from": "Luzern",
-       "depart": "09:40",
-       "to": "Luzern",
-       "arrive": "12:35",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "09:40"
-        },
-        {
-         "pier": "Luzern",
-         "time": "12:35"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sgv:burger-cruise",
-     "url": "https://webshop.lakelucerne.ch/en/stories/burger-cruise",
-     "title": {
-      "en": "Burger Cruise"
-     },
-     "description": {
-      "en": "Burger cruise on Lake Lucerne from Lucerne. Create your favourite burger with a wide selection of toppings and enjoy as many burgers as you like."
-     },
-     "price": {
-      "amount": 86,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-05-28",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-04",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-11",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-18",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-06-25",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-02",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-09",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-16",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-23",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-07-30",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-06",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-13",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-20",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-08-27",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      },
-      {
-       "date": "2027-09-03",
-       "from": "Luzern",
-       "depart": "17:12",
-       "to": "Luzern",
-       "arrive": "19:47",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "17:12"
-        },
-        {
-         "pier": "Luzern",
-         "time": "19:47"
-        }
-       ]
-      }
-     ]
     },
     {
      "id": "sgv:chinoise-steamboat",
