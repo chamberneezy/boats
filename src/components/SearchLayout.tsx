@@ -15,10 +15,10 @@ interface SearchLayoutProps {
 // Shared frame for the search and trip screens: the lake as the heading, content column and map panel.
 export function SearchLayout({ children, lakeId, lakeName, showMapOnPhone, onLakeChange }: SearchLayoutProps) {
   return (
-    <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-2 md:px-16 md:pt-14">
-      {/* Phones: the lake and its picker are in the top bar (AppHeader), so only the line under them shows here. */}
+    <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-5 md:px-16 md:pt-14">
+      {/* The lake (and on the search page its picker) heads the page on every screen size. */}
       <div className="max-w-[760px]">
-        <div className="hidden md:block">
+        <div>
           {onLakeChange ? (
             <LakePicker lakeId={lakeId} lakeName={lakeName} onChange={onLakeChange} size="heading" />
           ) : (

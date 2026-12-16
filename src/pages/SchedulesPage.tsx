@@ -82,13 +82,13 @@ export function SchedulesPage() {
   useMetaDescription('Boat timetables for the twelve Swiss lakes: the next departures from each lake’s main pier, with every destination, from the operators’ own timetables.');
 
   return (
-    <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-2 md:px-16 md:pt-14">
-      <div className="hidden max-w-[760px] md:block">
-        <h1 className="m-0 font-display text-[32px] font-medium leading-tight text-deep-lake">Schedules</h1>
+    <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-5 md:px-16 md:pt-14">
+      <div className="max-w-[760px]">
+        <h1 className="m-0 font-display text-[28px] font-medium md:text-[32px] leading-tight text-deep-lake">Schedules</h1>
         <p className="m-0 mt-2 font-body text-sm text-stone-grey">Upcoming departures on every lake.</p>
       </div>
 
-      <div className="mt-2 rounded-[14px] border border-dashed border-alpine-sky/40 bg-surface-sunken px-4 py-3 font-body text-xs text-stone-grey md:mt-6 md:max-w-[760px] md:text-[13px]">
+      <div className="mt-4 rounded-[14px] border border-dashed border-alpine-sky/40 bg-surface-sunken px-4 py-3 font-body text-xs text-stone-grey md:mt-6 md:max-w-[760px] md:text-[13px]">
         Each lake shows the next departure to each destination from its main pier.
         {SAMPLE_SCHEDULES.some(({ lake }) => !lake.active) &&
           ' Departures for lakes we don’t cover yet are sample data for illustration, not real timetables.'}

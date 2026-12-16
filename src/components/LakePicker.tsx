@@ -5,7 +5,7 @@ import { LAKES } from '../lakes';
 // so the phone's own picker opens. `size` sets the type: the page heading or the phone's top bar.
 export function LakePicker({ lakeId, lakeName, onChange, size }: { lakeId: string; lakeName: string; onChange: (lakeId: string) => void; size: 'heading' | 'bar' }) {
   const heading = size === 'heading';
-  const nameClass = heading ? 'm-0 truncate font-display text-[32px] font-medium leading-tight' : 'truncate font-display text-base font-medium';
+  const nameClass = heading ? 'm-0 truncate font-display text-[28px] md:text-[32px] font-medium leading-tight' : 'truncate font-display text-base font-medium';
   return (
     <div className="relative inline-flex min-w-0 max-w-full items-center gap-1.5 rounded-[10px] text-deep-lake focus-within:outline focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-alpine-sky">
       {heading ? <h1 className={nameClass}>{lakeName}</h1> : <span className={nameClass}>{lakeName}</span>}

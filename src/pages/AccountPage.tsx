@@ -91,7 +91,7 @@ function Account() {
     <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-2 md:px-16 md:pt-14">
       <div className="max-w-[560px]">
         {/* Phones show the title in the header bar, as on Schedules. */}
-        <h1 className="m-0 hidden font-display text-[32px] font-medium leading-tight text-deep-lake md:block">Account</h1>
+        <h1 className="m-0 font-display text-[28px] font-medium leading-tight text-deep-lake md:text-[32px]">Account</h1>
         <div className="mt-2 md:mt-6">{body}</div>
         <p className="m-0 mt-5 font-body text-[13px] leading-relaxed text-stone-grey">
           Lacus keeps only your email address and a random account number. Saved trips stay on your device and are

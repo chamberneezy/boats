@@ -1,85 +1,56 @@
 import { useEffect, useState } from 'react';
-import { Back, Search } from '../icons/lacus';
+import { Back } from '../icons/lacus';
 import { Link, matchPath, useLocation, useNavigate } from 'react-router';
-import { DEFAULT_LAKE_ID, LAKES } from '../lakes';
+import { DEFAULT_LAKE_ID } from '../lakes';
+import { guideRouteIn, lakesPathIn, LANGS } from '../i18n/i18n';
 import { ACCOUNT_PATH, searchPath } from '../routes';
-import { LakePicker } from './LakePicker';
 import { MenuButton } from './Menu';
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}logo-mark.svg`;
 const SEARCH_TO = searchPath(DEFAULT_LAKE_ID);
 
-// Inert until that screen exists.
-const WEB_INERT_ITEMS = ['Help'];
+type Section = 'home' | 'search' | 'trip' | 'lakes' | 'schedules' | 'account';
 
-type Section = 'home' | 'search' | 'lakes' | 'schedules' | 'account';
+// The lakes overview and guides in every language (/lakes, /de/seen, /fr/lac/leman ...).
+const LAKES_PATTERNS = LANGS.flatMap((lang) => [lakesPathIn(lang), guideRouteIn(lang)]);
 
-function useSection(pathname: string): { section: Section; lakeName: string | null; lakeId?: string } {
-  if (pathname.startsWith('/schedules')) return { section: 'schedules', lakeName: 'Scheduled' };
-  if (pathname.startsWith('/lakes')) return { section: 'lakes', lakeName: 'Lakes' };
-  if (pathname.startsWith(ACCOUNT_PATH)) return { section: 'account', lakeName: 'Account' };
-  const lakeId = (matchPath('/search/:lake', pathname) ?? matchPath('/trip/:lake', pathname))?.params.lake;
-  if (!lakeId) return { section: 'home', lakeName: null };
-  return { section: 'search', lakeName: LAKES.find((lake) => lake.id === lakeId)?.name ?? null, lakeId };
+function sectionOf(pathname: string): Section {
+  if (pathname.startsWith('/schedules')) return 'schedules';
+  if (pathname.startsWith('/lakes') || LAKES_PATTERNS.some((pattern) => matchPath(pattern, pathname))) return 'lakes';
+  if (pathname.startsWith(ACCOUNT_PATH)) return 'account';
+  if (matchPath('/trip/:lake', pathname)) return 'trip';
+  if (matchPath('/search/:lake', pathname)) return 'search';
+  return 'home';
 }
 
-function WebNav({ section }: { section: Section }) {
-  // On Home the bar is transparent and lies over the splash photo, so it takes no height
-  // and its text is white; on every other page it is the solid page-coloured bar.
-  const overlay = section === 'home';
-  const linkClass = (active: boolean) =>
-    `font-display text-[15px] font-medium no-underline ${
-      overlay ? (active ? 'text-white' : 'text-white/75') : active ? 'text-deep-lake' : 'text-stone-grey'
-    }`;
-  const content = (
-    <>
-      <Link to="/" className={`flex items-center gap-2.5 no-underline ${overlay ? 'text-white' : 'text-deep-lake'}`}>
-        <img src={LOGO_SRC} alt="" className="h-7 w-7 rounded-md" />
-        <span className="font-display text-lg font-medium leading-6 text-inherit">Lacus</span>
-      </Link>
-      {/* The menu button ends the bar on the right, the side its drawer opens on. */}
-      <div className={`flex items-center gap-6 ${overlay ? 'text-white' : 'text-deep-lake'}`}>
-        <nav className="flex gap-6" aria-label="Main">
-          <Link to="/" aria-current={section === 'home' ? 'page' : undefined} className={linkClass(section === 'home')}>
-            Home
-          </Link>
-          <Link to={SEARCH_TO} aria-current={section === 'search' ? 'page' : undefined} className={linkClass(section === 'search')}>
-            Search trips
-          </Link>
-          <Link to="/lakes" aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
-            Lakes
-          </Link>
-          <Link to="/schedules" aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>
-            Timetables
-          </Link>
-          {WEB_INERT_ITEMS.map((item) => (
-            <span key={item} className={`font-display text-[15px] font-medium ${overlay ? 'text-white/75' : 'text-stone-grey'}`}>
-              {item}
-            </span>
-          ))}
-        </nav>
-        <MenuButton />
-      </div>
-    </>
-  );
-
-  // Over the splash the content lines up with the page container (so it matches the hero copy on
-  // wide screens); on other pages it is the full-width solid bar.
-  return overlay ? (
-    <div className="absolute inset-x-0 top-0 z-20 hidden md:block">
-      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-16 py-5">{content}</div>
-    </div>
-  ) : (
-    <div className="hidden items-center justify-between border-b border-hairline bg-surface-page px-5 py-3 md:flex">
-      {content}
-    </div>
-  );
+// Shown while the page is near the top or moving up, away while it moves down: Home's phone bar.
+function useShownOnScrollUp(): boolean {
+  const [shown, setShown] = useState(true);
+  useEffect(() => {
+    let last = window.scrollY;
+    const update = () => {
+      const y = window.scrollY;
+      // A few pixels of slack, so a resting thumb does not flick it in and out.
+      if (y < 56) setShown(true);
+      else if (y < last - 6) setShown(true);
+      else if (y > last + 6) setShown(false);
+      if (Math.abs(y - last) > 6) last = y;
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, []);
+  return shown;
 }
 
-function MobileBar({ section, lakeName, lakeId }: { section: Section; lakeName: string | null; lakeId?: string }) {
+// Every page but Home (owner, 2026-12-15: one design throughout): Home's own bar, in Deep Lake with the
+// chalk logo on the left and the menu button on the right, on every screen size. Desktop adds the main
+// links and the bar scrolls away with the page (nothing follows the visitor down on desktop); on phones
+// it comes back when the page moves up, as Home's does. Phones keep the back arrow on a trip.
+function SiteBar({ section }: { section: Section }) {
   const navigate = useNavigate();
   const location = useLocation();
-  const isTrip = location.pathname.startsWith('/trip/');
+  const shown = useShownOnScrollUp();
 
   // From a trip, back means the page you came from; a direct visit falls back to the search page.
   function goBack() {
@@ -87,48 +58,52 @@ function MobileBar({ section, lakeName, lakeId }: { section: Section; lakeName: 
     else navigate(SEARCH_TO);
   }
 
-  if (section === 'home') {
-    // Transparent and laid over the splash photo, so it takes no height of its own.
-    return (
-      <div className="absolute inset-x-0 top-0 z-20 flex items-center justify-between px-5 pb-3 pt-4 text-white md:hidden">
-        <div className="flex items-center gap-3.5">
-          <MenuButton />
-          <Link to={SEARCH_TO} aria-label="Search trips" className="flex h-6 w-6 items-center justify-center text-white">
-            <Search className="h-5 w-5" />
-          </Link>
-        </div>
-        <div className="flex items-center gap-2">
-          <span className="font-display text-[17px] font-medium">Lacus</span>
-          <img src={LOGO_SRC} alt="" className="h-[26px] w-[26px] rounded-md" />
-        </div>
-      </div>
-    );
-  }
+  const linkClass = (active: boolean) =>
+    `font-display text-[15px] font-medium no-underline ${active ? 'text-chalk' : 'text-chalk/70 hover:text-chalk'}`;
 
   return (
-    <div className="flex items-center justify-between gap-3 px-5 pb-2 pt-4 md:hidden">
-      {isTrip ? (
-        <button
-          type="button"
-          onClick={goBack}
-          aria-label="Back"
-          className="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-deep-lake"
-        >
-          <Back className="h-6 w-6" />
-        </button>
-      ) : (
-        <Link to="/" aria-label="Home" className="flex h-6 w-6 items-center justify-center text-deep-lake">
-          <Back className="h-6 w-6" />
-        </Link>
-      )}
-      {/* On the search page the lake's name is the picker of the twelve lakes; elsewhere it is plain. */}
-      {section === 'search' && !isTrip && lakeId && lakeName ? (
-        <LakePicker lakeId={lakeId} lakeName={lakeName} onChange={(id) => navigate(searchPath(id))} size="bar" />
-      ) : (
-        <span className="font-display text-base font-medium text-deep-lake">{lakeName}</span>
-      )}
-      <img src={LOGO_SRC} alt="Lacus" className="h-[26px] w-[26px] rounded-md" />
-    </div>
+    <header
+      className={`sticky top-0 z-30 border-b border-chalk/10 bg-deep-lake text-chalk transition-[translate] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:static md:translate-y-0 ${
+        shown ? 'translate-y-0' : '-translate-y-full'
+      }`}
+    >
+      <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between pl-5 pr-[9px] md:h-16 md:pl-16 md:pr-[52px]">
+        <div className="flex items-center gap-3">
+          {section === 'trip' && (
+            <button
+              type="button"
+              onClick={goBack}
+              aria-label="Back"
+              className="-ml-1 flex h-9 w-9 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-chalk md:hidden"
+            >
+              <Back className="h-6 w-6" />
+            </button>
+          )}
+          <Link to="/" className="flex items-center gap-2.5 text-chalk no-underline">
+            <img src={LOGO_SRC} alt="" className="h-7 w-7 rounded-md" />
+            <span className="font-display text-lg font-medium leading-6 text-inherit">Lacus</span>
+          </Link>
+        </div>
+        {/* The menu button ends the bar on the right, the side its drawer opens on. */}
+        <div className="flex items-center gap-4">
+          <nav className="hidden gap-6 md:flex" aria-label="Main">
+            <Link to="/" className={linkClass(false)}>
+              Home
+            </Link>
+            <Link to={SEARCH_TO} aria-current={section === 'search' || section === 'trip' ? 'page' : undefined} className={linkClass(section === 'search' || section === 'trip')}>
+              Search trips
+            </Link>
+            <Link to="/lakes" aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
+              Lakes
+            </Link>
+            <Link to="/schedules" aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>
+              Timetables
+            </Link>
+          </nav>
+          <MenuButton large />
+        </div>
+      </div>
+    </header>
   );
 }
 
@@ -187,14 +162,9 @@ export function HomeBar() {
 
 export function AppHeader() {
   const { pathname } = useLocation();
-  const { section, lakeName, lakeId } = useSection(pathname);
+  const section = sectionOf(pathname);
   // Home has no bar in the page: its 3D hero carries the logo and the menu button and fills the
   // first screen; on phones HomeBar takes over once the visitor has scrolled past it.
   if (section === 'home') return null;
-  return (
-    <header>
-      <WebNav section={section} />
-      <MobileBar section={section} lakeName={lakeName} lakeId={lakeId} />
-    </header>
-  );
+  return <SiteBar section={section} />;
 }
