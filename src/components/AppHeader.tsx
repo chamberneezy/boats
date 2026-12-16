@@ -5,6 +5,7 @@ import { DEFAULT_LAKE_ID } from '../lakes';
 import { guideRouteIn, lakesPathIn, LANGS } from '../i18n/i18n';
 import { ACCOUNT_PATH, searchPath } from '../routes';
 import { MenuButton } from './Menu';
+import { HOME_IS_COMING_SOON, homePathFor, pageLang } from '../siteHome';
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}logo-mark.svg`;
 const SEARCH_TO = searchPath(DEFAULT_LAKE_ID);
@@ -46,11 +47,16 @@ function useShownOnScrollUp(): boolean {
 // Every page but Home (owner, 2026-12-15: one design throughout): Home's own bar, in Deep Lake with the
 // chalk logo on the left and the menu button on the right, on every screen size. Desktop adds the main
 // links and the bar scrolls away with the page (nothing follows the visitor down on desktop); on phones
-// it comes back when the page moves up, as Home's does. Phones keep the back arrow on a trip.
+// it comes back when the page moves up, as Home's does. Solid Deep Lake, not Home's translucent one:
+// over these light pages that would turn grey-blue. Phones keep the back arrow on a trip. Links and
+// line as the design system's dark NavBar: the current page in Chalk, the others Alpine Sky, a Chalk
+// hairline at 18%. On a guide in another language, Lakes opens that language's overview; before
+// launch the logo leads there too, and there is no Home link (src/siteHome.ts).
 function SiteBar({ section }: { section: Section }) {
   const navigate = useNavigate();
   const location = useLocation();
   const shown = useShownOnScrollUp();
+  const lang = pageLang(location.pathname);
 
   // From a trip, back means the page you came from; a direct visit falls back to the search page.
   function goBack() {
@@ -59,11 +65,11 @@ function SiteBar({ section }: { section: Section }) {
   }
 
   const linkClass = (active: boolean) =>
-    `font-display text-[15px] font-medium no-underline ${active ? 'text-chalk' : 'text-chalk/70 hover:text-chalk'}`;
+    `font-display text-[15px] font-medium no-underline transition-colors ${active ? 'text-chalk' : 'text-alpine-sky hover:text-chalk'}`;
 
   return (
     <header
-      className={`sticky top-0 z-30 border-b border-chalk/10 bg-deep-lake text-chalk transition-[translate] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:static md:translate-y-0 ${
+      className={`sticky top-0 z-30 border-b border-chalk/[0.18] bg-deep-lake text-chalk transition-[translate] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:static md:translate-y-0 ${
         shown ? 'translate-y-0' : '-translate-y-full'
       }`}
     >
@@ -79,7 +85,7 @@ function SiteBar({ section }: { section: Section }) {
               <Back className="h-6 w-6" />
             </button>
           )}
-          <Link to="/" className="flex items-center gap-2.5 text-chalk no-underline">
+          <Link to={homePathFor(lang)} className="flex items-center gap-2.5 text-chalk no-underline">
             <img src={LOGO_SRC} alt="" className="h-7 w-7 rounded-md" />
             <span className="font-display text-lg font-medium leading-6 text-inherit">Lacus</span>
           </Link>
@@ -87,13 +93,15 @@ function SiteBar({ section }: { section: Section }) {
         {/* The menu button ends the bar on the right, the side its drawer opens on. */}
         <div className="flex items-center gap-4">
           <nav className="hidden gap-6 md:flex" aria-label="Main">
-            <Link to="/" className={linkClass(false)}>
-              Home
-            </Link>
+            {!HOME_IS_COMING_SOON && (
+              <Link to="/" className={linkClass(false)}>
+                Home
+              </Link>
+            )}
             <Link to={SEARCH_TO} aria-current={section === 'search' || section === 'trip' ? 'page' : undefined} className={linkClass(section === 'search' || section === 'trip')}>
               Search trips
             </Link>
-            <Link to="/lakes" aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
+            <Link to={lakesPathIn(lang)} aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
               Lakes
             </Link>
             <Link to="/schedules" aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>

@@ -14,8 +14,7 @@ import { TripPage } from './pages/TripPage';
 import { ACCOUNT_PATH, COMING_SOON_PATH } from './routes';
 import { GUIDE_LANGS } from './guides/guides';
 import { guideRouteIn, lakesPathIn } from './i18n/i18n';
-
-const COMING_SOON_HOME = import.meta.env.VITE_COMING_SOON_HOME === '1';
+import { HOME_IS_COMING_SOON as COMING_SOON_HOME } from './siteHome';
 
 // New pages open at the top; going back or forward keeps the browser's own scroll position.
 function ScrollToTop() {

@@ -4,6 +4,8 @@ import { Link, useLocation } from 'react-router';
 import { MenuContext, useMenu } from '../menu';
 import { DEFAULT_LAKE_ID } from '../lakes';
 import { searchPath } from '../routes';
+import { lakesPathIn } from '../i18n/i18n';
+import { HOME_IS_COMING_SOON, pageLang } from '../siteHome';
 import { SiteSearch } from './SiteSearch';
 import { StoreBadges } from './StoreBadges';
 
@@ -26,6 +28,8 @@ export function MenuPanel() {
   const { open, setOpen } = useMenu();
   const closeRef = useRef<HTMLButtonElement>(null);
   const close = () => setOpen(false);
+  // A reader of a German guide gets the German lakes overview; the menu's own words stay English.
+  const lang = pageLang(useLocation().pathname);
 
   useEffect(() => {
     if (!open) return;
@@ -74,13 +78,15 @@ export function MenuPanel() {
         <SiteSearch open={open} onNavigate={close} />
 
         <nav aria-label="Menu" className="flex flex-col border-t border-hairline">
-          <Link to="/" onClick={close} className={`${row} text-deep-lake`}>
-            Home
-          </Link>
+          {!HOME_IS_COMING_SOON && (
+            <Link to="/" onClick={close} className={`${row} text-deep-lake`}>
+              Home
+            </Link>
+          )}
           <Link to={searchPath(DEFAULT_LAKE_ID)} onClick={close} className={`${row} text-deep-lake`}>
             Search trips
           </Link>
-          <Link to="/lakes" onClick={close} className={`${row} text-deep-lake`}>
+          <Link to={lakesPathIn(lang)} onClick={close} className={`${row} text-deep-lake`}>
             Lakes
           </Link>
           <Link to="/schedules" onClick={close} className={`${row} text-deep-lake`}>
