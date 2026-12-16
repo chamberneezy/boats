@@ -29,7 +29,7 @@ En dehors du ferry, les bateaux ne circulent que du printemps à l’automne. Po
 
 La plus longue ligne longe la rive allemande de Constance à Bregenz, avec des arrêts à Meersburg, Hagnau, Immenstaad, Friedrichshafen, Langenargen, Kressbronn, Nonnenhorn, Wasserburg et Lindau. Sur le lac d’Überlingen (Überlinger See), les bateaux relient Constance à Meersburg, Mainau, Unteruhldingen, Dingelsdorf et Überlingen. Les bateaux de la SBS longent la rive suisse de Kreuzlingen à Rorschach via Romanshorn et Arbon, et rejoignent Lindau et Langenargen sur l’autre rive. En 2026, la BSB a suspendu jusqu’à nouvel avis ses bateaux de l’Untersee entre Radolfzell et Reichenau en raison des basses eaux.
 
-Deux autres services du lac ne figurent pas dans les données d’horaire qu’utilise Lacus. Le ferry pour voitures entre Konstanz-Staad et Meersburg, exploité par les Stadtwerke Konstanz, met environ 15 minutes et circule toute l’année. Les bateaux de Kreuzlingen et de Constance qui descendent l’Untersee et le Rhin jusqu’à Stein am Rhein et Schaffhouse sont exploités par la Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
+Deux autres services du lac figurent dans la même recherche. Le ferry pour voitures entre Konstanz-Staad et Meersburg, exploité par les Stadtwerke Konstanz, met environ 15 minutes et circule toute l’année. Les bateaux de Kreuzlingen et de Constance qui descendent l’Untersee et le Rhin jusqu’à Stein am Rhein et Schaffhouse sont exploités par la Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
 
 ## Trajets populaires
 

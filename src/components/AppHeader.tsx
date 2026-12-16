@@ -10,18 +10,19 @@ import { HOME_IS_COMING_SOON, homePathFor, pageLang } from '../siteHome';
 const LOGO_SRC = `${import.meta.env.BASE_URL}logo-mark.svg`;
 const SEARCH_TO = searchPath(DEFAULT_LAKE_ID);
 
-type Section = 'home' | 'search' | 'trip' | 'lakes' | 'schedules' | 'account';
+type Section = 'home' | 'search' | 'trip' | 'lakes' | 'schedules' | 'account' | 'other';
 
 // The lakes overview and guides in every language (/lakes, /de/seen, /fr/lac/leman ...).
 const LAKES_PATTERNS = LANGS.flatMap((lang) => [lakesPathIn(lang), guideRouteIn(lang)]);
 
 function sectionOf(pathname: string): Section {
+  if (pathname === '/') return 'home';
   if (pathname.startsWith('/schedules')) return 'schedules';
   if (pathname.startsWith('/lakes') || LAKES_PATTERNS.some((pattern) => matchPath(pattern, pathname))) return 'lakes';
   if (pathname.startsWith(ACCOUNT_PATH)) return 'account';
   if (matchPath('/trip/:lake', pathname)) return 'trip';
   if (matchPath('/search/:lake', pathname)) return 'search';
-  return 'home';
+  return 'other';
 }
 
 // Shown while the page is near the top or moving up, away while it moves down: Home's phone bar.

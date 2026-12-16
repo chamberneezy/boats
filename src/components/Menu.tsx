@@ -3,7 +3,7 @@ import { Close, Menu } from '../icons/lacus';
 import { Link, useLocation } from 'react-router';
 import { MenuContext, useMenu } from '../menu';
 import { DEFAULT_LAKE_ID } from '../lakes';
-import { searchPath } from '../routes';
+import { ABOUT_PATH, HELP_PATH, searchPath } from '../routes';
 import { lakesPathIn } from '../i18n/i18n';
 import { HOME_IS_COMING_SOON, pageLang } from '../siteHome';
 import { SiteSearch } from './SiteSearch';
@@ -91,6 +91,12 @@ export function MenuPanel() {
           </Link>
           <Link to="/schedules" onClick={close} className={`${row} text-deep-lake`}>
             Timetables
+          </Link>
+          <Link to={HELP_PATH} onClick={close} className={`${row} text-deep-lake`}>
+            Help
+          </Link>
+          <Link to={ABOUT_PATH} onClick={close} className={`${row} text-deep-lake`}>
+            About
           </Link>
         </nav>
 

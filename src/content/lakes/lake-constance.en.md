@@ -26,7 +26,7 @@ Apart from the ferry, the boats run only from spring to autumn. For 2026 the per
 
 The longest route runs along the German shore from Konstanz to Bregenz, calling at Meersburg, Hagnau, Immenstaad, Friedrichshafen, Langenargen, Kressbronn, Nonnenhorn, Wasserburg and Lindau. Boats on the Überlinger See link Konstanz with Meersburg, Mainau, Unteruhldingen, Dingelsdorf and Überlingen. SBS boats follow the Swiss shore from Kreuzlingen via Romanshorn and Arbon to Rorschach, and cross to Lindau and Langenargen. In 2026, BSB suspended its Untersee boats between Radolfzell and Reichenau until further notice because of low water.
 
-Two other services on the lake are not in the timetable data Lacus uses. The car ferry between Konstanz-Staad and Meersburg, run by Stadtwerke Konstanz, takes about 15 minutes and runs all year. Boats from Kreuzlingen and Konstanz along the Untersee and the Rhine to Stein am Rhein and Schaffhausen are run by the Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
+Two other services on the lake are in the same search. The car ferry between Konstanz-Staad and Meersburg, run by Stadtwerke Konstanz, takes about 15 minutes and runs all year. Boats from Kreuzlingen and Konstanz along the Untersee and the Rhine to Stein am Rhein and Schaffhausen are run by the Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
 
 ## Popular trips
 

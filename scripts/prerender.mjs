@@ -28,7 +28,7 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { preview } from 'vite';
 // The app's own table of languages, words and lake slugs (plain TypeScript, run by Node directly).
-import { LANGS, LAKE_SLUGS, guidePathIn, lakesPathIn } from '../src/i18n/i18n.ts';
+import { LANGS, LAKE_SLUGS, guidePathIn, lakeNameIn, lakesPathIn, stringsFor } from '../src/i18n/i18n.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DIST = join(ROOT, process.env.OUT_DIR ?? 'dist');
@@ -55,6 +55,16 @@ function lastCommitDate(path) {
   }
 }
 
+/** The date a file first came into git (a guide's publication date); null outside a git checkout. */
+function firstCommitDate(path) {
+  try {
+    const out = execFileSync('git', ['log', '--diff-filter=A', '--follow', '--format=%cs', '--', path], { cwd: ROOT, encoding: 'utf8' }).trim();
+    return out.split('\n').pop() || null;
+  } catch {
+    return null;
+  }
+}
+
 /** Every guide file: src/content/lakes/<lake>.<lang>.md. A translation counts once it has its
  *  description header (the app's rule in src/guides/guides.ts). */
 const guides = readdirSync(join(ROOT, 'src/content/lakes')).flatMap((file) => {
@@ -76,14 +86,18 @@ const pages = [
   ...guideLangs.map((lang) => ({ key: 'lakes', lang, path: lakesPathIn(lang), alsoIndex: true, priority: '0.9' })),
   ...guides.map(({ lakeId, lang, file }) => ({
     key: `guide:${lakeId}`,
+    lakeId,
     lang,
     path: guidePathIn(lakeId, lang),
     image: `/lakes/${lakeId}.jpg`,
     lastmod: lastCommitDate(file),
+    published: firstCommitDate(file),
     priority: '0.9',
   })),
   { key: 'schedules', lang: 'en', path: '/schedules', priority: '0.6' },
-  ...lakeIds.map((id) => ({ key: `search:${id}`, lang: 'en', path: `/search/${id}`, image: `/lakes/${id}.jpg`, priority: '0.7' })),
+  { key: 'help', lang: 'en', path: '/help', priority: '0.5', lastmod: lastCommitDate('src/pages/HelpPage.tsx') },
+  { key: 'about', lang: 'en', path: '/about', priority: '0.4', lastmod: lastCommitDate('src/pages/AboutPage.tsx') },
+  ...lakeIds.map((id) => ({ key: `search:${id}`, lakeId: id, lang: 'en', path: `/search/${id}`, image: `/lakes/${id}.jpg`, priority: '0.7' })),
 ].map((page) => ({ ...page, file: fileFor(page.path), alsoFile: page.alsoIndex ? `${page.path.slice(1)}/index.html` : undefined }));
 
 // ---- Chrome over the DevTools protocol ---------------------------------------------------------
@@ -255,7 +269,54 @@ function alternates(page) {
   ];
 }
 
-function withHeadTags(html, page, { title, description }) {
+// ---- Structured data (schema.org) -------------------------------------------------------------
+
+const ORGANIZATION = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Lacus', url: `${SITE_URL}/`, logo: `${SITE_URL}/apple-touch-icon.png` };
+
+/** Where a page sits in the site, for the breadcrumb search engines show: Lacus › section › page. */
+function breadcrumbs(page, h1) {
+  const t = stringsFor(page.lang);
+  const overview = { name: t.allLakes, url: SITE_URL + lakesPathIn(page.lang) };
+  const trail = [{ name: 'Lacus', url: `${SITE_URL}/` }];
+  if (page.key === 'lakes') trail.push(overview);
+  else if (page.key.startsWith('guide:')) trail.push(overview, { name: lakeNameIn(page.lakeId, page.lang), url: pageUrl(page) });
+  else if (page.key.startsWith('search:')) trail.push({ name: `Search trips, ${lakeNameIn(page.lakeId, 'en')}`, url: pageUrl(page) });
+  else if (page.key === 'schedules') trail.push({ name: 'Timetables', url: pageUrl(page) });
+  else if (page.key === 'help') trail.push({ name: 'Help', url: pageUrl(page) });
+  else if (page.key === 'about') trail.push({ name: 'About', url: pageUrl(page) });
+  else trail.push({ name: h1, url: pageUrl(page) });
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, name: crumb.name, item: crumb.url })),
+  };
+}
+
+/** The page's own JSON-LD: breadcrumbs everywhere, and for a guide an Article about its lake. */
+function structuredData(page, { title, description, h1 }) {
+  const graph = [breadcrumbs(page, h1)];
+  if (page.key.startsWith('guide:')) {
+    graph.push({
+      '@type': 'Article',
+      headline: h1 || title,
+      description: description || undefined,
+      inLanguage: page.lang === 'gsw' ? 'gsw' : page.lang,
+      url: pageUrl(page),
+      mainEntityOfPage: pageUrl(page),
+      image: page.image && existsSync(join(DIST, page.image)) ? SITE_URL + page.image : undefined,
+      datePublished: page.published ?? undefined,
+      dateModified: page.lastmod ?? page.published ?? undefined,
+      author: ORGANIZATION,
+      publisher: ORGANIZATION,
+      about: { '@type': 'LakeBodyOfWater', name: lakeNameIn(page.lakeId, 'en') },
+    });
+  } else if (page.key === 'about') {
+    graph.push({ '@type': 'AboutPage', url: pageUrl(page), name: title, description: description || undefined, about: ORGANIZATION });
+  }
+  // `</` cannot end the script early.
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/<\//g, '<\\/');
+}
+
+function withHeadTags(html, page, { title, description, h1 }) {
   const url = pageUrl(page);
   const tags = [
     // A noindex copy (GitHub Pages) names no canonical or language versions: it is not to be found.
@@ -269,10 +330,13 @@ function withHeadTags(html, page, { title, description }) {
     `<meta property="og:url" content="${escapeAttr(url)}" />`,
     page.image && existsSync(join(DIST, page.image)) && `<meta property="og:image" content="${escapeAttr(SITE_URL + page.image)}" />`,
     `<meta name="twitter:card" content="${page.image ? 'summary_large_image' : 'summary'}" />`,
+    // Not on the noindex copy: it is not to be found, so it describes nothing to search engines.
+    !NOINDEX && `<script type="application/ld+json">${structuredData(page, { title, description, h1 })}</script>`,
   ].filter(Boolean);
   return html
     .replace(/<html lang="[^"]*"/, `<html lang="${page.lang}"`)
-    .replace('</head>', `    ${tags.join('\n    ')}\n  </head>`);
+    // A function, so a `$` in a title or description is not read as a replacement pattern.
+    .replace('</head>', () => `    ${tags.join('\n    ')}\n  </head>`);
 }
 
 // ---- Run ---------------------------------------------------------------------------------------

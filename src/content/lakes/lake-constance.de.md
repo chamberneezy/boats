@@ -29,7 +29,7 @@ Abgesehen von der Fähre fahren die Schiffe nur vom Frühling bis in den Herbst.
 
 Die längste Strecke führt dem deutschen Ufer entlang von Konstanz nach Bregenz, mit Halten in Meersburg, Hagnau, Immenstaad, Friedrichshafen, Langenargen, Kressbronn, Nonnenhorn, Wasserburg und Lindau. Schiffe auf dem Überlinger See verbinden Konstanz mit Meersburg, Mainau, Unteruhldingen, Dingelsdorf und Überlingen. Die Schiffe der SBS fahren dem Schweizer Ufer entlang von Kreuzlingen über Romanshorn und Arbon nach Rorschach und hinüber nach Lindau und Langenargen. 2026 stellten die BSB ihre Schiffe auf dem Untersee zwischen Radolfzell und Reichenau wegen Niedrigwasser bis auf Weiteres ein.
 
-Zwei weitere Angebote auf dem See sind nicht in den Fahrplandaten, die Lacus nutzt. Die Autofähre zwischen Konstanz-Staad und Meersburg, betrieben von den Stadtwerken Konstanz, braucht etwa 15 Minuten und fährt das ganze Jahr. Die Schiffe von Kreuzlingen und Konstanz über den Untersee und den Rhein nach Stein am Rhein und Schaffhausen fährt die Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
+Zwei weitere Angebote auf dem See sind in derselben Suche. Die Autofähre zwischen Konstanz-Staad und Meersburg, betrieben von den Stadtwerken Konstanz, braucht etwa 15 Minuten und fährt das ganze Jahr. Die Schiffe von Kreuzlingen und Konstanz über den Untersee und den Rhein nach Stein am Rhein und Schaffhausen fährt die Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
 
 ## Beliebte Fahrten
 

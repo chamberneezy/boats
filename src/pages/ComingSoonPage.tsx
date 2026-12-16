@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { LAKE_PHOTOS, LAKE_PHOTOS_EVENING } from '../data/lakePhotos';
+import { guidePathIn } from '../i18n/i18n';
 import './comingSoon.css';
 
 // The coming-soon page ("Corner Chip"), ported from design_handoff_coming_soon/reference.
@@ -31,6 +32,10 @@ const LAKES: [id: string, name: string][] = [
   ['murten', 'Lake Murten'],
   ['biel', 'Lake Biel'],
 ];
+
+/** A lake's English guide (/lakes/<slug>), from the page's short lake key. Plain links: the
+ *  coming-soon page also runs on its own, outside the app's router (landing/main.tsx). */
+const guideHref = (key: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}${guidePathIn(`lake-${key}`, 'en')}`;
 // Where a photo is held when the screen crops its sides (phones): the part that must stay in view.
 const FOCUS: Record<string, string> = {
   lucerne: '100% 50%', // the Chapel Bridge and the Water Tower
@@ -149,7 +154,7 @@ export function ComingSoonPage() {
     const dim = q<HTMLDivElement>('.cs-dim');
     const panelBg = q<HTMLDivElement>('.cs-panel-bg');
     const caption = q<HTMLDivElement>('.cs-caption');
-    const capName = q<HTMLSpanElement>('.cs-caption-name');
+    const capName = q<HTMLAnchorElement>('.cs-caption-name');
     const capCredit = q<HTMLAnchorElement>('.cs-caption-credit');
     const info = q<HTMLDivElement>('.cs-info');
     const g = {
@@ -362,11 +367,13 @@ export function ComingSoonPage() {
       caption.style.opacity = String(a(F0 + 0.8, F0 + 1.3, outCubic));
       info.style.opacity = caption.style.opacity;
       info.style.visibility = caption.style.opacity === '0' ? 'hidden' : 'visible';
+      caption.style.visibility = info.style.visibility;
       const shown = xe > 0.5 ? nxt : idx;
       const [lakeId, name] = LAKES[shown];
       const label = `${name}${slideNight[shown] ? ' (evening)' : ''}`;
       if (label !== lastName) {
         capName.textContent = name;
+        capName.href = guideHref(lakeId);
         // The photo's credit, which its Creative Commons licence requires, linked to its source.
         const c = credit(lakeId, slideNight[shown]);
         capCredit.textContent = c ? `Photo: ${c.author}, ${c.license}` : '';
@@ -509,8 +516,11 @@ export function ComingSoonPage() {
       </svg>
       <h1 className="cs-fly-word">Lacus</h1>
 
+      {/* The lake on screen, a link to its guide: the domain's root leads into the site (2026-12-16). */}
       <div className="cs-caption">
-        <span className="cs-caption-name" aria-hidden="true">Lake Lucerne</span>
+        <a className="cs-caption-name" href={guideHref('lucerne')}>
+          Lake Lucerne
+        </a>
       </div>
 
       <div className="cs-info" data-open={infoOpen || undefined}>

@@ -2,8 +2,7 @@
 // each of the three features, and the directory of the twelve lakes. Every link leads into the
 // search.
 import { useEffect, useMemo, useRef } from 'react';
-import { HOME_PHOTOS } from '../data/homePhotos';
-import { LAKE_PHOTOS } from '../data/lakePhotos';
+import { PHOTO_CREDITS } from '../data/photoCredits';
 import { CruisesDemo } from '../home/CruisesDemo';
 import { CRUISE_LAKES, useCruiseSets } from '../home/cruises';
 import { HERO_SRC, LOGO_SRC } from '../home/data';
@@ -13,13 +12,9 @@ import { MapDemo } from '../home/MapDemo';
 import { SearchDemo } from '../home/SearchDemo';
 import '../home/home.css';
 import { MenuButton } from '../components/Menu';
-import { LAKES } from '../lakes';
 import { useDocumentTitle } from '../useDocumentTitle';
 
-const CREDITS = [
-  ...LAKES.filter((lake) => lake.id in LAKE_PHOTOS).map((lake) => ({ label: lake.name, photo: LAKE_PHOTOS[lake.id] })),
-  ...Object.values(HOME_PHOTOS).map((photo) => ({ label: 'Cruises', photo })),
-];
+const CREDITS = PHOTO_CREDITS;
 
 export function HomePage() {
   useDocumentTitle('Lacus — Boat timetables for every Swiss lake');

@@ -29,7 +29,7 @@ A parte il traghetto, i battelli circolano solo dalla primavera all'autunno. Per
 
 La linea più lunga va lungo la sponda tedesca da Costanza a Bregenz, con fermate a Meersburg, Hagnau, Immenstaad, Friedrichshafen, Langenargen, Kressbronn, Nonnenhorn, Wasserburg e Lindau. I battelli sull'Überlinger See collegano Costanza con Meersburg, Mainau, Unteruhldingen, Dingelsdorf e Überlingen. I battelli della SBS seguono la sponda svizzera da Kreuzlingen via Romanshorn e Arbon fino a Rorschach, e attraversano il lago verso Lindau e Langenargen. Nel 2026 la BSB ha sospeso fino a nuovo avviso i battelli sull'Untersee tra Radolfzell e Reichenau a causa delle acque basse.
 
-Altri due servizi sul lago non sono nei dati d'orario che Lacus usa. Il traghetto per auto tra Konstanz-Staad e Meersburg, gestito dagli Stadtwerke Konstanz, impiega circa 15 minuti e circola tutto l'anno. I battelli da Kreuzlingen e Costanza lungo l'Untersee e il Reno fino a Stein am Rhein e Sciaffusa sono gestiti dalla Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
+Altri due servizi sul lago sono nella stessa ricerca. Il traghetto per auto tra Konstanz-Staad e Meersburg, gestito dagli Stadtwerke Konstanz, impiega circa 15 minuti e circola tutto l'anno. I battelli da Kreuzlingen e Costanza lungo l'Untersee e il Reno fino a Stein am Rhein e Sciaffusa sono gestiti dalla Schweizerische Schifffahrtsgesellschaft Untersee und Rhein (URh).
 
 ## Corse più richieste
 

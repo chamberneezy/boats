@@ -11,6 +11,7 @@
 //   /account                            Account (sign in, sign out, delete); also where emailed
 //                                       sign-in links land
 //   /coming-soon                        Coming-soon page (full-screen, no header)
+//   /help, /about                       Help (how Lacus works) and About (what it is, its data)
 
 import { findPier, findPierInLake } from './piers';
 
@@ -18,6 +19,8 @@ export { findPier };
 
 export const ACCOUNT_PATH = '/account';
 export const COMING_SOON_PATH = '/coming-soon';
+export const HELP_PATH = '/help';
+export const ABOUT_PATH = '/about';
 
 export interface SearchQuery {
   from: string;

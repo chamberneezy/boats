@@ -3,7 +3,9 @@ import { Navigate, Outlet, Route, Routes, useLocation, useNavigationType } from 
 import { AppHeader, HomeBar } from './components/AppHeader';
 import { MenuPanel, MenuProvider } from './components/Menu';
 import { useMenu } from './menu';
+import { AboutPage } from './pages/AboutPage';
 import { AccountPage } from './pages/AccountPage';
+import { HelpPage } from './pages/HelpPage';
 import { ComingSoonPage } from './pages/ComingSoonPage';
 import { HomePage } from './pages/HomePage';
 import { SchedulesPage } from './pages/SchedulesPage';
@@ -11,7 +13,7 @@ import { LakesPage } from './pages/LakesPage';
 import { LakeGuidePage } from './pages/LakeGuidePage';
 import { SearchPage } from './pages/SearchPage';
 import { TripPage } from './pages/TripPage';
-import { ACCOUNT_PATH, COMING_SOON_PATH } from './routes';
+import { ABOUT_PATH, ACCOUNT_PATH, COMING_SOON_PATH, HELP_PATH } from './routes';
 import { GUIDE_LANGS } from './guides/guides';
 import { guideRouteIn, lakesPathIn } from './i18n/i18n';
 import { HOME_IS_COMING_SOON as COMING_SOON_HOME } from './siteHome';
@@ -60,6 +62,8 @@ function App() {
             coming-soon page, served as the domain's own index.html; everything else is live. */}
         {!COMING_SOON_HOME && <Route path="/" element={<HomePage />} />}
         <Route path="/schedules" element={<SchedulesPage />} />
+        <Route path={HELP_PATH} element={<HelpPage />} />
+        <Route path={ABOUT_PATH} element={<AboutPage />} />
         <Route path="/lakes" element={<LakesPage />} />
         <Route path="/lakes/:slug" element={<LakeGuidePage />} />
         {/* The guides in other languages (/de/seen, /de/see/vierwaldstaettersee ...), once one exists. */}

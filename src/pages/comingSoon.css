@@ -185,6 +185,14 @@
   background: var(--color-deep-lake);
   font: 500 clamp(15px, 2vmin, 20px) / 1.4 var(--font-display);
   color: var(--color-chalk);
+  text-decoration: none;
+  /* A link to the lake's guide; the caption around it lets clicks through to the page. */
+  pointer-events: auto;
+}
+.cs-caption-name:hover,
+.cs-caption-name:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* The photo's credit (CC BY-SA asks for it), behind a barely visible (i) in the corner. */
