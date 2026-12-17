@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-16T16:17:43.255Z",
+   "fetchedAt": "2026-12-17T11:53:41.599Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1061,7 +1061,7 @@
       "de": "Geniessen Sie zum Jahresabschluss ein festliches Menü an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli an der Schiffländte in Solothurn."
      },
      "price": {
-      "amount": 119,
+      "amount": 99,
       "currency": "CHF"
      },
      "departures": [
@@ -1657,7 +1657,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-16T16:17:46.770Z",
+   "fetchedAt": "2026-12-17T11:53:45.822Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1798,7 +1798,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-16T16:18:26.488Z",
+   "fetchedAt": "2026-12-17T11:54:18.949Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -4702,6 +4702,14 @@
        "to": "Zug Schützenmatt",
        "arrive": "12:30",
        "booking": "https://reservation.zvb.ch/buchung/618/22453?lang=en"
+      },
+      {
+       "date": "2027-12-12",
+       "from": "Zug Bahnhofsteg",
+       "depart": "10:30",
+       "to": "Zug Schützenmatt",
+       "arrive": "12:30",
+       "booking": "https://reservation.zvb.ch/buchung/618/22469?lang=en"
       }
      ]
     },
@@ -13397,7 +13405,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-16T16:19:39.191Z",
+   "fetchedAt": "2026-12-17T11:55:38.691Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14892,39 +14900,6 @@
      ]
     },
     {
-     "id": "vlines:martini-traditional-goose-dinner-on-the-lake-1",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/pleasure-cruises/martini-traditional-goose-dinner-on-the-lake-1",
-     "title": {
-      "en": "\"Martini\" - Traditional Goose Dinner On The Lake DELUXE"
-     },
-     "description": {
-      "en": "The goose dinner at Martini has been a tradition for years and is a culinary experience that is still celebrated around St. Martin's Day today. The delicious goose with wafer-tender inner meat is served classically with tasty apple-red cabbage and falmigy potato dumplings from PIER69 - On Board with a glittering view of the lake. The Martinigans trip will take place at some chestnuts and a reception aperitif on board. “Ganslessen” (traditional goose dinner)"
-     },
-     "price": {
-      "amount": 104,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2027-11-13",
-       "from": "Bregenz",
-       "depart": "19:30",
-       "to": "Bregenz",
-       "arrive": "22:00",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "19:30"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "22:00"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "vlines:mothers-day-tour",
      "url": "https://www.vorarlberg-lines.at/en/cruises/pleasure-cruises/mothers-day-tour",
      "title": {
@@ -15364,8 +15339,7 @@
          "pier": "Bregenz",
          "time": "01:30"
         }
-       ],
-       "soldOut": true
+       ]
       }
      ]
     },
@@ -15410,7 +15384,7 @@
       "en": "Nicholas Ship"
      },
      "description": {
-      "en": "Families can get in the mood for a contemplative time with a romantic St. Nicholas trip on the comfortably heated motor ship \"Vorarlberg\". While the ship sails from the port of Bregenz to Lochauer Kaiserstrand, you can enjoy the view. In Lochau, Nikolaus climbs up with servant Rupprecht, from where he goes from salon to salon to read a magical Christmas story. At the same time, Magic Paul begins the entertaining magic demonstrations in another salon. The impressive winter scenery of the places on the lake and especially of the Lindau harbor, which is illuminated for Christmas, as well as the beautifully decorated ship contribute to the fact that young and old feel comfortable on board. A quiet, leisurely trip on board the ship with an atmospheric program. Gastronomy with small snacks on the ship."
+      "en": "Families can get in the mood for a contemplative time with a romantic St. Nicholas trip on the comfortably heated motor ship \"Vorarlberg\". While the ship sails from the port of Bregenz to Lochauer Kaiserstrand, you can enjoy the view. In Lochau, Nikolaus enters the boat with servant Rupprecht, from where he goes from salon to salon. The impressive winter scenery of the places on the lake and especially of the Lindau harbor, which is illuminated for Christmas, as well as the beautifully decorated ship contribute to the fact that young and old feel comfortable on board. A quiet, leisurely trip on board the ship with an atmospheric program. Gastronomy with small snacks on the ship."
      },
      "price": {
       "amount": 24,
@@ -15957,7 +15931,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-16T16:20:33.552Z",
+   "fetchedAt": "2026-12-17T11:56:41.917Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
