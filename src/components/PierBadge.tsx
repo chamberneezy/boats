@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useUi } from '../i18n/useUi';
 import { packagePiers } from '../timetable/client';
 import type { TimetablePier } from '../timetable/types';
 import { PierMap } from './PierMap';
@@ -17,6 +18,7 @@ interface PierBadgeProps {
 // hasMultiplePiers). Where the piers' positions are known it is a button: it pulses softly to show
 // it can be tapped, and opens a map with that pier marked.
 export function PierBadge({ platform, stop, lakeId }: PierBadgeProps) {
+  const { t } = useUi();
   const [piers, setPiers] = useState<TimetablePier[] | null>(null);
   const [open, setOpen] = useState(false);
   const stopId = stop?.id ?? null;
@@ -33,16 +35,16 @@ export function PierBadge({ platform, stop, lakeId }: PierBadgeProps) {
     };
   }, [stopId, lakeId]);
 
-  if (!stop || !piers?.some((pier) => pier.code === platform)) return <span className={TAG}>Pier {platform}</span>;
+  if (!stop || !piers?.some((pier) => pier.code === platform)) return <span className={TAG}>{t.pier(platform)}</span>;
   return (
     <>
       <button
         type="button"
         onClick={() => setOpen(true)}
-        aria-label={`Pier ${platform}: show it on the map`}
+        aria-label={t.pierOnMap(platform)}
         className={`${TAG} pier-pulse cursor-pointer border-0`}
       >
-        Pier {platform}
+        {t.pier(platform)}
       </button>
       {open && <PierMap stopName={stop.name} piers={piers} code={platform} onClose={() => setOpen(false)} />}
     </>

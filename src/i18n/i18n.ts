@@ -77,6 +77,45 @@ export const lakeIdForSlug = (slug: string | undefined, lang: Lang) =>
 
 export const lakeNameIn = (lakeId: string, lang: Lang) => LAKE_NAMES[lakeId]?.[lang] ?? LAKE_NAMES[lakeId]?.en ?? lakeId;
 
+// ---- The site's other pages in a language (2026-12-16) ----------------------------------------
+// Search, trips, Timetables, Help and About exist in English, German, French and Italian. Swiss
+// German has guides only; a Swiss German reader's links lead to the Standard German pages.
+
+export const UI_LANGS = ['en', 'de', 'fr', 'it'] as const;
+export type UiLang = (typeof UI_LANGS)[number];
+/** The language of the site's own words on a page in `lang`: Swiss German pages use Standard German. */
+export const uiLangOf = (lang: Lang): UiLang => (lang === 'gsw' ? 'de' : lang);
+
+/** Each page's word in the address, per language. English keeps the addresses it has always had. */
+const PAGE_WORDS = {
+  search: { en: 'search', de: 'suche', fr: 'recherche', it: 'ricerca' },
+  trip: { en: 'trip', de: 'fahrt', fr: 'trajet', it: 'corsa' },
+  schedules: { en: 'schedules', de: 'fahrplaene', fr: 'horaires', it: 'orari' },
+  help: { en: 'help', de: 'hilfe', fr: 'aide', it: 'aiuto' },
+  about: { en: 'about', de: 'ueber-lacus', fr: 'a-propos', it: 'chi-siamo' },
+} satisfies Record<string, Record<UiLang, string>>;
+export type PageKind = keyof typeof PAGE_WORDS;
+
+/** A page's address in a language: /schedules, /de/fahrplaene, /fr/horaires ... */
+export const pagePathIn = (page: PageKind, lang: UiLang) => `${prefix(lang)}/${PAGE_WORDS[page][lang]}`;
+
+/** The lake's part of a search or trip address: English keeps the lake's id (/search/lake-lucerne),
+ *  the other languages use the lake's own slug (/de/suche/vierwaldstaettersee). */
+export const lakeSlugIn = (lakeId: string, lang: UiLang) => (lang === 'en' ? lakeId : (LAKE_SLUGS[lakeId]?.[lang] ?? lakeId));
+
+/** The lake a search or trip address's lake part stands for, in that language. */
+export const lakeIdFromSlug = (slug: string | undefined, lang: UiLang) =>
+  lang === 'en' ? slug : (lakeIdForSlug(slug, lang) ?? (slug && slug in LAKE_SLUGS ? slug : undefined));
+
+/** The route pattern of the search or a trip in a language: /search/:lake, /de/suche/:lake ... */
+export const lakePageRouteIn = (page: 'search' | 'trip', lang: UiLang) => `${pagePathIn(page, lang)}/:lake`;
+
+/** French and Italian write a lake's name in lower case inside a sentence ("sur le lac Léman"). */
+export const lakeInSentence = (lake: string, lang: Lang) => (lang === 'fr' || lang === 'it' ? lake.replace(/^(Lac|Lago)\b/, (word) => word.toLowerCase()) : lake);
+
+/** Dates and numbers are written the way each language's Swiss readers write them. */
+export const LOCALES: Record<UiLang, string> = { en: 'en-GB', de: 'de-CH', fr: 'fr-CH', it: 'it-CH' };
+
 // ---- Words on the pages ------------------------------------------------------------------------
 
 const EN = {
@@ -155,8 +194,7 @@ const DE: Strings = {
   guideSoon: 'Reiseführer folgt',
 };
 
-// French and Italian write a lake's name in lower case inside a sentence ("sur le lac Léman").
-const inSentence = (lake: string) => lake.replace(/^(Lac|Lago)\b/, (word) => word.toLowerCase());
+const inSentence = (lake: string) => lakeInSentence(lake, 'fr');
 
 const FR: Strings = {
   allLakes: 'Tous les lacs',

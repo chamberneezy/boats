@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react';
 import { loadUpcomingDepartures, type UpcomingDeparture } from '../connections';
 import { SAMPLE_SCHEDULES } from '../data/sampleSchedules';
+import { lakeNameIn } from '../i18n/i18n';
+import { useUi } from '../i18n/useUi';
 import { getHubPier, pierLabel } from '../piers';
 import { useDocumentTitle } from '../useDocumentTitle';
+import { useDocumentLang } from '../useDocumentLang';
 import { useMetaDescription } from '../useMetaDescription';
 import { formatShortDate, formatTime, isSameDay } from '../utils';
 
@@ -23,6 +26,7 @@ function nextPerDestination(departures: UpcomingDeparture[]): UpcomingDeparture[
 }
 
 function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<typeof getHubPier> }) {
+  const { t, locale } = useUi();
   const [departures, setDepartures] = useState<UpcomingDeparture[] | null>(null);
   const [failed, setFailed] = useState(false);
 
@@ -41,7 +45,7 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
   }, [lakeId, pier]);
 
   if (failed) {
-    return <li className="px-4 py-3.5 font-body text-[13px] text-stone-grey">Departures are unavailable right now.</li>;
+    return <li className="px-4 py-3.5 font-body text-[13px] text-stone-grey">{t.departuresUnavailable}</li>;
   }
   if (!departures) {
     return (
@@ -56,7 +60,7 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
     );
   }
   if (departures.length === 0) {
-    return <li className="px-4 py-3.5 font-body text-[13px] text-stone-grey">No departures scheduled.</li>;
+    return <li className="px-4 py-3.5 font-body text-[13px] text-stone-grey">{t.noDepartures}</li>;
   }
 
   const nowSeconds = Date.now() / 1000;
@@ -68,7 +72,7 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
           <span className="flex-1 font-body text-[13px] text-deep-lake">→ {pierLabel({ name: departure.destination })}</span>
           {!isSameDay(departure.timestamp, nowSeconds) && (
             <span className="font-body text-xs text-stone-grey">
-              {formatShortDate(new Date(departure.timestamp * 1000).toLocaleDateString('sv-SE'))}
+              {formatShortDate(new Date(departure.timestamp * 1000).toLocaleDateString('sv-SE'), locale)}
             </span>
           )}
         </li>
@@ -78,18 +82,20 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
 }
 
 export function SchedulesPage() {
-  useDocumentTitle('Schedules — Lacus');
-  useMetaDescription('Boat timetables for the twelve Swiss lakes: the next departures from each lake’s main pier, with every destination, from the operators’ own timetables.');
+  const { lang, t } = useUi();
+  useDocumentTitle(t.timetablesPageTitle);
+  useMetaDescription(t.timetablesDescription);
+  useDocumentLang(lang);
 
   return (
     <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-5 md:px-16 md:pt-14">
       <div className="max-w-[760px]">
-        <h1 className="m-0 font-display text-[28px] font-medium md:text-[32px] leading-tight text-deep-lake">Schedules</h1>
-        <p className="m-0 mt-2 font-body text-sm text-stone-grey">Upcoming departures on every lake.</p>
+        <h1 className="m-0 font-display text-[28px] font-medium md:text-[32px] leading-tight text-deep-lake">{t.timetablesHeading}</h1>
+        <p className="m-0 mt-2 font-body text-sm text-stone-grey">{t.timetablesIntro}</p>
       </div>
 
       <div className="mt-4 rounded-[14px] border border-dashed border-alpine-sky/40 bg-surface-sunken px-4 py-3 font-body text-xs text-stone-grey md:mt-6 md:max-w-[760px] md:text-[13px]">
-        Each lake shows the next departure to each destination from its main pier.
+        {t.timetablesNote}
         {SAMPLE_SCHEDULES.some(({ lake }) => !lake.active) &&
           ' Departures for lakes we don’t cover yet are sample data for illustration, not real timetables.'}
       </div>
@@ -97,7 +103,7 @@ export function SchedulesPage() {
       <div className="mt-[18px] grid grid-cols-1 gap-[18px] md:mt-8 md:grid-cols-2 md:gap-8">
         {SAMPLE_SCHEDULES.map(({ lake, departures }) => (
           <section key={lake.id}>
-            <h2 className="m-0 mb-2 font-display text-base font-semibold text-deep-lake">{lake.name}</h2>
+            <h2 className="m-0 mb-2 font-display text-base font-semibold text-deep-lake">{lakeNameIn(lake.id, lang)}</h2>
             <ul className="m-0 list-none overflow-hidden rounded-[14px] bg-surface-card p-0 shadow-card">
               {lake.active ? (
                 <HubDepartures lakeId={lake.id} pier={getHubPier(lake.id)} />

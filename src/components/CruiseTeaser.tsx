@@ -1,9 +1,25 @@
 import { useEffect, useRef, useState } from 'react';
-import { useLakeCruises } from '../home/cruises';
+import { type CruiseCard, useLakeCruises } from '../home/cruises';
+import { useUi } from '../i18n/useUi';
+import type { UiLang } from '../i18n/i18n';
+import type { UiStrings } from '../i18n/ui';
 import { useInterval, useOnScreen, useReducedMotion } from '../home/hooks';
 import { StoreBadges } from './StoreBadges';
 
 const SECONDS_EACH = 6;
+
+// A cruise in the page's language: the operator's title in it (or our reviewed translation, which
+// every published cruise carries), the day and the price written that language's way.
+function shown(card: CruiseCard, lang: UiLang, t: UiStrings, locale: string) {
+  const day = new Date(`${card.date}T12:00:00Z`)
+    .toLocaleDateString(locale, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
+    .replace(',', '');
+  return {
+    title: card.titles[lang] ?? card.title,
+    day,
+    price: card.priceValue ? t.priceFrom(card.priceValue.currency, card.priceValue.amount) : t.priceWithOperator,
+  };
+}
 
 // Under the search: the lake's next special cruises, as the operators published them, each with a
 // photo of what it is (a full-moon boat, a raclette boat, New Year's Eve). The large picture moves
@@ -13,6 +29,7 @@ const SECONDS_EACH = 6;
 // `compact` (a lake guide's narrow side column): no row of small cruise tiles; the dashes pick.
 export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: string; lakeName: string; compact?: boolean }) {
   const ref = useRef<HTMLElement>(null);
+  const { lang, t, locale } = useUi();
   const set = useLakeCruises(lakeId, lakeName);
   const reduce = useReducedMotion();
   const onScreen = useOnScreen(ref);
@@ -37,7 +54,7 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
   }, [current, reduce]);
 
   if (!set) return null;
-  const cruise = items[current];
+  const cruise = shown(items[current], lang, t, locale);
 
   return (
     <aside ref={ref} className="mt-8 overflow-hidden rounded-[14px] bg-deep-lake text-chalk shadow-card md:rounded-[16px]">
@@ -54,12 +71,12 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
         {/* A scrim, so the title reads on any photo. */}
         <div className="absolute inset-0 bg-deep-lake/30" />
         <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-deep-lake/90 to-transparent" />
-        <div key={cruise.key} className="cruise-rise absolute inset-x-0 bottom-0 p-5 md:p-7" style={{ textShadow: '0 1px 12px rgba(10,28,38,0.55)' }}>
-          <span className="inline-block rounded-[8px] border border-chalk/30 bg-chalk/15 px-2.5 py-0.5 font-display text-xs font-medium leading-5 text-chalk backdrop-blur-sm [text-shadow:none]">In the app</span>
+        <div key={items[current].key} className="cruise-rise absolute inset-x-0 bottom-0 p-5 md:p-7" style={{ textShadow: '0 1px 12px rgba(10,28,38,0.55)' }}>
+          <span className="inline-block rounded-[8px] border border-chalk/30 bg-chalk/15 px-2.5 py-0.5 font-display text-xs font-medium leading-5 text-chalk backdrop-blur-sm [text-shadow:none]">{t.inTheApp}</span>
           <div className="mt-2 font-display text-[26px] font-semibold leading-8 md:text-[32px] md:leading-10">{cruise.title}</div>
           <div className="mt-1 font-body text-[15px] leading-6 text-chalk/90">
             {cruise.day} · {cruise.price}
-            {cruise.soldOut ? ' · Sold out' : ''}
+            {items[current].soldOut ? ` · ${t.soldOut}` : ''}
           </div>
         </div>
       </div>
@@ -76,8 +93,8 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
             >
               <img src={item.img} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded-[8px] object-cover" />
               <span className="min-w-0">
-                <span className="block font-body text-xs leading-4 text-chalk/70">{item.day}</span>
-                <span className="line-clamp-2 font-display text-sm font-medium leading-[18px]">{item.title}</span>
+                <span className="block font-body text-xs leading-4 text-chalk/70">{shown(item, lang, t, locale).day}</span>
+                <span className="line-clamp-2 font-display text-sm font-medium leading-[18px]">{shown(item, lang, t, locale).title}</span>
               </span>
             </button>
           ))}
@@ -88,7 +105,7 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
       {items.length > 1 && (
         <div className="flex items-center justify-center gap-1.5 px-5 md:px-6">
           {items.map((item, i) => (
-            <button key={item.key} type="button" onClick={() => setPicked(i)} aria-label={`Show ${item.title}`} className="flex h-3 cursor-pointer items-center border-0 bg-transparent p-0">
+            <button key={item.key} type="button" onClick={() => setPicked(i)} aria-label={t.showCruise(shown(item, lang, t, locale).title)} className="flex h-3 cursor-pointer items-center border-0 bg-transparent p-0">
               <span className={`relative block h-[2px] overflow-hidden rounded-full bg-chalk/25 transition-[width] duration-500 ${i === current ? 'w-6' : 'w-2.5'}`}>
                 {i === current && (
                   <span key={`${current}-${tick}-${playing}`} className={`absolute inset-0 origin-left rounded-full bg-chalk ${playing ? 'cruise-progress' : ''}`} style={{ animationDuration: `${SECONDS_EACH}s` }} />
@@ -101,7 +118,7 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
 
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 py-4 md:px-6">
         <div className="font-body text-sm leading-5 text-chalk/85">
-          {set.total > items.length ? `All ${set.total} cruises on ${lakeName} are in the Lacus app.` : `Open and book them in the Lacus app.`}
+          {set.total > items.length ? t.allCruisesInApp(set.total, lakeName) : t.openInApp}
         </div>
         <StoreBadges tone="dark" />
       </div>

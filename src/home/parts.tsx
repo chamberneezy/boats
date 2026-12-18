@@ -65,7 +65,7 @@ export function StepRail({ steps }: { steps: Step[] }) {
   );
 }
 
-/** The dark "in the app" card: what the app does, then "Download" and the two stores' marks. */
+/** The dark "in the app" card: what the app does, then "Coming soon" (or "Download") and the two stores' marks. */
 export function AppCard({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div className="hm-app">

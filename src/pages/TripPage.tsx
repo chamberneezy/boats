@@ -4,6 +4,8 @@ import { Button } from '../components/Button';
 import { SearchLayout } from '../components/SearchLayout';
 import { TripDetails } from '../components/TripDetails';
 import { searchConnections } from '../connections';
+import { lakeIdFromSlug, lakeNameIn } from '../i18n/i18n';
+import { useUi } from '../i18n/useUi';
 import { findActiveLake } from '../lakes';
 import { findPier, parseTripQuery, searchPath, type TripQuery } from '../routes';
 import type { BoatConnection } from '../types';
@@ -26,7 +28,8 @@ function initialState(trip: TripQuery | null, navigationState: unknown): LoadSta
 }
 
 export function TripPage() {
-  const { lake: lakeId } = useParams();
+  const { lang, t } = useUi();
+  const lakeId = lakeIdFromSlug(useParams().lake, lang);
   const lake = findActiveLake(lakeId);
   const [params] = useSearchParams();
   const location = useLocation();
@@ -37,7 +40,7 @@ export function TripPage() {
 
   const from = trip && findPier(trip.from);
   const to = trip && findPier(trip.to);
-  useDocumentTitle(from && to ? `${from.name} to ${to.name} — Lacus` : 'Trip — Lacus');
+  useDocumentTitle(from && to ? t.routeTitle(from.name, to.name) : t.tripPageTitle);
 
   const dep = trip?.dep;
   useEffect(() => {
@@ -71,11 +74,11 @@ export function TripPage() {
       return;
     }
     const { date, time } = timestampToDateTimeParts(trip.dep - 60);
-    navigate(searchPath(lake.id, { from: trip.from, to: trip.to, date, time }));
+    navigate(searchPath(lake.id, { from: trip.from, to: trip.to, date, time }, lang));
   };
 
   return (
-    <SearchLayout lakeId={lake.id} lakeName={lake.name} showMapOnPhone={false}>
+    <SearchLayout lakeId={lake.id} lakeName={lakeNameIn(lake.id, lang)} showMapOnPhone={false}>
       {state.status === 'ready' && <TripDetails entry={state.entry} lakeId={lake.id} onBack={backToSearch} />}
 
       {state.status === 'loading' && (
@@ -88,12 +91,10 @@ export function TripPage() {
 
       {state.status === 'missing' && (
         <div className="flex max-w-[320px] flex-col items-start gap-2 py-4">
-          <div className="font-display text-lg font-medium leading-6 text-deep-lake">Trip not found</div>
-          <div className="font-body text-base text-stone-grey">
-            This trip is no longer listed. Search for another departure.
-          </div>
+          <div className="font-display text-lg font-medium leading-6 text-deep-lake">{t.tripNotFound}</div>
+          <div className="font-body text-base text-stone-grey">{t.tripGone}</div>
           <Button variant="secondary" size="sm" onClick={backToSearch}>
-            Back to search
+            {t.backToSearch}
           </Button>
         </div>
       )}

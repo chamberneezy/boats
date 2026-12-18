@@ -19,7 +19,7 @@ import { isWithdrawnLeg } from './timetable/serviceChanges.ts';
 const RESULTS_PAGE_SIZE = 5;
 const REQUEST_TIMEOUT_MS = 20000;
 const CACHE_TTL_MS = 30 * 60 * 1000;
-const TIMEOUT_ERROR_MESSAGE =
+export const TIMEOUT_ERROR_MESSAGE =
   'The boat schedule service (transport.opendata.ch) is not responding. It may be down — please try again in a few minutes.';
 const GENERIC_ERROR_MESSAGE = 'Could not load boat schedules. Please try again.';
 

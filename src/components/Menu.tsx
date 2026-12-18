@@ -3,8 +3,10 @@ import { Close, Menu } from '../icons/lacus';
 import { Link, useLocation } from 'react-router';
 import { MenuContext, useMenu } from '../menu';
 import { DEFAULT_LAKE_ID } from '../lakes';
-import { ABOUT_PATH, HELP_PATH, searchPath } from '../routes';
-import { lakesPathIn } from '../i18n/i18n';
+import { searchPath } from '../routes';
+import { LANG_NAMES, lakesPathIn, pagePathIn, uiLangOf } from '../i18n/i18n';
+import { pageInEveryLang } from '../i18n/alternates';
+import { useUi } from '../i18n/useUi';
 import { HOME_IS_COMING_SOON, pageLang } from '../siteHome';
 import { SiteSearch } from './SiteSearch';
 import { StoreBadges } from './StoreBadges';
@@ -28,8 +30,10 @@ export function MenuPanel() {
   const { open, setOpen } = useMenu();
   const closeRef = useRef<HTMLButtonElement>(null);
   const close = () => setOpen(false);
-  // A reader of a German guide gets the German lakes overview; the menu's own words stay English.
-  const lang = pageLang(useLocation().pathname);
+  // In the page's language: a reader of a German guide gets German words and the German pages.
+  const location = useLocation();
+  const lang = pageLang(location.pathname);
+  const { lang: ui, t } = useUi();
 
   useEffect(() => {
     if (!open) return;
@@ -54,7 +58,7 @@ export function MenuPanel() {
     <div
       role="dialog"
       aria-modal={open}
-      aria-label="Menu"
+      aria-label={t.menu}
       aria-hidden={!open}
       className={`fixed inset-y-0 right-0 z-50 flex w-full flex-col overflow-y-auto bg-surface-page text-deep-lake transition-[translate,visibility] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:w-[400px] md:shadow-card ${
         open ? 'visible translate-x-0' : 'invisible translate-x-full'
@@ -65,47 +69,61 @@ export function MenuPanel() {
           ref={closeRef}
           type="button"
           onClick={close}
-          aria-label="Close menu"
+          aria-label={t.closeMenu}
           className="flex h-6 w-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-deep-lake"
         >
           <Close className="h-6 w-6" />
         </button>
-        <span className="font-display text-base font-medium text-deep-lake">Menu</span>
+        <span className="font-display text-base font-medium text-deep-lake">{t.menu}</span>
         <img src={LOGO_SRC} alt="Lacus" className="h-[26px] w-[26px] rounded-md" />
       </div>
 
       <div className="flex flex-col gap-6 px-5 pb-10 pt-4 md:px-8">
         <SiteSearch open={open} onNavigate={close} />
 
-        <nav aria-label="Menu" className="flex flex-col border-t border-hairline">
+        <nav aria-label={t.menu} className="flex flex-col border-t border-hairline">
           {!HOME_IS_COMING_SOON && (
             <Link to="/" onClick={close} className={`${row} text-deep-lake`}>
-              Home
+              {t.navHome}
             </Link>
           )}
-          <Link to={searchPath(DEFAULT_LAKE_ID)} onClick={close} className={`${row} text-deep-lake`}>
-            Search trips
+          <Link to={searchPath(DEFAULT_LAKE_ID, undefined, ui)} onClick={close} className={`${row} text-deep-lake`}>
+            {t.navSearch}
           </Link>
           <Link to={lakesPathIn(lang)} onClick={close} className={`${row} text-deep-lake`}>
-            Lakes
+            {t.navLakes}
           </Link>
-          <Link to="/schedules" onClick={close} className={`${row} text-deep-lake`}>
-            Timetables
+          <Link to={pagePathIn('schedules', ui)} onClick={close} className={`${row} text-deep-lake`}>
+            {t.navTimetables}
           </Link>
-          <Link to={HELP_PATH} onClick={close} className={`${row} text-deep-lake`}>
-            Help
+          <Link to={pagePathIn('help', ui)} onClick={close} className={`${row} text-deep-lake`}>
+            {t.navHelp}
           </Link>
-          <Link to={ABOUT_PATH} onClick={close} className={`${row} text-deep-lake`}>
-            About
+          <Link to={pagePathIn('about', ui)} onClick={close} className={`${row} text-deep-lake`}>
+            {t.navAbout}
           </Link>
         </nav>
 
-        <section aria-label="The Lacus app" className="rounded-2xl bg-surface-card p-5 shadow-card">
-          <h2 className="m-0 font-display text-lg font-medium text-deep-lake">Lacus for iPhone and Android</h2>
-          <p className="mb-4 mt-1 font-body text-[15px] leading-6 text-alpine-sky">
-            Free, with no account. Pick your piers on a 3D map of the lake, see every lake's special cruises
-            and get a reminder before your boat leaves.
-          </p>
+        {/* The page on show in the site's other languages. */}
+        <nav aria-label={t.language} className="-mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 font-body text-[15px]">
+          {pageInEveryLang(location.pathname, location.search).map((version) => (
+            <Link
+              key={version.lang}
+              to={version.path}
+              onClick={close}
+              hrefLang={version.lang}
+              lang={version.lang}
+              aria-current={version.lang === uiLangOf(lang) ? 'true' : undefined}
+              className={version.lang === uiLangOf(lang) ? 'font-medium text-deep-lake no-underline' : 'text-alpine-sky no-underline hover:underline'}
+            >
+              {LANG_NAMES[version.lang]}
+            </Link>
+          ))}
+        </nav>
+
+        <section aria-label={t.appCardTitle} className="rounded-2xl bg-surface-card p-5 shadow-card">
+          <h2 className="m-0 font-display text-lg font-medium text-deep-lake">{t.appCardTitle}</h2>
+          <p className="mb-4 mt-1 font-body text-[15px] leading-6 text-alpine-sky">{t.appCardText}</p>
           <StoreBadges />
         </section>
       </div>
@@ -117,10 +135,11 @@ export function MenuPanel() {
 // `large` is the 44px version for a bar where it is the only control.
 export function MenuButton({ large = false }: { large?: boolean }) {
   const { open, setOpen } = useMenu();
+  const { t } = useUi();
   return (
     <button
       type="button"
-      aria-label="Menu"
+      aria-label={t.menu}
       aria-expanded={open}
       onClick={() => setOpen(!open)}
       className={`flex cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-inherit ${large ? 'h-11 w-11' : 'h-6 w-6'}`}

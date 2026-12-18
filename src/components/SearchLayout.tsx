@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react';
+import { useUi } from '../i18n/useUi';
+import { useDocumentLang } from '../useDocumentLang';
 import { LakeMapPanel } from './LakeMapPanel';
 import { LakePicker } from './LakePicker';
 
@@ -14,6 +16,8 @@ interface SearchLayoutProps {
 
 // Shared frame for the search and trip screens: the lake as the heading, content column and map panel.
 export function SearchLayout({ children, lakeId, lakeName, showMapOnPhone, onLakeChange }: SearchLayoutProps) {
+  const { lang, t } = useUi();
+  useDocumentLang(lang);
   return (
     <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-5 md:px-16 md:pt-14">
       {/* The lake (and on the search page its picker) heads the page on every screen size. */}
@@ -26,7 +30,7 @@ export function SearchLayout({ children, lakeId, lakeName, showMapOnPhone, onLak
           )}
         </div>
         <p className={`m-0 font-body text-sm text-stone-grey md:mt-2 ${onLakeChange ? '' : 'hidden md:block'}`}>
-          {onLakeChange ? 'Find your trip: choose an origin and a destination pier.' : 'Your trip, pier by pier.'}
+          {onLakeChange ? t.findYourTripHint : t.yourTripPierByPier}
         </p>
       </div>
 

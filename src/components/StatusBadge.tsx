@@ -1,10 +1,7 @@
+import { useUi } from '../i18n/useUi';
 import type { ConnectionStatus } from '../types';
 
-const LABELS: Record<ConnectionStatus, string> = {
-  'on-time': 'On time',
-  delayed: 'Delayed',
-  cancelled: 'Cancelled',
-};
+const LABEL_KEYS = { 'on-time': 'onTime', delayed: 'delayed', cancelled: 'cancelled' } as const satisfies Record<ConnectionStatus, string>;
 
 const DOT_COLORS: Record<ConnectionStatus, string> = {
   'on-time': 'bg-status-on-time',
@@ -20,7 +17,9 @@ interface StatusBadgeProps {
 // Schedule-state dot from the Lacus design system. Renders nothing when there is no
 // reliable real-time information, rather than implying "on time".
 export function StatusBadge({ status, showLabel = false }: StatusBadgeProps) {
+  const { t } = useUi();
   if (!status) return null;
+  const label = t[LABEL_KEYS[status]];
   return (
     <span className="inline-flex items-center gap-2">
       <span
@@ -30,9 +29,9 @@ export function StatusBadge({ status, showLabel = false }: StatusBadgeProps) {
         }`}
       />
       {showLabel ? (
-        <span className="font-body text-xs uppercase leading-4 tracking-[0.06em] text-alpine-sky">{LABELS[status]}</span>
+        <span className="font-body text-xs uppercase leading-4 tracking-[0.06em] text-alpine-sky">{label}</span>
       ) : (
-        <span className="sr-only">{LABELS[status]}</span>
+        <span className="sr-only">{label}</span>
       )}
     </span>
   );

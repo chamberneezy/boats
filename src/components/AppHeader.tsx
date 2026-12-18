@@ -2,26 +2,32 @@ import { useEffect, useState } from 'react';
 import { Back } from '../icons/lacus';
 import { Link, matchPath, useLocation, useNavigate } from 'react-router';
 import { DEFAULT_LAKE_ID } from '../lakes';
-import { guideRouteIn, lakesPathIn, LANGS } from '../i18n/i18n';
+import { guideRouteIn, lakePageRouteIn, lakesPathIn, LANGS, pagePathIn, UI_LANGS, uiLangOf } from '../i18n/i18n';
+import { useUi } from '../i18n/useUi';
 import { ACCOUNT_PATH, searchPath } from '../routes';
 import { MenuButton } from './Menu';
 import { HOME_IS_COMING_SOON, homePathFor, pageLang } from '../siteHome';
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}logo-mark.svg`;
-const SEARCH_TO = searchPath(DEFAULT_LAKE_ID);
 
 type Section = 'home' | 'search' | 'trip' | 'lakes' | 'schedules' | 'account' | 'other';
 
 // The lakes overview and guides in every language (/lakes, /de/seen, /fr/lac/leman ...).
 const LAKES_PATTERNS = LANGS.flatMap((lang) => [lakesPathIn(lang), guideRouteIn(lang)]);
+// Timetables, trips and the search in every language (/schedules, /de/fahrplaene, /fr/trajet/leman ...).
+const PATTERNS = (make: (lang: (typeof UI_LANGS)[number]) => string) => UI_LANGS.map(make);
+const SCHEDULES_PATTERNS = PATTERNS((lang) => pagePathIn('schedules', lang));
+const TRIP_PATTERNS = PATTERNS((lang) => lakePageRouteIn('trip', lang));
+const SEARCH_PATTERNS = PATTERNS((lang) => lakePageRouteIn('search', lang));
+const matchesAny = (patterns: string[], pathname: string) => patterns.some((pattern) => matchPath(pattern, pathname));
 
 function sectionOf(pathname: string): Section {
   if (pathname === '/') return 'home';
-  if (pathname.startsWith('/schedules')) return 'schedules';
-  if (pathname.startsWith('/lakes') || LAKES_PATTERNS.some((pattern) => matchPath(pattern, pathname))) return 'lakes';
+  if (matchesAny(SCHEDULES_PATTERNS, pathname)) return 'schedules';
+  if (pathname.startsWith('/lakes') || matchesAny(LAKES_PATTERNS, pathname)) return 'lakes';
   if (pathname.startsWith(ACCOUNT_PATH)) return 'account';
-  if (matchPath('/trip/:lake', pathname)) return 'trip';
-  if (matchPath('/search/:lake', pathname)) return 'search';
+  if (matchesAny(TRIP_PATTERNS, pathname)) return 'trip';
+  if (matchesAny(SEARCH_PATTERNS, pathname)) return 'search';
   return 'other';
 }
 
@@ -58,11 +64,13 @@ function SiteBar({ section }: { section: Section }) {
   const location = useLocation();
   const shown = useShownOnScrollUp();
   const lang = pageLang(location.pathname);
+  const { t } = useUi();
+  const searchTo = searchPath(DEFAULT_LAKE_ID, undefined, uiLangOf(lang));
 
   // From a trip, back means the page you came from; a direct visit falls back to the search page.
   function goBack() {
     if (location.key !== 'default') navigate(-1);
-    else navigate(SEARCH_TO);
+    else navigate(searchTo);
   }
 
   const linkClass = (active: boolean) =>
@@ -80,7 +88,7 @@ function SiteBar({ section }: { section: Section }) {
             <button
               type="button"
               onClick={goBack}
-              aria-label="Back"
+              aria-label={t.back}
               className="-ml-1 flex h-9 w-9 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-chalk md:hidden"
             >
               <Back className="h-6 w-6" />
@@ -93,20 +101,20 @@ function SiteBar({ section }: { section: Section }) {
         </div>
         {/* The menu button ends the bar on the right, the side its drawer opens on. */}
         <div className="flex items-center gap-4">
-          <nav className="hidden gap-6 md:flex" aria-label="Main">
+          <nav className="hidden gap-6 md:flex" aria-label={t.mainNav}>
             {!HOME_IS_COMING_SOON && (
               <Link to="/" className={linkClass(false)}>
-                Home
+                {t.navHome}
               </Link>
             )}
-            <Link to={SEARCH_TO} aria-current={section === 'search' || section === 'trip' ? 'page' : undefined} className={linkClass(section === 'search' || section === 'trip')}>
-              Search trips
+            <Link to={searchTo} aria-current={section === 'search' || section === 'trip' ? 'page' : undefined} className={linkClass(section === 'search' || section === 'trip')}>
+              {t.navSearch}
             </Link>
             <Link to={lakesPathIn(lang)} aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
-              Lakes
+              {t.navLakes}
             </Link>
-            <Link to="/schedules" aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>
-              Timetables
+            <Link to={pagePathIn('schedules', uiLangOf(lang))} aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>
+              {t.navTimetables}
             </Link>
           </nav>
           <MenuButton large />

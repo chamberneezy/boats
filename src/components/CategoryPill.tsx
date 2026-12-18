@@ -16,6 +16,8 @@ import {
   type Icon as LacusIcon,
   type IconProps,
 } from '../icons/lacus';
+import { useUi } from '../i18n/useUi';
+import { UI, type UiStrings } from '../i18n/ui';
 import type { AmenityTag, Vessel } from '../types';
 import { MotorVessel, PaddleSteamer } from './icons';
 
@@ -33,14 +35,16 @@ interface CategoryPillProps {
 
 // The boat's kind as an icon and a name. A known boat's own type wins over the API's category -
 // car ferries are never in the vessel catalog, so this only ever applies when nothing is known.
-export function categoryInfo(category: string, vessel: Vessel | null = null): { label: string; Icon: LacusIcon } {
-  if (!vessel && category === 'FAE') return { label: 'Car ferry', Icon: CarFerry };
+// `t`: the page's words (useUi), so the name is in the page's language.
+export function categoryInfo(category: string, vessel: Vessel | null = null, t: UiStrings = UI.en): { label: string; Icon: LacusIcon } {
+  if (!vessel && category === 'FAE') return { label: t.carFerry, Icon: CarFerry };
   const isPaddleSteamer = vessel ? vessel.type === 'steam' : category === 'BAV';
-  return isPaddleSteamer ? { label: 'Paddle steamer', Icon: PaddleSteamer } : { label: 'Motor vessel', Icon: MotorVessel };
+  return isPaddleSteamer ? { label: t.paddleSteamer, Icon: PaddleSteamer } : { label: t.motorVessel, Icon: MotorVessel };
 }
 
 export function CategoryPill({ category, vessel = null, compactOnMobile = false }: CategoryPillProps) {
-  const { label, Icon } = categoryInfo(category, vessel);
+  const { t } = useUi();
+  const { label, Icon } = categoryInfo(category, vessel, t);
   return (
     <span
       title={label}
@@ -52,25 +56,32 @@ export function CategoryPill({ category, vessel = null, compactOnMobile = false 
   );
 }
 
-export const AMENITIES: Record<AmenityTag, { label: string; Icon: LacusIcon }> = {
-  'steam-paddle': { label: 'Steam paddle wheels', Icon: SteamPaddle },
-  'full-restaurant': { label: 'Restaurant', Icon: Restaurant },
-  'cocktail-bar': { label: 'Cocktail bar', Icon: CocktailBar },
-  'bistro-snack': { label: 'Snack bistro', Icon: BistroSnacks },
-  'fondue-raclette': { label: 'Fondue & raclette', Icon: FondueRaclette },
-  elevator: { label: 'Lift', Icon: Lift },
-  wheelchair: { label: 'Wheelchair accessible', Icon: Wheelchair },
-  'high-speed': { label: 'High speed', Icon: HighSpeed },
-  'audio-guide': { label: 'Audio guide', Icon: AudioGuide },
-  'usb-power': { label: 'USB charging', Icon: UsbPower },
-  'open-deck': { label: 'Open deck', Icon: OpenDeck },
-  'panorama-window': { label: 'Panorama windows', Icon: PanoramaWindows },
-  footbath: { label: 'Footbath', Icon: Footbath },
+const AMENITY_ICONS: Record<AmenityTag, LacusIcon> = {
+  'steam-paddle': SteamPaddle,
+  'full-restaurant': Restaurant,
+  'cocktail-bar': CocktailBar,
+  'bistro-snack': BistroSnacks,
+  'fondue-raclette': FondueRaclette,
+  elevator: Lift,
+  wheelchair: Wheelchair,
+  'high-speed': HighSpeed,
+  'audio-guide': AudioGuide,
+  'usb-power': UsbPower,
+  'open-deck': OpenDeck,
+  'panorama-window': PanoramaWindows,
+  footbath: Footbath,
 };
+
+/** One amenity's name, in the page's language (`t` from useUi), and its icon. */
+export const amenityInfo = (tag: AmenityTag, t: UiStrings = UI.en): { label: string; Icon: LacusIcon } => ({
+  label: t.amenities[tag],
+  Icon: AMENITY_ICONS[tag],
+});
 
 // The boat's kind as a bare icon, for use right after the boat's name (the legend gives the meaning).
 export function CategoryIcon({ category, vessel = null }: { category: string; vessel?: Vessel | null }) {
-  const { label, Icon } = categoryInfo(category, vessel);
+  const { t } = useUi();
+  const { label, Icon } = categoryInfo(category, vessel, t);
   return (
     <span role="img" aria-label={label} title={label} className="inline-flex flex-shrink-0 text-alpine-sky">
       <Icon className="h-4 w-4 md:h-[18px] md:w-[18px]" aria-hidden="true" />
@@ -80,7 +91,8 @@ export function CategoryIcon({ category, vessel = null }: { category: string; ve
 
 // One feature of the boat as a bare icon; the legend under the card gives the meaning.
 export function AmenityIcon({ tag }: { tag: AmenityTag }) {
-  const { label, Icon } = AMENITIES[tag];
+  const { t } = useUi();
+  const { label, Icon } = amenityInfo(tag, t);
   return (
     <span
       role="img"

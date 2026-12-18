@@ -7,7 +7,7 @@ import { homePhoto, searchHref } from '../home/data';
 import { searchPath } from '../routes';
 import { searchPiers, isExactPierName } from '../piers';
 import type { PierOption } from '../types';
-import { stringsFor, type Lang } from '../i18n/i18n';
+import { stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
 import { inline, tableRows, type GuideBlock } from './markdown';
 
 /** A pier of the lake by the name the guide uses ("Küssnacht am Rigi", "Gersau (car ferry)"). */
@@ -37,7 +37,7 @@ export function GuideSearchCard({ lakeId, lakeName, lang = 'en' }: { lakeId: str
         <div className="font-body text-sm text-chalk/80">{t.searchCardText}</div>
       </div>
       <Link
-        to={searchPath(lakeId)}
+        to={searchPath(lakeId, undefined, uiLangOf(lang))}
         className="inline-flex h-11 shrink-0 items-center justify-center rounded-[10px] border border-chalk/40 px-6 font-display text-[15px] font-medium text-chalk no-underline"
       >
         {t.searchTrips}

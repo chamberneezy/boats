@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { Close, Expand } from '../icons/lacus';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { RELIEF_LAKES } from '../data/reliefLakes';
+import { useUi } from '../i18n/useUi';
 import { StoreBadges } from './StoreBadges';
 
 const BASE = import.meta.env.BASE_URL;
@@ -13,7 +14,9 @@ type MapWindow = Window & { __heroPaused?: boolean };
 // (free, no account; owner, 2026-10-20), so nothing on it can be tapped; it opens a larger view of the same animation, with the
 // store badges. A lake whose relief is not built yet shows its photo instead.
 export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: string; lakeName: string; className?: string }) {
+  const { lang, t } = useUi();
   const key = RELIEF_LAKES[lakeId];
+  const langParam = lang === 'en' ? '' : `&lang=${lang}`;
   const box = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLIFrameElement>(null);
   const [shown, setShown] = useState(false); // the panel is laid out (it is hidden on phones after a search)
@@ -54,8 +57,8 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
               <iframe
                 key={key}
                 ref={frame}
-                src={`${BASE}hero/lake.html?lake=${key}`}
-                title={`${lakeName}: its piers and boat routes`}
+                src={`${BASE}hero/lake.html?lake=${key}${langParam}`}
+                title={t.mapTitle(lakeName)}
                 tabIndex={-1}
                 className="pointer-events-none absolute inset-0 block h-full w-full border-0"
               />
@@ -63,7 +66,7 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
             <button
               type="button"
               onClick={() => setLarge(true)}
-              aria-label={`Open a larger view of the ${lakeName} map`}
+              aria-label={t.openLargerMap(lakeName)}
               className="absolute inset-0 cursor-pointer border-0 bg-transparent p-0"
             />
           </>
@@ -72,7 +75,8 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
             <>
               <img src={`${BASE}lakes/${lakeId}.jpg`} alt={lakeName} className="absolute inset-0 h-full w-full object-cover" />
               <span className="absolute bottom-2 left-3 right-3 font-body text-[10px] leading-4 text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.7)]">
-                Photo:{' '}
+                {t.photo}
+                {t.colon}{' '}
                 <a href={photo.sourceUrl} target="_blank" rel="noreferrer" className="text-inherit">
                   {photo.author}
                 </a>
@@ -88,7 +92,7 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
       <div className="flex flex-col gap-3 p-4 lg:p-5">
         <div>
           <div className="flex items-center justify-between gap-3">
-            <div className="font-display text-base font-medium leading-6 text-deep-lake">Pick your piers on the map</div>
+            <div className="font-display text-base font-medium leading-6 text-deep-lake">{t.pickOnMap}</div>
             {key && (
               <button
                 type="button"
@@ -96,12 +100,12 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
                 className="flex shrink-0 cursor-pointer items-center gap-1.5 border-0 bg-transparent p-0 font-display text-[13px] font-medium text-alpine-sky"
               >
                 <Expand className="h-4 w-4" aria-hidden="true" />
-                Larger view
+                {t.largerView}
               </button>
             )}
           </div>
           <div className="mt-0.5 font-body text-[13px] leading-5 text-stone-grey">
-            Tap a departure and an arrival pier on the map of {lakeName}. In the Lacus app for iOS and Android.
+            {t.pickOnMapText(lakeName)}
           </div>
         </div>
         <StoreBadges />
@@ -109,19 +113,19 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
 
       {/* On the body, so it lies over the whole page whatever the layout around the panel does. */}
       {large && key && createPortal(
-        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-deep-lake/80 p-4 md:p-8" role="dialog" aria-modal="true" aria-label={`${lakeName} map`} onClick={() => setLarge(false)}>
+        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-deep-lake/80 p-4 md:p-8" role="dialog" aria-modal="true" aria-label={t.mapDialog(lakeName)} onClick={() => setLarge(false)}>
           <div className="flex max-h-full w-full max-w-[1180px] flex-col overflow-hidden rounded-[16px] bg-surface-card shadow-card" onClick={(event) => event.stopPropagation()}>
             <div className="relative h-[70vh] min-h-[280px] bg-deep-lake">
               <iframe
-                src={`${BASE}hero/lake.html?lake=${key}&big=1`}
-                title={`${lakeName}: its piers and boat routes`}
+                src={`${BASE}hero/lake.html?lake=${key}&big=1${langParam}`}
+                title={t.mapTitle(lakeName)}
                 tabIndex={-1}
                 className="pointer-events-none absolute inset-0 block h-full w-full border-0"
               />
               <button
                 type="button"
                 onClick={() => setLarge(false)}
-                aria-label="Close"
+                aria-label={t.close}
                 autoFocus
                 className="absolute right-3 top-3 flex h-10 w-10 cursor-pointer items-center justify-center rounded-[10px] border-0 bg-chalk p-0 text-deep-lake"
               >
@@ -130,9 +134,9 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
             </div>
             <div className="flex flex-col gap-3 p-4 md:flex-row md:items-center md:justify-between md:gap-6 md:p-5">
               <div>
-                <div className="font-display text-lg font-medium leading-6 text-deep-lake">Pick your piers on the map, in the Lacus app</div>
+                <div className="font-display text-lg font-medium leading-6 text-deep-lake">{t.pickOnMapInApp}</div>
                 <div className="mt-0.5 font-body text-sm leading-5 text-stone-grey">
-                  Tap a departure and an arrival pier and see the trips between them. For iOS and Android.
+                  {t.pickOnMapInAppText}
                 </div>
               </div>
               <StoreBadges className="shrink-0" />

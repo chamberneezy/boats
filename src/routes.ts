@@ -12,7 +12,12 @@
 //                                       sign-in links land
 //   /coming-soon                        Coming-soon page (full-screen, no header)
 //   /help, /about                       Help (how Lacus works) and About (what it is, its data)
+//
+// Search, trips, Timetables, Help and About also exist in German, French and Italian, with their own
+// words and the lake's own slug: /de/suche/vierwaldstaettersee, /fr/trajet/leman?..., /it/orari
+// (PAGE_WORDS in i18n/i18n.ts). Every builder takes the language last; English is the default.
 
+import { lakeSlugIn, pagePathIn, type UiLang } from './i18n/i18n';
 import { findPier, findPierInLake } from './piers';
 
 export { findPier };
@@ -38,14 +43,14 @@ export interface TripQuery {
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const TIME_PATTERN = /^\d{2}:\d{2}$/;
 
-export function searchPath(lakeId: string, query?: SearchQuery): string {
-  const base = `/search/${lakeId}`;
+export function searchPath(lakeId: string, query?: SearchQuery, lang: UiLang = 'en'): string {
+  const base = `${pagePathIn('search', lang)}/${lakeSlugIn(lakeId, lang)}`;
   if (!query) return base;
   return `${base}?from=${query.from}&to=${query.to}&date=${query.date}&time=${query.time}`;
 }
 
-export function searchFromPath(lakeId: string, pierId: string): string {
-  return `/search/${lakeId}?from=${pierId}`;
+export function searchFromPath(lakeId: string, pierId: string, lang: UiLang = 'en'): string {
+  return `${searchPath(lakeId, undefined, lang)}?from=${pierId}`;
 }
 
 // The origin of a search form opened from a pier alone (searchFromPath), when it belongs to the lake.
@@ -53,8 +58,8 @@ export function parseOriginPreset(params: URLSearchParams, lakeId: string): stri
   return params.has('to') ? null : (findPierInLake(lakeId, params.get('from'))?.id ?? null);
 }
 
-export function tripPath(lakeId: string, query: TripQuery): string {
-  return `/trip/${lakeId}?from=${query.from}&to=${query.to}&dep=${query.dep}`;
+export function tripPath(lakeId: string, query: TripQuery, lang: UiLang = 'en'): string {
+  return `${pagePathIn('trip', lang)}/${lakeSlugIn(lakeId, lang)}?from=${query.from}&to=${query.to}&dep=${query.dep}`;
 }
 
 export function parseSearchQuery(params: URLSearchParams, lakeId: string): SearchQuery | null {

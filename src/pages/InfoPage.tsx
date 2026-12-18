@@ -1,7 +1,9 @@
 // The frame of the site's plain text pages, Help and About (2026-12-16): the lakes overview's Deep
-// Lake header (eyebrow, title, one line of intro), then a column of text in the guides' type.
-// English only, like the search and the menu.
-import type { ReactNode } from 'react';
+// Lake header (eyebrow, title, one line of intro), then a column of text in the guides' type. In the
+// page's language (src/pages/infoContent.ts).
+import { Fragment, type ReactNode } from 'react';
+import { Link } from 'react-router';
+import { useUi } from '../i18n/useUi';
 import { useDocumentLang } from '../useDocumentLang';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
@@ -10,6 +12,24 @@ export const INFO_BODY = 'm-0 font-body text-[16px] leading-[26px] text-deep-lak
 export const INFO_H2 = 'm-0 mt-10 font-display text-[24px] font-semibold leading-[30px] text-deep-lake md:mt-14 md:text-[30px] md:leading-[36px]';
 export const INFO_H3 = 'm-0 mt-6 font-display text-[18px] font-medium leading-[24px] text-deep-lake md:text-[19px]';
 export const INFO_LINK = 'text-alpine-sky underline-offset-2';
+
+/** A text with {key|words} links: an address within the site, or (starting with http) another site's. */
+export function richText(text: string, links: Record<string, string>): ReactNode {
+  return text.split(/(\{[a-z]+\|[^}]+\})/).map((part, i) => {
+    const link = part.match(/^\{([a-z]+)\|([^}]+)\}$/);
+    if (!link) return <Fragment key={i}>{part}</Fragment>;
+    const href = links[link[1]];
+    return href.startsWith('http') ? (
+      <a key={i} href={href} target="_blank" rel="noreferrer" className={INFO_LINK}>
+        {link[2]}
+      </a>
+    ) : (
+      <Link key={i} to={href} className={INFO_LINK}>
+        {link[2]}
+      </Link>
+    );
+  });
+}
 
 export function InfoPage({
   eyebrow,
@@ -29,7 +49,7 @@ export function InfoPage({
 }) {
   useDocumentTitle(pageTitle);
   useMetaDescription(description);
-  useDocumentLang('en');
+  useDocumentLang(useUi().lang);
 
   return (
     <main className="pb-16">

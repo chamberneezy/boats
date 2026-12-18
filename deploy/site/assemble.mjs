@@ -1,40 +1,33 @@
-// lacusapp.ch before launch (owner, 2026-12-13): the coming-soon page stays at the domain's root and
-// the rest of the site goes live under it, so its guides are indexed on the real domain. Run by
-// `npm run build:site` after the app (dist-site/, base /, pre-rendered) and the coming-soon page
-// (dist-landing/) are built:
-//   - dist-site/index.html, the app's own start page, becomes app.html: Firebase Hosting serves it
-//     for every address that has no file of its own (trips, results; deploy/site/deploy.py);
-//   - the coming-soon page's index.html, assets, llms.txt and og-image take the root;
-//   - the sitemap and robots.txt are the pre-render's (they already list the root);
-//   - llms.txt gets the lake guides, so AI crawlers find them.
-import { copyFileSync, cpSync, existsSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+// lacusapp.ch (owner, 2026-12-16: the site is open; Home at the root, the apps "coming soon"). Run by
+// `npm run build:site` after the app is built and pre-rendered into dist-site/ (base /); the
+// pre-render has already saved Home as index.html and the app's empty start page as app.html, which
+// Firebase Hosting serves for every address without a file of its own (deploy/site/deploy.py).
+// This adds what lives in landing/public: the share image, the IndexNow key file and llms.txt, the
+// last with every lake guide appended so AI crawlers find them.
+import { copyFileSync, existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { LAKE_SLUGS, LANG_NAMES, guidePathIn, lakesPathIn } from '../../src/i18n/i18n.ts';
 
 const ROOT = new URL('../..', import.meta.url).pathname;
 const SITE = join(ROOT, 'dist-site');
-const LANDING = join(ROOT, 'dist-landing');
+const PUBLIC = join(ROOT, 'landing/public');
 const SITE_URL = (process.env.SITE_URL ?? 'https://lacusapp.ch').replace(/\/$/, '');
 
-for (const dir of [SITE, LANDING]) {
-  if (!existsSync(join(dir, 'index.html'))) throw new Error(`assemble: ${dir}/index.html missing; run npm run build:site`);
+for (const file of ['index.html', 'app.html', 'sitemap.xml']) {
+  if (!existsSync(join(SITE, file))) throw new Error(`assemble: dist-site/${file} missing; run npm run build:site`);
 }
-if (existsSync(join(SITE, 'app.html'))) throw new Error('assemble: dist-site was already assembled; rebuild it');
+if (!readFileSync(join(SITE, 'index.html'), 'utf8').includes('rel="canonical"')) {
+  throw new Error('assemble: dist-site/index.html is not the pre-rendered Home; run npm run build:site');
+}
 
-renameSync(join(SITE, 'index.html'), join(SITE, 'app.html'));
-// app.html stands in for trips and anything else without a page of its own: not for search results.
-const app = readFileSync(join(SITE, 'app.html'), 'utf8');
-writeFileSync(join(SITE, 'app.html'), app.replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n    <meta name="robots" content="noindex" />'));
-copyFileSync(join(LANDING, 'index.html'), join(SITE, 'index.html'));
-cpSync(join(LANDING, 'assets'), join(SITE, 'assets'), { recursive: true });
-for (const name of ['og-image.jpg']) copyFileSync(join(LANDING, name), join(SITE, name));
-// The IndexNow key file (32 hex characters .txt, landing/public): proves to Bing and the other
-// IndexNow engines that our pings come from the site (deploy/site/search-engines.mjs).
-for (const name of readdirSync(LANDING).filter((file) => /^[0-9a-f]{32}\.txt$/.test(file))) copyFileSync(join(LANDING, name), join(SITE, name));
+copyFileSync(join(PUBLIC, 'og-image.jpg'), join(SITE, 'og-image.jpg'));
+// The IndexNow key file (32 hex characters .txt): proves to Bing and the other IndexNow engines that
+// our pings come from the site (deploy/site/search-engines.mjs).
+for (const name of readdirSync(PUBLIC).filter((file) => /^[0-9a-f]{32}\.txt$/.test(file))) copyFileSync(join(PUBLIC, name), join(SITE, name));
 // GitHub Pages' redirect page has no use here (Firebase serves app.html instead).
 rmSync(join(SITE, '404.html'), { force: true });
 
-// llms.txt: the coming-soon page's text, then every guide with its address.
+// llms.txt: the site's description, then every guide with its address.
 const guides = readdirSync(join(ROOT, 'src/content/lakes')).flatMap((file) => {
   const match = file.match(/^([\w-]+)\.(\w+)\.md$/);
   if (!match || !LAKE_SLUGS[match[1]] || !(match[2] in LANG_NAMES)) return [];
@@ -56,7 +49,7 @@ const sections = langs.map((lang) =>
       .map((guide) => `- [${guide.title}](${guide.url})${guide.description ? `: ${guide.description}` : ''}`),
   ].join('\n'),
 );
-const llms = readFileSync(join(LANDING, 'llms.txt'), 'utf8').trimEnd();
+const llms = readFileSync(join(PUBLIC, 'llms.txt'), 'utf8').trimEnd();
 writeFileSync(join(SITE, 'llms.txt'), `${llms}\n\n${sections.join('\n\n')}\n`);
 
-console.log(`assemble: coming-soon at /, app.html for the rest, llms.txt with ${guides.length} guides`);
+console.log(`assemble: Home at /, app.html for the rest, llms.txt with ${guides.length} guides`);

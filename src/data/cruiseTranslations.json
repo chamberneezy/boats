@@ -17,28 +17,28 @@
       "it": "Fondue e raclette sul battello a vapore"
     },
     "Chinoise Cruise on Christmas Eve": {
-      "de": "Weihnachts-Chinoise-Schiff",
-      "fr": "Croisière chinoise la veille de Noël",
+      "de": "Chinoise-Schiff an Heiligabend",
+      "fr": "Croisière fondue chinoise la veille de Noël",
       "it": "Crociera con fondue chinoise alla vigilia di Natale"
     },
     "New Year’s Eve Gala Cruise": {
       "de": "Silvester-Galafahrt",
-      "fr": "Croisière de gala du Nouvel An",
+      "fr": "Croisière de gala de la Saint-Sylvestre",
       "it": "Crociera di gala di San Silvestro"
     },
     "New Year’s Eve Fondue Chinoise Cruise": {
       "de": "Silvester-Fondue-Chinoise-Schiff",
-      "fr": "Bateau fondue chinoise du Nouvel An",
+      "fr": "Bateau fondue chinoise de la Saint-Sylvestre",
       "it": "Crociera fondue chinoise di San Silvestro"
     },
     "New Year’s Eve Raclette Cruise": {
       "de": "Silvester-Raclette-Schiff",
-      "fr": "Bateau raclette du Nouvel An",
+      "fr": "Bateau raclette de la Saint-Sylvestre",
       "it": "Crociera raclette di San Silvestro"
     },
     "New Year’s Eve Mexican Night with DJ Theo": {
       "de": "Silvester Mexican Night mit DJ Theo",
-      "fr": "Soirée mexicaine du Nouvel An avec DJ Theo",
+      "fr": "Soirée mexicaine de la Saint-Sylvestre avec DJ Theo",
       "it": "Notte messicana di San Silvestro con DJ Theo"
     },
     "New Year’s Magic with Fireworks": {
@@ -730,6 +730,16 @@
     "VIP day": {
       "fr": "VIP-Day",
       "it": "VIP Day"
+    },
+    "Disco Fox Ship": {
+      "de": "Disco-Fox-Schiff",
+      "fr": "Bateau disco-fox",
+      "it": "Battello disco fox"
+    },
+    "Nicholas Ship": {
+      "de": "Nikolausschiff",
+      "fr": "Bateau de la Saint-Nicolas",
+      "it": "Battello di San Nicolao"
     }
   },
   "descriptions": {
@@ -1400,6 +1410,16 @@
     "Discover the world of sailors and spend an unforgettable day with our crew out on the water. You see all the work on board up close and talk with the crew. After a break in picturesque Murten, the boat heads back through the Broye and Zihl canals towards Biel harbour.": {
       "fr": "Découvrez l’univers des marins et passez une journée inoubliable avec notre équipage au large. Vous suivez de près toutes les étapes du travail à bord et échangez avec l’équipage. Après une pause dans la pittoresque ville de Morat, le bateau rentre par les canaux de la Broye et de la Thielle en direction du port de Bienne.",
       "it": "Scopri il mondo dei marinai e trascorri una giornata indimenticabile al largo con il nostro equipaggio. Segui da vicino tutto il lavoro di bordo e scambi due parole con l'equipaggio. Dopo la pausa nella pittoresca Morat, si torna verso il porto di Bienne attraverso i canali della Broye e della Thielle."
+    },
+    "You’ve got music in your blood and your dance shoes ready? Disco-Fox and West Coast Swing are exactly your style? Then jump aboard to “the” dance party on the Lake of Constance. Dance to your heart’s content on two dance floors to the hot rhythms of DJ \"Sigi\". Optional: Buffet booking within the entry ticket.": {
+      "de": "Sie haben Musik im Blut und die Tanzschuhe bereit? Disco-Fox und West Coast Swing sind genau Ihr Stil? Dann kommen Sie an Bord zu «der» Tanzparty auf dem Bodensee. Tanzen Sie nach Herzenslust auf zwei Tanzflächen zu den heissen Rhythmen von DJ «Sigi». Auf Wunsch: Buffet zum Eintrittsbillett dazubuchen.",
+      "fr": "Vous avez la musique dans le sang et vos chaussures de danse sont prêtes ? Le disco-fox et le West Coast Swing sont exactement votre style ? Alors montez à bord pour « la » soirée dansante du lac de Constance. Dansez à cœur joie sur deux pistes aux rythmes endiablés de DJ « Sigi ». En option : buffet à réserver avec le billet d’entrée.",
+      "it": "Hai la musica nel sangue e le scarpe da ballo pronte? Il disco fox e il West Coast Swing sono proprio il tuo stile? Allora sali a bordo per «la» festa danzante sul lago di Costanza. Balla a volontà su due piste ai ritmi travolgenti di DJ «Sigi». Su richiesta: buffet prenotabile insieme al biglietto d’ingresso."
+    },
+    "Families can get in the mood for a contemplative time with a romantic St. Nicholas trip on the comfortably heated motor ship \"Vorarlberg\". While the ship sails from the port of Bregenz to Lochauer Kaiserstrand, you can enjoy the view. In Lochau, Nikolaus climbs up with servant Rupprecht, from where he goes from salon to salon to read a magical Christmas story. At the same time, Magic Paul begins the entertaining magic demonstrations in another salon. The impressive winter scenery of the places on the lake and especially of the Lindau harbor, which is illuminated for Christmas, as well as the beautifully decorated ship contribute to the fact that young and old feel comfortable on board. A quiet, leisurely trip on board the ship with an atmospheric program. Gastronomy with small snacks on the ship.": {
+      "de": "Familien können sich auf einer romantischen Nikolausfahrt mit dem angenehm beheizten Motorschiff «Vorarlberg» auf eine besinnliche Zeit einstimmen. Während das Schiff vom Hafen Bregenz zum Lochauer Kaiserstrand fährt, geniessen Sie die Aussicht. In Lochau steigen der Nikolaus und Knecht Ruprecht zu; der Nikolaus geht von Salon zu Salon und liest eine zauberhafte Weihnachtsgeschichte vor. Gleichzeitig beginnt der Zauberer Magic Paul in einem anderen Salon mit seinen unterhaltsamen Zaubervorführungen. Die eindrucksvolle Winterlandschaft der Orte am See, besonders der weihnachtlich beleuchtete Lindauer Hafen, und das schön geschmückte Schiff sorgen dafür, dass sich Gross und Klein an Bord wohlfühlen. Eine ruhige, gemütliche Fahrt mit stimmungsvollem Programm. An Bord gibt es kleine Snacks.",
+      "fr": "Les familles peuvent se mettre dans l’ambiance d’un moment paisible lors d’une sortie romantique de la Saint-Nicolas sur le bateau à moteur « Vorarlberg », agréablement chauffé. Pendant que le bateau va du port de Bregenz au Kaiserstrand de Lochau, profitez de la vue. À Lochau, saint Nicolas monte à bord avec le Père Fouettard et passe de salon en salon pour lire un conte de Noël enchanteur. Au même moment, le magicien Magic Paul commence ses tours de magie dans un autre salon. Le paysage d’hiver des localités au bord du lac, en particulier le port de Lindau illuminé pour Noël, et le bateau joliment décoré font que petits et grands se sentent bien à bord. Une sortie calme et tranquille, avec un programme plein d’ambiance. Petite restauration à bord.",
+      "it": "Le famiglie possono entrare nell’atmosfera di un momento di raccoglimento con una romantica gita di San Nicolao sulla motonave «Vorarlberg», piacevolmente riscaldata. Mentre il battello naviga dal porto di Bregenz al Kaiserstrand di Lochau, goditi il panorama. A Lochau salgono a bordo San Nicolao e il suo aiutante Ruprecht; San Nicolao passa di salone in salone a leggere una magica storia di Natale. Nello stesso momento, in un altro salone, il mago Magic Paul inizia i suoi divertenti spettacoli di magia. Il suggestivo paesaggio invernale dei paesi sul lago, soprattutto il porto di Lindau illuminato per Natale, e il battello addobbato con cura fanno sentire a proprio agio grandi e piccoli. Una gita tranquilla e rilassata con un programma ricco d’atmosfera. A bordo piccoli spuntini."
     }
   }
 }

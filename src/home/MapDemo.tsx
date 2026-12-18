@@ -100,7 +100,7 @@ export function MapDemo() {
       <p className="hm-p">
         {mobile
           ? 'The first pier is the departure, the second the arrival.'
-          : 'The first pier is the departure, the second the arrival. In the Lacus app for iOS and Android; tap any pier here to try it.'}
+          : 'The first pier is the departure, the second the arrival. In the Lacus app for iOS and Android, coming soon; tap any pier here to try it.'}
       </p>
     </div>
   );

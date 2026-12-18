@@ -1,4 +1,5 @@
 import { Ship } from 'lucide-react';
+import { useUi } from '../i18n/useUi';
 import type { BoatConnection, StopTime } from '../types';
 import { formatDuration, formatTime } from '../utils';
 
@@ -81,12 +82,13 @@ interface ConnectionSummaryProps {
 
 // Departure / arrival times, the route track and the "Direct · 57 min" footer.
 export function ConnectionSummary({ entry, size }: ConnectionSummaryProps) {
+  const { t } = useUi();
   const { boatSections, connection } = entry;
   const first = boatSections[0];
   const last = boatSections[boatSections.length - 1];
   const isDirect = boatSections.length === 1;
   const transfers = boatSections.length - 1;
-  const transferLabel = isDirect ? 'Direct' : `${transfers} transfer${transfers > 1 ? 's' : ''}`;
+  const transferLabel = isDirect ? t.direct : t.changes(transfers);
   const transferTimestamps = boatSections
     .slice(0, -1)
     .map((section) => section.arrival.arrivalTimestamp)

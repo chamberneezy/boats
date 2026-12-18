@@ -3,7 +3,7 @@
 // to the apps; it has no cruise screen, times, stops or booking link. The cards are the operators'
 // own published cruises from each lake's cruises package, never examples.
 import { useEffect, useState } from 'react';
-import type { Cruise, CruisesManifest, CruisesPackage } from '../timetable/types';
+import type { Cruise, CruisesManifest, CruisesPackage, LocalizedText } from '../timetable/types';
 import { zurichNow } from '../timetable/zurich';
 import { dur, homePhoto } from './data';
 
@@ -28,6 +28,11 @@ export interface CruiseCard {
   price: string; // "From CHF 45" or "Price with operator"
   soldOut: boolean;
   img: string;
+  // For a page in another language (the search's cruise showcase): the day, every language of the
+  // operator's title, and the price as numbers.
+  date: string; // YYYY-MM-DD
+  titles: LocalizedText;
+  priceValue: { amount: number; currency: string } | null;
 }
 
 export interface CruiseSet {
@@ -81,6 +86,9 @@ function toCard(lakeId: string, lake: string, cruise: Cruise): CruiseCard | null
     price: cruise.price ? `From ${cruise.price.currency} ${cruise.price.amount}` : 'Price with operator',
     soldOut: cruise.soldOut === true,
     img: photoFor(lakeId, title, first.time),
+    date: cruise.date,
+    titles: cruise.title ?? { en: title },
+    priceValue: cruise.price ?? null,
   };
 }
 

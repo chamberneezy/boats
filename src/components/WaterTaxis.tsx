@@ -5,6 +5,7 @@
 import { ChevronDown, ExternalLink, MessageCircle, Phone, Sailboat } from 'lucide-react';
 import { useId, useState, useSyncExternalStore } from 'react';
 import { getWaterTaxis, subscribeWaterTaxis, waterTaxisFor, waterTaxisOnLake } from '../waterTaxis';
+import { useUi } from '../i18n/useUi';
 import { todayDateString } from '../utils';
 import type { WaterTaxi } from '../timetable/types';
 
@@ -17,12 +18,18 @@ function phoneLabel(phone: string): string {
 const LINK = 'inline-flex items-center gap-1.5 rounded-[10px] bg-surface-sunken px-3 py-2 font-display text-[14px] font-medium leading-5 text-deep-lake no-underline hover:bg-hairline';
 
 function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
+  const { lang, t } = useUi();
   const [open, setOpen] = useState(false);
   const panelId = useId();
+  // The operator's area, hours and price in the page's language (published taxis carry de, fr and it).
+  const local = lang === 'en' ? undefined : taxi.i18n?.[lang];
+  const area = local?.area ?? taxi.area;
+  const price = taxi.price && (local?.price ?? taxi.price);
+  const hours = taxi.hours && (local?.hours ?? taxi.hours);
   const facts = [
-    taxi.price && { label: 'Price', text: taxi.price },
-    taxi.hours && { label: 'When', text: taxi.hours },
-    taxi.capacity && { label: 'Boat', text: `Up to ${taxi.capacity} people` },
+    price && { label: t.price, text: price },
+    hours && { label: t.when, text: hours },
+    taxi.capacity && { label: t.boat, text: t.upTo(taxi.capacity) },
   ].filter(Boolean) as { label: string; text: string }[];
   return (
     <div className={first ? '' : 'border-t border-hairline'}>
@@ -35,7 +42,7 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
       >
         <span className="flex min-w-0 flex-1 flex-col">
           <span className="font-display text-[15px] font-medium leading-5 text-deep-lake">{taxi.name}</span>
-          <span className="font-body text-[14px] leading-5 text-stone-grey">{taxi.area}</span>
+          <span className="font-body text-[14px] leading-5 text-stone-grey">{area}</span>
         </span>
         <ChevronDown
           aria-hidden="true"
@@ -69,7 +76,7 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
               </a>
             )}
             <a href={taxi.booking.url} target="_blank" rel="noopener noreferrer" className={LINK}>
-              {taxi.booking.online ? 'Book online' : 'Operator’s page'}
+              {taxi.booking.online ? t.bookOnline : t.operatorsPage}
               <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" strokeWidth={2} />
             </a>
           </div>
@@ -100,7 +107,8 @@ function TaxiCard({ taxis, title, subtitle, className = '' }: { taxis: WaterTaxi
 /** The water taxis for a search from pier `from` to pier `to` on `date`, or nothing. */
 export function WaterTaxis({ lakeId, from, to, date }: { lakeId: string; from: string; to: string; date: string }) {
   const taxis = useSyncExternalStore(subscribeWaterTaxis, getWaterTaxis);
-  return <TaxiCard taxis={waterTaxisFor(taxis, lakeId, from, to, date)} title="Water taxi on request" subtitle="No timetable: call or book the operator" />;
+  const { t } = useUi();
+  return <TaxiCard taxis={waterTaxisFor(taxis, lakeId, from, to, date)} title={t.taxiOnRequest} subtitle={t.taxiNoTimetable} />;
 }
 
 /**
@@ -109,11 +117,12 @@ export function WaterTaxis({ lakeId, from, to, date }: { lakeId: string; from: s
  */
 export function LakeWaterTaxis({ lakeId, lakeName, className }: { lakeId: string; lakeName: string; className?: string }) {
   const taxis = useSyncExternalStore(subscribeWaterTaxis, getWaterTaxis);
+  const { t } = useUi();
   return (
     <TaxiCard
       taxis={waterTaxisOnLake(taxis, lakeId, todayDateString())}
-      title={`Water taxis on ${lakeName}`}
-      subtitle="Private boats on request, also when no boat runs. No timetable: call or book the operator."
+      title={t.taxisOn(lakeName)}
+      subtitle={t.taxisOnText}
       className={className}
     />
   );

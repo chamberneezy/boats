@@ -19,7 +19,7 @@ const POINTS: { title: string; text: string }[] = [
   },
   {
     title: 'Special cruises',
-    text: 'Fondue, full moon and fireworks boats, with the operators’ own names, dates and prices, in the Lacus app.',
+    text: 'Fondue, full moon and fireworks boats, with the operators’ own names, dates and prices, in the Lacus app (coming soon).',
   },
 ];
 
@@ -45,7 +45,7 @@ const QUESTIONS: { q: string; a: string }[] = [
   },
   {
     q: 'Is Lacus free?',
-    a: 'Yes. Lacus is free, on this website and in the apps for iPhone and Android. There is nothing to buy and no account is needed. The apps also let you pick your piers on a 3D map of the lake and show the special cruises of every lake.',
+    a: 'Yes. Lacus is free, on this website and in the apps for iPhone and Android, which are coming soon. There is nothing to buy and no account is needed. The apps also let you pick your piers on a 3D map of the lake and show the special cruises of every lake.',
   },
 ];
 

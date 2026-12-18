@@ -48,6 +48,18 @@ html.big #routeTitle{font-size:18px;right:72px;top:22px}
 <!-- An empty marker: the map's phone framing keeps each route above it. -->
 <div id="bar"></div>
 <div id="attr">Elevation: Mapzen Terrain Tiles · Lakes © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</div>
+<script>
+// The credit in the page's language (?lang=de|fr|it, from the search page), worded as in the apps.
+(function () {
+  var osm = '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+  var credit = {
+    de: 'Höhendaten: Mapzen Terrain Tiles · Seen © ' + osm + '-Mitwirkende',
+    fr: 'Altitudes : Mapzen Terrain Tiles · Lacs © les contributeurs d’' + osm,
+    it: 'Altitudini: Mapzen Terrain Tiles · Laghi © i contributori di ' + osm,
+  }[new URLSearchParams(location.search).get('lang')];
+  if (credit) document.getElementById('attr').innerHTML = credit;
+})();
+</script>
 <script type="module">
 const q = new URLSearchParams(location.search), lake = q.get('lake') || 'lucerne';
 if (q.get('big')) document.documentElement.classList.add('big');

@@ -12,7 +12,7 @@ import { LakeNotices } from '../components/LakeNotices';
 import { LakeWaterTaxis } from '../components/WaterTaxis';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { guideBySlug, guideVersions } from '../guides/guides';
-import { LANG_NAMES, lakeNameIn, lakesPathIn, stringsFor, type Lang } from '../i18n/i18n';
+import { LANG_NAMES, lakeNameIn, lakesPathIn, stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
 import { GuideBody, GuideSearchCard } from '../guides/GuideBody';
 import { guideFaq, parseGuide } from '../guides/markdown';
 import { lakePhotoLarge } from '../home/data';
@@ -83,7 +83,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
               <div className="font-body text-sm text-stone-grey">{t.planYourTripText}</div>
             </div>
             <Link
-              to={searchPath(guide.lakeId)}
+              to={searchPath(guide.lakeId, undefined, uiLangOf(lang))}
               className="inline-flex h-11 shrink-0 items-center justify-center rounded-[10px] bg-sunline-gold px-6 font-display text-[15px] font-medium text-white no-underline"
             >
               {t.searchTrips}

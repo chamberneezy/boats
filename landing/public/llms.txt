@@ -1,6 +1,6 @@
 # Lacus
 
-> Lacus is a boat timetable app for the twelve big Swiss lakes: every public boat and every pier, in one place. It is coming soon as a free app for iPhone and Android, with no account needed. This site (lacusapp.ch) has a guide to the boats of each lake in English, German, French and Italian, a trip search and the departures for every lake, and pages on how Lacus works and where its data comes from.
+> Lacus is boat timetables for the twelve big Swiss lakes: every public boat and every pier, in one place. This site (lacusapp.ch) has a trip search for every lake, the departures from each lake's main pier, a guide to the boats of each lake and pages on how Lacus works and where its data comes from, in English, German, French and Italian. Free apps for iPhone and Android, with no account needed, are coming soon.
 
 ## What Lacus does
 
@@ -31,3 +31,4 @@
 - [About Lacus](https://lacusapp.ch/about): what Lacus is, where its timetables, boat names and cruises come from, and what it is not
 - [Boat timetables](https://lacusapp.ch/schedules): today's departures from each lake's main pier
 - Trip search, one page per lake: https://lacusapp.ch/search/lake-lucerne (likewise lake-geneva, lake-zurich, lake-zug, lake-thun, lake-brienz, lake-neuchatel, lake-biel, lake-murten, lake-constance, lake-lugano, lake-maggiore)
+- The whole site is also in German, French and Italian: search (https://lacusapp.ch/de/suche/vierwaldstaettersee, https://lacusapp.ch/fr/recherche/leman, https://lacusapp.ch/it/ricerca/lugano), timetables (/de/fahrplaene, /fr/horaires, /it/orari), help (/de/hilfe, /fr/aide, /it/aiuto) and about (/de/ueber-lacus, /fr/a-propos, /it/chi-siamo)

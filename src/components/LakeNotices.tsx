@@ -3,14 +3,18 @@
 // checked. Calm, not an alarm: the delayed colour marks it, the trips themselves are already right.
 import { TriangleAlert, ChevronDown, ExternalLink } from 'lucide-react';
 import { useId, useState, useSyncExternalStore } from 'react';
+import { useUi } from '../i18n/useUi';
 import { activeNotices, getNotices, subscribeNotices } from '../notices';
 import type { LakeNotice } from '../timetable/types';
 import { todayDateString } from '../utils';
 
-const longDate = (date: string) =>
-  new Date(`${date}T00:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const longDate = (date: string, locale: string) =>
+  new Date(`${date}T00:00:00`).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' });
 
 function NoticeBar({ notice }: { notice: LakeNotice }) {
+  const { lang, t, locale } = useUi();
+  // The notice in the page's language (every published notice carries de, fr and it), else English.
+  const text = (lang !== 'en' && notice.i18n?.[lang]) || { title: notice.title, details: notice.details };
   const [open, setOpen] = useState(false);
   const panelId = useId();
   return (
@@ -23,8 +27,8 @@ function NoticeBar({ notice }: { notice: LakeNotice }) {
         className="flex w-full cursor-pointer items-center gap-3 border-0 bg-transparent px-4 py-3 text-left"
       >
         <TriangleAlert aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-status-delayed" strokeWidth={2} />
-        <span className="flex-1 font-display text-[15px] font-medium leading-5 text-deep-lake">{notice.title}</span>
-        <span className="hidden font-body text-[13px] text-stone-grey sm:inline">{open ? 'Hide' : 'Details'}</span>
+        <span className="flex-1 font-display text-[15px] font-medium leading-5 text-deep-lake">{text.title}</span>
+        <span className="hidden font-body text-[13px] text-stone-grey sm:inline">{open ? t.hide : t.details}</span>
         <ChevronDown
           aria-hidden="true"
           className={`h-[18px] w-[18px] shrink-0 text-alpine-sky transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
@@ -33,7 +37,7 @@ function NoticeBar({ notice }: { notice: LakeNotice }) {
       </button>
       {open && (
         <div id={panelId} className="flex flex-col gap-2 px-4 pb-4 pl-[46px]">
-          {notice.details.map((line, i) => (
+          {text.details.map((line, i) => (
             <p key={i} className="m-0 font-body text-[15px] leading-[22px] text-deep-lake/85">
               {line}
             </p>
@@ -43,7 +47,7 @@ function NoticeBar({ notice }: { notice: LakeNotice }) {
               {notice.source.name}
               <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" strokeWidth={2} />
             </a>
-            <span>Checked {longDate(notice.updated)}</span>
+            <span>{t.checked(longDate(notice.updated, locale))}</span>
           </div>
         </div>
       )}

@@ -4,7 +4,8 @@ import { LAKES } from '../lakes';
 import { HOME_PHOTOS } from './homePhotos';
 import { LAKE_PHOTOS, type LakePhotoCredit } from './lakePhotos';
 
-export const PHOTO_CREDITS: { label: string; photo: LakePhotoCredit }[] = [
-  ...LAKES.filter((lake) => lake.id in LAKE_PHOTOS).map((lake) => ({ label: lake.name, photo: LAKE_PHOTOS[lake.id] })),
-  ...Object.values(HOME_PHOTOS).map((photo) => ({ label: 'Cruises', photo })),
+// `lakeId` is null for the cruise photos: a page in another language names the lake in it.
+export const PHOTO_CREDITS: { label: string; lakeId: string | null; photo: LakePhotoCredit }[] = [
+  ...LAKES.filter((lake) => lake.id in LAKE_PHOTOS).map((lake) => ({ label: lake.name, lakeId: lake.id, photo: LAKE_PHOTOS[lake.id] })),
+  ...Object.values(HOME_PHOTOS).map((photo) => ({ label: 'Cruises', lakeId: null, photo })),
 ];

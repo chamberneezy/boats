@@ -3,6 +3,7 @@ import { DateTime, Swap } from '../icons/lacus';
 import { loadConnectedPiers } from '../connections';
 import { isExactPierName, searchPiers } from '../piers';
 import type { PierOption } from '../types';
+import { useUi } from '../i18n/useUi';
 import { formatDateTimeLabel } from '../utils';
 import { Button } from './Button';
 
@@ -30,7 +31,6 @@ interface SearchFormProps {
   openDestinationFor?: string | null;
 }
 
-const FIELD_PLACEHOLDER = 'Select a pier';
 const EMPTY_PIER: PierOption = { id: '', name: '' };
 
 interface PierPickerProps {
@@ -45,6 +45,7 @@ interface PierPickerProps {
 // Suggestions for the field being typed in. With no text the popular piers are shown as
 // presets (or every remaining pier with trips once the other field is chosen).
 function PierPicker({ lakeId, align, query, excludeId, allowedIds, onPick }: PierPickerProps) {
+  const { t } = useUi();
   const options = useMemo(() => searchPiers(lakeId, query, excludeId, allowedIds), [lakeId, query, excludeId, allowedIds]);
 
   return (
@@ -69,7 +70,7 @@ function PierPicker({ lakeId, align, query, excludeId, allowedIds, onPick }: Pie
       ))}
       {options.length === 0 && (
         <li className="font-body text-sm text-stone-grey">
-          {query.trim() ? 'No matching pier.' : 'No boats in the week from this date. Try another date.'}
+          {query.trim() ? t.noMatchingPier : t.noBoatsWeek}
         </li>
       )}
     </ul>
@@ -91,13 +92,14 @@ interface PierFieldProps {
 }
 
 function PierField({ label, align, pier, draft, inputRef, onFocus, onBlur, onDraftChange, onEnter, onEscape }: PierFieldProps) {
+  const { t } = useUi();
   return (
     <label className={`block min-w-0 flex-1 ${align === 'right' ? 'text-right' : ''}`}>
       <span className="block font-body text-[13px] text-stone-grey">{label}</span>
       <input
         ref={inputRef}
         value={draft ?? pier.name}
-        placeholder={FIELD_PLACEHOLDER}
+        placeholder={t.selectPier}
         autoComplete="off"
         role="combobox"
         aria-expanded={draft !== null}
@@ -140,6 +142,7 @@ export function SearchForm({
   onSwapSearch,
   openDestinationFor,
 }: SearchFormProps) {
+  const { t, locale } = useUi();
   const [tab, setTab] = useState<Tab>('route');
   const [activeField, setActiveField] = useState<Field | null>(null);
   // What the user has typed into the active field. null = untouched, so the suggestions
@@ -209,8 +212,8 @@ export function SearchForm({
     // Only a newly preset pier opens the list, not the form folding or unfolding later.
   }, [openDestinationFor]);
 
-  const dateTimeLabel = formatDateTimeLabel(date, time);
-  const routeLabel = `${origin.name || 'Origin'} → ${destination.name || 'Destination'}`;
+  const dateTimeLabel = formatDateTimeLabel(date, time, locale);
+  const routeLabel = `${origin.name || t.origin} → ${destination.name || t.destination}`;
   const canSearch = Boolean(origin.id && destination.id) && !isLoading;
 
   function closePicker() {
@@ -276,15 +279,15 @@ export function SearchForm({
           onClick={onExpand}
           className="min-w-0 flex-1 cursor-pointer border-0 bg-transparent p-0 text-left"
         >
-          <div className="font-body text-[10px] text-stone-grey md:text-[11px]">Origin</div>
+          <div className="font-body text-[10px] text-stone-grey md:text-[11px]">{t.origin}</div>
           <div className="truncate font-display text-sm font-semibold text-deep-lake md:text-base">{origin.name}</div>
         </button>
         <button
           type="button"
           onClick={onSwapSearch}
           disabled={!canSwap}
-          aria-label="Swap origin and destination"
-          title={canSwap ? 'Swap origin and destination' : 'No trips the other way'}
+          aria-label={t.swap}
+          title={canSwap ? t.swap : t.noTripsOtherWay}
           className="flex h-10 w-10 flex-shrink-0 cursor-pointer items-center justify-center rounded-[12px] border border-hairline bg-surface-page text-deep-lake transition-colors hover:bg-surface-sunken disabled:cursor-default disabled:opacity-35 disabled:hover:bg-surface-page"
         >
           <Swap className="h-5 w-5" aria-hidden="true" />
@@ -294,7 +297,7 @@ export function SearchForm({
           onClick={onExpand}
           className="min-w-0 flex-1 cursor-pointer border-0 bg-transparent p-0 text-right"
         >
-          <div className="font-body text-[10px] text-stone-grey md:text-[11px]">Destination</div>
+          <div className="font-body text-[10px] text-stone-grey md:text-[11px]">{t.destination}</div>
           <div className="truncate font-display text-sm font-semibold text-deep-lake md:text-base">{destination.name}</div>
         </button>
       </div>
@@ -328,7 +331,7 @@ export function SearchForm({
             >
               <div className="flex items-center gap-3 md:gap-5">
                 <PierField
-                  label="Origin"
+                  label={t.origin}
                   align="left"
                   pier={origin}
                   draft={activeField === 'origin' ? (typed ?? origin.name) : null}
@@ -344,15 +347,15 @@ export function SearchForm({
                   type="button"
                   onClick={swap}
                   disabled={!canSwap}
-                  aria-label="Swap origin and destination"
-                  title={canSwap ? 'Swap origin and destination' : 'No trips the other way'}
+                  aria-label={t.swap}
+                  title={canSwap ? t.swap : t.noTripsOtherWay}
                   className="flex h-10 w-10 flex-shrink-0 cursor-pointer items-center justify-center rounded-[12px] border border-hairline bg-surface-page text-deep-lake transition-colors hover:bg-surface-sunken disabled:cursor-default disabled:opacity-35 disabled:hover:bg-surface-page"
                 >
                   <Swap className="h-5 w-5" aria-hidden="true" />
                 </button>
                 <div className="h-11 w-px bg-hairline" aria-hidden="true" />
                 <PierField
-                  label="Destination"
+                  label={t.destination}
                   align="right"
                   pier={destination}
                   draft={activeField === 'destination' ? (typed ?? destination.name) : null}
@@ -381,7 +384,7 @@ export function SearchForm({
               className={`col-start-1 row-start-1 ${tab === 'datetime' ? '' : 'invisible'}`}
               aria-hidden={tab !== 'datetime'}
             >
-              <div className="font-body text-[13px] text-stone-grey">Date and time</div>
+              <div className="font-body text-[13px] text-stone-grey">{t.dateAndTime}</div>
               {/* The value is the control: a transparent native date-time input lies over it, so a
                   tap opens the phone's own picker (and a click opens the browser's on desktop). */}
               <div className="relative flex items-center justify-between gap-3 py-2.5">
@@ -398,7 +401,7 @@ export function SearchForm({
                     }
                   }}
                   onClick={(e) => e.currentTarget.showPicker?.()}
-                  aria-label="Date and time"
+                  aria-label={t.dateAndTime}
                   className="absolute inset-0 h-full w-full cursor-pointer appearance-none opacity-0"
                 />
               </div>
@@ -409,7 +412,7 @@ export function SearchForm({
 
       <div className="mt-6">
         <Button onClick={onSearch} disabled={!canSearch}>
-          {isLoading ? 'Searching…' : 'Search trips'}
+          {isLoading ? t.searching : t.navSearch}
         </Button>
       </div>
     </div>

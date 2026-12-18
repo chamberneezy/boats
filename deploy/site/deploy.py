@@ -1,8 +1,7 @@
 """Publish lacusapp.ch (npm run build:site -> dist-site/) to Firebase Hosting site
-`lacusapp-ch` in lacus-app-509713. Before launch the root is the coming-soon page and the rest of
-the site (lake guides in every language, lake searches, timetables) is live under it
-(owner, 2026-12-13); deploy/site/assemble.mjs puts them together. Addresses without a file of their
-own (a trip, a search with its piers) get app.html, the app's start page.
+`lacusapp-ch` in lacus-app-509713. The whole site, Home at the root (open since 2026-12-16, owner;
+the apps are "coming soon"); deploy/site/assemble.mjs puts it together. Addresses without a file of
+their own (a trip, a search with its piers) get app.html, the app's start page.
 
 Not the project's default site: that one holds the app-link files for email
 sign-in (deploy/link-domain/). Uses gcloud's login, like that script.
@@ -14,7 +13,7 @@ P = 'lacus-app-509713'
 SITE = 'lacusapp-ch'
 API = 'https://firebasehosting.googleapis.com/v1beta1'
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dist-site')
-# Only a whole, assembled site: the coming-soon page alone would take every guide off the domain.
+# Only a whole, assembled site.
 for need in ('index.html', 'app.html', 'sitemap.xml', 'lakes.html'):
     if not os.path.exists(os.path.join(root, need)):
         raise SystemExit(f'dist-site/{need} missing: run npm run build:site first')
@@ -67,7 +66,7 @@ for p, h in hashes.items():
         need.discard(h)
         print('uploaded', p)
 call('PATCH', f'{API}/{name}?update_mask=status', {'status': 'FINALIZED'})
-rel = call('POST', f'{API}/sites/{SITE}/releases?versionName={name}', {'message': 'Lacus site: coming-soon root, guides and search'})
+rel = call('POST', f'{API}/sites/{SITE}/releases?versionName={name}', {'message': 'Lacus site'})
 print('released', rel.get('name', rel))
 
 # Tell the search engines (IndexNow for Bing and others, the sitemap again for Google). A failure here

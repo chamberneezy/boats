@@ -31,7 +31,7 @@ export function CruisesDemo({ sets }: { sets: CruiseSet[] }) {
       <span className="hm-eyebrow">Special cruises · in the app</span>
       <h2 className="hm-h2">Evenings on the water, lake by lake.</h2>
       {!mobile && (
-        <p className="hm-p">Themed cruises from each operator, listed by date. Open a cruise in the Lacus app for iOS and Android and book with the operator.</p>
+        <p className="hm-p">Themed cruises from each operator, listed by date. In the Lacus app for iOS and Android, coming soon: open a cruise and book with the operator.</p>
       )}
     </div>
   );

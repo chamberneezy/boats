@@ -18,7 +18,7 @@
 // Needs Chrome or Chromium (CHROME=/path overrides; GitHub's ubuntu runners have google-chrome).
 // SITE_URL sets the public address the canonical links and sitemap use: lacusapp.ch, also for the
 // GitHub Pages copy, so search engines credit the domain. BASE_PATH and OUT_DIR as in vite.config.ts;
-// PRERENDER_HOME=0 leaves Home to the coming-soon page (lacusapp.ch before launch, build:site).
+// PRERENDER_HOME=0 leaves Home out (it was the coming-soon page's until the site opened, 2026-12-16).
 // No dependencies: Chrome is driven over the DevTools protocol with Node's own WebSocket.
 
 import { spawn } from 'node:child_process';
@@ -28,7 +28,8 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { preview } from 'vite';
 // The app's own table of languages, words and lake slugs (plain TypeScript, run by Node directly).
-import { LANGS, LAKE_SLUGS, guidePathIn, lakeNameIn, lakesPathIn, stringsFor } from '../src/i18n/i18n.ts';
+import { LANGS, LAKE_SLUGS, UI_LANGS, guidePathIn, lakeInSentence, lakeNameIn, lakeSlugIn, lakesPathIn, pagePathIn, stringsFor } from '../src/i18n/i18n.ts';
+import { UI } from '../src/i18n/ui.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DIST = join(ROOT, process.env.OUT_DIR ?? 'dist');
@@ -80,8 +81,8 @@ const guideLangs = LANGUAGES.filter((lang) => guides.some((guide) => guide.lang 
 const fileFor = (path) => (path === '/' ? 'index.html' : `${path.slice(1)}.html`);
 
 const pages = [
-  // Home is in the sitemap either way; with PRERENDER_HOME=0 its file is the coming-soon page.
-  { key: 'home', lang: 'en', path: '/', priority: '1.0', skipRender: !RENDER_HOME },
+  // Home is in the sitemap either way.
+  { key: 'home', lang: 'en', path: '/', image: '/og-image.jpg', priority: '1.0', skipRender: !RENDER_HOME },
   // An overview also as <dir>/index.html: its guides live in a folder of the same name.
   ...guideLangs.map((lang) => ({ key: 'lakes', lang, path: lakesPathIn(lang), alsoIndex: true, priority: '0.9' })),
   ...guides.map(({ lakeId, lang, file }) => ({
@@ -94,10 +95,21 @@ const pages = [
     published: firstCommitDate(file),
     priority: '0.9',
   })),
-  { key: 'schedules', lang: 'en', path: '/schedules', priority: '0.6' },
-  { key: 'help', lang: 'en', path: '/help', priority: '0.5', lastmod: lastCommitDate('src/pages/HelpPage.tsx') },
-  { key: 'about', lang: 'en', path: '/about', priority: '0.4', lastmod: lastCommitDate('src/pages/AboutPage.tsx') },
-  ...lakeIds.map((id) => ({ key: `search:${id}`, lakeId: id, lang: 'en', path: `/search/${id}`, image: `/lakes/${id}.jpg`, priority: '0.7' })),
+  // Timetables, Help, About and each lake's empty search, in every language the site's own words are
+  // in (/schedules, /de/fahrplaene, /fr/aide, /it/ricerca/lago-maggiore ...).
+  ...UI_LANGS.flatMap((lang) => [
+    { key: 'schedules', lang, path: pagePathIn('schedules', lang), priority: '0.6' },
+    { key: 'help', lang, path: pagePathIn('help', lang), priority: '0.5', lastmod: lastCommitDate('src/pages/infoContent.ts') },
+    { key: 'about', lang, path: pagePathIn('about', lang), priority: '0.4', lastmod: lastCommitDate('src/pages/infoContent.ts') },
+    ...lakeIds.map((id) => ({
+      key: `search:${id}`,
+      lakeId: id,
+      lang,
+      path: `${pagePathIn('search', lang)}/${lakeSlugIn(id, lang)}`,
+      image: `/lakes/${id}.jpg`,
+      priority: '0.7',
+    })),
+  ]),
 ].map((page) => ({ ...page, file: fileFor(page.path), alsoFile: page.alsoIndex ? `${page.path.slice(1)}/index.html` : undefined }));
 
 // ---- Chrome over the DevTools protocol ---------------------------------------------------------
@@ -278,12 +290,13 @@ function breadcrumbs(page, h1) {
   const t = stringsFor(page.lang);
   const overview = { name: t.allLakes, url: SITE_URL + lakesPathIn(page.lang) };
   const trail = [{ name: 'Lacus', url: `${SITE_URL}/` }];
+  const ui = UI[page.lang] ?? UI.de; // Swiss German pages use Standard German words
   if (page.key === 'lakes') trail.push(overview);
   else if (page.key.startsWith('guide:')) trail.push(overview, { name: lakeNameIn(page.lakeId, page.lang), url: pageUrl(page) });
-  else if (page.key.startsWith('search:')) trail.push({ name: `Search trips, ${lakeNameIn(page.lakeId, 'en')}`, url: pageUrl(page) });
-  else if (page.key === 'schedules') trail.push({ name: 'Timetables', url: pageUrl(page) });
-  else if (page.key === 'help') trail.push({ name: 'Help', url: pageUrl(page) });
-  else if (page.key === 'about') trail.push({ name: 'About', url: pageUrl(page) });
+  else if (page.key.startsWith('search:')) trail.push({ name: `${ui.navSearch}, ${lakeInSentence(lakeNameIn(page.lakeId, page.lang), page.lang)}`, url: pageUrl(page) });
+  else if (page.key === 'schedules') trail.push({ name: ui.navTimetables, url: pageUrl(page) });
+  else if (page.key === 'help') trail.push({ name: ui.navHelp, url: pageUrl(page) });
+  else if (page.key === 'about') trail.push({ name: ui.navAbout, url: pageUrl(page) });
   else trail.push({ name: h1, url: pageUrl(page) });
   return {
     '@type': 'BreadcrumbList',
@@ -293,7 +306,26 @@ function breadcrumbs(page, h1) {
 
 /** The page's own JSON-LD: breadcrumbs everywhere, and for a guide an Article about its lake. */
 function structuredData(page, { title, description, h1 }) {
-  const graph = [breadcrumbs(page, h1)];
+  // Home defines the Organization and the WebSite every other page refers to; it needs no breadcrumbs.
+  const graph = page.key === 'home' ? [] : [breadcrumbs(page, h1)];
+  if (page.key === 'home') {
+    graph.push(
+      {
+        ...ORGANIZATION,
+        description: 'Lacus makes boat timetables for the twelve big Swiss lakes: every public boat, every pier, and the special cruises.',
+        areaServed: { '@type': 'Country', name: 'Switzerland' },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE_URL}/#website`,
+        name: 'Lacus',
+        url: `${SITE_URL}/`,
+        description: 'Boat timetables for every Swiss lake: every pier, every boat, on all twelve lakes.',
+        publisher: { '@id': ORGANIZATION['@id'] },
+        inLanguage: ['en', 'de', 'fr', 'it'],
+      },
+    );
+  }
   if (page.key.startsWith('guide:')) {
     graph.push({
       '@type': 'Article',
@@ -368,6 +400,13 @@ try {
 if (failed) {
   console.error('prerender: a page came out empty; nothing written');
   process.exit(1);
+}
+
+// The app's empty start page, before Home's snapshot takes index.html: lacusapp.ch serves it for
+// every address without a file of its own (trips, searches with their piers), never to be indexed.
+if (!NOINDEX) {
+  const shell = readFileSync(join(DIST, 'index.html'), 'utf8');
+  writeFileSync(join(DIST, 'app.html'), shell.replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n    <meta name="robots" content="noindex" />'));
 }
 
 for (const { page, snapshot } of results) {

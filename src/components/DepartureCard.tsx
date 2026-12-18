@@ -1,4 +1,5 @@
 import { Back } from '../icons/lacus';
+import { useUi } from '../i18n/useUi';
 import { pierLabel } from '../piers';
 import type { BoatConnection } from '../types';
 import { Button } from './Button';
@@ -14,6 +15,7 @@ interface DepartureCardProps {
 }
 
 export function DepartureCard({ entry, variant, onOpen }: DepartureCardProps) {
+  const { t } = useUi();
   const first = entry.boatSections[0];
   const last = entry.boatSections[entry.boatSections.length - 1];
   const isHero = variant === 'hero';
@@ -54,7 +56,7 @@ export function DepartureCard({ entry, variant, onOpen }: DepartureCardProps) {
 
       {isHero && (
         // No handler of its own: the click reaches the card, which opens the trip once.
-        <Button fullWidth>View details</Button>
+        <Button fullWidth>{t.viewDetails}</Button>
       )}
     </div>
   );

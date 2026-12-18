@@ -23,7 +23,7 @@
     "build:water-taxis": "node --disable-warning=ExperimentalWarning pipeline/build-water-taxis.ts",
     "test:data": "node --disable-warning=ExperimentalWarning --test \"pipeline/tests/*.test.ts\"",
     "build:landing": "tsc -b && vite build --config vite.landing.config.ts",
-    "build:site": "tsc -b && BASE_PATH=/ OUT_DIR=dist-site VITE_COMING_SOON_HOME=1 vite build && BASE_PATH=/ OUT_DIR=dist-site PRERENDER_HOME=0 node scripts/prerender.mjs && vite build --config vite.landing.config.ts && node deploy/site/assemble.mjs"
+    "build:site": "tsc -b && BASE_PATH=/ OUT_DIR=dist-site vite build && BASE_PATH=/ OUT_DIR=dist-site node scripts/prerender.mjs && node deploy/site/assemble.mjs"
   },
   "dependencies": {
     "firebase": "^12.19.0",

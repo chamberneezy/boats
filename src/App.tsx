@@ -15,7 +15,7 @@ import { SearchPage } from './pages/SearchPage';
 import { TripPage } from './pages/TripPage';
 import { ABOUT_PATH, ACCOUNT_PATH, COMING_SOON_PATH, HELP_PATH } from './routes';
 import { GUIDE_LANGS } from './guides/guides';
-import { guideRouteIn, lakesPathIn } from './i18n/i18n';
+import { guideRouteIn, lakePageRouteIn, lakesPathIn, pagePathIn, UI_LANGS } from './i18n/i18n';
 import { HOME_IS_COMING_SOON as COMING_SOON_HOME } from './siteHome';
 
 // New pages open at the top; going back or forward keeps the browser's own scroll position.
@@ -73,6 +73,14 @@ function App() {
         ])}
         <Route path="/search/:lake" element={<SearchPage />} />
         <Route path="/trip/:lake" element={<TripPage />} />
+        {/* Search, trips, Timetables, Help and About in German, French and Italian (/de/suche/..., /fr/horaires ...). */}
+        {UI_LANGS.filter((lang) => lang !== 'en').flatMap((lang) => [
+          <Route key={`${lang}-search`} path={lakePageRouteIn('search', lang)} element={<SearchPage key={lang} />} />,
+          <Route key={`${lang}-trip`} path={lakePageRouteIn('trip', lang)} element={<TripPage key={lang} />} />,
+          <Route key={`${lang}-schedules`} path={pagePathIn('schedules', lang)} element={<SchedulesPage key={lang} />} />,
+          <Route key={`${lang}-help`} path={pagePathIn('help', lang)} element={<HelpPage key={lang} />} />,
+          <Route key={`${lang}-about`} path={pagePathIn('about', lang)} element={<AboutPage key={lang} />} />,
+        ])}
         <Route path={ACCOUNT_PATH} element={<AccountPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>

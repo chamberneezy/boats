@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Close } from '../icons/lacus';
+import { useUi } from '../i18n/useUi';
 import type { TimetablePier } from '../timetable/types';
 
 // A close-up of one stop's piers: a street map (OpenStreetMap tiles) cut around them, every pier
@@ -14,6 +15,7 @@ const tileX = (lon: number) => ((lon + 180) / 360) * 2 ** ZOOM;
 const tileY = (lat: number) => ((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * 2 ** ZOOM;
 
 export function PierMap({ stopName, piers, code, onClose }: { stopName: string; piers: TimetablePier[]; code: string; onClose: () => void }) {
+  const { t } = useUi();
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   useLayoutEffect(() => {
@@ -50,16 +52,16 @@ export function PierMap({ stopName, piers, code, onClose }: { stopName: string; 
   const mine = piers.findIndex((pier) => pier.code === code);
 
   return createPortal(
-    <div className="fixed inset-0 z-[70] flex items-center justify-center bg-deep-lake/80 p-4 md:p-8" role="dialog" aria-modal="true" aria-label={`${stopName}, pier ${code}`} onClick={onClose}>
+    <div className="fixed inset-0 z-[70] flex items-center justify-center bg-deep-lake/80 p-4 md:p-8" role="dialog" aria-modal="true" aria-label={`${stopName}, ${t.pier(code)}`} onClick={onClose}>
       <div className="w-full max-w-[560px] overflow-hidden rounded-[16px] bg-surface-card shadow-card" onClick={(event) => event.stopPropagation()}>
         <div className="flex items-start justify-between gap-4 px-5 py-4 md:px-6">
           <div>
             <div className="font-display text-lg font-medium leading-6 text-deep-lake">
-              {stopName} · Pier {code}
+              {stopName} · {t.pier(code)}
             </div>
-            <div className="mt-0.5 font-body text-sm leading-5 text-stone-grey">Your boat leaves from the marked pier.</div>
+            <div className="mt-0.5 font-body text-sm leading-5 text-stone-grey">{t.pierMapHint}</div>
           </div>
-          <button type="button" onClick={onClose} aria-label="Close" className="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-deep-lake">
+          <button type="button" onClick={onClose} aria-label={t.close} className="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-deep-lake">
             <Close className="h-6 w-6" />
           </button>
         </div>
@@ -96,11 +98,11 @@ export function PierMap({ stopName, piers, code, onClose }: { stopName: string; 
             )}
           </div>
           <span className="absolute bottom-1 right-2 rounded bg-surface-card/80 px-1.5 font-body text-[11px] leading-5 text-deep-lake">
-            ©{' '}
+            {t.osmCredit[0]}
             <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer" className="text-deep-lake underline">
               OpenStreetMap
-            </a>{' '}
-            contributors
+            </a>
+            {t.osmCredit[1]}
           </span>
         </div>
       </div>

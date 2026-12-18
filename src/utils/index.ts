@@ -16,8 +16,8 @@ export function formatDuration(duration: string): string {
   const hours = Number(match[2]) + days * 24;
   const minutes = Number(match[3]);
 
-  if (hours > 0) return `${hours}h ${minutes}min`;
-  return `${minutes}min`;
+  if (hours > 0) return `${hours} h ${minutes} min`;
+  return `${minutes} min`;
 }
 
 // FAE = car ferry (Zurich's Horgen-Meilen, Lucerne's Beckenried-Gersau, Constance's
@@ -38,8 +38,9 @@ export function isSameDay(timestampA: number, timestampB: number): boolean {
   return zurichParts(timestampA).date === zurichParts(timestampB).date;
 }
 
-export function formatDayLabel(timestampSeconds: number): string {
-  return new Date(timestampSeconds * 1000).toLocaleDateString('en-GB', {
+// Dates are written the page's language's way: `locale` is LOCALES[lang] (i18n/i18n.ts).
+export function formatDayLabel(timestampSeconds: number, locale = 'en-GB'): string {
+  return new Date(timestampSeconds * 1000).toLocaleDateString(locale, {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
@@ -47,14 +48,14 @@ export function formatDayLabel(timestampSeconds: number): string {
   });
 }
 
-// "Tue 15 Sept" for a `YYYY-MM-DD` date string.
-export function formatShortDate(date: string): string {
+// "Tue 15 Sept" (de "Di. 15. Sept.") for a `YYYY-MM-DD` date string.
+export function formatShortDate(date: string, locale = 'en-GB'): string {
   return new Date(`${date}T00:00:00`)
-    .toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })
+    .toLocaleDateString(locale, { weekday: 'short', day: 'numeric', month: 'short' })
     .replace(',', '');
 }
 
 // "Tue 15 Sept, 09:00" for a `YYYY-MM-DD` date and `HH:MM` time.
-export function formatDateTimeLabel(date: string, time: string): string {
-  return `${formatShortDate(date)}, ${time}`;
+export function formatDateTimeLabel(date: string, time: string, locale = 'en-GB'): string {
+  return `${formatShortDate(date, locale)}, ${time}`;
 }

@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { Back, Notice, OpenExternal } from '../icons/lacus';
+import { useUi } from '../i18n/useUi';
 import { hasMultiplePiers, pierLabel } from '../piers';
 import { shopTicketUrl } from '../shopLink';
 import type { BoatConnection, Section, StopTime, Vessel } from '../types';
@@ -43,13 +44,14 @@ function formatWait(minutes: number): string {
 
 // Between two boats: where riders change and how long they wait there.
 function ChangeNote({ arriving, next }: { arriving: Section; next: Section }) {
+  const { t } = useUi();
   const arrival = arriving.arrival.arrivalTimestamp;
   const departure = next.departure.departureTimestamp;
   const wait = arrival !== null && departure !== null ? Math.round((departure - arrival) / 60) : null;
   return (
     <div className="mt-5 rounded-[10px] bg-surface-sunken px-3.5 py-2.5 font-body text-xs text-deep-lake md:text-sm">
-      Change at <span className="font-display font-medium">{pierLabel(arriving.arrival.station)}</span>
-      {wait !== null && <> · {formatWait(wait)} wait</>}
+      {t.changeAt} <span className="font-display font-medium">{pierLabel(arriving.arrival.station)}</span>
+      {wait !== null && <> · {t.wait(formatWait(wait))}</>}
     </div>
   );
 }
@@ -95,6 +97,7 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
   // first render (see src/timetable/vesselsClient.ts) - this just re-renders once it does, so a
   // boat name that arrives a moment later actually shows up instead of staying blank all trip.
   useSyncExternalStore(subscribeVessels, getVesselsVersion, getVesselsVersion);
+  const { t } = useUi();
 
   const first = entry.boatSections[0];
   const last = entry.boatSections[entry.boatSections.length - 1];
@@ -113,7 +116,7 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
         className="mb-5 hidden cursor-pointer border-0 bg-transparent p-0 font-body text-sm text-alpine-sky md:block"
       >
         {/* Phones have the back arrow in the top-left of the header instead. */}
-        ← Back to departures
+        {t.backToDepartures}
       </button>
 
       <div className="max-w-[460px] rounded-[14px] bg-surface-card p-6 shadow-card md:max-w-[780px] md:rounded-[16px] md:p-10">
@@ -141,13 +144,13 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
           {/* The boat's name with its kind (ship / paddle steamer) as an icon right after it. When
               the boat itself isn't known, fall back to its kind as text so this isn't a bare icon. */}
           <span className="inline-flex items-center gap-1.5 font-display text-sm font-medium text-deep-lake md:gap-2 md:text-base">
-            {vessel?.name ?? (first.journey ? categoryInfo(first.journey.category, vessel).label : null)}
+            {vessel?.name ?? (first.journey ? categoryInfo(first.journey.category, vessel, t).label : null)}
             {first.journey && <CategoryIcon category={first.journey.category} vessel={vessel} />}
           </span>
         </div>
 
         {hasAmenities && (
-          <div className="mb-4 flex flex-wrap gap-2 md:mb-5" aria-label="On board">
+          <div className="mb-4 flex flex-wrap gap-2 md:mb-5" aria-label={t.onBoard}>
             {vessel.amenities.map((tag) => (
               <AmenityIcon key={tag} tag={tag} />
             ))}
@@ -174,7 +177,7 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
                       {section.journey && <CategoryIcon category={section.journey.category} vessel={vessels[idx]} />}
                     </span>
                   ) : (
-                    `Leg ${idx + 1}`
+                    t.leg(idx + 1)
                   )}
                 </div>
               )}
@@ -185,7 +188,7 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
         </div>
 
         <Button fullWidth href={ticketUrl ?? undefined} disabled={!ticketUrl}>
-          Buy ticket
+          {t.buyTicket}
           {ticketUrl && <OpenExternal className="h-5 w-5" aria-hidden="true" />}
         </Button>
       </div>

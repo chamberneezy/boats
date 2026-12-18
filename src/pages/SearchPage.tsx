@@ -7,7 +7,9 @@ import { LakeNotices } from '../components/LakeNotices';
 import { SearchForm } from '../components/SearchForm';
 import { SearchLayout } from '../components/SearchLayout';
 import { WaterTaxis } from '../components/WaterTaxis';
-import { loadLaterConnections, searchConnections } from '../connections';
+import { loadLaterConnections, searchConnections, TIMEOUT_ERROR_MESSAGE } from '../connections';
+import { lakeIdFromSlug, lakeNameIn } from '../i18n/i18n';
+import { useUi } from '../i18n/useUi';
 import { findActiveLake } from '../lakes';
 import { findPier, parseOriginPreset, parseSearchQuery, searchPath, tripPath, type SearchQuery } from '../routes';
 import type { BoatConnection, PierOption } from '../types';
@@ -16,7 +18,9 @@ import { useMetaDescription } from '../useMetaDescription';
 import { formatDayLabel, formatShortDate, isSameDay, nowTimeString, timestampToDateTimeParts, todayDateString } from '../utils';
 
 const EMPTY_PIER: PierOption = { id: '', name: '' };
-const GENERIC_ERROR_MESSAGE = 'Could not load boat schedules. Please try again.';
+// What went wrong, said in the page's language: the timetable did not answer in time, or anything else.
+type SearchError = 'timeout' | 'generic';
+const errorOf = (err: unknown): SearchError => (err instanceof Error && err.message === TIMEOUT_ERROR_MESSAGE ? 'timeout' : 'generic');
 // Section labels on the results: Kanit, sentence case, in Deep Lake so they read at a glance.
 const EYEBROW = 'font-display text-[15px] font-medium leading-5 text-deep-lake';
 
@@ -50,8 +54,10 @@ function SkeletonCard() {
 }
 
 export function SearchPage() {
-  const { lake: lakeId } = useParams();
+  const { lang, t, locale } = useUi();
+  const lakeId = lakeIdFromSlug(useParams().lake, lang);
   const lake = findActiveLake(lakeId);
+  const lakeName = lake ? lakeNameIn(lake.id, lang) : '';
   const [params] = useSearchParams();
   const navigate = useNavigate();
 
@@ -68,23 +74,15 @@ export function SearchPage() {
   const [results, setResults] = useState<BoatConnection[]>(() => (currentKey ? resultsMemory.get(currentKey) ?? [] : []));
   const [isLoading, setIsLoading] = useState(false);
   const [isLoadingMore, setIsLoadingMore] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<SearchError | null>(null);
   const [isCollapsed, setIsCollapsed] = useState(() => Boolean(currentKey && resultsMemory.has(currentKey)));
   const [searchedKey, setSearchedKey] = useState<string | null>(() =>
     currentKey && resultsMemory.has(currentKey) ? currentKey : null,
   );
   const latestRequest = useRef(0);
 
-  useDocumentTitle(
-    query
-      ? `${findPier(query.from)?.name} to ${findPier(query.to)?.name} — Lacus`
-      : `Search trips, ${lake?.name ?? 'Lake'} — Lacus`,
-  );
-  useMetaDescription(
-    !query && lake
-      ? `${lake.name} boat timetable: search every trip between its piers, today or any day this week, with departure and arrival times, changes between boats and the boat itself.`
-      : null,
-  );
+  useDocumentTitle(query ? t.routeTitle(findPier(query.from)?.name ?? '', findPier(query.to)?.name ?? '') : t.searchPageTitle(lakeName || t.lake));
+  useMetaDescription(!query && lake ? t.searchDescription(lakeName) : null);
 
   const runSearch = useCallback(async (q: SearchQuery) => {
     const requestId = ++latestRequest.current;
@@ -104,7 +102,7 @@ export function SearchPage() {
       if (requestId !== latestRequest.current) return;
       setResults([]);
       setSearchedKey(null);
-      setError(err instanceof Error ? err.message : GENERIC_ERROR_MESSAGE);
+      setError(errorOf(err));
     } finally {
       if (requestId === latestRequest.current) setIsLoading(false);
     }
@@ -154,7 +152,7 @@ export function SearchPage() {
       resultsMemory.delete(queryKey(next));
       void runSearch(next);
     } else {
-      navigate(searchPath(lake!.id, next));
+      navigate(searchPath(lake!.id, next, lang));
     }
   }
 
@@ -170,7 +168,7 @@ export function SearchPage() {
       resultsMemory.set(queryKey(query), combined);
       setResults(combined);
     } catch (err) {
-      setError(err instanceof Error ? err.message : GENERIC_ERROR_MESSAGE);
+      setError(errorOf(err));
     } finally {
       setIsLoadingMore(false);
     }
@@ -178,17 +176,17 @@ export function SearchPage() {
 
   // Reverse the searched trip (same date and time) by changing the URL; the page follows it.
   function handleSwapSearch() {
-    navigate(searchPath(lake!.id, { from: destination.id, to: origin.id, date, time }));
+    navigate(searchPath(lake!.id, { from: destination.id, to: origin.id, date, time }, lang));
   }
 
   function handleReset() {
-    navigate(searchPath(lake!.id));
+    navigate(searchPath(lake!.id, undefined, lang));
   }
 
   function openTrip(entry: BoatConnection) {
     const departure = entry.boatSections[0].departure.departureTimestamp;
     if (!query || departure === null) return;
-    navigate(tripPath(lake!.id, { from: query.from, to: query.to, dep: departure }), { state: { entry } });
+    navigate(tripPath(lake!.id, { from: query.from, to: query.to, dep: departure }, lang), { state: { entry } });
   }
 
   const hasSearched = searchedKey !== null || Boolean(error);
@@ -201,7 +199,7 @@ export function SearchPage() {
   const TAXIS_AFTER = 2; // later trips shown before the taxi card (plus the next departure = 3)
 
   return (
-    <SearchLayout lakeId={lake.id} lakeName={lake.name} showMapOnPhone={!hasSearched} onLakeChange={(id) => navigate(searchPath(id))}>
+    <SearchLayout lakeId={lake.id} lakeName={lakeName} showMapOnPhone={!hasSearched} onLakeChange={(id) => navigate(searchPath(id, undefined, lang))}>
       <SearchForm
         lakeId={lake.id}
         origin={origin}
@@ -226,7 +224,7 @@ export function SearchPage() {
       <section className="mt-8 flex flex-col gap-4" aria-live="polite">
         {error && (
           <div className="rounded-[14px] border border-status-delayed/40 bg-surface-card px-5 py-4 font-body text-sm text-deep-lake">
-            {error}
+            {error === 'timeout' ? t.errorTimeout : t.errorGeneric}
           </div>
         )}
 
@@ -239,12 +237,10 @@ export function SearchPage() {
 
         {showEmpty && (
           <div className="flex max-w-[320px] flex-col items-start gap-2 py-4">
-            <div className="font-display text-lg font-medium leading-6 text-deep-lake">No trips found</div>
-            <div className="font-body text-base text-stone-grey">
-              No trips run between these piers at the selected time. Try an earlier departure.
-            </div>
+            <div className="font-display text-lg font-medium leading-6 text-deep-lake">{t.noTripsTitle}</div>
+            <div className="font-body text-base text-stone-grey">{t.noTripsText}</div>
             <Button variant="secondary" size="sm" onClick={handleReset}>
-              Reset search
+              {t.resetSearch}
             </Button>
           </div>
         )}
@@ -258,25 +254,25 @@ export function SearchPage() {
                 {findPier(searchedQuery.from)?.name} → {findPier(searchedQuery.to)?.name}
               </div>
               <div className="mt-1 font-display text-sm font-medium leading-5 text-alpine-sky">
-                {formatShortDate(firstDepartureDate(nextDeparture, searchedQuery.date))}
+                {formatShortDate(firstDepartureDate(nextDeparture, searchedQuery.date), locale)}
               </div>
             </div>
 
             {/* After the day's last boat: say so before the taxis and tomorrow's trips. */}
             {taxisFirst && (
               <p className="m-0 font-body text-base text-deep-lake">
-                {searchedQuery.date === todayDateString() ? 'No more boats today.' : `No more boats on ${formatShortDate(searchedQuery.date)}.`} The next one leaves{' '}
-                {formatShortDate(firstDepartureDate(nextDeparture, searchedQuery.date))} at {nextDepartureTime(nextDeparture)}.
+                {searchedQuery.date === todayDateString() ? t.noMoreBoatsToday : t.noMoreBoatsOn(formatShortDate(searchedQuery.date, locale))}{' '}
+                {t.nextOneLeaves(formatShortDate(firstDepartureDate(nextDeparture, searchedQuery.date), locale), nextDepartureTime(nextDeparture))}
               </p>
             )}
             {taxisFirst && taxis}
 
-            <div className={EYEBROW}>Next departure</div>
+            <div className={EYEBROW}>{t.nextDeparture}</div>
             <DepartureCard entry={nextDeparture} variant="hero" onOpen={() => openTrip(nextDeparture)} />
 
             {laterDepartures.length > 0 && (
               <>
-                <div className={`${EYEBROW} mt-2`}>Later trips</div>
+                <div className={`${EYEBROW} mt-2`}>{t.laterTrips}</div>
                 <div className="flex flex-col gap-3 md:gap-4">
                   {laterDepartures.map((entry, idx) => {
                     const timestamp = entry.connection.from.departureTimestamp;
@@ -284,7 +280,7 @@ export function SearchPage() {
                     const startsNewDay = timestamp !== null && previous !== null && !isSameDay(timestamp, previous);
                     return (
                       <div key={`${timestamp}-${idx}`} className="flex flex-col gap-3">
-                        {startsNewDay && <div className={EYEBROW}>{formatDayLabel(timestamp)}</div>}
+                        {startsNewDay && <div className={EYEBROW}>{formatDayLabel(timestamp, locale)}</div>}
                         <DepartureCard entry={entry} variant="list" onOpen={() => openTrip(entry)} />
                         {!taxisFirst && idx === TAXIS_AFTER - 1 && taxis}
                       </div>
@@ -298,14 +294,14 @@ export function SearchPage() {
 
             <div>
               <Button variant="secondary" onClick={handleLoadLater} disabled={isLoadingMore || isLoading}>
-                {isLoadingMore ? 'Loading…' : 'Show more trips'}
+                {isLoadingMore ? t.loading : t.showMoreTrips}
               </Button>
             </div>
           </>
         )}
       </section>
 
-      <CruiseTeaser lakeId={lake.id} lakeName={lake.name} />
+      <CruiseTeaser lakeId={lake.id} lakeName={lakeName} />
     </SearchLayout>
   );
 }

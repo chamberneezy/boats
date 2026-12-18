@@ -1,0 +1,52 @@
+// The page on show in another language, for the menu's language switch: the same search, trip,
+// Timetables, Help or About page, the same lake's guide (or that language's lakes overview when the
+// guide is not written in it yet), keeping the search's query. English, German, French and Italian:
+// the languages the whole site is in.
+import { matchPath } from 'react-router';
+import { guideForLake } from '../guides/guides';
+import { ACCOUNT_PATH } from '../routes';
+import { pageLang } from '../siteHome';
+import {
+  guideRouteIn,
+  lakeIdForSlug,
+  lakeIdFromSlug,
+  lakePageRouteIn,
+  lakeSlugIn,
+  lakesPathIn,
+  pagePathIn,
+  UI_LANGS,
+  uiLangOf,
+  type UiLang,
+} from './i18n';
+
+const SIMPLE_PAGES = ['schedules', 'help', 'about'] as const;
+
+export function pathInLang(pathname: string, search: string, target: UiLang): string {
+  const from = pageLang(pathname);
+  const ui = uiLangOf(from);
+  const overview = lakesPathIn(target);
+
+  // A guide (Swiss German guides included): that lake's guide in the target language, if written.
+  const guide = matchPath(guideRouteIn(from), pathname);
+  if (guide) {
+    const lakeId = lakeIdForSlug(guide.params.slug, from) ?? (from === 'en' ? `lake-${guide.params.slug}` : undefined);
+    return (lakeId && guideForLake(lakeId, target)?.path) || overview;
+  }
+  if (pathname === lakesPathIn(from)) return overview;
+
+  for (const page of ['search', 'trip'] as const) {
+    const match = matchPath(lakePageRouteIn(page, ui), pathname);
+    const lakeId = match && lakeIdFromSlug(match.params.lake, ui);
+    if (lakeId) return `${pagePathIn(page, target)}/${lakeSlugIn(lakeId, target)}${search}`;
+  }
+  for (const page of SIMPLE_PAGES) {
+    if (pathname === pagePathIn(page, ui)) return pagePathIn(page, target);
+  }
+  // Home and the account page are in English only.
+  if (pathname === '/' || pathname.startsWith(ACCOUNT_PATH)) return target === 'en' ? pathname : overview;
+  return overview;
+}
+
+/** The page on show in each of the site's languages, in the switch's order. */
+export const pageInEveryLang = (pathname: string, search: string) =>
+  UI_LANGS.map((lang) => ({ lang, path: pathInLang(pathname, search, lang) }));
