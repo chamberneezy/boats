@@ -6,8 +6,9 @@
 import type { AppTextCorrection, AppTextLang } from './timetable/types.ts';
 
 // printf-style placeholders as both platforms write them: %@ %d %lld %s %1$s %2$@ %.1f …; %% is a
-// literal percent sign, not a placeholder.
-const PLACEHOLDER = /%(?:(\d+)\$)?[-+#0 ]*\d*(?:\.\d+)?(?:hh|h|ll|l|q|z|t|j|L)?([@dDiuUxXoOfFeEgGcCsSaAp])|%%/g;
+// literal percent sign, not a placeholder. No space flag: in "50 % de réduction" the "% d" is
+// French spacing, not a number (found by the Android port, 2026-12-18).
+const PLACEHOLDER = /%(?:(\d+)\$)?[-+#0]*\d*(?:\.\d+)?(?:hh|h|ll|l|q|z|t|j|L)?([@dDiuUxXoOfFeEgGcCsSaAp])|%%/g;
 
 /** The placeholders of a text, position and width dropped, sorted: "%1$s und %2$d" -> ["d", "s"]. */
 export function placeholders(text: string): string[] {

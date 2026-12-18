@@ -1,19 +1,238 @@
 {
   "note": "Shared cases for the rule that lays a published correction (src/data/appTexts.json) over an app's bundled text: src/appTexts.ts `appText`, ported line for line by iOS and Android. Each case: the app's bundled English for the key, its bundled text in `lang`, the correction (or null) and the text the app must show. Hand-written; extend it when the rule changes on purpose, then hand it to the apps.",
   "cases": [
-    { "name": "no correction: the bundled text", "bundledEnglish": "No trips found", "bundled": "Keine Fahrten gefunden", "lang": "de", "correction": null, "expected": "Keine Fahrten gefunden" },
-    { "name": "a correction for this English and language", "bundledEnglish": "Timetables change each year.", "bundled": "Fahrpläne ändern jedes Jahr.", "lang": "de", "correction": { "english": "Timetables change each year.", "texts": { "de": "Fahrpläne ändern sich jedes Jahr." }, "note": "t", "updated": "2026-12-18" }, "expected": "Fahrpläne ändern sich jedes Jahr." },
-    { "name": "the correction has no text in this language: the bundled text", "bundledEnglish": "Timetables change each year.", "bundled": "Les horaires changent chaque année.", "lang": "fr", "correction": { "english": "Timetables change each year.", "texts": { "de": "Fahrpläne ändern sich jedes Jahr." }, "note": "t", "updated": "2026-12-18" }, "expected": "Les horaires changent chaque année." },
-    { "name": "the app's English has changed since: the correction falls away", "bundledEnglish": "Timetables change every year.", "bundled": "Fahrpläne ändern jedes Jahr.", "lang": "de", "correction": { "english": "Timetables change each year.", "texts": { "de": "Fahrpläne ändern sich jedes Jahr." }, "note": "t", "updated": "2026-12-18" }, "expected": "Fahrpläne ändern jedes Jahr." },
-    { "name": "English must match exactly, case and punctuation included", "bundledEnglish": "Timetables change each year", "bundled": "Fahrpläne ändern jedes Jahr", "lang": "de", "correction": { "english": "Timetables change each year.", "texts": { "de": "Fahrpläne ändern sich jedes Jahr." }, "note": "t", "updated": "2026-12-18" }, "expected": "Fahrpläne ändern jedes Jahr" },
-    { "name": "iOS placeholders kept: applies", "bundledEnglish": "No more boats on %@.", "bundled": "Am %@ fahren keine Schiffe mehr.", "lang": "de", "correction": { "english": "No more boats on %@.", "texts": { "de": "Am %@ fährt kein Schiff mehr." }, "note": "t", "updated": "2026-12-18" }, "expected": "Am %@ fährt kein Schiff mehr." },
-    { "name": "a placeholder lost: the bundled text", "bundledEnglish": "No more boats on %@.", "bundled": "Am %@ fahren keine Schiffe mehr.", "lang": "de", "correction": { "english": "No more boats on %@.", "texts": { "de": "Heute fährt kein Schiff mehr." }, "note": "t", "updated": "2026-12-18" }, "expected": "Am %@ fahren keine Schiffe mehr." },
-    { "name": "a placeholder of another kind: the bundled text", "bundledEnglish": "%lld changes", "bundled": "%lld Umstiege", "lang": "de", "correction": { "english": "%lld changes", "texts": { "de": "%@ Mal umsteigen" }, "note": "t", "updated": "2026-12-18" }, "expected": "%lld Umstiege" },
-    { "name": "Android positional placeholders may change order", "bundledEnglish": "%1$s at %2$s", "bundled": "%1$s um %2$s", "lang": "de", "correction": { "english": "%1$s at %2$s", "texts": { "de": "Um %2$s ab %1$s" }, "note": "t", "updated": "2026-12-18" }, "expected": "Um %2$s ab %1$s" },
-    { "name": "integers are one kind: %d and %lld", "bundledEnglish": "%lld trips", "bundled": "%lld corse", "lang": "it", "correction": { "english": "%lld trips", "texts": { "it": "%d corse" }, "note": "t", "updated": "2026-12-18" }, "expected": "%d corse" },
-    { "name": "a literal percent sign is not a placeholder", "bundledEnglish": "50% off", "bundled": "50 % de réduction", "lang": "fr", "correction": { "english": "50% off", "texts": { "fr": "50 % de rabais" }, "note": "t", "updated": "2026-12-18" }, "expected": "50 % de rabais" },
-    { "name": "Swiss German has its own entry; a German correction does not apply to it", "bundledEnglish": "Timetables change each year.", "bundled": "D Fahrplän ändere sich jedes Johr.", "lang": "gsw", "correction": { "english": "Timetables change each year.", "texts": { "de": "Fahrpläne ändern sich jedes Jahr." }, "note": "t", "updated": "2026-12-18" }, "expected": "D Fahrplän ändere sich jedes Johr." },
-    { "name": "an English correction applies to English", "bundledEnglish": "Serch trips", "bundled": "Serch trips", "lang": "en", "correction": { "english": "Serch trips", "texts": { "en": "Search trips" }, "note": "t", "updated": "2026-12-18" }, "expected": "Search trips" },
-    { "name": "an empty text: the bundled text", "bundledEnglish": "Search trips", "bundled": "Fahrten suchen", "lang": "de", "correction": { "english": "Search trips", "texts": { "de": "  " }, "note": "t", "updated": "2026-12-18" }, "expected": "Fahrten suchen" }
+    {
+      "name": "no correction: the bundled text",
+      "bundledEnglish": "No trips found",
+      "bundled": "Keine Fahrten gefunden",
+      "lang": "de",
+      "correction": null,
+      "expected": "Keine Fahrten gefunden"
+    },
+    {
+      "name": "a correction for this English and language",
+      "bundledEnglish": "Timetables change each year.",
+      "bundled": "Fahrpläne ändern jedes Jahr.",
+      "lang": "de",
+      "correction": {
+        "english": "Timetables change each year.",
+        "texts": {
+          "de": "Fahrpläne ändern sich jedes Jahr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Fahrpläne ändern sich jedes Jahr."
+    },
+    {
+      "name": "the correction has no text in this language: the bundled text",
+      "bundledEnglish": "Timetables change each year.",
+      "bundled": "Les horaires changent chaque année.",
+      "lang": "fr",
+      "correction": {
+        "english": "Timetables change each year.",
+        "texts": {
+          "de": "Fahrpläne ändern sich jedes Jahr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Les horaires changent chaque année."
+    },
+    {
+      "name": "the app's English has changed since: the correction falls away",
+      "bundledEnglish": "Timetables change every year.",
+      "bundled": "Fahrpläne ändern jedes Jahr.",
+      "lang": "de",
+      "correction": {
+        "english": "Timetables change each year.",
+        "texts": {
+          "de": "Fahrpläne ändern sich jedes Jahr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Fahrpläne ändern jedes Jahr."
+    },
+    {
+      "name": "English must match exactly, case and punctuation included",
+      "bundledEnglish": "Timetables change each year",
+      "bundled": "Fahrpläne ändern jedes Jahr",
+      "lang": "de",
+      "correction": {
+        "english": "Timetables change each year.",
+        "texts": {
+          "de": "Fahrpläne ändern sich jedes Jahr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Fahrpläne ändern jedes Jahr"
+    },
+    {
+      "name": "iOS placeholders kept: applies",
+      "bundledEnglish": "No more boats on %@.",
+      "bundled": "Am %@ fahren keine Schiffe mehr.",
+      "lang": "de",
+      "correction": {
+        "english": "No more boats on %@.",
+        "texts": {
+          "de": "Am %@ fährt kein Schiff mehr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Am %@ fährt kein Schiff mehr."
+    },
+    {
+      "name": "a placeholder lost: the bundled text",
+      "bundledEnglish": "No more boats on %@.",
+      "bundled": "Am %@ fahren keine Schiffe mehr.",
+      "lang": "de",
+      "correction": {
+        "english": "No more boats on %@.",
+        "texts": {
+          "de": "Heute fährt kein Schiff mehr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Am %@ fahren keine Schiffe mehr."
+    },
+    {
+      "name": "a placeholder of another kind: the bundled text",
+      "bundledEnglish": "%lld changes",
+      "bundled": "%lld Umstiege",
+      "lang": "de",
+      "correction": {
+        "english": "%lld changes",
+        "texts": {
+          "de": "%@ Mal umsteigen"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "%lld Umstiege"
+    },
+    {
+      "name": "Android positional placeholders may change order",
+      "bundledEnglish": "%1$s at %2$s",
+      "bundled": "%1$s um %2$s",
+      "lang": "de",
+      "correction": {
+        "english": "%1$s at %2$s",
+        "texts": {
+          "de": "Um %2$s ab %1$s"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Um %2$s ab %1$s"
+    },
+    {
+      "name": "integers are one kind: %d and %lld",
+      "bundledEnglish": "%lld trips",
+      "bundled": "%lld corse",
+      "lang": "it",
+      "correction": {
+        "english": "%lld trips",
+        "texts": {
+          "it": "%d corse"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "%d corse"
+    },
+    {
+      "name": "a literal percent sign is not a placeholder",
+      "bundledEnglish": "50% off",
+      "bundled": "50 % de réduction",
+      "lang": "fr",
+      "correction": {
+        "english": "50% off",
+        "texts": {
+          "fr": "50 % de rabais"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "50 % de rabais"
+    },
+    {
+      "name": "Swiss German has its own entry; a German correction does not apply to it",
+      "bundledEnglish": "Timetables change each year.",
+      "bundled": "D Fahrplän ändere sich jedes Johr.",
+      "lang": "gsw",
+      "correction": {
+        "english": "Timetables change each year.",
+        "texts": {
+          "de": "Fahrpläne ändern sich jedes Jahr."
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "D Fahrplän ändere sich jedes Johr."
+    },
+    {
+      "name": "an English correction applies to English",
+      "bundledEnglish": "Serch trips",
+      "bundled": "Serch trips",
+      "lang": "en",
+      "correction": {
+        "english": "Serch trips",
+        "texts": {
+          "en": "Search trips"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Search trips"
+    },
+    {
+      "name": "an empty text: the bundled text",
+      "bundledEnglish": "Search trips",
+      "bundled": "Fahrten suchen",
+      "lang": "de",
+      "correction": {
+        "english": "Search trips",
+        "texts": {
+          "de": "  "
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Fahrten suchen"
+    },
+    {
+      "name": "a percent sign before a space and a word is text, not a placeholder",
+      "bundledEnglish": "50% off on the boat",
+      "bundled": "50 % de réduction sur le bateau",
+      "lang": "fr",
+      "correction": {
+        "english": "50% off on the boat",
+        "texts": {
+          "fr": "Moitié prix sur le bateau"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "Moitié prix sur le bateau"
+    },
+    {
+      "name": "a placeholder after a percent sign still counts",
+      "bundledEnglish": "%lld% full",
+      "bundled": "%lld % plein",
+      "lang": "fr",
+      "correction": {
+        "english": "%lld% full",
+        "texts": {
+          "fr": "plein à %lld %"
+        },
+        "note": "t",
+        "updated": "2026-12-18"
+      },
+      "expected": "plein à %lld %"
+    }
   ]
 }

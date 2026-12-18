@@ -25,6 +25,7 @@ test('placeholders are read as both platforms write them', () => {
   assert.deepEqual(placeholders('%1$s um %2$s'), ['s', 's']);
   assert.deepEqual(placeholders('%@, %lld and %d, 50%%'), ['d', 'd', 's']);
   assert.deepEqual(placeholders('%.1f km'), ['f']);
+  assert.deepEqual(placeholders('50 % de réduction, 50% off'), []);
 });
 
 test('the shared rule gives every vector its expected text', () => {
