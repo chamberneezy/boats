@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "note": "Corrections to the apps' own on-screen texts, published so a translation is fixed without an app release (contract AppTextsPackage in src/timetable/types.ts). Key: iOS = the Localizable.xcstrings key, Android = the strings.xml name. `english` must be the app's bundled English for that key exactly, or the app ignores the correction; `texts` holds only the languages that change (en, de, fr, it, gsw), with the same placeholders. Fold corrections into the apps' string files at their next release and remove them here.",
+  "ios": {},
+  "android": {}
+}

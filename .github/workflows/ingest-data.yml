@@ -6,11 +6,11 @@ on:
   schedule:
     - cron: '0 4,10,16 * * *'
   workflow_dispatch:
-  # A fixed or new "Buy ticket" link, a withdrawn trip, a lake notice or a pier/lake name change should reach iOS/Android right away,
+  # A fixed or new "Buy ticket" link, a withdrawn trip, a lake notice, a pier/lake name change or a corrected text (lake facts, app texts) should reach iOS/Android right away,
   # not at the next run.
   push:
     branches: [main]
-    paths: [src/data/shopLinks.json, src/data/serviceChanges.json, src/data/directory.json, src/data/notices.json, src/data/waterTaxis.json, src/data/scraped/konstanz-ferry.json, src/data/cruiseTitles.json, src/data/cruiseDescriptions.json, src/data/cruiseTranslations.json]
+    paths: [src/data/shopLinks.json, src/data/serviceChanges.json, src/data/directory.json, src/data/notices.json, src/data/waterTaxis.json, src/data/scraped/konstanz-ferry.json, src/data/cruiseTitles.json, src/data/cruiseDescriptions.json, src/data/cruiseTranslations.json, src/data/lakeFacts.json, src/data/appTexts.json]
 
 permissions:
   contents: read

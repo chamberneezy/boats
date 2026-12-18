@@ -403,3 +403,74 @@ export interface WaterTaxisManifest {
   generatedAt: string;
   waterTaxis: { path: string; sha256: string; bytes: number };
 }
+
+// ---- Lake facts (src/data/lakeFacts.json, published like the notices) ------------------------------
+// The figures and short facts the apps show about a lake on Home, in English, German, French and
+// Italian. Until 2026-12-18 the apps bundled the file, so a corrected translation needed an app
+// release (owner: translations must never need one). Now published to the bucket root as
+// lake-facts-manifest.json + lake-facts.<hash>.json; the apps keep a bundled copy for their first
+// start only, like the directory. Additive changes only; bump the version to change a meaning.
+export const LAKE_FACTS_SCHEMA_VERSION = 1;
+
+export interface LakeFactsEntry {
+  // Figures; null (or left out) when no source gives one, and the apps then show none.
+  areaKm2?: number | null;
+  maxDepthM?: number | null;
+  elevationM?: number | null;
+  lengthKm?: number | null;
+  countries?: string[]; // ISO codes of the shore countries, e.g. ["CH", "IT"]
+  facts: (Record<'en' | DataLang, string>)[]; // in order; every fact in all four languages
+  source: string; // https link the figures come from
+}
+
+export interface LakeFactsPackage {
+  schemaVersion: typeof LAKE_FACTS_SCHEMA_VERSION;
+  retrieved: string;
+  note: string;
+  lakes: Record<string, LakeFactsEntry>; // keyed by lake id
+}
+
+export interface LakeFactsManifest {
+  schemaVersion: typeof LAKE_FACTS_SCHEMA_VERSION;
+  generatedAt: string;
+  lakeFacts: { path: string; sha256: string; bytes: number };
+}
+
+// ---- App texts (src/data/appTexts.json, published like the notices) --------------------------------
+// Corrections to the apps' own on-screen texts (iOS Localizable.xcstrings, Android strings.xml), so a
+// wrong or clumsy translation is fixed without an app release (owner, 2026-12-18). Published to the
+// bucket root as app-texts-manifest.json + app-texts.<hash>.json. Each app lays its platform's
+// corrections over its bundled texts with one shared rule (src/appTexts.ts, checked against
+// pipeline/tests/fixtures/app-text-vectors.json): a correction applies only while `english` is
+// exactly the app's bundled English for that key (so it falls away by itself once a release changes
+// the English) and only when its placeholders (%@, %d, %1$s …) are the bundled text's. Plain strings
+// only; plurals and the texts iOS shows itself (InfoPlist permission texts) still need a release.
+// Fold corrections into the apps' string files at their next release and remove them here.
+// Additive changes only; bump the version to change a meaning.
+export const APP_TEXTS_SCHEMA_VERSION = 1;
+
+/** The languages the apps are in; Swiss German (gsw) has texts of its own. */
+export type AppTextLang = 'en' | 'de' | 'fr' | 'it' | 'gsw';
+export const APP_TEXT_LANGS: readonly AppTextLang[] = ['en', 'de', 'fr', 'it', 'gsw'];
+
+export interface AppTextCorrection {
+  english: string; // the app's bundled English for this key, exactly as the app has it (escapes resolved)
+  texts: Partial<Record<AppTextLang, string>>; // the corrected text per language; languages left out keep the bundled text
+  note: string; // why, e.g. "Audit 2026-12-18: wrong case"
+  updated: string; // YYYY-MM-DD
+}
+
+export interface AppTextsPackage {
+  schemaVersion: typeof APP_TEXTS_SCHEMA_VERSION;
+  note: string;
+  // iOS: keyed by the string catalog's key (Localizable.xcstrings). Android: keyed by the string
+  // resource's name (res/values/strings.xml).
+  ios: Record<string, AppTextCorrection>;
+  android: Record<string, AppTextCorrection>;
+}
+
+export interface AppTextsManifest {
+  schemaVersion: typeof APP_TEXTS_SCHEMA_VERSION;
+  generatedAt: string;
+  appTexts: { path: string; sha256: string; bytes: number };
+}

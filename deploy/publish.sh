@@ -152,6 +152,28 @@ else
   FAILED="${FAILED} water-taxis"
 fi
 
+# Texts the apps show that used to be bundled, so a translation is fixed without an app release
+# (owner, 2026-12-18): the lake facts on Home (src/data/lakeFacts.json) and corrections to the apps'
+# own on-screen texts (src/data/appTexts.json, see src/appTexts.ts). One file each at the bucket root,
+# same copy rules and failure handling as the notices above.
+for KIND in lake-facts app-texts; do
+  echo "== Building ${KIND} =="
+  KIND_FILE=""
+  if npm run "build:${KIND}" -- --out "${OUT}"; then
+    KIND_FILE="$(cd "${OUT}/${KIND}" && ls ${KIND}.*.json | grep -E "^${KIND}\.[0-9a-f]+\.json$")"
+  fi
+  if [ -n "${KIND_FILE}" ] &&
+    gcloud storage cp --no-clobber --cache-control="public, max-age=31536000, immutable" \
+      "${OUT}/${KIND}/${KIND_FILE}" "${DATA_BUCKET}/${KIND_FILE}" &&
+    gcloud storage cp --cache-control="public, max-age=300, must-revalidate" \
+      "${OUT}/${KIND}/${KIND}-manifest.json" "${DATA_BUCKET}/${KIND}-manifest.json"; then
+    echo "Published ${KIND_FILE} to ${DATA_BUCKET}"
+  else
+    echo "!! ${KIND} failed to build or publish." >&2
+    FAILED="${FAILED} ${KIND}"
+  fi
+done
+
 if [ -n "${FAILED}" ]; then
   echo "Done, but these did NOT publish:${FAILED}" >&2
   exit 1
