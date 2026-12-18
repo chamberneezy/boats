@@ -4,16 +4,19 @@
 //
 // The page gives a weekday and a weekend table; "Feiertag" (public holidays, which take the weekend
 // table) are Baden-Württemberg's, where both landings are. Only days inside the PDF's periods get
-// trips, and only days inside the package (the Swiss feed's range).
+// trips (a period with no `from` is in force until its end: the PDF names only an end), and only
+// days inside the package (the Swiss feed's range). Named days with a table of their own
+// (`specialDays`, e.g. Christmas Eve and New Year's Eve) run that table instead.
 
 import type { TimetablePackage, TimetableStop, TimetableTrip } from '../src/timetable/types.ts';
 
 export interface KonstanzFerryData {
   source: string;
   pdf: string;
-  periods: { from: string; until: string }[];
+  periods: { from: string | null; until: string }[];
   crossingMinutes: number;
   timetables: Record<'weekday' | 'weekend', Record<'staad' | 'meersburg', string[]>>;
+  specialDays?: ({ dates: string[] } & Record<'staad' | 'meersburg', string[]>)[];
 }
 
 export const FERRY_LINE = 'FKM';
@@ -71,9 +74,10 @@ export function addKonstanzFerry(pkg: TimetablePackage, data: KonstanzFerryData,
   for (let day = 0; day < dayCount; day++) {
     const ms = startMs + day * DAY_MS;
     const date = iso(ms);
-    if (!data.periods.some((period) => date >= period.from && date <= period.until)) continue;
+    const special = data.specialDays?.find((days) => days.dates.includes(date));
+    if (!special && !data.periods.some((period) => (period.from === null || date >= period.from) && date <= period.until)) continue;
     const weekday = new Date(ms).getUTCDay();
-    const table = weekday === 0 || weekday === 6 || isHoliday(ms) ? data.timetables.weekend : data.timetables.weekday;
+    const table = special ?? (weekday === 0 || weekday === 6 || isHoliday(ms) ? data.timetables.weekend : data.timetables.weekday);
     for (const from of ['staad', 'meersburg'] as const) {
       for (const time of table[from]) {
         const key = `${from} ${time}`;

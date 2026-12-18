@@ -113,10 +113,33 @@ test('public holidays take the weekend table', () => {
   assert.equal(first('2026-05-14'), 9 * 3600 + 300, 'Ascension Day');
 });
 
+test('a period with only an end runs until it; named days run their own table', () => {
+  const pkg = addKonstanzFerry(samplePackage(), {
+    ...ferry,
+    periods: [{ from: null, until: '2026-10-31' }],
+    specialDays: [{ dates: ['2026-10-29'], staad: ['07:05'], meersburg: ['07:35'] }],
+  });
+  const index = createSearchIndex(pkg);
+  const first = (date: string, from: string, to: string) =>
+    findItineraries(index, { from, to, date, afterSec: 0, limit: 1 }).find((it) => it.departureSec < 86400)?.departureSec;
+  const staad = FERRY_STOPS.staad.id, meersburg = FERRY_STOPS.meersburg.id;
+  assert.equal(first('2026-10-27', staad, meersburg), 6 * 3600, 'in force before its end');
+  assert.equal(first('2026-10-29', staad, meersburg), 7 * 3600 + 300, 'a named day takes its own table');
+  assert.equal(first('2026-10-29', meersburg, staad), 7 * 3600 + 35 * 60);
+  assert.equal(first('2026-11-02', staad, meersburg), undefined, 'after its end');
+});
+
 test('the scraped ferry timetable is complete and its landings are piers of the lake', () => {
   const data: KonstanzFerryData = JSON.parse(readFileSync(join(import.meta.dirname, '../../src/data/scraped/konstanz-ferry.json'), 'utf8'));
   assert.ok(data.periods.length > 0 && data.crossingMinutes > 0 && data.crossingMinutes < 60);
-  for (const period of data.periods) assert.ok(period.from <= period.until, `${period.from}..${period.until}`);
+  for (const period of data.periods) assert.ok(period.from === null || period.from <= period.until, `${period.from}..${period.until}`);
+  for (const days of data.specialDays ?? []) {
+    for (const date of days.dates) assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
+    for (const from of ['staad', 'meersburg'] as const) {
+      assert.ok(days[from].length >= 10, `${days.dates.join(' + ')} ${from}`);
+      for (const time of days[from]) assert.match(time, /^([01]\d|2[0-3]):[0-5]\d$/);
+    }
+  }
   for (const days of ['weekday', 'weekend'] as const) {
     for (const from of ['staad', 'meersburg'] as const) {
       const times = data.timetables[days][from];
