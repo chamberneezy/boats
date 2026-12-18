@@ -7,7 +7,7 @@ Do findsch alles zum Schiff fahre ufem Vierwaldstättersee und zum Fahrplan: wo 
 
 ## So fahred d Schiff
 
-Alli Kursschiff ufem Vierwaldstättersee, usser de Autofähri Beckenried–Gersau, fahrt eis Unternehme: d Schifffahrtsgesellschaft des Vierwaldstättersees (SGV). Iri Flotte sind föif historischi Raddampfer und 14 Motorschiff.
+Alli Kursschiff ufem Vierwaldstättersee, usser de Autofähri Beckenried–Gersau, fahrt eis Unternehme: d Schifffahrtsgesellschaft des Vierwaldstättersees (SGV). Ihri Flotte sind föif historischi Raddampfer und 14 Motorschiff.
 
 D Schiff fahred s ganz Johr, aber de Fahrplan wächslet mit de Johresziite. För 2026–27 gälted die Ziite:
 
@@ -56,7 +56,7 @@ Im Summer fahrt s erschte Schiff vo Lozärn uf Vitznau amene Wärchtig am 08:12,
 ## Klassischi Kombinatione
 
 - **Rigi:** D Rigi-Zahnradbahn fahrt öppe 50 m vom Steg z Vitznau ab. Vom Steg z Weggis sind s öppe 900 m bis zur Luftseilbahn uf Rigi Kaltbad.
-- **Pilatus, di Goldene Rundfahrt:** mit em Schiff vo Lozärn (Steg 2) uf Alpnachstad, mit de Zahnradbahn ufe Pilatus, denn mit de Gondelbahn und de Luftseilbahn abe uf Kriens und mit em Bus zrugg uf Lozärn, oder grad umgekehrt. De Pilatus biitet si vo Mai bis Oktober aa. D Zahnradbahn isch öppe 200 m vom Steg z Alpnachstad.
+- **Pilatus, di Goldene Rundfahrt:** mit em Schiff vo Lozärn (Steg 2) uf Alpnachstad, mit de Zahnradbahn ufe Pilatus, denn mit de Gondelbahn und de Luftseilbahn abe uf Kriens und mit em Bus zrugg uf Lozärn, oder grad umgekehrt. D Pilatus-Bahnen biited si vo Mai bis Oktober aa. D Zahnradbahn isch öppe 200 m vom Steg z Alpnachstad.
 - **Bürgenstock:** mit em Schiff vo Lozärn uf Kehrsiten-Bürgenstock, denn mit de Bürgenstock-Bahn ufe zum Bürgenstock Resort.
 - **Rütli:** D Matte, wo nach de Überlieferig d Eidgenosseschaft gründet worde isch, hed en eigete Steg. Schiff halted dört uf Fahrte vo Lozärn, Brunnen und Flüelen.
 
@@ -101,7 +101,7 @@ Mit emne Streckebillett chasch underwägs usstiige und wieder iistiige. Mit emne
 
 ## Sonderfahrte
 
-Näbem Fahrplan biitet d SGV Sonderfahrte aa, öppe mit Brunch, Fondue oder a Silväschter. Biispiel us de letschte Ziit sind s Fondue- und Raclette-Dampfschiff, de Brunch-Dampfer und d Silvester-Galafahrt. Lacus zeigt die Sonderfahrte mit Datum, Schiff und Ziite i de App.
+Näbem Fahrplan biitet d SGV Sonderfahrte aa, öppe mit Brunch, Fondue oder a Silväschter. Biispiel us de letschte Ziit sind de Fondue- und Raclette-Dampfer, de Brunch-Dampfer und d Silvester-Galafahrt. Lacus zeigt die Sonderfahrte mit Datum, Schiff und Ziite i de App.
 
 ![Es Chäsfondue, wie s uf de Fondue-Schiff serviert wird](photo:theme-fondue)
 
@@ -127,7 +127,7 @@ I de Lacus-App, wo gratis isch und kei Konto bruucht, chasch dini Stege au uf er
 ## Hüüfigi Froge
 
 **Chan i bi Lacus es Billett chaufe?**
-Nei. Lacus verchauft kei Billett und au süscht nüüt. Dis Billett chaufsch bi de SGV, de Schifffahrtsgsellschaft, i ihrem Onlineshop; Lacus verlinkt jedi Fahrt mit dem Shop, d Fahrt scho iitreit.
+Nei. Lacus verchauft kei Billett und au süscht nüüt. Dis Billett chaufsch bi de SGV, de Schifffahrtsgsellschaft, i ihrem Onlineshop; Lacus verlinkt jedi Fahrt mit dem Shop, wo d Fahrt scho iitreit isch.
 
 **Muess i e Schifffahrt ufem Vierwaldstättersee im Voruus bueche?**
 Nei. För di offene Deck bruuchsch kei Reservation, und Plätz chasch dört au ned reserviere. Dis Billett chasch ohni Zueschlag a Bord chaufe. Tisch i de Bordrestaurant chasch reserviere.

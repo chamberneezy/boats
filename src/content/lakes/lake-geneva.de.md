@@ -27,7 +27,7 @@ Die Seelinien bestehen aus drei Teilen. Im Osten verbinden Schiffe Lausanne-Ouch
 
 In Genf legen die meisten Schiffe am Steg Mont-Blanc am Quai du Mont-Blanc ab; einige legen am Steg Jardin-Anglais an der Promenade du Lac und am Steg Eaux-Vives ab. In Lausanne liegt der Steg in Ouchy, am Seeufer.
 
-Die Mouettes genevoises, die kleinen Boote im Genfer Hafen, sind ein eigenes Unternehmen. Sie fahren das ganze Jahr vier Linien, M1 bis M4, zwischen Molard, Pâquis, Eaux-Vives, Port Noir und De-Chateaubriand und gehören zum Genfer Tarifverbund unireso. Lacus enthält sie: Ihre Stege sind in derselben Suche wie die Schiffe der CGN.
+Die Mouettes genevoises, die kleinen Boote im Genfer Hafen, sind ein eigenes Unternehmen. Sie fahren das ganze Jahr vier Linien, M1 bis M4, zwischen Molard, Pâquis, Eaux-Vives, Port Noir und De-Chateaubriand und gehören zum Genfer Tarifverbund unireso. Lacus enthält sie: Die Stege der Mouettes sind in derselben Suche wie die Schiffe der CGN.
 
 ## Beliebte Fahrten
 

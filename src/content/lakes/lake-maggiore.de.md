@@ -108,4 +108,4 @@ Nicht auf der Linie 351 zwischen Locarno und Tenero, wo keine Velos befördert w
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

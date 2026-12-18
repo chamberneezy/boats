@@ -27,7 +27,7 @@ I battelli circolano tutto l'anno, ma in inverno solo la domenica. Per il 2026�
 | Inverno, solo la domenica | 26 ottobre – 6 dicembre 2026 e 28 febbraio – 9 aprile 2027 |
 | Pasqua | 26 – 29 marzo 2027 |
 | Primavera | 10 aprile – 30 aprile 2027 |
-| Estate | 1° maggio – 3 ottobre 2027 |
+| Estate | 1º maggio – 3 ottobre 2027 |
 | Autunno | 4 ottobre – 24 ottobre 2027 |
 
 Tra il 7 dicembre 2026 e il 27 febbraio 2027 non ci sono battelli di linea. A Soletta, a Morat e a Biel/Bienne ogni corsa finisce e tutti i passeggeri scendono dal battello, anche se proseguono con un altro battello della BSG.

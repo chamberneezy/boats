@@ -86,7 +86,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, l’exploitant des bateaux, en ligne ; Lacus relie chaque trajet à la page horaires et billets de la SNL.
+Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, la compagnie de navigation, en ligne ; Lacus relie chaque trajet à la page horaires et billets de la SNL.
 
 **Lacus affiche-t-il les bateaux pour Stresa et les îles Borromées ?**
 Non. Lacus couvre seulement les bateaux de la SNL dans la partie suisse du lac, plus Cannobio. Les bateaux de la partie italienne du lac, vers Stresa et les îles Borromées, sont exploités par Navigazione Laghi et ne figurent pas dans Lacus.

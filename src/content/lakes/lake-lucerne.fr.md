@@ -89,7 +89,7 @@ Sur tous les trajets réguliers de l’horaire de la SGV, ces billets et abonnem
 - Cartes journalières achetées avec l’abonnement demi-tarif, et cartes journalières Commune
 - Carte Junior, pour les enfants de 6 à 15 ans voyageant avec un parent
 
-L’abonnement demi-tarif et les pass Interrail et Eurail donnent 50 % de réduction. Les enfants de 6 à 16 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors.
+L’abonnement demi-tarif et les pass Interrail et Eurail donnent 50 % de réduction. Les enfants de 6 à 16 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors.
 
 La croisière panoramique sur le yacht Saphir fait exception : elle nécessite un billet spécial. L’AG et le Swiss Travel Pass y donnent droit à une réduction, et les cartes journalières des transports publics n’y sont pas valables. Les titres ci-dessus s’appliquent aux trajets réguliers de l’horaire, pas aux croisières spéciales.
 
@@ -136,7 +136,7 @@ Non. Il n’est pas nécessaire de réserver pour les ponts ouverts, et on ne pe
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex permettent de voyager gratuitement sur tous les trajets réguliers de l’horaire. La croisière panoramique du Saphir n’est pas comprise, mais le pass donne droit à une réduction.
 
 **Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
-L’AG permet de voyager gratuitement sur tous les trajets réguliers. L’abonnement demi-tarif donne 50 % de réduction.
+L’AG permet de voyager gratuitement sur tous les trajets réguliers. L’abonnement demi-tarif donne 50 % de réduction.
 
 **Les bateaux du lac des Quatre-Cantons circulent-ils en hiver ?**
 Oui. La SGV fait circuler des bateaux tous les jours de l’année, avec un horaire d’hiver réduit du 19 octobre 2026 au 16 avril 2027. Un jour de semaine en hiver, il y a 8 bateaux directs de Luzern à Vitznau et un pour Flüelen, et les bateaux d’hiver sont chauffés.

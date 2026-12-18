@@ -71,7 +71,7 @@ Tarifs 2027 (grille tarifaire de la SGZ) :
 - Carte journalière du lac de Zoug : CHF 49.00, ou CHF 24.50 en tarif réduit
 - Les enfants de moins de 6 ans voyagent gratuitement
 
-Pour un trajet simple entre deux débarcadères, vous pouvez acheter votre billet à bord au tarif du parcours ; l’équipage vend les billets après le départ. La SGZ vend aussi des billets en ligne. Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction sur les trajets réguliers et doivent réserver.
+Pour un trajet simple entre deux débarcadères, vous pouvez acheter votre billet à bord au tarif du parcours ; l’équipage vend les billets après le départ. La SGZ vend aussi des billets en ligne. Les groupes de 10 personnes ou plus bénéficient de 30 % de réduction sur les trajets réguliers et doivent réserver.
 
 Il n’y a pas de tarif réduit sur les croisières spéciales.
 

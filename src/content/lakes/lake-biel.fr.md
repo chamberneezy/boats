@@ -123,7 +123,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la BSG, l’exploitant des bateaux ; Lacus relie chaque trajet à la page d’horaire de la BSG sur son site.
+Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la BSG, la compagnie de navigation ; Lacus relie chaque trajet à la page d’horaire de la BSG sur son site.
 
 **Les bateaux du lac de Bienne circulent-ils en hiver ?**
 Seulement le dimanche. Du 26 octobre au 6 décembre 2026 et du 28 février au 9 avril 2027, deux bateaux partent chaque dimanche de Biel/Bienne pour Erlach et deux reviennent, avec arrêt à St. Petersinsel Nord. Il n’y a pas de bateaux réguliers du 7 décembre 2026 au 27 février 2027.

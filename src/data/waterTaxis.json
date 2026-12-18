@@ -59,7 +59,7 @@
         "fr": {
           "area": "Partout sur le lac, prise en charge à un débarcadère convenu",
           "hours": "Toute l’année",
-          "price": "Tarif par trajet sur la page de l’exploitant ; après la tombée de la nuit +20 %"
+          "price": "Tarif par trajet sur la page de l’opérateur ; après la tombée de la nuit +20 %"
         },
         "it": {
           "area": "Ovunque sul lago, salita a bordo a un approdo concordato",
@@ -242,7 +242,7 @@
           "price": "Pfäffikon–Ufenau und zurück CHF 9 pro Person; Rapperswil–Ufenau und zurück CHF 150 pro Fahrt"
         },
         "fr": {
-          "area": "De Pfäffikon ou Rapperswil à l’île d’Ufenau",
+          "area": "De Pfäffikon ou de Rapperswil à l’île d’Ufenau",
           "price": "Pfäffikon–Ufenau aller-retour CHF 9 par personne ; Rapperswil–Ufenau aller-retour CHF 150 par course"
         },
         "it": {

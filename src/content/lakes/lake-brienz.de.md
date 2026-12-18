@@ -111,7 +111,7 @@ Nicht mitten im Winter. Die Saison 2026 endet am 6. Dezember, und bis 26. März 
 Ja. Swiss Travel Pass und Swiss Travel Pass Flex gelten auf allen Kursschiffen, in der Klasse des Passes.
 
 **Gilt das GA oder das Halbtax auf dem Schiff?**
-Das GA gilt auf allen Kursschiffen für die Gratisfahrt, in seiner Klasse. Mit dem Halbtax gibt es 50 % Ermässigung.
+Mit dem GA fahren Sie auf allen Kursschiffen gratis, in seiner Klasse. Mit dem Halbtax gibt es 50 % Ermässigung.
 
 **Wie lange dauert die Schifffahrt von Interlaken nach Brienz?**
 Etwa 1 h 15 min ab Interlaken Ost, mit Halten an Stegen unterwegs. Im Sommerfahrplan 2026 fahren 5 direkte Schiffe pro Tag, dazu an Samstagabenden im Sommer ein weiteres. Im Herbst- und Winterfahrplan sind es 2.

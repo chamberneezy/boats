@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Bielersee: BSG-Schiffe von Biel zur St. Petersi
 ---
 # Bielersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Bielersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Bielersee, französisch Lac de Bienne, liegt an der Sprachgrenze zwischen der deutschen und der französischen Schweiz, mit Rebbergen am Nordufer und der St. Petersinsel. Seine Schiffe fahren auch auf der Aare nach Solothurn und durch die Kanäle nach Neuchâtel und Murten. Lacus bringt jede Anlegestelle und jedes Schiff des Sees in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Bielersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Bielersee, französisch Lac de Bienne, liegt an der Sprachgrenze zwischen der deutschen und der französischen Schweiz, mit Rebbergen am Nordufer und der St. Petersinsel. Seine Schiffe fahren auch auf der Aare nach Solothurn und durch die Kanäle nach Neuchâtel und Murten. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -148,4 +148,4 @@ Ja, wenn nicht zu viele Fahrgäste an Bord sind und genug Platz ist. Velos lasse
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

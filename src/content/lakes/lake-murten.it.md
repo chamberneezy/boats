@@ -65,7 +65,7 @@ La LNM ha sette battelli, tra cui il piroscafo Neuchâtel, l'unico piroscafo di 
 | Fribourg | 1995 |
 | Idée Suisse | 2002 |
 
-Il Fribourg e il Ville d'Yverdon hanno 560 posti ciascuno. Alcune corse hanno un ristorante a bordo, per cui si consiglia la prenotazione, e altre un bistrò.
+Il Fribourg e il Ville d'Yverdon hanno 560 posti ciascuno. Alcune corse hanno un ristorante a bordo, dove si consiglia di prenotare, e altre un bistrò.
 
 ## Biglietti e abbonamenti
 

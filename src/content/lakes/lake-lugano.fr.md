@@ -102,7 +102,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, l’exploitant des bateaux, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
+Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, la compagnie de navigation, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
 
 **Les bateaux du lac de Lugano circulent-ils en hiver ?**
 Pratiquement pas. L’horaire 2026 se termine le 8 novembre, et il n’y a ensuite plus de bateaux, au moins jusqu’au 12 décembre 2026, date à laquelle se termine l’horaire dont dispose Lacus. L’hiver dernier, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et les bateaux ont repris dès le 28 février 2026.

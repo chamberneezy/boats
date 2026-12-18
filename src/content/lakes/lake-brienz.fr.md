@@ -56,7 +56,7 @@ En été, le premier bateau d’Interlaken Ost à Brienz part à 09:07 et le der
 
 La flotte de BLS sur le lac de Brienz compte quatre bateaux : le vapeur à roues Lötschberg et les bateaux à moteur Brienz, Jungfrau et Interlaken.
 
-Le Lötschberg est un vapeur-salon de la Belle Époque construit en 1914 par Escher Wyss à Zurich, pour 800 passagers au maximum. Il a été mis en service en 1914, mais retiré du service après seulement neuf jours, au déclenchement de la Première Guerre mondiale. Sa restauration en 2000/01 a été distinguée en 2008 par le Special Award de l’ICOMOS. Il circule pendant les mois d’été. Dans le plan d’engagement des bateaux publié par BLS pour 2026, il effectuait deux allers-retours par jour du 23 mai au 27 septembre, tous les jours sauf le lundi et le mardi, au départ d’Interlaken Ost à 11:07 et 14:07 et de Brienz à 12:40 et 15:40, plus le bateau du samedi soir. BLS précise que le plan d’engagement peut changer à court terme.
+Le Lötschberg est un vapeur-salon de la Belle Époque construit en 1914 par Escher Wyss à Zurich, pour 800 passagers au maximum. Il a été mis en service en 1914, mais retiré du service après seulement neuf jours, au déclenchement de la Première Guerre mondiale. Sa restauration en 2000/01 a été distinguée en 2008 par le Special Award de l’ICOMOS. Il circule pendant les mois d’été. Dans le plan d’engagement des bateaux publié par BLS pour 2026, il effectuait deux allers-retours par jour du 23 mai au 27 septembre, tous les jours sauf le lundi et le mardi, au départ d’Interlaken Ost à 11:07 et 14:07 et de Brienz à 12:40 et 15:40, plus le bateau du samedi soir. BLS précise que le plan d’engagement peut changer à bref délai.
 
 Tous les bateaux de BLS, sauf l’Interlaken, le plus petit, sont accessibles en fauteuil roulant, avec un accès de plain-pied aux ponts extérieurs et aux restaurants de deuxième classe, et des toilettes accessibles.
 
@@ -72,7 +72,7 @@ Sur les bateaux réguliers de l’horaire de BLS, ces billets et abonnements per
 - Pass Eurail et Interrail, avec la date inscrite
 - Carte Junior et Carte Enfant accompagné, pour les enfants de moins de 16 ans voyageant avec le titulaire de la carte
 
-L’abonnement demi-tarif donne 50 % de réduction. Les enfants de 6 à 15 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors. Le Tell-Pass n’est pas valable. Avec un abonnement ou un billet de deuxième classe, la première classe nécessite un supplément, que vous pouvez acheter au débarcadère ou à bord.
+L’abonnement demi-tarif donne 50 % de réduction. Les enfants de 6 à 15 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors. Le Tell-Pass n’est pas valable. Avec un abonnement ou un billet de deuxième classe, la première classe nécessite un supplément, que vous pouvez acheter au débarcadère ou à bord.
 
 BLS vend deux cartes journalières en 2026. La carte journalière pour le seul lac de Brienz coûte CHF 75 en deuxième classe et CHF 112 en première classe, ou CHF 37.50 et CHF 56 avec l’abonnement demi-tarif. La carte journalière pour les deux lacs coûte CHF 83 et CHF 125, ou CHF 41.50 et CHF 62.50 avec l’abonnement demi-tarif, et comprend le train entre Interlaken Ost et Interlaken West et les bus d’Interlaken. Le jour de votre anniversaire, BLS vous offre une carte journalière de première classe sur présentation d’une carte d’identité ou d’un passeport.
 
@@ -111,7 +111,7 @@ Pas au cœur de l’hiver. La saison 2026 se termine le 6 décembre, et il n’y
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex sont valables sur tous les bateaux réguliers de l’horaire, dans la classe du pass.
 
 **Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
-L’AG permet de voyager gratuitement sur tous les bateaux réguliers, dans sa classe. L’abonnement demi-tarif donne 50 % de réduction.
+L’AG permet de voyager gratuitement sur tous les bateaux réguliers, dans sa classe. L’abonnement demi-tarif donne 50 % de réduction.
 
 **Combien de temps dure le trajet en bateau d’Interlaken à Brienz ?**
 Environ 1 h 15 min depuis Interlaken Ost, avec des arrêts à des débarcadères en route. L’horaire d’été 2026 compte 5 bateaux directs par jour, plus un le samedi soir en été. Dans l’horaire d’automne et d’hiver, il y en a 2.

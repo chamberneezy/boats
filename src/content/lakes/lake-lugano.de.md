@@ -3,11 +3,11 @@ description: Schifffahrt auf dem Luganersee: von Lugano nach Gandria, Morcote, P
 ---
 # Luganersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Luganersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Luganersee, italienisch Lago di Lugano oder Ceresio, windet sich zwischen der Schweiz und Italien. Seine Schiffe verbinden die Stadt Lugano mit Dörfern am Ufer wie Gandria und Morcote und mit italienischen Orten wie Porto Ceresio und Porlezza. Lacus bringt jede Anlegestelle und jedes Schiff im offiziellen Fahrplan in eine Suche, am Schweizer und am italienischen Ufer.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Luganersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Luganersee, italienisch Lago di Lugano oder Ceresio, windet sich zwischen der Schweiz und Italien. Seine Schiffe verbinden die Stadt Lugano mit Dörfern am Ufer wie Gandria und Morcote und mit italienischen Orten wie Porto Ceresio und Porlezza. Lacus vereint alle Anlegestellen und alle Schiffe aus dem offiziellen Fahrplan in einer einzigen Suche, am Schweizer und am italienischen Ufer.
 
 ## So funktioniert die Schifffahrt
 
-Die Kursschiffe auf dem Luganersee fährt ein Unternehmen: die Società Navigazione del Lago di Lugano (SNL), die Schifffahrtsgesellschaft des Luganersees. Sie fährt seit 1848 Schiffe auf dem See.
+Die Kursschiffe auf dem Luganersee betreibt ein einziges Unternehmen: die Società Navigazione del Lago di Lugano (SNL), die Schifffahrtsgesellschaft des Luganersees. Sie fährt seit 1848 Schiffe auf dem See.
 
 Die SNL teilt den See in zwei Becken, jedes mit eigenen Strecken ab Lugano:
 
@@ -102,7 +102,7 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der SNL, dem Schifffahrtsunternehmen, in ihrem Onlineshop; Lacus verlinkt jede Fahrt mit diesem Shop, in dem die Fahrt schon eingetragen ist.
+Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der SNL, dem Schifffahrtsunternehmen, in ihrem Onlineshop; Lacus verlinkt jede Fahrt mit diesem Shop, in dem die Fahrt bereits eingetragen ist.
 
 **Fahren die Schiffe auf dem Luganersee im Winter?**
 Kaum. Der Fahrplan 2026 endet am 8. November, und danach fahren mindestens bis zum 12. Dezember 2026, an dem der Fahrplan in Lacus endet, keine Schiffe. Im letzten Winter fuhren zwischen dem 14. Dezember 2025 und dem 6. Januar 2026 an Sonn- und Feiertagen einige Rundfahrten, und ab dem 28. Februar 2026 fuhren wieder Schiffe.
@@ -124,4 +124,4 @@ Ein Abendschiff von Lugano zu den Grotti im Nordbecken und zurück, von Donnerst
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

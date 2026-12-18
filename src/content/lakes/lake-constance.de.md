@@ -3,7 +3,7 @@ description: Bodensee-Fahrplan: Schiffe zwischen Konstanz, Mainau, Meersburg, Li
 ---
 # Bodensee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Bodensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Den Bodensee teilen sich die Schweiz, Deutschland und Österreich. Seine Kursschiffe verbinden Konstanz, Meersburg, die Insel Mainau, Lindau, Bregenz und das Schweizer Ufer von Kreuzlingen bis Rorschach. Lacus bringt die Kursschiffe des Sees und die Fähre Friedrichshafen–Romanshorn in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Bodensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Den Bodensee teilen sich die Schweiz, Deutschland und Österreich. Seine Kursschiffe verbinden Konstanz, Meersburg, die Insel Mainau, Lindau, Bregenz und das Schweizer Ufer von Kreuzlingen bis Rorschach. Lacus vereint die Kursschiffe des Sees und die Fähre Friedrichshafen–Romanshorn in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -137,4 +137,4 @@ Hunde fahren auf den Kursschiffen der BSB und der SBS und auf der Fähre gratis,
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

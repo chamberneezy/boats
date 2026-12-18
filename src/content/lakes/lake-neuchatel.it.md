@@ -71,7 +71,7 @@ La LNM ha sette battelli, tra cui il piroscafo Neuchâtel, l'unico piroscafo di 
 
 Il piroscafo Neuchâtel ha navigato fino al 1969 e poi è diventato un battello ristorante nel porto di Neuchâtel. L'associazione Trivapor lo ha comprato nel 2007 e lo ha restaurato; è tornato in acqua nel 2013 e dal 2014 lo gestisce la LNM. Ha 300 posti. Il Fribourg e il Ville d'Yverdon hanno 560 posti ciascuno.
 
-Alcune corse hanno un ristorante a bordo, per cui si consiglia la prenotazione, e altre un bistrò.
+Alcune corse hanno un ristorante a bordo, dove si consiglia di prenotare, e altre un bistrò.
 
 ## Biglietti e abbonamenti
 

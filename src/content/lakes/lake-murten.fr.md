@@ -109,7 +109,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la LNM, l’exploitant des bateaux, en ligne sur son site ; Lacus relie chaque trajet à ce site.
+Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la LNM, la compagnie de navigation, en ligne sur son site ; Lacus relie chaque trajet à ce site.
 
 **Les bateaux du lac de Morat circulent-ils en hiver ?**
 Non. En 2026, les bateaux réguliers circulent du 10 avril au 18 octobre : tous les jours du 19 juin au 27 septembre, et en dehors de cette période du vendredi au dimanche et les jours fériés.

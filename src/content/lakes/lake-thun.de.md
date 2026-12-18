@@ -114,7 +114,7 @@ Ja. Auf dem Thunersee fahren das ganze Jahr Schiffe. Im Winterfahrplan vom 15. N
 Ja. Swiss Travel Pass und Swiss Travel Pass Flex gelten auf allen Kursschiffen, in der Klasse des Passes.
 
 **Gilt das GA oder das Halbtax auf dem Schiff?**
-Das GA gilt auf allen Kursschiffen für die Gratisfahrt, in seiner Klasse. Mit dem Halbtax gibt es 50 % Ermässigung.
+Mit dem GA fahren Sie auf allen Kursschiffen gratis, in seiner Klasse. Mit dem Halbtax gibt es 50 % Ermässigung.
 
 **Wie lange dauert die Schifffahrt von Thun nach Interlaken?**
 Etwa 2 h 10 min von Thun nach Interlaken West, mit Halten an Stegen unterwegs. Im Sommerfahrplan 2026 fahren 6 direkte Schiffe pro Tag, im Winter eines.

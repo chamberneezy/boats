@@ -54,9 +54,9 @@ Les lignes N1, N2 et N4 suivent le même horaire de semaine en été et en hiver
 
 ## Combinaisons classiques
 
-- **Château de Chillon :** le château se trouve à environ 2 minutes à pied le long du lac depuis le débarcadère de Chillon. La CGN offre 15 % de réduction sur le billet d’entrée du château si vous le combinez avec un trajet en bateau.
+- **Château de Chillon :** le château se trouve à environ 2 minutes à pied le long du lac depuis le débarcadère de Chillon. La CGN offre 15 % de réduction sur le billet d’entrée du château si vous le combinez avec un trajet en bateau.
 - **Lavaux :** le Lavaux Express, un petit train touristique qui parcourt les vignes, part du débarcadère de Lutry.
-- **Chaplin’s World :** depuis le débarcadère de Vevey, comptez environ 7 minutes à pied jusqu’à l’arrêt de bus Vevey, Poste, puis prenez le bus 212 jusqu’à l’arrêt Chaplin. La CGN offre 20 % de réduction sur le billet d’entrée combiné avec un trajet en bateau.
+- **Chaplin’s World :** depuis le débarcadère de Vevey, comptez environ 7 minutes à pied jusqu’à l’arrêt de bus Vevey, Poste, puis prenez le bus 212 jusqu’à l’arrêt Chaplin. La CGN offre 20 % de réduction sur le billet d’entrée combiné avec un trajet en bateau.
 - **Musée Olympique :** à environ 10 minutes à pied le long du lac depuis le débarcadère de Lausanne-Ouchy.
 - **Jet d’eau :** à environ 10 minutes à pied le long du lac depuis le débarcadère du Jardin-Anglais.
 - **La rive française :** Evian, Thonon, Yvoire et Nernier sont en France. Pour entrer en France, les citoyens suisses et de l’UE ont besoin d’une carte d’identité ou d’un passeport valable, et les autres voyageurs peuvent aussi avoir besoin d’un visa.
@@ -88,7 +88,7 @@ Sur les bateaux de la CGN, ces billets et abonnements sont valables, sauf lors d
 - Cartes journalières émises par les communes suisses
 - Carte Junior et Carte Enfant accompagné, pour les enfants de 6 à 16 ans
 
-L’abonnement demi-tarif donne 50 % de réduction. Les enfants dès 6 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de tarif réduit pour les seniors ni pour les étudiants. Les abonnements régionaux de transports publics, comme Mobilis et unireso, ne sont pas valables sur les bateaux de la CGN.
+L’abonnement demi-tarif donne 50 % de réduction. Les enfants dès 6 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de tarif réduit pour les seniors ni pour les étudiants. Les abonnements régionaux de transports publics, comme Mobilis et unireso, ne sont pas valables sur les bateaux de la CGN.
 
 Vous pouvez acheter vos billets aux guichets de la CGN ou à bord, sans supplément. Les guichets de Lausanne-Ouchy et de Genève Mont-Blanc restent ouverts en hiver. Les billets sont aussi vendus en ligne, et des billets combinés train et bateau sont vendus dans les gares CFF. Un billet est valable une journée, jusqu’à 05:00 le lendemain matin : si vous manquez un bateau, vous pouvez donc prendre le suivant. L’achat en ligne ne réserve pas de place.
 
@@ -131,7 +131,7 @@ Non. Vous pouvez acheter votre billet à bord ou à un guichet, sans supplément
 Oui. La CGN accepte le Swiss Travel Pass sur tous ses trajets, sauf lors des événements.
 
 **Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
-L’AG est valable sur tous les trajets de la CGN, sauf lors des événements. L’abonnement demi-tarif donne 50 % de réduction.
+L’AG est valable sur tous les trajets de la CGN, sauf lors des événements. L’abonnement demi-tarif donne 50 % de réduction.
 
 **Les bateaux du lac Léman circulent-ils en hiver ?**
 Oui. Dans l’horaire d’hiver, à partir du 12 octobre 2026, les lignes N continuent de circuler : un jour de semaine en hiver, il y a 15 bateaux de Lausanne-Ouchy à Evian et 13 de Nyon à Yvoire. Les lignes touristiques, plus longues, ne circulent que le dimanche.

@@ -3,11 +3,11 @@ description: Schifffahrt auf dem Neuenburgersee: LNM-Strecken von Neuchâtel nac
 ---
 # Neuenburgersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Neuenburgersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer fahren und welche Billette und Pässe gelten. Der Neuenburgersee ist der grösste See, der ganz in der Schweiz liegt. Kanäle verbinden ihn mit dem Murtensee und dem Bielersee, darum bringt Sie ein Schiff von Neuchâtel auch nach Murten oder nach Biel/Bienne. Lacus bringt jede Anlegestelle und jedes Schiff dieses Netzes in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Neuenburgersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer fahren und welche Billette und Pässe gelten. Der Neuenburgersee ist der grösste See, der ganz in der Schweiz liegt. Kanäle verbinden ihn mit dem Murtensee und dem Bielersee, darum bringt Sie ein Schiff von Neuchâtel auch nach Murten oder nach Biel/Bienne. Lacus vereint alle Anlegestellen und alle Schiffe dieses Netzes in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
-Die Kursschiffe auf dem Neuenburgersee fährt die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM). Die LNM betreibt den Neuenburgersee und den Murtensee als ein Netz: Ihre Schiffe fahren durch den Broyekanal vom einen See in den anderen und durch den Zihlkanal (Canal de la Thielle) zum Bielersee. Darum zeigt Lacus für den Neuenburgersee und den Murtensee dieselben Stege und Fahrten.
+Die Kursschiffe auf dem Neuenburgersee fährt die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM). Die LNM betreibt den Neuenburgersee und den Murtensee als ein Netz; ihre Schiffe fahren durch den Broyekanal vom einen See in den anderen und durch den Zihlkanal (Canal de la Thielle) zum Bielersee. Darum zeigt Lacus für den Neuenburgersee und den Murtensee dieselben Stege und Fahrten.
 
 Die Schiffe fahren nur vom Frühling bis in den Herbst. Für 2026 gelten diese Perioden:
 
@@ -139,4 +139,4 @@ Die LNM empfiehlt für ihre Bordrestaurants eine Reservation und bittet Einzelre
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

@@ -57,7 +57,7 @@ En été, le premier bateau de Thun à Interlaken West part à 08:40 et le derni
 
 La flotte de BLS sur le lac de Thoune compte huit bateaux : le vapeur à roues Blümlisalp, le vapeur à hélice Spiez et les bateaux à moteur Berner Oberland, Stadt Thun, Bubenberg, Beatus, Schilthorn et Stockhorn.
 
-Le Blümlisalp est un vapeur-salon à deux ponts de la Belle Époque, construit en 1906 par Escher Wyss à Zurich, pour 750 passagers au maximum. Après deux décennies hors service, il a été restauré entre 1989 et 1992 grâce à des fonds récoltés dans toute la Suisse par la coopérative Vaporama, et il a retrouvé le lac le 22 mai 1992. Il circule pendant les mois d’été. Dans le plan d’engagement des bateaux publié par BLS pour 2026, il effectuait un aller-retour par jour entre Thun et Interlaken West du 9 mai au 11 octobre, au départ de Thun à 12:40 et d’Interlaken West à 15:10. BLS précise que le plan d’engagement peut changer à court terme.
+Le Blümlisalp est un vapeur-salon à deux ponts de la Belle Époque, construit en 1906 par Escher Wyss à Zurich, pour 750 passagers au maximum. Après deux décennies hors service, il a été restauré entre 1989 et 1992 grâce à des fonds récoltés dans toute la Suisse par la coopérative Vaporama, et il a retrouvé le lac le 22 mai 1992. Il circule pendant les mois d’été. Dans le plan d’engagement des bateaux publié par BLS pour 2026, il effectuait un aller-retour par jour entre Thun et Interlaken West du 9 mai au 11 octobre, au départ de Thun à 12:40 et d’Interlaken West à 15:10. BLS précise que le plan d’engagement peut changer à bref délai.
 
 Le Spiez, construit en 1901, est le plus ancien bateau à vapeur de la flotte. Il n’assure pas de trajets de l’horaire et est actuellement hors service.
 
@@ -75,7 +75,7 @@ Sur les bateaux réguliers de l’horaire de BLS, ces billets et abonnements per
 - Pass Eurail et Interrail, avec la date inscrite
 - Carte Junior et Carte Enfant accompagné, pour les enfants de moins de 16 ans voyageant avec le titulaire de la carte
 
-L’abonnement demi-tarif donne 50 % de réduction. Les enfants de 6 à 15 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors. Le Tell-Pass n’est pas valable. Avec un abonnement ou un billet de deuxième classe, la première classe nécessite un supplément, que vous pouvez acheter au débarcadère ou à bord.
+L’abonnement demi-tarif donne 50 % de réduction. Les enfants de 6 à 15 ans paient demi-tarif, et les enfants de moins de 6 ans voyagent gratuitement. Il n’y a pas de réduction pour les seniors. Le Tell-Pass n’est pas valable. Avec un abonnement ou un billet de deuxième classe, la première classe nécessite un supplément, que vous pouvez acheter au débarcadère ou à bord.
 
 La carte journalière de BLS pour les deux lacs coûte en 2026 CHF 83 en deuxième classe et CHF 125 en première classe, ou CHF 41.50 et CHF 62.50 avec l’abonnement demi-tarif. Elle comprend le train entre Interlaken West et Interlaken Ost et les bus d’Interlaken. Le jour de votre anniversaire, BLS vous offre une carte journalière de première classe sur présentation d’une carte d’identité ou d’un passeport.
 
@@ -114,7 +114,7 @@ Oui. Les bateaux circulent toute l’année sur le lac de Thoune. Dans l’horai
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex sont valables sur tous les bateaux réguliers de l’horaire, dans la classe du pass.
 
 **Le bateau est-il compris dans l’abonnement général ou l’abonnement demi-tarif ?**
-L’AG permet de voyager gratuitement sur tous les bateaux réguliers, dans sa classe. L’abonnement demi-tarif donne 50 % de réduction.
+L’AG permet de voyager gratuitement sur tous les bateaux réguliers, dans sa classe. L’abonnement demi-tarif donne 50 % de réduction.
 
 **Combien de temps dure le trajet en bateau de Thoune à Interlaken ?**
 Environ 2 h 10 min de Thun à Interlaken West, avec des arrêts à des débarcadères en route. L’horaire d’été 2026 compte 6 bateaux directs par jour. En hiver, il y en a un.

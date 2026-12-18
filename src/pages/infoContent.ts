@@ -166,7 +166,7 @@ const HELP_DE: HelpContent = {
   intro: 'Eine Schifffahrt auf einem Schweizer See finden, was die Zeiten und Zeichen bedeuten und wo es die Billette gibt.',
   pageTitle: 'Hilfe: So funktioniert Lacus — Lacus',
   description:
-    'So finden Sie mit Lacus eine Schifffahrt auf einem Schweizer See: Umsteigen zwischen Schiffen, Schweizer Zeit, Stegnummern, Fahrpläne, Billette und Abonnemente, Hinweise, Wassertaxis und Sonderfahrten.',
+    'So finden Sie mit Lacus eine Schifffahrt auf einem Schweizer See: Umsteigen zwischen Schiffen, Schweizer Zeit, Stegnummern, Fahrpläne, Billette und Pässe, Hinweise, Wassertaxis und Sonderfahrten.',
   sections: [
     {
       title: 'Eine Fahrt finden',
@@ -235,7 +235,7 @@ const HELP_DE: HelpContent = {
         },
         {
           q: 'Gelten GA, Halbtax und Swiss Travel Pass auf den Schiffen?',
-          a: 'Auf den meisten Kursschiffen der Seen gelten das GA und der Swiss Travel Pass, und mit dem Halbtax fahren Sie zum halben Preis. Sonderfahrten werden meist separat verkauft; die Einzelheiten stehen im Shop des jeweiligen Anbieters, und der Reiseführer jedes Sees nennt die gültigen Abonnemente.',
+          a: 'Auf den meisten Kursschiffen der Seen gelten das GA und der Swiss Travel Pass, und mit dem Halbtax fahren Sie zum halben Preis. Sonderfahrten werden meist separat verkauft; die Einzelheiten stehen im Shop des jeweiligen Anbieters, und der Reiseführer jedes Sees nennt die gültigen Pässe.',
         },
       ],
     },
@@ -314,7 +314,7 @@ const HELP_FR: HelpContent = frenchSpaces({
         },
         {
           q: 'Pourquoi un trajet de l’horaire imprimé n’apparaît-il pas ?',
-          a: 'Quand un opérateur supprime des trajets, par exemple parce que le niveau du lac est trop bas, Lacus les retire les jours où ils ne circulent pas. Un avis sur la recherche et le guide du lac indique ce qui a changé, avec un lien vers l’annonce de l’opérateur.',
+          a: 'Quand un opérateur supprime des trajets, par exemple parce que le niveau du lac est trop bas, Lacus les retire les jours où ils ne circulent pas. Un avis, dans la recherche et dans le guide du lac, indique ce qui a changé, avec un lien vers l’annonce de l’opérateur.',
         },
         {
           q: 'Que signifie le point de couleur à côté d’un trajet ?',
@@ -344,7 +344,7 @@ const HELP_FR: HelpContent = frenchSpaces({
       questions: [
         {
           q: 'Où sont les croisières spéciales ?',
-          a: 'Les croisières fondue, brunch, pleine lune et feux d’artifice, avec les noms, dates et prix des opérateurs, sont dans l’app Lacus pour iPhone et Android. Le site affiche les prochaines sur la recherche et le guide du lac, lorsque le lac en propose.',
+          a: 'Les croisières fondue, brunch, pleine lune et feux d’artifice, avec les noms, dates et prix des opérateurs, sont dans l’app Lacus pour iPhone et Android. Le site affiche les prochaines dans la recherche et dans le guide du lac, lorsque le lac en propose.',
         },
         {
           q: 'Puis-je prendre un bateau quand aucun bateau régulier ne circule ?',
@@ -389,7 +389,7 @@ const HELP_IT: HelpContent = {
         },
         {
           q: 'Sono a un approdo e non so dove vanno i battelli. Cosa faccio?',
-          a: 'Apri il menu e scrivi il nome dell’approdo nel campo di ricerca. Si apre la ricerca del lago con il tuo approdo come partenza, con tutti gli approdi che i battelli raggiungono da lì.',
+          a: 'Apri il menu e scrivi il nome dell’approdo nel campo di ricerca. Si apre la ricerca del lago con il tuo approdo come partenza e l’elenco di tutti gli approdi che i battelli raggiungono da lì.',
         },
         {
           q: 'In quale fuso orario sono gli orari?',
@@ -598,9 +598,9 @@ const ABOUT_FR: AboutContent = frenchSpaces({
     },
   ],
   notTitle: 'Ce que Lacus n’est pas',
-  not: 'Lacus n’est pas une compagnie de navigation et ne vend rien. Les billets s’achètent auprès de l’opérateur qui exploite les bateaux de chaque lac ; chaque trajet renvoie à sa propre boutique. Quand la météo ou le niveau de l’eau modifie l’horaire à court terme, c’est la page de l’opérateur qui fait foi. Plus de détails dans l’{help|aide}.',
+  not: 'Lacus n’est pas une compagnie de navigation et ne vend rien. Les billets s’achètent auprès de l’opérateur qui exploite les bateaux de chaque lac ; chaque trajet renvoie à la boutique de l’opérateur. Quand la météo ou le niveau de l’eau modifie l’horaire à bref délai, c’est la page de l’opérateur qui fait foi. Plus de détails dans l’{help|aide}.',
   creditsTitle: 'Crédits photo',
-  creditsIntro: 'Les photos proviennent de contributeurs de Wikimedia Commons, sous les licences indiquées ; redimensionnées et recadrées.',
+  creditsIntro: 'Les photos proviennent de contributeurs de Wikimedia Commons, sous les licences indiquées ; elles ont été redimensionnées et recadrées.',
   cruisesLabel: 'Croisières',
   by: 'par',
 } as AboutContent & Texts);
@@ -615,7 +615,7 @@ const ABOUT_IT: AboutContent = {
   whatTitle: 'Cos’è Lacus',
   what: [
     `Lacus riunisce gli orari dei battelli di dodici laghi svizzeri: ${lakeList('it')}. Sono circa 240 approdi e tutti i battelli pubblici che li servono, dai piroscafi a ruote alle navette portuali e ai traghetti per auto. Scegli due approdi e una data, e Lacus trova le corse tra i due, dirette o con cambi.`,
-    'Questo sito offre la ricerca delle corse, le partenze dall’approdo principale di ogni lago e una {guides|guida di ogni lago}, in inglese, tedesco, francese e italiano. Le app Lacus per iPhone e Android, in arrivo a breve, sono gratis e senza account; aggiungono una mappa 3D di ogni lago su cui scegliere gli approdi, e le crociere speciali di tutti i laghi.',
+    'Questo sito offre la ricerca delle corse, le partenze dall’approdo principale di ogni lago e una {guides|guida per ogni lago}, in inglese, tedesco, francese e italiano. Le app Lacus per iPhone e Android, in arrivo a breve, sono gratis e senza account; aggiungono una mappa 3D di ogni lago su cui scegliere gli approdi, e le crociere speciali di tutti i laghi.',
   ],
   dataTitle: 'Da dove vengono i dati',
   data: [

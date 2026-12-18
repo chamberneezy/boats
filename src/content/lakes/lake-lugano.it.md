@@ -22,14 +22,14 @@ I battelli non circolano tutto l'anno. Per il 2026 i periodi sono:
 |---|---|
 | Stagione principale | 29 marzo – 18 ottobre 2026 |
 | Alta stagione, al suo interno | 28 maggio – 30 agosto 2026 |
-| Autunno | 19 ottobre – 1° novembre 2026 |
+| Autunno | 19 ottobre – 1º novembre 2026 |
 | Tardo autunno | 2 – 8 novembre 2026 |
 
 Dopo l'8 novembre 2026 non ci sono battelli nell'orario di cui dispone Lacus, che arriva fino al 12 dicembre 2026. Nell'inverno 2025–26 ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e il 28 febbraio 2026 è entrato in vigore un orario ridotto.
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (inverno, quando non circola nessun battello). I numeri sono battelli al giorno in una direzione, e al ritorno sono simili. Molti battelli fermano a più approdi lungo il percorso, per questo alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (inverno, quando non circola nessun battello). I numeri sono battelli al giorno in una direzione, e al ritorno sono simili. Molti battelli fermano a più approdi lungo il percorso, per questo alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ La SNL vende i biglietti online nel suo negozio e nelle sue biglietterie di Luga
 
 L'abbonamento generale (AG) è accettato solo in parte sul lago di Lugano: le FFS lo elencano tra i laghi dove l'AG dà uno sconto invece del viaggio gratuito su alcune corse. Secondo Svizzera Turismo, la linea Lugano–Gandria–Lugano è interamente coperta dallo Swiss Travel Pass, dallo Swiss Travel Pass Flex e dall'AG. Per le corse verso l'Italia, verifica la tariffa nel negozio online della SNL prima di partire.
 
-Oltre all'orario, la SNL organizza eventi a bordo, come cene a tema a San Silvestro e il 1° agosto, la festa nazionale svizzera.
+Oltre all'orario, la SNL organizza eventi a bordo, come cene a tema a San Silvestro e il 1º agosto, la festa nazionale svizzera.
 
 [[search]]
 
@@ -113,7 +113,7 @@ Da circa 30 a 50 minuti, a seconda delle fermate. La maggior parte dei battelli 
 **Quanto dura la corsa in battello da Lugano a Morcote?**
 Da circa 50 minuti a 1 ora, con fermate lungo il percorso come Paradiso, Campione e Melide Swissminiatur. In un giorno feriale d'estate ci sono 6 battelli diretti.
 
-**Il battello sul lago di Lugano è compreso nello Swiss Travel Pass?**
+**Il battello sul lago di Lugano è incluso nello Swiss Travel Pass?**
 Sulla linea Lugano–Gandria–Lugano sì, secondo Svizzera Turismo. L'AG è accettato solo in parte sul lago di Lugano, con uno sconto invece del viaggio gratuito su alcune corse.
 
 **In quali giorni i battelli vanno a Porlezza e a Ponte Tresa?**

@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Murtensee: die Rundfahrt ab Murten, Schiffe dur
 ---
 # Murtensee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Murtensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer fahren und welche Billette und Pässe gelten. Der Murtensee, französisch Lac de Morat, ist der kleinste der drei Seen am Fuss des Juras, und der Broyekanal verbindet ihn mit dem Neuenburgersee. Seine Schiffe fahren vom Städtchen Murten mit seiner Ringmauer rund um den See und durch den Kanal nach Neuchâtel. Lacus bringt jede Anlegestelle und jedes Schiff dieses Netzes in eine Suche, aus dem offiziellen Fahrplan.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Murtensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer fahren und welche Billette und Pässe gelten. Der Murtensee, französisch Lac de Morat, ist der kleinste der drei Seen am Fuss des Juras, und der Broyekanal verbindet ihn mit dem Neuenburgersee. Seine Schiffe fahren vom Städtchen Murten mit seiner Ringmauer rund um den See und durch den Kanal nach Neuchâtel. Lacus vereint alle Anlegestellen und alle Schiffe dieses Netzes in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -131,4 +131,4 @@ Ja, wenn Platz ist; eine Pflicht zur Mitnahme von Velos gibt es nicht. Ihr Velo 
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.

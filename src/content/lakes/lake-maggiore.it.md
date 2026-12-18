@@ -20,7 +20,7 @@ L'orario della linea 351 cambia tre volte all'anno. Per il 2025–26 i periodi s
 | Estate (con Tenero) | 29 marzo – 18 ottobre 2026 |
 | Autunno e inverno | 19 ottobre – 12 dicembre 2026 |
 
-La linea turistica ha orari propri più ridotti alla fine della stagione: uno dal 19 ottobre al 1° novembre 2026 e uno dal 2 all'8 novembre 2026, con tre battelli al giorno da Locarno a Brissago.
+La linea turistica ha orari propri più ridotti alla fine della stagione: uno dal 19 ottobre al 1º novembre 2026 e uno dal 2 all'8 novembre 2026, con tre battelli al giorno da Locarno a Brissago.
 
 Il martedì e la domenica, dal 29 marzo all'8 novembre 2026, alcuni battelli proseguono da Brissago oltre il confine fino a Cannobio, in Italia.
 
@@ -28,7 +28,7 @@ La compagnia italiana Navigazione Laghi gestisce i battelli nella parte italiana
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). I numeri sono battelli al giorno in una direzione, e al ritorno sono simili. Molti battelli fermano a più approdi lungo il percorso, per questo alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (orario estivo) e mercoledì 18 novembre 2026 (orario invernale). I numeri sono battelli al giorno in una direzione, e al ritorno sono simili. Molti battelli fermano a più approdi lungo il percorso, per questo alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|

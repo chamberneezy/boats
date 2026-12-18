@@ -33,7 +33,7 @@ Altri due servizi sul lago sono nella stessa ricerca. Il traghetto per auto tra 
 
 ## Corse più richieste
 
-La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (alta stagione) e mercoledì 18 novembre 2026 (inverno). I numeri sono battelli al giorno in una direzione, e al ritorno sono simili. Molti battelli fermano a più approdi lungo il percorso, per questo alcune corse durano più del battello più veloce.
+La tabella mostra i battelli diretti in due normali giorni feriali: mercoledì 15 luglio 2026 (alta stagione) e mercoledì 18 novembre 2026 (inverno). I numeri sono battelli al giorno in una direzione, e al ritorno sono simili. Molti battelli fermano a più approdi lungo il percorso, per questo alcune corse durano più di quella del battello più veloce.
 
 | Da | A | Battello diretto più veloce | Durata per la maggior parte dei battelli | Battelli al giorno, estate | Battelli al giorno, inverno |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@ L'ultima riga è il traghetto, che parte da Romanshorn ogni ora dalle 05:22 alle
 
 ## I battelli
 
-L'orario stampato della VSU elenca le navi di BSB, Vorarlberg Lines e SBS. Tra quelle della BSB ci sono la Stuttgart, la München e la Überlingen, ciascuna per circa 1000 passeggeri, e la Graf Zeppelin, che ha un ascensore tra i ponti. La Vorarlberg Lines fa navigare la Sonnenkönigin, la Vorarlberg e la Austria, la sua nave più grande, per 1200 passeggeri. Tra le navi della SBS ci sono la St. Gallen, la Thurgau e la Zürich, che hanno una cucina di bordo e navigano tra Meersburg, Kreuzlingen, Romanshorn, Rorschach e Lindau. La SBS possiede anche i traghetti Romanshorn ed Euregia.
+L'orario stampato della VSU elenca le navi di BSB, Vorarlberg Lines e SBS. Tra quelle della BSB ci sono la Stuttgart, la München e l'Überlingen, ciascuna per circa 1000 passeggeri, e la Graf Zeppelin, che ha un ascensore tra i ponti. La Vorarlberg Lines fa navigare la Sonnenkönigin, la Vorarlberg e l'Austria, la sua nave più grande, per 1200 passeggeri. Tra le navi della SBS ci sono la St. Gallen, la Thurgau e la Zürich, che hanno una cucina di bordo e navigano tra Meersburg, Kreuzlingen, Romanshorn, Rorschach e Lindau. La SBS possiede anche i traghetti Romanshorn ed Euregia.
 
 I battelli di linea sono motonavi. La BSB ha sostituito i suoi ultimi piroscafi con motonavi nel 1967. Il piroscafo a ruote Hohentwiel, varato a Friedrichshafen l'11 gennaio 1913, è l'unico sul lago. È gestito a parte dalla Historische Schifffahrt Bodensee, con sede a Hard in Austria, per le sue gite, non nell'orario di linea.
 
@@ -117,7 +117,7 @@ No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla compagnia 
 **Devo prenotare in anticipo una corsa in battello sul lago di Costanza?**
 No. Puoi comprare il biglietto a bordo o all'approdo. Sui battelli di linea di solito i posti non si prenotano. I gruppi di 10 o più persone dovrebbero annunciarsi in anticipo.
 
-**Il battello è compreso nell'abbonamento generale (AG) o nell'abbonamento metà-prezzo?**
+**Il battello è incluso nell'abbonamento generale (AG) o nell'abbonamento metà-prezzo?**
 In parte. Secondo la SBS, l'AG dà diritto al viaggio gratuito sulla sponda svizzera fino a Kreuzlingen e sul traghetto Friedrichshafen–Romanshorn, e al 50% di sconto sulle corse verso Mainau, Meersburg, Lindau e Bregenz. L'abbonamento metà-prezzo dà il 50% di sconto sui battelli della SBS e sul traghetto.
 
 **I battelli sul lago di Costanza circolano in inverno?**

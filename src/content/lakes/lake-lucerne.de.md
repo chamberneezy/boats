@@ -56,7 +56,7 @@ Im Sommer fährt das erste Schiff von Luzern nach Vitznau an einem Wochentag um 
 ## Klassische Kombinationen
 
 - **Rigi:** Die Rigi-Zahnradbahn fährt etwa 50 m vom Steg in Vitznau ab. Vom Steg in Weggis sind es etwa 900 m zur Luftseilbahn nach Rigi Kaltbad.
-- **Pilatus, die Goldene Rundfahrt:** mit dem Schiff von Luzern (Steg 2) nach Alpnachstad, mit der Zahnradbahn auf den Pilatus, dann mit Gondelbahn und Luftseilbahn hinunter nach Kriens und mit dem Bus zurück nach Luzern, oder in umgekehrter Richtung. Die Pilatus-Bahnen bieten sie von Mai bis Oktober an. Die Zahnradbahn liegt etwa 200 m vom Steg in Alpnachstad.
+- **Pilatus, die Goldene Rundfahrt:** mit dem Schiff von Luzern (Steg 2) nach Alpnachstad, mit der Zahnradbahn auf den Pilatus, dann mit Gondelbahn und Luftseilbahn hinunter nach Kriens und mit dem Bus zurück nach Luzern, oder in umgekehrter Richtung. Die Pilatus-Bahnen bieten sie von Mai bis Oktober an. Die Zahnradbahn liegt etwa 200 m vom Steg in Alpnachstad entfernt.
 - **Bürgenstock:** mit dem Schiff von Luzern nach Kehrsiten-Bürgenstock, dann mit der Bürgenstock-Bahn hinauf zum Bürgenstock Resort.
 - **Rütli:** Die Wiese, auf der der Überlieferung nach die Eidgenossenschaft gegründet wurde, hat einen eigenen Steg. Schiffe halten dort auf Fahrten von Luzern, Brunnen und Flüelen.
 
@@ -133,10 +133,10 @@ Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Si
 Nein. Für die offenen Decks brauchen Sie keine Reservation, und Plätze lassen sich dort nicht reservieren. Ihr Billett können Sie ohne Zuschlag an Bord kaufen. Tische in den Bordrestaurants lassen sich reservieren.
 
 **Ist das Schiff auf dem Vierwaldstättersee im Swiss Travel Pass inbegriffen?**
-Ja. Swiss Travel Pass und Swiss Travel Pass Flex gelten auf allen regulären Kursen für die Gratisfahrt. Die Panoramafahrt mit der Saphir ist nicht inbegriffen, der Pass gibt darauf aber eine Ermässigung.
+Ja. Mit dem Swiss Travel Pass und dem Swiss Travel Pass Flex fahren Sie auf allen regulären Kursen gratis. Die Panoramafahrt mit der Saphir ist nicht inbegriffen, der Pass gibt darauf aber eine Ermässigung.
 
 **Gilt das GA oder das Halbtax auf dem Schiff?**
-Das GA gilt auf allen regulären Kursen für die Gratisfahrt. Mit dem Halbtax fahren Sie zum halben Preis.
+Mit dem GA fahren Sie auf allen regulären Kursen gratis. Mit dem Halbtax fahren Sie zum halben Preis.
 
 **Fahren die Schiffe auf dem Vierwaldstättersee im Winter?**
 Ja. Die SGV fährt an jedem Tag des Jahres, mit einem kleineren Winterfahrplan vom 19. Oktober 2026 bis 16. April 2027. An einem Wochentag im Winter fahren 8 direkte Schiffe von Luzern nach Vitznau und eines nach Flüelen, und die Winterschiffe sind geheizt.
