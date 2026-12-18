@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-17T11:53:41.599Z",
+   "fetchedAt": "2026-12-18T11:35:03.333Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1657,7 +1657,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-17T11:53:45.822Z",
+   "fetchedAt": "2026-12-18T11:35:06.827Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1798,7 +1798,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-17T11:54:18.949Z",
+   "fetchedAt": "2026-12-18T11:35:40.555Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -1828,7 +1828,7 @@
      "id": "sgz:1st-august-brunch",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/1st-august-brunch/",
      "title": {
-      "en": "1st August brunch"
+      "en": "1 August brunch"
      },
      "price": {
       "amount": 53.5,
@@ -4664,7 +4664,7 @@
      "id": "sgz:brunch-buffet-low-season",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/brunch-buffet-low-season/",
      "title": {
-      "en": "Brunch buffet (low season)"
+      "en": "Brunch buffet during the winter season"
      },
      "price": {
       "amount": 53.5,
@@ -4742,34 +4742,6 @@
        "to": "Zug Schützenmatt",
        "arrive": "16:30",
        "booking": "https://reservation.zvb.ch/buchung/638/22452?lang=en"
-      }
-     ]
-    },
-    {
-     "id": "sgz:captains-dinner-en",
-     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/captains-dinner-en/",
-     "title": {
-      "en": "Captain’s Dinner"
-     },
-     "description": {
-      "en": "Whilst you’re enjoying a delicious dinner, a murder mystery unfolds right before your eyes. At the end, you can play an active part in trying to work out who the murderer was."
-     },
-     "departures": [
-      {
-       "date": "2027-04-30",
-       "from": "Zug Schützenmatt",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "22:10",
-       "booking": "https://reservation.zvb.ch/buchung/623/22427?lang=en"
-      },
-      {
-       "date": "2027-11-18",
-       "from": "Zug Schützenmatt",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "22:10",
-       "booking": "https://reservation.zvb.ch/buchung/623/22428?lang=en"
       }
      ]
     },
@@ -6716,27 +6688,6 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "20:50",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/614/22406/49?lang=en"
-      }
-     ]
-    },
-    {
-     "id": "sgz:fondue-chinoise-en",
-     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/fondue-chinoise-en/",
-     "title": {
-      "en": "Fondue Chinoise"
-     },
-     "price": {
-      "amount": 59,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-17",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "https://reservation.zvb.ch/buchung/569/20179?lang=en"
       }
      ]
     },
@@ -10566,6 +10517,23 @@
      ]
     },
     {
+     "id": "sgz:music-cruise-with-hess-rusch-and-hegner",
+     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/music-cruise-with-hess-rusch-and-hegner/",
+     "title": {
+      "en": "Music cruise with Hess-Rusch-Hegner"
+     },
+     "departures": [
+      {
+       "date": "2027-07-24",
+       "from": "Zug Bahnhofsteg",
+       "depart": "20:00",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "22:30",
+       "booking": "https://reservation.zvb.ch/buchung/648/22471?lang=en"
+      }
+     ]
+    },
+    {
      "id": "sgz:new-years-eve-cruise",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/new-years-eve-cruise/",
      "title": {
@@ -13405,7 +13373,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-17T11:55:38.691Z",
+   "fetchedAt": "2026-12-18T11:36:37.117Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -15931,7 +15899,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-17T11:56:41.917Z",
+   "fetchedAt": "2026-12-18T11:37:35.105Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
