@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-18T11:35:03.333Z",
+   "fetchedAt": "2026-12-19T10:59:05.880Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1657,7 +1657,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-18T11:35:06.827Z",
+   "fetchedAt": "2026-12-19T10:59:10.152Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1798,7 +1798,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-18T11:35:40.555Z",
+   "fetchedAt": "2026-12-19T10:59:41.392Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -9206,28 +9206,6 @@
      ]
     },
     {
-     "id": "sgz:lightboat",
-     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/lightboat/",
-     "title": {
-      "en": "Lightboat"
-     },
-     "price": {
-      "amount": 36,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-18",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:00",
-       "to": "Zug Schützenmatt",
-       "arrive": "21:30",
-       "booking": "javascript:void(0);",
-       "soldOut": true
-      }
-     ]
-    },
-    {
      "id": "sgz:mafia-dinner",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/mafia-dinner/",
      "title": {
@@ -13373,7 +13351,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-18T11:36:37.117Z",
+   "fetchedAt": "2026-12-19T11:00:43.225Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14492,39 +14470,6 @@
      },
      "departures": [
       {
-       "date": "2026-12-18",
-       "from": "Lindau",
-       "depart": "18:50",
-       "to": "Bregenz",
-       "arrive": "22:40",
-       "stops": [
-        {
-         "pier": "Lindau",
-         "time": "18:50"
-        },
-        {
-         "pier": "Lindau",
-         "time": "19:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "19:35"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "19:50"
-        },
-        {
-         "pier": "Lindau",
-         "time": "22:05"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "22:40"
-        }
-       ]
-      },
-      {
        "date": "2027-01-09",
        "from": "Lindau",
        "depart": "18:50",
@@ -15307,7 +15252,8 @@
          "pier": "Bregenz",
          "time": "01:30"
         }
-       ]
+       ],
+       "soldOut": true
       }
      ]
     },
@@ -15899,7 +15845,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-18T11:37:35.105Z",
+   "fetchedAt": "2026-12-19T11:01:46.816Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -16032,39 +15978,6 @@
       ]
      },
      "departures": []
-    },
-    {
-     "id": "sgv:chinoise-steamboat",
-     "url": "https://webshop.lakelucerne.ch/en/stories/chinoise-steamboat",
-     "title": {
-      "en": "Fondue Chinoise Steamboat"
-     },
-     "description": {
-      "en": "Fondue chinoise steamboat cruise on Lake Lucerne. Enjoy cooking together on a historic steamboat and experience a cosy winter evening on the lake. Book now."
-     },
-     "price": {
-      "amount": 107,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-18",
-       "from": "Luzern",
-       "depart": "19:20",
-       "to": "Luzern",
-       "arrive": "21:45",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:20"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:45"
-        }
-       ]
-      }
-     ]
     },
     {
      "id": "sgv:christmas-cruise",
@@ -16428,39 +16341,6 @@
         {
          "pier": "Luzern",
          "time": "00:25"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sgv:mothers-day",
-     "url": "https://webshop.lakelucerne.ch/en/stories/mothers-day",
-     "title": {
-      "en": "Mother's Day on Lake Lucerne"
-     },
-     "description": {
-      "en": "Celebrate Mother's Day on Lake Lucerne with a scenic cruise and a delicious 3-course menu. A memorable experience from Lucerne."
-     },
-     "price": {
-      "amount": 112,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-05-09",
-       "from": "Luzern",
-       "depart": "11:30",
-       "to": "Luzern",
-       "arrive": "14:30",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "11:30"
-        },
-        {
-         "pier": "Luzern",
-         "time": "14:30"
         }
        ]
       }
