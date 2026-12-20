@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-19T10:59:05.880Z",
+   "fetchedAt": "2026-12-20T11:05:19.572Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1657,7 +1657,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-19T10:59:10.152Z",
+   "fetchedAt": "2026-12-20T11:05:23.829Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1798,7 +1798,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-19T10:59:41.392Z",
+   "fetchedAt": "2026-12-20T11:05:56.957Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -13351,7 +13351,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-19T11:00:43.225Z",
+   "fetchedAt": "2026-12-20T11:07:03.573Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -14143,63 +14143,6 @@
         {
          "pier": "Bregenz",
          "time": "12:45"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "vlines:christmas-konstanz-tour",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/cruises/christmas-konstanz-tour",
-     "title": {
-      "en": "Christmas cruises"
-     },
-     "description": {
-      "en": "Enjoy the winter cruise on the beautifully decorated ship. The view of the stunning winter landscape will enchant you. The christmas cruise takes to to the city Constance where a spectacular christmas market located directly at the harbour offers lovely products suitable as christmas gifts. The largest city on the lake, with its unique atmosphere, attracts many visitors every year."
-     },
-     "price": {
-      "amount": 54.4,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2026-12-19",
-       "from": "Bregenz",
-       "depart": "12:00",
-       "to": "Mainau",
-       "arrive": "19:10",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "12:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "12:00"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "14:30"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "14:30"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "16:30"
-        },
-        {
-         "pier": "Mainau",
-         "time": "17:05"
-        },
-        {
-         "pier": "Konstanz",
-         "time": "18:30"
-        },
-        {
-         "pier": "Mainau",
-         "time": "19:10"
         }
        ]
       }
@@ -15845,7 +15788,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-19T11:01:46.816Z",
+   "fetchedAt": "2026-12-20T11:08:03.838Z",
    "cruises": [
     {
      "id": "sgv:1-august-motor-vessel",
@@ -16162,39 +16105,6 @@
       ]
      },
      "departures": []
-    },
-    {
-     "id": "sgv:fondue-raclette-steamer",
-     "url": "https://webshop.lakelucerne.ch/en/stories/fondue-raclette-steamer",
-     "title": {
-      "en": "Fondue and Raclette Steamboat"
-     },
-     "description": {
-      "en": "Fondue and Raclette steamboat cruise on Lake Lucerne à discrétion on a historic steamboat and experience a cosy winter boat trip. Book now."
-     },
-     "price": {
-      "amount": 100,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-19",
-       "from": "Luzern",
-       "depart": "19:20",
-       "to": "Luzern",
-       "arrive": "21:45",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:20"
-        },
-        {
-         "pier": "Luzern",
-         "time": "21:45"
-        }
-       ]
-      }
-     ]
     },
     {
      "id": "sgv:gala-cruise",
