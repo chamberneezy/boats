@@ -140,7 +140,9 @@ gcloud iam service-accounts create lacus-site-refresh --project=$PROJECT \
 gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$SA --role=roles/firebasehosting.admin
 gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$SA --role=roles/serviceusage.serviceUsageConsumer
 gcloud iam service-accounts add-iam-policy-binding $SA --project=$PROJECT --role=roles/iam.workloadIdentityUser \
-  --member="principal://iam.googleapis.com/projects/$PROJECT_NUMBER/locations/global/workloadIdentityPools/github/subject/repo:chamberneezy/boats:ref:refs/heads/main"
+  --member="principal://iam.googleapis.com/projects/$PROJECT_NUMBER/locations/global/workloadIdentityPools/github/subject/repo:chamberneezy@81742479/boats@1309921651:ref:refs/heads/main"
+# GitHub uses immutable subjects for this repo (owner@id/repo@id: gh api repos/chamberneezy/boats/actions/oidc/customization/sub),
+# so the plain repo:owner/name form never matches.
 ```
 
 A site deployed from uncommitted changes (`"dirty": true` in `/build.json`) is not refreshed; the
