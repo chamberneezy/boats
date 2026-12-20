@@ -37,6 +37,12 @@ jobs:
         with:
           ref: ${{ steps.live.outputs.commit }}
           fetch-depth: 0 # the guides' publication dates come from git
+      # The publishing tools come from main (a fix to them works at once); the pages from the live commit.
+      - uses: actions/checkout@v5
+        if: steps.live.outputs.dirty == 'false'
+        with:
+          path: tools
+          sparse-checkout: deploy/site
       - uses: actions/setup-node@v5
         if: steps.live.outputs.dirty == 'false'
         with:
@@ -50,14 +56,17 @@ jobs:
           BASE_PATH=/ OUT_DIR=dist-site npx vite build
           BASE_PATH=/ OUT_DIR=dist-site PRERENDER_ONLY=pier:,route:,schedules,guide: PRERENDER_LIST="$RUNNER_TEMP/rendered.json" node scripts/prerender.mjs
       - uses: google-github-actions/auth@v3
+        id: auth
         if: steps.live.outputs.dirty == 'false'
         with:
+          token_format: access_token
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           # Its own account, allowed to publish to this project's Firebase Hosting and nothing else, and only to runs from main
           # (deploy/README.md, "Daily page refresh"). An account name, not a key.
           service_account: lacus-site-refresh@lacus-app-509713.iam.gserviceaccount.com
-      - uses: google-github-actions/setup-gcloud@v3
-        if: steps.live.outputs.dirty == 'false'
       - name: Publish the re-rendered pages over the live site
         if: steps.live.outputs.dirty == 'false'
-        run: python3 deploy/site/refresh.py "$RUNNER_TEMP/rendered.json"
+        env:
+          ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          SITE_DIR: ${{ github.workspace }}/dist-site
+        run: python3 tools/deploy/site/refresh.py "$RUNNER_TEMP/rendered.json"

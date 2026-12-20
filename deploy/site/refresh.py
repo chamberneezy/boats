@@ -11,7 +11,7 @@ from (its /build.json), built the app and re-rendered only the timetable pages
 the live version's own files and settings with only those pages (and the app files they point to)
 replaced. Nothing else changes: no page is added or removed, the sitemap stays as it is.
 
-Usage: python3 deploy/site/refresh.py <list.json> [--dry-run]   (gcloud must be signed in; uses its token)
+Usage: python3 deploy/site/refresh.py <list.json> [--dry-run]   (ACCESS_TOKEN, or gcloud signed in)
 --dry-run reads the live site and reports what would change, and publishes nothing.
 """
 import gzip, hashlib, json, os, subprocess, sys, urllib.parse, urllib.request
@@ -19,14 +19,16 @@ import gzip, hashlib, json, os, subprocess, sys, urllib.parse, urllib.request
 P = 'lacus-app-509713'
 SITE = 'lacusapp-ch'
 API = 'https://firebasehosting.googleapis.com/v1beta1'
-root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dist-site')
+# SITE_DIR: the workflow renders the pages from the live commit but runs this script from main.
+root = os.environ.get('SITE_DIR') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dist-site')
 
 rendered = json.load(open(sys.argv[1]))
 DRY = '--dry-run' in sys.argv[2:]
 if not rendered:
     raise SystemExit('refresh: nothing was re-rendered')
 
-tok = subprocess.check_output(['gcloud', 'auth', 'print-access-token']).decode().strip()
+# ACCESS_TOKEN: the GitHub job's token (google-github-actions/auth); else gcloud's sign-in on this machine.
+tok = os.environ.get('ACCESS_TOKEN') or subprocess.check_output(['gcloud', 'auth', 'print-access-token']).decode().strip()
 H = {'Authorization': 'Bearer ' + tok, 'x-goog-user-project': P, 'Content-Type': 'application/json'}
 
 
