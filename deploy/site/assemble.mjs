@@ -4,6 +4,7 @@
 // Firebase Hosting serves for every address without a file of its own (deploy/site/deploy.py).
 // This adds what lives in landing/public: the share image, the IndexNow key file and llms.txt, the
 // last with every lake guide appended so AI crawlers find them.
+import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { LAKE_SLUGS, LANG_NAMES, guidePathIn, lakesPathIn } from '../../src/i18n/i18n.ts';
@@ -51,5 +52,11 @@ const sections = langs.map((lang) =>
 );
 const llms = readFileSync(join(PUBLIC, 'llms.txt'), 'utf8').trimEnd();
 writeFileSync(join(SITE, 'llms.txt'), `${llms}\n\n${sections.join('\n\n')}\n`);
+
+// build.json: the commit this site was built from, and whether tracked files had changes not yet
+// committed. The daily refresh of the timetable pages (deploy/site/refresh.py) re-renders from exactly
+// this commit, so it never publishes code that is not live; it skips a site built from changes.
+const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim();
+writeFileSync(join(SITE, 'build.json'), `${JSON.stringify({ commit: git('rev-parse', 'HEAD'), dirty: git('status', '--porcelain', '--untracked-files=no') !== '' })}\n`);
 
 console.log(`assemble: Home at /, app.html for the rest, llms.txt with ${guides.length} guides`);

@@ -961,6 +961,13 @@
 .hm-foot > span {
   font-size: 12px;
 }
+.hm-foot a {
+  color: inherit;
+  text-decoration: none;
+}
+.hm-foot a:hover {
+  text-decoration: underline;
+}
 
 /* "Boats on Swiss lakes" (HomeGuide): the page in words, below the lakes; the lakes list's type,
    hairlines and muted body, nothing louder. */

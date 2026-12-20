@@ -4,6 +4,7 @@
 // the languages the whole site is in.
 import { matchPath } from 'react-router';
 import { guideForLake } from '../guides/guides';
+import { parseRouteSlug, pierPagePath, pierPlaceBySlug, routePagePath } from '../places';
 import { ACCOUNT_PATH } from '../routes';
 import { pageLang } from '../siteHome';
 import {
@@ -19,7 +20,7 @@ import {
   type UiLang,
 } from './i18n';
 
-const SIMPLE_PAGES = ['schedules', 'help', 'about'] as const;
+const SIMPLE_PAGES = ['schedules', 'help', 'about', 'legal', 'privacy'] as const;
 
 export function pathInLang(pathname: string, search: string, target: UiLang): string {
   const from = pageLang(pathname);
@@ -39,6 +40,13 @@ export function pathInLang(pathname: string, search: string, target: UiLang): st
     const lakeId = match && lakeIdFromSlug(match.params.lake, ui);
     if (lakeId) return `${pagePathIn(page, target)}/${lakeSlugIn(lakeId, target)}${search}`;
   }
+  // A pier's page keeps its slug; a route's page is the same two piers in the target's words.
+  const pier = matchPath(`${pagePathIn('pier', ui)}/:slug`, pathname);
+  const place = pier && pierPlaceBySlug(pier.params.slug);
+  if (place) return pierPagePath(place.id, target);
+  const boat = matchPath(`${pagePathIn('boat', ui)}/:slug`, pathname);
+  const route = boat && parseRouteSlug(boat.params.slug, ui);
+  if (route) return routePagePath(route.from.id, route.to.id, target);
   for (const page of SIMPLE_PAGES) {
     if (pathname === pagePathIn(page, ui)) return pagePathIn(page, target);
   }

@@ -2,6 +2,7 @@
 // each of the three features, and the directory of the twelve lakes. Every link leads into the
 // search.
 import { useEffect, useMemo, useRef } from 'react';
+import { Link } from 'react-router';
 import { PHOTO_CREDITS } from '../data/photoCredits';
 import { CruisesDemo } from '../home/CruisesDemo';
 import { CRUISE_LAKES, useCruiseSets } from '../home/cruises';
@@ -114,7 +115,9 @@ export function HomePage() {
               <img src={LOGO_SRC} alt="" />
               <span>Lacus · lake transit, Switzerland.</span>
             </div>
-            <span>Photos: Wikimedia Commons contributors</span>
+            <span>
+              <Link to="/legal">Legal notice</Link> · <Link to="/privacy">Privacy</Link> · Photos: Wikimedia Commons contributors
+            </span>
           </footer>
         </div>
       </main>

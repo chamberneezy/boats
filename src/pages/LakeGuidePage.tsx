@@ -12,7 +12,9 @@ import { LakeNotices } from '../components/LakeNotices';
 import { LakeWaterTaxis } from '../components/WaterTaxis';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { guideBySlug, guideVersions } from '../guides/guides';
-import { LANG_NAMES, lakeNameIn, lakesPathIn, stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
+import { LANG_NAMES, LOCALES, lakeNameIn, lakesPathIn, stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
+import { pierPagePath } from '../places';
+import { getPiers } from '../piers';
 import { GuideBody, GuideSearchCard } from '../guides/GuideBody';
 import { guideFaq, parseGuide } from '../guides/markdown';
 import { lakePhotoLarge } from '../home/data';
@@ -112,6 +114,21 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
           <LakeWaterTaxis lakeId={guide.lakeId} lakeName={lakeName} className="mt-4" />
 
           <GuideBody blocks={rest} lakeId={guide.lakeId} lakeName={lakeName} lang={lang} />
+
+          {/* Every pier of the lake, each a link to its own page (src/places.ts). */}
+          <h2 className="m-0 mt-12 font-display text-[24px] font-semibold leading-[30px] text-deep-lake md:text-[30px] md:leading-[36px]">{t.piersOn(lakeName)}</h2>
+          <p className="m-0 mt-3 font-body text-[16px] leading-[26px] text-deep-lake md:text-[17px] md:leading-[27px]">{t.piersOnText}</p>
+          <ul className="m-0 mt-4 grid list-none grid-cols-2 gap-x-6 gap-y-2 p-0 font-body text-[15px] md:grid-cols-3">
+            {[...getPiers(guide.lakeId)]
+              .sort((a, b) => a.name.localeCompare(b.name, LOCALES[uiLangOf(lang)]))
+              .map((pier) => (
+                <li key={pier.id}>
+                  <Link to={pierPagePath(pier.id, uiLangOf(lang))} className="text-alpine-sky no-underline hover:underline">
+                    {pier.name}
+                  </Link>
+                </li>
+              ))}
+          </ul>
 
           <div className="mt-12">
             <GuideSearchCard lakeId={guide.lakeId} lakeName={lakeName} lang={lang} />

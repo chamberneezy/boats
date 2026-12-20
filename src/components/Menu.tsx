@@ -126,6 +126,15 @@ export function MenuPanel() {
           <p className="mb-4 mt-1 font-body text-[15px] leading-6 text-alpine-sky">{t.appCardText}</p>
           <StoreBadges />
         </section>
+
+        <nav aria-label={`${t.navLegal}, ${t.navPrivacy}`} className="-mt-2 flex flex-wrap gap-x-4 gap-y-1 font-body text-[13px]">
+          <Link to={pagePathIn('legal', ui)} onClick={close} className="text-stone-grey no-underline hover:underline">
+            {t.navLegal}
+          </Link>
+          <Link to={pagePathIn('privacy', ui)} onClick={close} className="text-stone-grey no-underline hover:underline">
+            {t.navPrivacy}
+          </Link>
+        </nav>
       </div>
     </div>
   );

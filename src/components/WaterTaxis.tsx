@@ -4,7 +4,7 @@
 // never look like a trip. Nothing is shown when no taxi covers the search.
 import { ChevronDown, ExternalLink, MessageCircle, Phone, Sailboat } from 'lucide-react';
 import { useId, useState, useSyncExternalStore } from 'react';
-import { getWaterTaxis, subscribeWaterTaxis, waterTaxisFor, waterTaxisOnLake } from '../waterTaxis';
+import { getWaterTaxis, subscribeWaterTaxis, waterTaxisFor, waterTaxisFrom, waterTaxisOnLake } from '../waterTaxis';
 import { useUi } from '../i18n/useUi';
 import { todayDateString } from '../utils';
 import type { WaterTaxi } from '../timetable/types';
@@ -126,4 +126,12 @@ export function LakeWaterTaxis({ lakeId, lakeName, className }: { lakeId: string
       className={className}
     />
   );
+}
+
+/** On-call water taxis from one pier on a day (a pier's page): nothing where there are none. */
+export function PierWaterTaxis({ lakeIds, pierId, date, className }: { lakeIds: string[]; pierId: string; date: string; className?: string }) {
+  const taxis = useSyncExternalStore(subscribeWaterTaxis, getWaterTaxis);
+  const { t } = useUi();
+  const found = [...new Set(lakeIds.flatMap((lakeId) => waterTaxisFrom(taxis, lakeId, pierId, date)))];
+  return <TaxiCard taxis={found} title={t.taxiOnRequest} subtitle={t.taxiNoTimetable} className={className} />;
 }

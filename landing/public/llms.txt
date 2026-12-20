@@ -1,6 +1,6 @@
 # Lacus
 
-> Lacus is boat timetables for the twelve big Swiss lakes: every public boat and every pier, in one place. This site (lacusapp.ch) has a trip search for every lake, the departures from each lake's main pier, a guide to the boats of each lake and pages on how Lacus works and where its data comes from, in English, German, French and Italian. Free apps for iPhone and Android, with no account needed, are coming soon.
+> Lacus is boat timetables for the twelve big Swiss lakes: every public boat and every pier, in one place. This site (lacusapp.ch) has a trip search for every lake, the departures from each lake's main pier, a guide to the boats of each lake, a page for every pier and for each lake's popular trips, and pages on how Lacus works and where its data comes from, in English, German, French and Italian. Free apps for iPhone and Android, with no account needed, are coming soon.
 
 ## What Lacus does
 
@@ -26,9 +26,12 @@
 
 ## Links
 
-- [Lacus](https://lacusapp.ch/): coming-soon page
+- [Lacus](https://lacusapp.ch/): home page
+- Pier pages, one per pier (about 265): where its boats go, how long each trip takes, and every boat of the day, for example https://lacusapp.ch/pier/weggis (German /de/steg/weggis, French /fr/debarcadere/weggis, Italian /it/approdo/weggis)
+- Route pages for the popular trips of each lake guide, both ways: how long the trip takes, how many boats run, the first and last boat and every trip of the day, for example https://lacusapp.ch/boat/luzern-to-weggis (German /de/schiff/luzern-nach-weggis, French /fr/bateau/luzern-a-weggis, Italian /it/battello/luzern-a-weggis)
 - [Help](https://lacusapp.ch/help): how to find a trip, changes between boats, tickets, pier numbers, what the coloured dot means, why a trip or pier has no boats
 - [About Lacus](https://lacusapp.ch/about): what Lacus is, where its timetables, boat names and cruises come from, and what it is not
 - [Boat timetables](https://lacusapp.ch/schedules): today's departures from each lake's main pier
 - Trip search, one page per lake: https://lacusapp.ch/search/lake-lucerne (likewise lake-geneva, lake-zurich, lake-zug, lake-thun, lake-brienz, lake-neuchatel, lake-biel, lake-murten, lake-constance, lake-lugano, lake-maggiore)
 - The whole site is also in German, French and Italian: search (https://lacusapp.ch/de/suche/vierwaldstaettersee, https://lacusapp.ch/fr/recherche/leman, https://lacusapp.ch/it/ricerca/lugano), timetables (/de/fahrplaene, /fr/horaires, /it/orari), help (/de/hilfe, /fr/aide, /it/aiuto) and about (/de/ueber-lacus, /fr/a-propos, /it/chi-siamo)
+- [Legal notice](https://lacusapp.ch/legal) and [privacy](https://lacusapp.ch/privacy): who runs the site (contact info@lacusapp.ch) and what happens to visitors' data (no accounts, no cookies, no analytics, no advertising)

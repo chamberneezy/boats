@@ -47,6 +47,11 @@ export function lakeOfPier(id: string): string | undefined {
 
 // A pier by id, scoped to one lake - used to validate URLs so a pier id from one lake's data
 // can never be treated as valid for another lake's search or trip page.
+/** Every pier of a lake, in the directory's order. */
+export function getPiers(lakeId: string): PierOption[] {
+  return PIERS_BY_LAKE[lakeId] ?? [];
+}
+
 export function findPierInLake(lakeId: string, id: string | null | undefined): PierOption | undefined {
   return (PIERS_BY_LAKE[lakeId] ?? []).find((pier) => pier.id === id);
 }

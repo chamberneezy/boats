@@ -4,6 +4,9 @@ import { AppHeader, HomeBar } from './components/AppHeader';
 import { MenuPanel, MenuProvider } from './components/Menu';
 import { useMenu } from './menu';
 import { AboutPage } from './pages/AboutPage';
+import { LegalPage } from './pages/LegalPage';
+import { PierPage } from './pages/PierPage';
+import { RoutePage } from './pages/RoutePage';
 import { AccountPage } from './pages/AccountPage';
 import { HelpPage } from './pages/HelpPage';
 import { ComingSoonPage } from './pages/ComingSoonPage';
@@ -74,6 +77,13 @@ function App() {
         <Route path="/search/:lake" element={<SearchPage />} />
         <Route path="/trip/:lake" element={<TripPage />} />
         {/* Search, trips, Timetables, Help and About in German, French and Italian (/de/suche/..., /fr/horaires ...). */}
+        {/* Legal notice, privacy, and a page per pier and per popular trip (src/places.ts), in every language. */}
+        {UI_LANGS.flatMap((lang) => [
+          <Route key={`${lang}-legal`} path={pagePathIn('legal', lang)} element={<LegalPage key={`${lang}-legal`} page="legal" />} />,
+          <Route key={`${lang}-privacy`} path={pagePathIn('privacy', lang)} element={<LegalPage key={`${lang}-privacy`} page="privacy" />} />,
+          <Route key={`${lang}-pier`} path={`${pagePathIn('pier', lang)}/:slug`} element={<PierPage key={lang} />} />,
+          <Route key={`${lang}-boat`} path={`${pagePathIn('boat', lang)}/:slug`} element={<RoutePage key={lang} />} />,
+        ])}
         {UI_LANGS.filter((lang) => lang !== 'en').flatMap((lang) => [
           <Route key={`${lang}-search`} path={lakePageRouteIn('search', lang)} element={<SearchPage key={lang} />} />,
           <Route key={`${lang}-trip`} path={lakePageRouteIn('trip', lang)} element={<TripPage key={lang} />} />,

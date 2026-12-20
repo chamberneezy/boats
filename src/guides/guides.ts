@@ -10,6 +10,7 @@
 //   ---
 // (English may have one too; without it, DESCRIPTIONS below.)
 
+import { popularRoutes, type RoutePlace } from '../places';
 import { guidePathIn, isLang, lakeNameIn, lakesPathIn, LAKE_SLUGS, LANGS, type Lang } from '../i18n/i18n';
 
 const FILES = import.meta.glob<string>('../content/lakes/*.md', { query: '?raw', import: 'default', eager: true });
@@ -97,3 +98,11 @@ export const guideBySlug = (slug: string | undefined, lang: Lang = 'en') =>
 /** A lake's guide in every language it has, English first. */
 export const guideVersions = (lakeId: string) =>
   LANGS.flatMap((lang) => LAKE_GUIDES.filter((guide) => guide.lakeId === lakeId && guide.lang === lang));
+
+let routesMemo: { key: unknown; routes: RoutePlace[] } | null = null;
+/** The routes with a page of their own (src/places.ts): the English guides' popular trips, both ways. */
+export function routePages(): RoutePlace[] {
+  const english = LAKE_GUIDES.filter((guide) => guide.lang === 'en');
+  if (!routesMemo) routesMemo = { key: english, routes: popularRoutes(english) };
+  return routesMemo.routes;
+}

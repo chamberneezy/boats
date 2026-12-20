@@ -1,28 +1,13 @@
 // The guide's text in the site's type: Kanit headings, Karma body, tables as white cards with
 // hairlines, questions that open and close as on Home, credited photos. A table whose first two
-// columns are From and To gets a "Search" on each row: that trip in the search, for now.
+// columns are From and To links each row to that trip's own page (src/places.ts).
 import { Link } from 'react-router';
 import { HOME_PHOTOS } from '../data/homePhotos';
-import { homePhoto, searchHref } from '../home/data';
+import { homePhoto } from '../home/data';
 import { searchPath } from '../routes';
-import { searchPiers, isExactPierName } from '../piers';
-import type { PierOption } from '../types';
+import { pierNamed, routePagePath } from '../places';
 import { stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
 import { inline, tableRows, type GuideBlock } from './markdown';
-
-/** A pier of the lake by the name the guide uses ("Küssnacht am Rigi", "Gersau (car ferry)"). */
-function pierNamed(lakeId: string, text: string): PierOption | undefined {
-  // The name as written first ("Môtier (Vully)"), then without a note in brackets ("(car ferry)").
-  const exact = searchPiers(lakeId, text.trim()).find((pier) => isExactPierName(pier, text));
-  if (exact) return exact;
-  const name = text.replace(/\s*\(.*\)\s*$/, '').trim();
-  const candidates = searchPiers(lakeId, name.split(/[\s-]/)[0]);
-  return (
-    candidates.find((pier) => isExactPierName(pier, name)) ??
-    candidates.find((pier) => name.startsWith(`${pier.name} `)) ??
-    searchPiers(lakeId, name).find((pier) => isExactPierName(pier, name))
-  );
-}
 
 const TH = 'border-b border-hairline px-4 py-3 text-left align-bottom font-display text-[13px] font-medium text-stone-grey';
 const BODY = 'm-0 font-body text-[16px] leading-[26px] text-deep-lake md:text-[17px] md:leading-[27px]';
@@ -147,7 +132,7 @@ export function GuideBody({ blocks, lakeId, lakeName, lang = 'en' }: { blocks: G
 }
 
 // Popular trips (columns From, To, fastest, most boats, then boats per day): one row a trip, the trip
-// itself a link into its search for now, the usual time with the fastest under it when it differs.
+// itself a link to its route page, the usual time with the fastest under it when it differs.
 function TripTable({ lakeId, head, rows, lang }: { lakeId: string; head: string[]; rows: string[][]; lang: Lang }) {
   const t = stringsFor(lang);
   const counts = head.slice(4);
@@ -181,7 +166,7 @@ function TripTable({ lakeId, head, rows, lang }: { lakeId: string; head: string[
               <tr key={j} className="border-b border-hairline last:border-0">
                 <td className="px-3 py-3 align-top font-display font-medium md:px-4">
                   {from && to ? (
-                    <Link to={searchHref(lakeId, from, to)} className="text-deep-lake no-underline hover:text-alpine-sky">
+                    <Link to={routePagePath(from.id, to.id, uiLangOf(lang))} className="text-deep-lake no-underline hover:text-alpine-sky">
                       {trip} <span className="text-alpine-sky">›</span>
                     </Link>
                   ) : (

@@ -78,7 +78,7 @@ export const lakeIdForSlug = (slug: string | undefined, lang: Lang) =>
 export const lakeNameIn = (lakeId: string, lang: Lang) => LAKE_NAMES[lakeId]?.[lang] ?? LAKE_NAMES[lakeId]?.en ?? lakeId;
 
 // ---- The site's other pages in a language (2026-12-16) ----------------------------------------
-// Search, trips, Timetables, Help and About exist in English, German, French and Italian. Swiss
+// Search, trips, Timetables, Help, About, the legal notice, privacy and the pier and route pages exist in English, German, French and Italian. Swiss
 // German has guides only; a Swiss German reader's links lead to the Standard German pages.
 
 export const UI_LANGS = ['en', 'de', 'fr', 'it'] as const;
@@ -93,6 +93,12 @@ const PAGE_WORDS = {
   schedules: { en: 'schedules', de: 'fahrplaene', fr: 'horaires', it: 'orari' },
   help: { en: 'help', de: 'hilfe', fr: 'aide', it: 'aiuto' },
   about: { en: 'about', de: 'ueber-lacus', fr: 'a-propos', it: 'chi-siamo' },
+  // Legal notice and privacy (2026-12-18).
+  legal: { en: 'legal', de: 'impressum', fr: 'mentions-legales', it: 'note-legali' },
+  privacy: { en: 'privacy', de: 'datenschutz', fr: 'protection-donnees', it: 'protezione-dati' },
+  // A pier's page and a route's page (src/places.ts): /pier/weggis, /de/schiff/luzern-nach-weggis.
+  pier: { en: 'pier', de: 'steg', fr: 'debarcadere', it: 'approdo' },
+  boat: { en: 'boat', de: 'schiff', fr: 'bateau', it: 'battello' },
 } satisfies Record<string, Record<UiLang, string>>;
 export type PageKind = keyof typeof PAGE_WORDS;
 
@@ -156,6 +162,9 @@ const EN = {
   /** On a card whose lake has no guide in this language yet: it opens the FALLBACK_LANG one. */
   guideInFallback: 'Guide in English →',
   guideSoon: 'Guide coming soon',
+  // The guide's list of its piers, each a link to the pier's page.
+  piersOn: (lake: string) => `Piers on ${lake}`,
+  piersOnText: 'Each pier’s page shows where its boats go and every boat of the day.',
 };
 
 export type Strings = typeof EN;
@@ -192,6 +201,8 @@ const DE: Strings = {
   readGuideIn: (lake) => `${lake}: zum Reiseführer`,
   guideInFallback: 'Reiseführer auf Englisch →',
   guideSoon: 'Reiseführer folgt',
+  piersOn: (lake) => `Stege am ${lake}`,
+  piersOnText: 'Die Seite jedes Stegs zeigt, wohin seine Schiffe fahren, und jedes Schiff des Tages.',
 };
 
 const inSentence = (lake: string) => lakeInSentence(lake, 'fr');
@@ -228,6 +239,8 @@ const FR: Strings = {
   readGuideIn: (lake) => `${lake}\u00a0: lire le guide`,
   guideInFallback: 'Guide en anglais →',
   guideSoon: 'Guide à venir',
+  piersOn: (lake) => `Débarcadères du ${inSentence(lake)}`,
+  piersOnText: 'La page de chaque débarcadère montre où vont ses bateaux et chaque bateau du jour.',
 };
 
 const IT: Strings = {
@@ -262,6 +275,8 @@ const IT: Strings = {
   readGuideIn: (lake) => `${lake}: leggi la guida`,
   guideInFallback: 'Guida in inglese →',
   guideSoon: 'Guida in arrivo',
+  piersOn: (lake) => `Approdi del ${lakeInSentence(lake, 'it')}`,
+  piersOnText: 'La pagina di ogni approdo mostra dove vanno i suoi battelli e ogni battello del giorno.',
 };
 
 // Swiss German, Lucerne dialect (Luzerndeutsch), informal "du" as written dialect is. A draft for a
@@ -298,6 +313,8 @@ const GSW: Strings = {
   readGuideIn: (lake) => `${lake}: zum Reisefüehrer`,
   guideInFallback: 'Reisefüehrer uf Hochdütsch →',
   guideSoon: 'Reisefüehrer chunnt bald',
+  piersOn: (lake) => `Stege am ${lake}`,
+  piersOnText: 'Uf de Siite vo jedem Steg gsehsch, wo siini Schiff hifahred, und jedes Schiff vom Tag.',
 };
 
 const STRINGS: Record<Lang, Strings> = { en: EN, de: DE, fr: FR, it: IT, gsw: GSW };

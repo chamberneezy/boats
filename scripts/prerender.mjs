@@ -4,7 +4,8 @@
 // answers those addresses with 200 instead of the 404 redirect. The app still starts as before:
 // React replaces the saved markup in #root with its own (same content) when the script runs.
 //
-// Pages: Home, /lakes, every lake guide, /schedules and every lake's empty search. Trips, results
+// Pages: Home, /lakes, every lake guide, /schedules, Help, About, the legal notice, privacy, every
+// lake's empty search, every pier's page and the guides' popular trips (src/places.ts). Trips, results
 // and the account page are not pre-rendered (personal or time-bound); they still come through
 // 404.html. Adds a canonical link, Open Graph tags, sitemap.xml and robots.txt.
 //
@@ -30,6 +31,7 @@ import { preview } from 'vite';
 // The app's own table of languages, words and lake slugs (plain TypeScript, run by Node directly).
 import { LANGS, LAKE_SLUGS, UI_LANGS, guidePathIn, lakeInSentence, lakeNameIn, lakeSlugIn, lakesPathIn, pagePathIn, stringsFor } from '../src/i18n/i18n.ts';
 import { UI } from '../src/i18n/ui.ts';
+import { allPierPlaces, pierPagePath, pierPlace, popularRoutes, routePagePath } from '../src/places.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DIST = join(ROOT, process.env.OUT_DIR ?? 'dist');
@@ -76,6 +78,12 @@ const guides = readdirSync(join(ROOT, 'src/content/lakes')).flatMap((file) => {
   return [{ lakeId: match[1], lang: match[2], file: `src/content/lakes/${file}` }];
 });
 const guideLangs = LANGUAGES.filter((lang) => guides.some((guide) => guide.lang === lang));
+/** The routes with a page: the English guides' popular trips, both ways (the app's own rule). */
+const routes = popularRoutes(
+  guides
+    .filter((guide) => guide.lang === 'en')
+    .map(({ lakeId, file }) => ({ lakeId, markdown: readFileSync(join(ROOT, file), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '') })),
+);
 
 /** The file a page is saved as: /de/see/vierwaldstaettersee -> de/see/vierwaldstaettersee.html. */
 const fileFor = (path) => (path === '/' ? 'index.html' : `${path.slice(1)}.html`);
@@ -108,6 +116,27 @@ const pages = [
       path: `${pagePathIn('search', lang)}/${lakeSlugIn(id, lang)}`,
       image: `/lakes/${id}.jpg`,
       priority: '0.7',
+    })),
+  ]),
+  // Legal notice and privacy, and a page per pier and per popular trip (src/places.ts, 2026-12-18).
+  ...UI_LANGS.flatMap((lang) => [
+    { key: 'legal', lang, path: pagePathIn('legal', lang), priority: '0.2', lastmod: lastCommitDate('src/pages/legalContent.ts') },
+    { key: 'privacy', lang, path: pagePathIn('privacy', lang), priority: '0.2', lastmod: lastCommitDate('src/pages/legalContent.ts') },
+    ...allPierPlaces().map((place) => ({
+      key: `pier:${place.id}`,
+      lakeId: place.lakeIds[0],
+      lang,
+      path: pierPagePath(place.id, lang),
+      image: `/lakes/${place.lakeIds[0]}.jpg`,
+      priority: '0.6',
+    })),
+    ...routes.map((route) => ({
+      key: `route:${route.from}:${route.to}`,
+      lakeId: route.lakeId,
+      lang,
+      path: routePagePath(route.from, route.to, lang),
+      image: `/lakes/${route.lakeId}.jpg`,
+      priority: '0.6',
     })),
   ]),
 ].map((page) => ({ ...page, file: fileFor(page.path), alsoFile: page.alsoIndex ? `${page.path.slice(1)}/index.html` : undefined }));
@@ -297,6 +326,14 @@ function breadcrumbs(page, h1) {
   else if (page.key === 'schedules') trail.push({ name: ui.navTimetables, url: pageUrl(page) });
   else if (page.key === 'help') trail.push({ name: ui.navHelp, url: pageUrl(page) });
   else if (page.key === 'about') trail.push({ name: ui.navAbout, url: pageUrl(page) });
+  else if (page.key === 'legal') trail.push({ name: ui.navLegal, url: pageUrl(page) });
+  else if (page.key === 'privacy') trail.push({ name: ui.navPrivacy, url: pageUrl(page) });
+  else if (page.key.startsWith('pier:') || page.key.startsWith('route:')) {
+    // Lacus › Lake guides › the lake › the pier or the trip.
+    trail.push(overview, { name: lakeNameIn(page.lakeId, page.lang), url: SITE_URL + guidePathIn(page.lakeId, page.lang) });
+    const name = page.key.startsWith('pier:') ? pierPlace(page.key.slice(5))?.name : h1;
+    trail.push({ name: name || h1, url: pageUrl(page) });
+  }
   else trail.push({ name: h1, url: pageUrl(page) });
   return {
     '@type': 'BreadcrumbList',
@@ -385,13 +422,22 @@ const results = [];
 let failed = false;
 try {
   // All pages are captured from the plain app first, then written, so no capture sees another's file.
-  for (const page of pages.filter((page) => !page.skipRender)) {
-    const snapshot = await capture(cdp, `http://localhost:${PORT}${BASE}${page.path}`);
-    const ok = snapshot.title && snapshot.h1 && snapshot.textLength > 200;
-    console.log(`${ok ? 'ok  ' : 'FAIL'} ${page.path.padEnd(28)} ${snapshot.title}  (h1: ${snapshot.h1 || '-'}, ${snapshot.textLength} chars)`);
-    if (!ok) failed = true;
-    results.push({ page, snapshot });
-  }
+  // Several at once (PRERENDER_TABS, default 6): about 2,000 pages since the pier and route pages.
+  // PRERENDER_ONLY=pier:,route:,... re-renders only the pages whose key starts with one of these
+  // (the daily refresh of the timetable pages, deploy/site/refresh.py); everything else is left as is.
+  const only = (process.env.PRERENDER_ONLY ?? '').split(',').filter(Boolean);
+  const queue = pages.filter((page) => !page.skipRender && (!only.length || only.some((prefix) => page.key.startsWith(prefix))));
+  const tabs = Math.max(1, Number(process.env.PRERENDER_TABS ?? 6));
+  const worker = async () => {
+    for (let page = queue.shift(); page; page = queue.shift()) {
+      const snapshot = await capture(cdp, `http://localhost:${PORT}${BASE}${page.path}`);
+      const ok = snapshot.title && snapshot.h1 && snapshot.textLength > 200;
+      console.log(`${ok ? 'ok  ' : 'FAIL'} ${page.path.padEnd(28)} ${snapshot.title}  (h1: ${snapshot.h1 || '-'}, ${snapshot.textLength} chars)`);
+      if (!ok) failed = true;
+      results.push({ page, snapshot });
+    }
+  };
+  await Promise.all(Array.from({ length: tabs }, worker));
 } finally {
   cdp.close();
   await chrome.close();
@@ -402,9 +448,11 @@ if (failed) {
   process.exit(1);
 }
 
+const ONLY = Boolean(process.env.PRERENDER_ONLY);
+
 // The app's empty start page, before Home's snapshot takes index.html: lacusapp.ch serves it for
 // every address without a file of its own (trips, searches with their piers), never to be indexed.
-if (!NOINDEX) {
+if (!NOINDEX && !ONLY) {
   const shell = readFileSync(join(DIST, 'index.html'), 'utf8');
   writeFileSync(join(DIST, 'app.html'), shell.replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n    <meta name="robots" content="noindex" />'));
 }
@@ -415,6 +463,15 @@ for (const { page, snapshot } of results) {
     mkdirSync(dirname(join(DIST, file)), { recursive: true });
     writeFileSync(join(DIST, file), html);
   }
+}
+
+// The files written (PRERENDER_LIST=path), for a refresh that publishes only those.
+if (process.env.PRERENDER_LIST) {
+  writeFileSync(process.env.PRERENDER_LIST, JSON.stringify(results.flatMap(({ page }) => [page.file, page.alsoFile].filter(Boolean))));
+}
+if (ONLY) {
+  console.log(`prerender: ${results.length} pages re-rendered (PRERENDER_ONLY), sitemap left as is`);
+  process.exit(0);
 }
 
 if (NOINDEX) {

@@ -13,12 +13,18 @@ export const INFO_H2 = 'm-0 mt-10 font-display text-[24px] font-semibold leading
 export const INFO_H3 = 'm-0 mt-6 font-display text-[18px] font-medium leading-[24px] text-deep-lake md:text-[19px]';
 export const INFO_LINK = 'text-alpine-sky underline-offset-2';
 
-/** A text with {key|words} links: an address within the site, or (starting with http) another site's. */
+/** A text with {key|words} links: an address within the site, another site's (starting with http) or an email address (mailto:). */
 export function richText(text: string, links: Record<string, string>): ReactNode {
   return text.split(/(\{[a-z]+\|[^}]+\})/).map((part, i) => {
     const link = part.match(/^\{([a-z]+)\|([^}]+)\}$/);
     if (!link) return <Fragment key={i}>{part}</Fragment>;
     const href = links[link[1]];
+    if (href.startsWith('mailto:'))
+      return (
+        <a key={i} href={href} className={INFO_LINK}>
+          {link[2]}
+        </a>
+      );
     return href.startsWith('http') ? (
       <a key={i} href={href} target="_blank" rel="noreferrer" className={INFO_LINK}>
         {link[2]}
