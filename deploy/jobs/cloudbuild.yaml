@@ -1,0 +1,9 @@
+# Builds the job image (deploy/jobs/README.md):
+#   gcloud builds submit deploy/jobs --config=deploy/jobs/cloudbuild.yaml --region=europe-west4 --project=lacus-app-509713
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: [build, -t, europe-west4-docker.pkg.dev/lacus-app-509713/lacus/jobs:latest, .]
+images: [europe-west4-docker.pkg.dev/lacus-app-509713/lacus/jobs:latest]
+serviceAccount: projects/lacus-app-509713/serviceAccounts/lacus-build@lacus-app-509713.iam.gserviceaccount.com
+options:
+  logging: CLOUD_LOGGING_ONLY
