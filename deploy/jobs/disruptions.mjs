@@ -1,4 +1,4 @@
-// Lacus disruption check (owner, 2026-12-21): Cloud Run job "lacus-disruptions", every 15 minutes.
+// Lacus disruption check (owner, 2026-12-21): Cloud Run job "lacus-disruptions", hourly 06:00-22:00 Swiss time (owner: every 15 minutes was too much).
 //
 // Reads the official Swiss disruption messages (SIRI-SX, opentransportdata.swiss; the public copy its
 // own demo app uses, no key) and keeps those about Lacus's boat operators. A new, changed or ended

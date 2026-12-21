@@ -157,7 +157,7 @@ stay on GitHub, where a late run does little harm.
 | Job | Schedule (Europe/Zurich) | What |
 |---|---|---|
 | `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json` |
-| `lacus-disruptions` | every 15 minutes | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators |
+| `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators |
 
 - **Image** `europe-west4-docker.pkg.dev/lacus-app-509713/lacus/jobs`: Node 24, git, gcloud.
   Every run clones this repo at `main` (photos left out) and runs `deploy/jobs/<job>.sh`, so a
@@ -192,5 +192,5 @@ gcloud iam service-accounts create lacus-scheduler --project=$P
 gcloud run jobs add-iam-policy-binding lacus-publish --region=$R --project=$P --member=serviceAccount:lacus-scheduler@$P.iam.gserviceaccount.com --role=roles/run.invoker   # and lacus-disruptions
 gcloud scheduler jobs create http lacus-publish --location=$R --project=$P --schedule="0 6,12,18 * * *" --time-zone=Europe/Zurich \
   --uri=https://run.googleapis.com/v2/projects/$P/locations/$R/jobs/lacus-publish:run --http-method=POST --oauth-service-account-email=lacus-scheduler@$P.iam.gserviceaccount.com
-# lacus-disruptions the same with --schedule="*/15 * * * *"; the alert policies were created through the Monitoring API.
+# lacus-disruptions the same with --schedule="0 6-22 * * *"; the alert policies were created through the Monitoring API.
 ```
