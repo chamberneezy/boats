@@ -6,3 +6,5 @@ DATA_BUCKET=gs://lacus-data ./deploy/publish.sh
 # For the disruption check's alarm: it emails when this is more than 14 hours old.
 printf '{"finishedAt":"%s","commit":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$(git rev-parse HEAD)" \
   | gcloud storage cp --cache-control=no-store - gs://lacus-data/ops/last-publish.json
+# Email when the timetable has a pier riders can't pick (deploy/jobs/check-piers.mjs).
+node deploy/jobs/check-piers.mjs

@@ -156,8 +156,8 @@ stay on GitHub, where a late run does little harm.
 
 | Job | Schedule (Europe/Zurich) | What |
 |---|---|---|
-| `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json` |
-| `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators |
+| `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json`, then `check-piers.mjs`: emails a pier in the timetable that riders can't pick |
+| `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators; then `operator-pages.mjs`: the operators' own disruption pages (18 sources), emailed when their notice text changes |
 
 - **Image** `europe-west4-docker.pkg.dev/lacus-app-509713/lacus/jobs`: Node 24, git, gcloud.
   Every run clones this repo at `main` (photos left out) and runs `deploy/jobs/<job>.sh`, so a
@@ -167,9 +167,10 @@ stay on GitHub, where a late run does little harm.
 - **Accounts, no keys:** the jobs run as `lacus-ingest@` (the data bucket only); Cloud Scheduler
   starts them as `lacus-scheduler@` (Cloud Run Invoker on these two jobs only); Cloud Build builds
   the image as `lacus-build@` (push to the image store, write build logs).
-- **Alerts** (Cloud Monitoring, emailed to the owner): "Lacus: boat disruption message" (a new,
-  changed or ended message; review `gs://lacus-data/ops/disruptions.json`, then add a notice or a
-  service change by hand) and "Lacus: scheduled job failed or data stale" (a job or its schedule
+- **Alerts** (Cloud Monitoring, emailed to the owner): "Lacus: something to review" (a new,
+  changed or ended official message, a changed operator page with its new and removed lines, or a
+  pier missing from `directory.json`; lists in `gs://lacus-data/ops/`; then add a notice, a service
+  change or the pier by hand) and "Lacus: scheduled job failed or data stale" (a job or its schedule
   failed, the feed stopped changing for 12 hours, or no publish for 14 hours).
 - **Run by hand:** `gcloud run jobs execute lacus-publish --region=europe-west4 --project=lacus-app-509713`.
   Test the disruption check locally without writing: `node deploy/jobs/disruptions.mjs --dry-run`.

@@ -15,17 +15,15 @@
 //   ops/disruptions.json        every current message about our operators, for review
 //
 // node deploy/jobs/disruptions.mjs [--dry-run]   (locally: uses gcloud's sign-in; --dry-run writes nothing)
-import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
+import { BUCKET, DRY, hoursSince, log, readObject, writeObject } from './lib.mjs';
 
 const SOURCE = 'https://tools.opentransportdata.swiss/data/siri-sx/siri_sx-latest-prod.xml';
-const BUCKET = 'lacus-data';
 const STATE = 'ops/disruptions-state.json';
 const CURRENT = 'ops/disruptions.json';
 const LAST_PUBLISH = 'ops/last-publish.json';
 const SOURCE_STALE_HOURS = 12;
 const PUBLISH_STALE_HOURS = 14;
-const DRY = process.argv.includes('--dry-run');
 
 // Every boat operator in the timetable feed (agency.txt of gtfs_fp2027, checked 2026-12-21) and its
 // lakes. A new operator in pipeline/lakes.ts belongs here too.
@@ -57,56 +55,6 @@ for (const lake of directory.lakes) {
     known.lakes.push(lake.id);
     piers.set(pier.id, known);
   }
-}
-
-const log = (severity, message, extra = {}) => console.log(JSON.stringify({ severity, message, ...extra }));
-const hoursSince = (iso) => (Date.now() - Date.parse(iso)) / 3_600_000;
-
-// ---- Storage (JSON API with the job's own account; gcloud's sign-in when run on this machine) ----
-
-let token;
-async function accessToken() {
-  if (token) return token;
-  try {
-    const response = await fetch('http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token', {
-      headers: { 'Metadata-Flavor': 'Google' },
-      signal: AbortSignal.timeout(2000),
-    });
-    if (response.ok) return (token = (await response.json()).access_token);
-  } catch {}
-  return (token = execFileSync('gcloud', ['auth', 'print-access-token'], { encoding: 'utf8' }).trim());
-}
-
-async function readObject(name) {
-  const response = await fetch(`https://storage.googleapis.com/storage/v1/b/${BUCKET}/o/${encodeURIComponent(name)}?alt=media`, {
-    headers: { Authorization: `Bearer ${await accessToken()}` },
-  });
-  if (response.status === 404) return null;
-  if (!response.ok) throw new Error(`read gs://${BUCKET}/${name}: HTTP ${response.status}`);
-  return response.json();
-}
-
-async function writeObject(name, value) {
-  if (DRY) return;
-  const boundary = 'lacus-boundary';
-  const body = [
-    `--${boundary}`,
-    'Content-Type: application/json; charset=UTF-8',
-    '',
-    JSON.stringify({ name, cacheControl: 'no-store', contentType: 'application/json' }),
-    `--${boundary}`,
-    'Content-Type: application/json',
-    '',
-    JSON.stringify(value, null, 1),
-    `--${boundary}--`,
-    '',
-  ].join('\r\n');
-  const response = await fetch(`https://storage.googleapis.com/upload/storage/v1/b/${BUCKET}/o?uploadType=multipart`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${await accessToken()}`, 'Content-Type': `multipart/related; boundary=${boundary}` },
-    body,
-  });
-  if (!response.ok) throw new Error(`write gs://${BUCKET}/${name}: HTTP ${response.status} ${(await response.text()).slice(0, 200)}`);
 }
 
 // ---- SIRI-SX ----------------------------------------------------------------------------------
@@ -201,6 +149,12 @@ const oneLine = (item) =>
 // ---- Run --------------------------------------------------------------------------------------
 
 async function main() {
+  // Test the email alert end to end: gcloud run jobs execute lacus-disruptions --update-env-vars=LACUS_TEST_ALERT=1 ...
+  // (applies to that one run only).
+  if (process.env.LACUS_TEST_ALERT) {
+    log('WARNING', 'Lacus: test of the "something to review" email. Nothing has changed; you can ignore this.', { lacusAlert: 'disruption' });
+    return;
+  }
   const state = await readObject(STATE);
   const response = await fetch(SOURCE, {
     headers: state?.sourceModified ? { 'If-Modified-Since': state.sourceModified } : {},
