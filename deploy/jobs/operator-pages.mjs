@@ -75,6 +75,9 @@ const SOURCES = [
   },
   {
     id: 'zsg',
+    // Refuses Google Cloud's servers (checked from Cloud Run 2026-12-21: ZSG a bot check, BSB HTTP 406,
+    // the others no connection); not worked around. Read only where it isn't (a run on this machine).
+    blocksCloud: true,
     operator: 'ZSG',
     lakes: ['Lake Zurich'],
     url: 'https://www.zsg.ch/en/traffic-conditions/',
@@ -164,6 +167,9 @@ const SOURCES = [
   },
   {
     id: 'snl-maggiore',
+    // Refuses Google Cloud's servers (checked from Cloud Run 2026-12-21: ZSG a bot check, BSB HTTP 406,
+    // the others no connection); not worked around. Read only where it isn't (a run on this machine).
+    blocksCloud: true,
     operator: 'SNL (Lake Maggiore)',
     lakes: ['Lake Maggiore'],
     url: 'https://www.lakelocarno.com/',
@@ -192,6 +198,9 @@ const SOURCES = [
   },
   {
     id: 'bsb',
+    // Refuses Google Cloud's servers (checked from Cloud Run 2026-12-21: ZSG a bot check, BSB HTTP 406,
+    // the others no connection); not worked around. Read only where it isn't (a run on this machine).
+    blocksCloud: true,
     operator: 'BSB',
     lakes: ['Lake Constance'],
     url: 'https://www.bsb.de/de/fahrplan',
@@ -239,6 +248,9 @@ const SOURCES = [
   },
   {
     id: 'faehre-konstanz-meersburg',
+    // Refuses Google Cloud's servers (checked from Cloud Run 2026-12-21: ZSG a bot check, BSB HTTP 406,
+    // the others no connection); not worked around. Read only where it isn't (a run on this machine).
+    blocksCloud: true,
     operator: 'Fähre Konstanz-Meersburg',
     lakes: ['Lake Constance'],
     url: 'https://www.stadtwerke-konstanz.de/faehre/aktuelles/',
@@ -280,7 +292,9 @@ async function main() {
   const state = (await readObject(STATE)) ?? {};
   const now = new Date().toISOString();
   let changes = 0;
-  for (const source of SOURCES.filter((source) => !only || source.id === only)) {
+  const onCloud = Boolean(process.env.CLOUD_RUN_JOB);
+  const skipped = onCloud ? SOURCES.filter((source) => source.blocksCloud).map((source) => source.id) : [];
+  for (const source of SOURCES.filter((source) => (!only || source.id === only) && !skipped.includes(source.id))) {
     const known = state[source.id];
     let text;
     try {
@@ -314,7 +328,7 @@ async function main() {
     state[source.id] = { text, changedAt: known?.text === text ? known.changedAt : now, checkedAt: now, fails: 0, url: source.url };
   }
   await writeObject(STATE, state);
-  log('INFO', `Operator pages: ${SOURCES.length} sources, ${changes} changed`);
+  log('INFO', `Operator pages: ${SOURCES.length - skipped.length} sources read, ${changes} changed${skipped.length ? `; not on Cloud Run (they refuse it): ${skipped.join(', ')}` : ''}`);
 }
 
 main().catch((error) => {
