@@ -258,9 +258,15 @@ async function read(source) {
     redirect: 'follow',
     signal: AbortSignal.timeout(30_000),
   });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const body = source.json ? await response.json() : await response.text();
-  return source.extract(body).trim();
+  const raw = await response.text();
+  // What came back instead, for the log: the page's title or first words.
+  const gist = () => (raw.match(/<title[^>]*>([^<]*)/i)?.[1] ?? raw.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim().slice(0, 120);
+  if (!response.ok) throw new Error(`HTTP ${response.status} (${gist()})`);
+  try {
+    return source.extract(source.json ? JSON.parse(raw) : raw).trim();
+  } catch (error) {
+    throw new Error(`${error.message} (page: ${gist()}, ${raw.length} bytes)`);
+  }
 }
 
 function diff(previous, current) {
@@ -280,6 +286,8 @@ async function main() {
     try {
       text = await read(source);
     } catch (error) {
+      // fetch() hides the network reason (DNS, TLS, reset) in error.cause.
+      if (error.cause) error.message += ` (${error.cause.code ?? error.cause.message ?? error.cause})`;
       const fails = (known?.fails ?? 0) + 1;
       state[source.id] = { ...known, fails, lastError: `${error.message} (${now})` };
       if (fails === FAILS_BEFORE_ALERT) {
