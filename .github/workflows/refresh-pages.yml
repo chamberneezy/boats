@@ -1,13 +1,13 @@
 name: Refresh timetable pages
 
-# Once a day, after the morning data publish (ingest-data.yml, 04:00 UTC): re-render the pages whose
+# Once a day, after the morning data publish (Cloud Run job lacus-publish, 06:00 Swiss time): re-render the pages whose
 # saved copy shows the day's boats (every pier and popular-trip page, Timetables and the lake guides'
 # notices) from the commit the live site was built from, and publish them over the live site with
 # deploy/site/refresh.py. No full rebuild, no code that is not live, no page added or removed.
 # Visitors always see live data anyway; this keeps the copy search engines and AI crawlers read current.
 on:
   schedule:
-    - cron: '45 4 * * *' # 05:45 Europe/Zurich in winter, 06:45 in summer
+    - cron: '35 5 * * *' # 06:35 Europe/Zurich in winter, 07:35 in summer (GitHub often starts it later)
   workflow_dispatch:
 
 concurrency:

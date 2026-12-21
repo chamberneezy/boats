@@ -1,10 +1,9 @@
 name: Publish timetable data
 
-# Fixed UTC times, so local time drifts by an hour across DST (same approach as
-# check-zsg-traffic.yml): 06:00/12:00/18:00 Europe/Zurich in CEST, one hour earlier once DST ends.
+# The scheduled publish runs on Google Cloud since 2026-12-21 (Cloud Run job lacus-publish, 06:00,
+# 12:00, 18:00 Swiss time; deploy/README.md "Scheduled jobs on Cloud Run"): GitHub's schedule ran
+# hours late and dropped runs. This workflow stays for a push that changes data, and by hand.
 on:
-  schedule:
-    - cron: '0 4,10,16 * * *'
   workflow_dispatch:
   # A fixed or new "Buy ticket" link, a withdrawn trip, a lake notice, a pier/lake name change or a corrected text (lake facts, app texts) should reach iOS/Android right away,
   # not at the next run.

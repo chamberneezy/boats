@@ -1,4 +1,4 @@
-# Builds the job image (deploy/jobs/README.md):
+# Builds the job image (deploy/README.md, "Scheduled jobs on Cloud Run"):
 #   gcloud builds submit deploy/jobs --config=deploy/jobs/cloudbuild.yaml --region=europe-west4 --project=lacus-app-509713
 steps:
   - name: gcr.io/cloud-builders/docker

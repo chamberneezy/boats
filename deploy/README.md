@@ -147,3 +147,50 @@ gcloud iam service-accounts add-iam-policy-binding $SA --project=$PROJECT --role
 
 A site deployed from uncommitted changes (`"dirty": true` in `/build.json`) is not refreshed; the
 workflow says so in a warning. Test without publishing: `python3 deploy/site/refresh.py <list.json> --dry-run`.
+
+## Scheduled jobs on Cloud Run (2026-12-21)
+
+GitHub's scheduled workflows started hours late and skipped runs, so the time-critical jobs run on
+Google Cloud, in `europe-west4` next to the data bucket. The scrapers and the daily page refresh
+stay on GitHub, where a late run does little harm.
+
+| Job | Schedule (Europe/Zurich) | What |
+|---|---|---|
+| `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json` |
+| `lacus-disruptions` | every 15 minutes | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators |
+
+- **Image** `europe-west4-docker.pkg.dev/lacus-app-509713/lacus/jobs`: Node 24, git, gcloud.
+  Every run clones this repo at `main` (photos left out) and runs `deploy/jobs/<job>.sh`, so a
+  change to a job works from its next run. Rebuild only when the Dockerfile or `entry.sh` changes:
+  `gcloud builds submit deploy/jobs --config=deploy/jobs/cloudbuild.yaml --region=europe-west4 --project=lacus-app-509713`.
+  The image store keeps the two newest images.
+- **Accounts, no keys:** the jobs run as `lacus-ingest@` (the data bucket only); Cloud Scheduler
+  starts them as `lacus-scheduler@` (Cloud Run Invoker on these two jobs only); Cloud Build builds
+  the image as `lacus-build@` (push to the image store, write build logs).
+- **Alerts** (Cloud Monitoring, emailed to the owner): "Lacus: boat disruption message" (a new,
+  changed or ended message; review `gs://lacus-data/ops/disruptions.json`, then add a notice or a
+  service change by hand) and "Lacus: scheduled job failed or data stale" (a job or its schedule
+  failed, the feed stopped changing for 12 hours, or no publish for 14 hours).
+- **Run by hand:** `gcloud run jobs execute lacus-publish --region=europe-west4 --project=lacus-app-509713`.
+  Test the disruption check locally without writing: `node deploy/jobs/disruptions.mjs --dry-run`.
+- **Cost:** inside the free allowances (Cloud Scheduler: 3 jobs; Cloud Run: 180,000 vCPU-seconds a
+  month; the image store: 0.5 GB). The billing account's "Alert above 1" budget emails at CHF 0.50.
+
+Setup, once (done 2026-12-21):
+
+```sh
+P=lacus-app-509713; R=europe-west4; IMG=$R-docker.pkg.dev/$P/lacus/jobs:latest
+gcloud services enable run.googleapis.com cloudscheduler.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com --project=$P
+gcloud artifacts repositories create lacus --repository-format=docker --location=$R --project=$P
+gcloud iam service-accounts create lacus-build --project=$P
+gcloud artifacts repositories add-iam-policy-binding lacus --location=$R --project=$P --member=serviceAccount:lacus-build@$P.iam.gserviceaccount.com --role=roles/artifactregistry.writer
+gcloud projects add-iam-policy-binding $P --member=serviceAccount:lacus-build@$P.iam.gserviceaccount.com --role=roles/logging.logWriter
+gcloud storage buckets add-iam-policy-binding gs://${P}_cloudbuild --member=serviceAccount:lacus-build@$P.iam.gserviceaccount.com --role=roles/storage.objectViewer
+gcloud run jobs create lacus-publish --image=$IMG --args=publish --service-account=lacus-ingest@$P.iam.gserviceaccount.com --cpu=2 --memory=4Gi --task-timeout=30m --max-retries=1 --region=$R --project=$P
+gcloud run jobs create lacus-disruptions --image=$IMG --args=disruptions --service-account=lacus-ingest@$P.iam.gserviceaccount.com --cpu=1 --memory=2Gi --task-timeout=5m --max-retries=1 --region=$R --project=$P
+gcloud iam service-accounts create lacus-scheduler --project=$P
+gcloud run jobs add-iam-policy-binding lacus-publish --region=$R --project=$P --member=serviceAccount:lacus-scheduler@$P.iam.gserviceaccount.com --role=roles/run.invoker   # and lacus-disruptions
+gcloud scheduler jobs create http lacus-publish --location=$R --project=$P --schedule="0 6,12,18 * * *" --time-zone=Europe/Zurich \
+  --uri=https://run.googleapis.com/v2/projects/$P/locations/$R/jobs/lacus-publish:run --http-method=POST --oauth-service-account-email=lacus-scheduler@$P.iam.gserviceaccount.com
+# lacus-disruptions the same with --schedule="*/15 * * * *"; the alert policies were created through the Monitoring API.
+```
