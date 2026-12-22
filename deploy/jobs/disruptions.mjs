@@ -141,6 +141,8 @@ function describe(situation) {
   };
 }
 
+// What a message says, without its dates: an email goes out only when this changes.
+const textOf = (item) => JSON.stringify([item.summary, item.consequence, item.reason, item.piers.map((pier) => pier.id), item.lines]);
 const oneLine = (item) =>
   `${item.lakes.join(', ') || 'unknown lake'}: ${item.summary.en ?? item.summary.de ?? item.id}` +
   ` (${item.from?.slice(0, 10) ?? '?'} to ${item.until?.slice(0, 10) ?? 'further notice'})` +
@@ -184,7 +186,10 @@ async function main() {
 
   const seen = state?.seen ?? {};
   const added = current.filter((item) => !(item.id in seen));
-  const changed = current.filter((item) => item.id in seen && seen[item.id] !== item.version);
+  // Owner, 2026-12-22 (too many emails): only a changed text is worth an email; a new end date or
+  // version number alone, and a message that simply ended, are recorded without one.
+  const texts = state?.texts ?? {};
+  const changed = current.filter((item) => item.id in seen && item.id in texts && texts[item.id] !== textOf(item));
   const ended = Object.keys(seen).filter((id) => !current.some((item) => item.id === id));
   const now = new Date().toISOString();
 
@@ -192,20 +197,16 @@ async function main() {
     log('INFO', `Disruption check, first run: ${current.length} current messages about our boat operators recorded, no alert`, {
       messages: current.map(oneLine),
     });
-  } else if (added.length || changed.length || ended.length) {
-    const parts = [
-      ...added.map((item) => `NEW ${oneLine(item)}`),
-      ...changed.map((item) => `CHANGED ${oneLine(item)}`),
-      ...ended.map((id) => `ENDED ${state.messages?.[id] ?? id}`),
-    ];
+  } else if (added.length || changed.length) {
+    const parts = [...added.map((item) => `NEW ${oneLine(item)}`), ...changed.map((item) => `CHANGED ${oneLine(item)}`)];
     log('WARNING', `Lacus: boat disruption messages: ${parts.join(' | ')}`, {
       lacusAlert: 'disruption',
       added: added.length,
       changed: changed.length,
-      ended: ended.length,
       review: `gs://${BUCKET}/${CURRENT}`,
     });
   } else {
+    if (ended.length) log('INFO', `Disruption messages ended (no email): ${ended.map((id) => state.messages?.[id] ?? id).join(' | ')}`);
     log('INFO', `Disruption check: ${current.length} current messages about our boat operators, nothing new (${situations.length} in the feed)`);
   }
 
@@ -214,6 +215,7 @@ async function main() {
     checkedAt: now,
     sourceModified,
     seen: Object.fromEntries(current.map((item) => [item.id, item.version])),
+    texts: Object.fromEntries(current.map((item) => [item.id, textOf(item)])),
     messages: Object.fromEntries(current.map((item) => [item.id, oneLine(item)])),
   });
   if (DRY) console.log(JSON.stringify({ dryRun: true, current: current.map(oneLine), added: added.length, changed: changed.length, ended }, null, 1));

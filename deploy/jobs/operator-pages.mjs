@@ -35,6 +35,9 @@ export const textify = (html) =>
   decode(
     html
       .replace(/<(script|style|noscript)[^>]*>[\s\S]*?<\/\1>/gi, '')
+      // Buttons ("Kombiticket ...", "Mehr erfahren") are not news (owner, 2026-12-22: SGV adding a ticket button emailed).
+      .replace(/<a\b[^>]*class="[^"]*\bbtn\b[^"]*"[^>]*>[\s\S]*?<\/a>/gi, '')
+      .replace(/<button\b[^>]*>[\s\S]*?<\/button>/gi, '')
       .replace(/<br\s*\/?>|<\/(p|h\d|li|tr|div|blockquote|section|article)>/gi, '\n')
       .replace(/<[^>]+>/g, ' '),
   )
