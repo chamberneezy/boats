@@ -8,7 +8,9 @@
 // notice), on `weekdays` only when given (1 = Monday ... 7 = Sunday). First `moveStops` sends every
 // call at one pier to another (a temporary landing); then, with no `keep`, the whole line is
 // withdrawn, and with `keep`, only the listed Kurs run ("*" = any Kurs), each calling only at the
-// listed piers. A pier that exists only because of a change (no GTFS stop) is listed in `stops`.
+// listed piers. With `after` ("HH:MM", Swiss time) a change touches only the trips that leave their
+// first pier later than that on its days (an operator closing a line after its 11:00 boat); the
+// earlier trips run as normal. A pier that exists only because of a change (no GTFS stop) is listed in `stops`.
 
 import data from '../data/serviceChanges.json' with { type: 'json' };
 import type { TimetablePackage, TimetableService, TimetableStop, TimetableTrip } from './types.ts';
@@ -19,6 +21,8 @@ export interface ServiceChange {
   from: string;
   until: string | null;
   weekdays?: number[];
+  /** "HH:MM": only trips leaving their first pier after this time are changed. */
+  after?: string;
   note: string;
   moveStops?: Record<string, string>;
   keep?: Record<string, string[]>;
@@ -50,6 +54,19 @@ function covers(change: ServiceChange, date: string, ms: number): boolean {
   return date >= change.from && (change.until === null || date <= change.until) && (!change.weekdays || change.weekdays.includes(isoWeekday(ms)));
 }
 
+/** Seconds after midnight of `after`, or -1 when the change has none (every trip). */
+function afterSec(change: ServiceChange): number {
+  if (!change.after) return -1;
+  const [h, m] = change.after.split(':').map(Number);
+  return h * 3600 + m * 60;
+}
+
+/** Whether a trip (or, for answers from the public API, a leg) leaving at `departureSec` is one the change touches. */
+function touches(change: ServiceChange, departureSec: number | null): boolean {
+  const after = afterSec(change);
+  return after < 0 || departureSec === null || departureSec > after;
+}
+
 function keptPiers(change: ServiceChange, kurs: string | null): string[] | undefined {
   if (!change.keep) return undefined;
   return (kurs !== null ? change.keep[kurs] : undefined) ?? change.keep['*'];
@@ -59,6 +76,8 @@ function keptPiers(change: ServiceChange, kurs: string | null): string[] | undef
  * Whether a boat leg from `fromPierId` to `toPierId` on `date` (Swiss "YYYY-MM-DD") is withdrawn.
  * `lakeId` is the lake whose piers the leg is on, so line numbers of other operators never match.
  * A leg to a pier a change moved away from is withdrawn too: it is not where the boat goes.
+ * `departureSec` is the leg's departure (seconds after the day's midnight), for changes with `after`;
+ * the public API gives no trip's first departure, so the leg's own is used (null: treated as after).
  */
 export function isWithdrawnLeg(
   lakeId: string | null,
@@ -67,10 +86,13 @@ export function isWithdrawnLeg(
   fromPierId: string,
   toPierId: string,
   date: string,
+  departureSec: number | null,
   { changes }: ServiceChanges = SERVICE_CHANGES,
 ): boolean {
   const ms = dateMs(date);
-  const change = changes.find((c) => (lakeId === null || c.lake === lakeId) && c.line === line && covers(c, date, ms));
+  const change = changes.find(
+    (c) => (lakeId === null || c.lake === lakeId) && c.line === line && covers(c, date, ms) && touches(c, departureSec),
+  );
   if (!change) return false;
   const piers = keptPiers(change, kurs);
   return !piers || !piers.includes(fromPierId) || !piers.includes(toPierId);
@@ -111,7 +133,7 @@ export function applyServiceChanges(pkg: TimetablePackage, { stops: changeStops,
 
   const trips: TimetableTrip[] = [];
   for (const trip of pkg.trips) {
-    const lineChanges = forLake.filter((c) => c.line === trip.line);
+    const lineChanges = forLake.filter((c) => c.line === trip.line && touches(c, trip.stops[0][2]));
     if (lineChanges.length === 0) {
       trips.push(trip);
       continue;

@@ -49,9 +49,11 @@ function isWithdrawn(section: Section): boolean {
   if (!section.journey) return false;
   const departure = section.departure.departureTimestamp;
   if (departure === null || departure === undefined) return false;
-  const { date } = timestampToDateTimeParts(departure);
+  const { date, time } = timestampToDateTimeParts(departure);
   const fromId = section.departure.station.id;
-  return isWithdrawnLeg(lakeOfPier(fromId) ?? null, section.journey.number, extractKurs(section.journey.name), fromId, section.arrival.station.id, date);
+  const [h, m] = time.split(':').map(Number);
+  const departureSec = Number.isFinite(h) && Number.isFinite(m) ? h * 3600 + m * 60 : null;
+  return isWithdrawnLeg(lakeOfPier(fromId) ?? null, section.journey.number, extractKurs(section.journey.name), fromId, section.arrival.station.id, date, departureSec);
 }
 
 // `useRealtime` is false for stale-cache and bundled-timetable results: delays captured

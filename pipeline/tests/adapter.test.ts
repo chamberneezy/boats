@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { createSearchIndex, findDepartures, findItineraries } from '../../src/timetable/search.ts';
 import { toConnections, toUpcoming } from '../../src/timetable/toConnections.ts';
-import type { TimetableManifest, TimetablePackage } from '../../src/timetable/types.ts';
+import type { TimetablePackage } from '../../src/timetable/types.ts';
 import { zurichEpochSeconds, zurichParts } from '../../src/timetable/zurich.ts';
 
 test('Swiss time: summer, winter and the daylight-saving change', () => {
@@ -20,16 +20,18 @@ test('Swiss time: summer, winter and the daylight-saving change', () => {
   assert.deepEqual(zurichParts(zurichEpochSeconds('2026-09-22', 25 * 3600 + 30 * 60)), { date: '2026-09-23', time: '01:30', secondsOfDay: 5400 });
 });
 
-const OUT = join(import.meta.dirname, '..', 'out', 'lake-lucerne');
-const ready = existsSync(join(OUT, 'manifest.json'));
+// The saved public-API answers (fixtures/api-connections.json, captured 2026-09-21) are about
+// late September 2026, so the tests search the Lucerne package published then (feed of
+// 2026-09-19), kept in fixtures, not today's build, which no longer covers those days.
+const PACKAGE = join(import.meta.dirname, 'fixtures', 'lake-lucerne-timetable-2026-09.json');
+const ready = existsSync(PACKAGE);
 
 function load() {
-  const manifest: TimetableManifest = JSON.parse(readFileSync(join(OUT, 'manifest.json'), 'utf8'));
-  const pkg: TimetablePackage = JSON.parse(readFileSync(join(OUT, manifest.timetable.path), 'utf8'));
+  const pkg: TimetablePackage = JSON.parse(readFileSync(PACKAGE, 'utf8'));
   return { pkg, index: createSearchIndex(pkg) };
 }
 
-test('a direct trip becomes the connection shape the app expects', { skip: ready ? false : 'build the package first' }, () => {
+test('a direct trip becomes the connection shape the app expects', { skip: ready ? false : 'fixture package missing' }, () => {
   const { pkg, index } = load();
   const found = findItineraries(index, { from: '8508492', to: '8508476', date: '2026-09-22', afterSec: 12 * 3600, limit: 3 });
   const [connection] = toConnections(pkg, '2026-09-22', found);
@@ -44,7 +46,7 @@ test('a direct trip becomes the connection shape the app expects', { skip: ready
   assert.match(connection.duration, /^00d\d{2}:\d{2}:\d{2}$/);
 });
 
-test('a connection with a change is continuous in place and time', { skip: ready ? false : 'build the package first' }, () => {
+test('a connection with a change is continuous in place and time', { skip: ready ? false : 'fixture package missing' }, () => {
   const { pkg, index } = load();
   const found = findItineraries(index, { from: '8508464', to: '8508488', date: '2026-09-22', afterSec: 10 * 3600, limit: 3 }); // Vitznau -> Küssnacht
   const connections = toConnections(pkg, '2026-09-22', found);
@@ -62,7 +64,7 @@ test('a connection with a change is continuous in place and time', { skip: ready
   }
 });
 
-test('departures from a pier list the final destination', { skip: ready ? false : 'build the package first' }, () => {
+test('departures from a pier list the final destination', { skip: ready ? false : 'fixture package missing' }, () => {
   const { pkg, index } = load();
   const departures = findDepartures(index, { from: '8508492', date: '2026-09-22', afterSec: 9 * 3600, limit: 6 });
   const upcoming = toUpcoming(pkg, '2026-09-22', departures);

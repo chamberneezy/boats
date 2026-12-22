@@ -26,6 +26,7 @@ test('serviceChanges.json names real lakes, piers and dates', () => {
     }
     assert.ok(change.note.length > 0, `${where}: every change says where it comes from`);
     for (const day of change.weekdays ?? []) assert.ok(day >= 1 && day <= 7, `${where}: weekday ${day}`);
+    if (change.after !== undefined) assert.match(change.after, /^([01]\d|2[0-3]):[0-5]\d$/, `${where}: after must be HH:MM`);
     for (const id of Object.values(change.moveStops ?? {})) assert.ok(findPierInLake(change.lake, id), `${where}: moves to ${id}, not a pier of the lake`);
     for (const [kurs, piers] of Object.entries(change.keep ?? {})) {
       assert.ok(piers.length >= 2, `${where} Kurs ${kurs}: a trip needs two piers`);
@@ -95,11 +96,11 @@ test('a change with no end withdraws a whole line to the end of the package', ()
 test('isWithdrawnLeg agrees with the package rules', () => {
   const changes: ServiceChange[] = [{ lake: 'lake-zurich', line: '1', from: '2026-10-19', until: null, note: 'test', keep: { '10': ['A', 'B'] } }];
   const all = { stops: [], changes };
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', all), false);
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'C', '2026-10-19', all), true);
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', all), true);
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-18', all), false);
-  assert.equal(isWithdrawnLeg('lake-lucerne', '1', '11', 'A', 'C', '2026-10-19', all), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', null, all), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'C', '2026-10-19', null, all), true);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', null, all), true);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-18', null, all), false);
+  assert.equal(isWithdrawnLeg('lake-lucerne', '1', '11', 'A', 'C', '2026-10-19', null, all), false);
 });
 
 test('a change can move a stop to a new pier, on some weekdays only', () => {
@@ -119,7 +120,23 @@ test('a change can move a stop to a new pier, on some weekdays only', () => {
   assert.deepEqual(daysOf(out, moved[0].service), [2, 3, 9]);
   assert.deepEqual(daysOf(out, out.trips.find((t) => t.id === 't2')!.service), [0, 1, 4, 5, 6, 7, 8]);
   // The old pier is not where the boat goes on those days; the new one is.
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-17', changes), true);
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'D', '2026-10-17', changes), false);
-  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', changes), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-17', null, changes), true);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'D', '2026-10-17', null, changes), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', null, changes), false);
+});
+
+test('a change with `after` leaves the earlier trips of the day alone', () => {
+  // Line 1 closes after 11:00 on 2026-10-19 (index 4): t1 leaves A at 10:00 and runs, t2 at 12:00 does not.
+  const changes: ServiceChanges = {
+    stops: [],
+    changes: [{ lake: 'lake-zurich', line: '1', from: '2026-10-19', until: '2026-10-19', after: '11:00', note: 'test' }],
+  };
+  const out = applyServiceChanges(samplePackage(), changes);
+  assert.deepEqual(daysOf(out, out.trips.find((t) => t.id === 't1')!.service), [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(daysOf(out, out.trips.find((t) => t.id === 't2')!.service), [0, 1, 2, 3, 5, 6, 7, 8, 9]);
+  assert.equal(out.trips.filter((t) => t.id.startsWith('t2~')).length, 0);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', 12 * 3600, changes), true);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', 10 * 3600, changes), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', 11 * 3600, changes), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-20', 12 * 3600, changes), false);
 });

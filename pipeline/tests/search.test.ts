@@ -1,6 +1,6 @@
 // Checks the on-device search against real answers from the public API (captured in
 // fixtures/api-connections.json by capture-fixtures.ts). Needs a built package:
-//   npm run build:data -- --gtfs <feed.zip>   then   npm run test:data
+//   (fixtures/lake-lucerne-timetable-2026-09.json; re-capture both together)
 
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
@@ -8,9 +8,12 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { createSearchIndex, findItineraries } from '../../src/timetable/search.ts';
 import type { Itinerary } from '../../src/timetable/search.ts';
-import type { TimetableManifest, TimetablePackage } from '../../src/timetable/types.ts';
+import type { TimetablePackage } from '../../src/timetable/types.ts';
 
-const OUT = join(import.meta.dirname, '..', 'out', 'lake-lucerne');
+// The saved public-API answers (fixtures/api-connections.json, captured 2026-09-21) are about
+// late September 2026, so the tests search the Lucerne package published then (feed of
+// 2026-09-19), kept in fixtures, not today's build, which no longer covers those days.
+const PACKAGE = join(import.meta.dirname, 'fixtures', 'lake-lucerne-timetable-2026-09.json');
 const FIXTURES = join(import.meta.dirname, 'fixtures', 'api-connections.json');
 
 interface ApiLeg { from: string; to: string; line: string; kurs: string; departureSec: number; arrivalSec: number }
@@ -30,11 +33,10 @@ const signature = (legs: ApiLeg[]) => legs.map((l) => `${l.from}>${l.to} ${l.lin
 const ours = (it: Itinerary) =>
   signature(it.legs.map((l) => ({ from: l.fromStopId, to: l.toStopId, line: l.line, kurs: l.kurs, departureSec: l.departureSec, arrivalSec: l.arrivalSec })));
 
-const ready = existsSync(join(OUT, 'manifest.json')) && existsSync(FIXTURES);
+const ready = existsSync(PACKAGE) && existsSync(FIXTURES);
 
-test('search agrees with the public API', { skip: ready ? false : 'build the package and capture fixtures first' }, () => {
-  const manifest: TimetableManifest = JSON.parse(readFileSync(join(OUT, 'manifest.json'), 'utf8'));
-  const pkg: TimetablePackage = JSON.parse(readFileSync(join(OUT, manifest.timetable.path), 'utf8'));
+test('search agrees with the public API', { skip: ready ? false : 'fixtures missing' }, () => {
+  const pkg: TimetablePackage = JSON.parse(readFileSync(PACKAGE, 'utf8'));
   const index = createSearchIndex(pkg);
   const cases: ApiCase[] = JSON.parse(readFileSync(FIXTURES, 'utf8')).cases;
 
