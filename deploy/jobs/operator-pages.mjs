@@ -11,9 +11,15 @@
 // "Lacus: scheduled job failed or data stale"), once, then quiet until it works again.
 //
 // node deploy/jobs/operator-pages.mjs [--dry-run] [source-id]
-import { DRY, USER_AGENT, log, readObject, writeObject } from './lib.mjs';
+import { DRY, USER_AGENT, flushLogs, hoursSince, log, readObject, writeObject } from './lib.mjs';
 
-const STATE = 'ops/operator-pages-state.json';
+// LACUS_SOURCES=blocked (GitHub, .github/workflows/watch-operator-pages.yml) reads only the pages
+// that refuse Google Cloud, with a state file of its own; Cloud Run reads the rest and warns when
+// GitHub's readings go stale (its schedule can run late or skip).
+const BLOCKED_ONLY = process.env.LACUS_SOURCES === 'blocked';
+const STATE = BLOCKED_ONLY ? 'ops/operator-pages-blocked-state.json' : 'ops/operator-pages-state.json';
+const BLOCKED_STATE = 'ops/operator-pages-blocked-state.json';
+const BLOCKED_STALE_HOURS = 12;
 const FAILS_BEFORE_ALERT = 3;
 
 // ---- Text helpers ------------------------------------------------------------------------------
@@ -296,7 +302,7 @@ async function main() {
   const now = new Date().toISOString();
   let changes = 0;
   const onCloud = Boolean(process.env.CLOUD_RUN_JOB);
-  const skipped = onCloud ? SOURCES.filter((source) => source.blocksCloud).map((source) => source.id) : [];
+  const skipped = SOURCES.filter((source) => (BLOCKED_ONLY ? !source.blocksCloud : onCloud && source.blocksCloud)).map((source) => source.id);
   for (const source of SOURCES.filter((source) => (!only || source.id === only) && !skipped.includes(source.id))) {
     const known = state[source.id];
     let text;
@@ -330,11 +336,28 @@ async function main() {
     }
     state[source.id] = { text, changedAt: known?.text === text ? known.changedAt : now, checkedAt: now, fails: 0, url: source.url };
   }
+  if (onCloud) await checkBlockedReadings(state);
   await writeObject(STATE, state);
-  log('INFO', `Operator pages: ${SOURCES.length - skipped.length} sources read, ${changes} changed${skipped.length ? `; not on Cloud Run (they refuse it): ${skipped.join(', ')}` : ''}`);
+  const where = BLOCKED_ONLY ? ' (on GitHub: the pages that refuse Google Cloud)' : skipped.length ? `; read on GitHub instead (they refuse Google Cloud): ${skipped.join(', ')}` : '';
+  log('INFO', `Operator pages: ${SOURCES.length - skipped.length} sources read, ${changes} changed${where}`);
 }
 
-main().catch((error) => {
-  log('ERROR', `Lacus operator page check failed: ${error.message}`, { lacusAlert: 'job-failed' });
-  process.exit(1);
-});
+// Once when GitHub's readings of the pages Google Cloud can't read are over BLOCKED_STALE_HOURS old,
+// and again only after they were fresh in between.
+async function checkBlockedReadings(state) {
+  const blocked = (await readObject(BLOCKED_STATE)) ?? {};
+  const times = SOURCES.filter((source) => source.blocksCloud).map((source) => blocked[source.id]?.checkedAt).filter(Boolean);
+  const newest = times.sort().at(-1);
+  const stale = !newest || hoursSince(newest) > BLOCKED_STALE_HOURS;
+  if (stale && !state._blockedStale) {
+    log('ERROR', `Lacus: GitHub hasn't read the operator pages Google Cloud can't read (ZSG, BSB, SNL Maggiore, Konstanz ferry) for over ${BLOCKED_STALE_HOURS} hours (last: ${newest ?? 'never'}). See .github/workflows/watch-operator-pages.yml.`, { lacusAlert: 'stale-source', source: 'github-operator-pages' });
+  }
+  state._blockedStale = stale;
+}
+
+main()
+  .catch((error) => {
+    log('ERROR', `Lacus operator page check failed: ${error.message}`, { lacusAlert: 'job-failed' });
+    process.exitCode = 1;
+  })
+  .then(flushLogs);

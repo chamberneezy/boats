@@ -157,8 +157,15 @@ stay on GitHub, where a late run does little harm.
 | Job | Schedule (Europe/Zurich) | What |
 |---|---|---|
 | `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json`, then `check-piers.mjs`: emails a pier in the timetable that riders can't pick |
-| `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators; then `operator-pages.mjs`: the operators' own disruption pages (18 sources), emailed when their notice text changes |
+| `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators; then `operator-pages.mjs`: the operators' own disruption pages (14 of the 18 sources), emailed when their notice text changes |
 
+- **Four operator pages refuse Google Cloud** (ZSG a bot check, BSB HTTP 406, SNL Maggiore and the
+  Konstanz ferry no connection; never worked around). GitHub's servers get them normally, so
+  `.github/workflows/watch-operator-pages.yml` reads those four hourly (about 06:00 to 22:00) as
+  `lacus-ingest@` (Workload Identity Federation), keeps `ops/operator-pages-blocked-state.json` and
+  writes its alerts to the Cloud Logging log `lacus-watch` (`lacus-ingest@` has Logs Writer for
+  it), which both alerts below include. GitHub's schedule can run late or skip: `lacus-disruptions`
+  emails once when those readings are over 12 hours old.
 - **Image** `europe-west4-docker.pkg.dev/lacus-app-509713/lacus/jobs`: Node 24, git, gcloud.
   Every run clones this repo at `main` (photos left out) and runs `deploy/jobs/<job>.sh`, so a
   change to a job works from its next run. Rebuild only when the Dockerfile or `entry.sh` changes:
@@ -167,11 +174,12 @@ stay on GitHub, where a late run does little harm.
 - **Accounts, no keys:** the jobs run as `lacus-ingest@` (the data bucket only); Cloud Scheduler
   starts them as `lacus-scheduler@` (Cloud Run Invoker on these two jobs only); Cloud Build builds
   the image as `lacus-build@` (push to the image store, write build logs).
-- **Alerts** (Cloud Monitoring, emailed to the owner): "Lacus: something to review" (a new,
-  changed or ended official message, a changed operator page with its new and removed lines, or a
+- **Alerts** (Cloud Monitoring, emailed to the owner when they open, not when they close): "Lacus:
+  something to review" (a new official message or one whose text changed, a changed operator page with its new and removed lines, or a
   pier missing from `directory.json`; lists in `gs://lacus-data/ops/`; then add a notice, a service
   change or the pier by hand) and "Lacus: scheduled job failed or data stale" (a job or its schedule
-  failed, the feed stopped changing for 12 hours, or no publish for 14 hours).
+  failed, the feed stopped changing for 12 hours, no publish for 14 hours, or GitHub's page
+  readings over 12 hours old).
 - **Run by hand:** `gcloud run jobs execute lacus-publish --region=europe-west4 --project=lacus-app-509713`.
   Test the disruption check locally without writing: `node deploy/jobs/disruptions.mjs --dry-run`.
 - **Cost:** inside the free allowances (Cloud Scheduler: 3 jobs; Cloud Run: 180,000 vCPU-seconds a

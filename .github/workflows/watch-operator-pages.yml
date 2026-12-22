@@ -1,0 +1,44 @@
+name: Watch operator pages Google Cloud can't read
+
+# The hourly operator-page watch runs on Cloud Run (deploy/jobs/operator-pages.mjs, job
+# lacus-disruptions), but four operators refuse Google Cloud's servers (ZSG a bot check, BSB HTTP 406,
+# SNL Maggiore and the Konstanz ferry no connection; never worked around). GitHub's servers get their
+# pages normally (checked 2026-12-22), so this reads those four here, hourly from about 06:00 to
+# 22:00 Swiss time, with its own state in the bucket (ops/operator-pages-blocked-state.json). Changes
+# go to Cloud Logging (log lacus-watch) and so to the same alert emails. GitHub's schedule can run
+# late or skip: the Cloud Run job emails once if these readings are over 12 hours old.
+on:
+  schedule:
+    - cron: '5 5-21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # for Workload Identity Federation (google-github-actions/auth)
+
+concurrency:
+  group: watch-operator-pages
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: deploy/jobs
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_INGEST_SERVICE_ACCOUNT }}
+          token_format: access_token
+      - run: node deploy/jobs/operator-pages.mjs
+        env:
+          ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          LACUS_SOURCES: blocked
+          LACUS_LOG_NAME: lacus-watch

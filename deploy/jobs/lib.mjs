@@ -1,6 +1,8 @@
 // Shared by the Cloud Run jobs' checks (deploy/README.md, "Scheduled jobs on Cloud Run"): logging
 // that Cloud Logging reads as structured entries, and the data bucket through the Storage JSON API
-// with the job's own account (gcloud's sign-in when run on this machine).
+// with the job's own account (gcloud's sign-in when run on this machine; ACCESS_TOKEN on GitHub).
+// Off Cloud Run (GitHub's run of the pages Google Cloud can't read), LACUS_LOG_NAME also sends each
+// entry to that Cloud Logging log, so the same alerts email it; await flushLogs() before exiting.
 import { execFileSync } from 'node:child_process';
 
 export const BUCKET = 'lacus-data';
@@ -8,12 +10,36 @@ export const DRY = process.argv.includes('--dry-run');
 export const USER_AGENT = 'Mozilla/5.0 (compatible; LacusBot/1.0; +https://lacusapp.ch)';
 
 // severity INFO / WARNING / ERROR. `lacusAlert` on an entry makes a Cloud Monitoring alert email it.
-export const log = (severity, message, extra = {}) => console.log(JSON.stringify({ severity, message, ...extra }));
+const pending = [];
+export const log = (severity, message, extra = {}) => {
+  const entry = { severity, message, ...extra };
+  console.log(JSON.stringify(entry));
+  if (process.env.LACUS_LOG_NAME && !DRY) pending.push(sendLog(entry));
+};
+export const flushLogs = () => Promise.all(pending);
+
+async function sendLog({ severity, ...payload }) {
+  const project = process.env.LACUS_PROJECT ?? 'lacus-app-509713';
+  const response = await fetch('https://logging.googleapis.com/v2/entries:write', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${await accessToken()}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      logName: `projects/${project}/logs/${process.env.LACUS_LOG_NAME}`,
+      resource: { type: 'global', labels: { project_id: project } },
+      entries: [{ severity, jsonPayload: payload }],
+    }),
+  });
+  if (!response.ok) {
+    console.error(`Cloud Logging refused the entry: HTTP ${response.status} ${(await response.text()).slice(0, 200)}`);
+    process.exitCode = 1;
+  }
+}
 export const hoursSince = (iso) => (Date.now() - Date.parse(iso)) / 3_600_000;
 
 let token;
 async function accessToken() {
   if (token) return token;
+  if (process.env.ACCESS_TOKEN) return (token = process.env.ACCESS_TOKEN);
   try {
     const response = await fetch('http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token', {
       headers: { 'Metadata-Flavor': 'Google' },
