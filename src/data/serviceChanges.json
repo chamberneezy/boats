@@ -269,6 +269,38 @@
       "until": "2026-12-22",
       "after": "11:00",
       "note": "Mouettes genevoises (mouettesgenevoises.ch, read 2026-12-22): for lack of crew, line M4 closes on Tuesday 22 December 2026 after its last departure at 11:00."
+    },
+    {
+      "lake": "lake-geneva",
+      "line": "M1",
+      "from": "2026-12-24",
+      "until": "2027-01-03",
+      "sameAs": "2027-01-09",
+      "note": "Mouettes genevoises (mouettesgenevoises.ch, read 2026-12-22): from 24 December 2026 to 3 January 2027 they run the weekend timetable (M1 10:05-17:55, M2 10:00-17:50, M3 10:20-18:05, M4 10:20-18:05). The feed has the weekday timetable on 24, 28, 29 and 30 December; 2027-01-09 is a normal Saturday."
+    },
+    {
+      "lake": "lake-geneva",
+      "line": "M2",
+      "from": "2026-12-24",
+      "until": "2027-01-03",
+      "sameAs": "2027-01-09",
+      "note": "Mouettes genevoises (mouettesgenevoises.ch, read 2026-12-22): from 24 December 2026 to 3 January 2027 they run the weekend timetable (M1 10:05-17:55, M2 10:00-17:50, M3 10:20-18:05, M4 10:20-18:05). The feed has the weekday timetable on 24, 28, 29 and 30 December; 2027-01-09 is a normal Saturday."
+    },
+    {
+      "lake": "lake-geneva",
+      "line": "M3",
+      "from": "2026-12-24",
+      "until": "2027-01-03",
+      "sameAs": "2027-01-09",
+      "note": "Mouettes genevoises (mouettesgenevoises.ch, read 2026-12-22): from 24 December 2026 to 3 January 2027 they run the weekend timetable (M1 10:05-17:55, M2 10:00-17:50, M3 10:20-18:05, M4 10:20-18:05). The feed has the weekday timetable on 24, 28, 29 and 30 December; 2027-01-09 is a normal Saturday."
+    },
+    {
+      "lake": "lake-geneva",
+      "line": "M4",
+      "from": "2026-12-24",
+      "until": "2027-01-03",
+      "sameAs": "2027-01-09",
+      "note": "Mouettes genevoises (mouettesgenevoises.ch, read 2026-12-22): from 24 December 2026 to 3 January 2027 they run the weekend timetable (M1 10:05-17:55, M2 10:00-17:50, M3 10:20-18:05, M4 10:20-18:05). The feed has the weekday timetable on 24, 28, 29 and 30 December; 2027-01-09 is a normal Saturday."
     }
   ]
 }

@@ -10,7 +10,10 @@
 // withdrawn, and with `keep`, only the listed Kurs run ("*" = any Kurs), each calling only at the
 // listed piers. With `after` ("HH:MM", Swiss time) a change touches only the trips that leave their
 // first pier later than that on its days (an operator closing a line after its 11:00 boat); the
-// earlier trips run as normal. A pier that exists only because of a change (no GTFS stop) is listed in `stops`.
+// earlier trips run as normal. With `sameAs` ("YYYY-MM-DD") the line runs, on the change's days,
+// exactly the trips it runs on that reference date (an operator's "weekend timetable over the
+// holidays"): only the feed's own trips, never a new one, and nothing at all if the reference date is
+// outside the package. A pier that exists only because of a change (no GTFS stop) is listed in `stops`.
 
 import data from '../data/serviceChanges.json' with { type: 'json' };
 import type { TimetablePackage, TimetableService, TimetableStop, TimetableTrip } from './types.ts';
@@ -23,6 +26,8 @@ export interface ServiceChange {
   weekdays?: number[];
   /** "HH:MM": only trips leaving their first pier after this time are changed. */
   after?: string;
+  /** "YYYY-MM-DD": on the change's days the line runs the trips it runs on this date. */
+  sameAs?: string;
   note: string;
   moveStops?: Record<string, string>;
   keep?: Record<string, string[]>;
@@ -91,7 +96,7 @@ export function isWithdrawnLeg(
 ): boolean {
   const ms = dateMs(date);
   const change = changes.find(
-    (c) => (lakeId === null || c.lake === lakeId) && c.line === line && covers(c, date, ms) && touches(c, departureSec),
+    (c) => !c.sameAs && (lakeId === null || c.lake === lakeId) && c.line === line && covers(c, date, ms) && touches(c, departureSec),
   );
   if (!change) return false;
   const piers = keptPiers(change, kurs);
@@ -133,13 +138,28 @@ export function applyServiceChanges(pkg: TimetablePackage, { stops: changeStops,
 
   const trips: TimetableTrip[] = [];
   for (const trip of pkg.trips) {
-    const lineChanges = forLake.filter((c) => c.line === trip.line && touches(c, trip.stops[0][2]));
-    if (lineChanges.length === 0) {
+    const swaps = forLake.filter((c) => c.sameAs && c.line === trip.line);
+    const lineChanges = forLake.filter((c) => !c.sameAs && c.line === trip.line && touches(c, trip.stops[0][2]));
+    if (lineChanges.length === 0 && swaps.length === 0) {
       trips.push(trip);
       continue;
     }
+    const original = fromBase64(services[trip.service].days);
+    // `sameAs` first: on its days the trip runs exactly when it runs on the reference date.
+    const days = original.slice();
+    for (const swap of swaps) {
+      const ref = (dateMs(swap.sameAs!) - validFromMs) / DAY_MS;
+      if (!Number.isInteger(ref) || ref < 0 || ref >= byteCount * 8) continue;
+      const runsOnRef = (original[ref >> 3] & (1 << (ref & 7))) !== 0;
+      for (let i = 0; i < byteCount * 8; i++) {
+        const ms = validFromMs + i * DAY_MS;
+        if (!covers(swap, new Date(ms).toISOString().slice(0, 10), ms)) continue;
+        if (runsOnRef) days[i >> 3] |= 1 << (i & 7);
+        else days[i >> 3] &= ~(1 << (i & 7));
+      }
+    }
+    const daysChanged = days.some((b, i) => b !== original[i]);
     // Each running day goes to the first change that covers it, or stays as it was (-1).
-    const days = fromBase64(services[trip.service].days);
     const daysByOutcome = new Map<number, Uint8Array>();
     for (let i = 0; i < byteCount * 8; i++) {
       const bit = 1 << (i & 7);
@@ -175,6 +195,8 @@ export function applyServiceChanges(pkg: TimetablePackage, { stops: changeStops,
           stops: kept,
         });
       }
+    } else if (daysChanged) {
+      if (days.some((b) => b !== 0)) trips.push({ ...trip, service: serviceFor(days, `${services[trip.service].id}~same`) });
     } else {
       trips.push(trip);
     }

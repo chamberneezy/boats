@@ -26,6 +26,10 @@ test('serviceChanges.json names real lakes, piers and dates', () => {
     }
     assert.ok(change.note.length > 0, `${where}: every change says where it comes from`);
     for (const day of change.weekdays ?? []) assert.ok(day >= 1 && day <= 7, `${where}: weekday ${day}`);
+    if (change.sameAs !== undefined) {
+      assert.match(change.sameAs, ISO_DATE, `${where}: sameAs`);
+      assert.ok(!change.keep && !change.moveStops && !change.after, `${where}: sameAs stands alone`);
+    }
     if (change.after !== undefined) assert.match(change.after, /^([01]\d|2[0-3]):[0-5]\d$/, `${where}: after must be HH:MM`);
     for (const id of Object.values(change.moveStops ?? {})) assert.ok(findPierInLake(change.lake, id), `${where}: moves to ${id}, not a pier of the lake`);
     for (const [kurs, piers] of Object.entries(change.keep ?? {})) {
@@ -139,4 +143,25 @@ test('a change with `after` leaves the earlier trips of the day alone', () => {
   assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', 10 * 3600, changes), false);
   assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', 11 * 3600, changes), false);
   assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-20', 12 * 3600, changes), false);
+});
+
+test('a change with `sameAs` runs the reference day\'s trips on its days', () => {
+  // t2 (line 1) runs every day except index 1 (2026-10-16); t1 runs every day. From 2026-10-19 to
+  // 10-20 (index 4-5) line 1 runs as on 2026-10-16: t1 only. Line 2 and other days are untouched.
+  const pkg = samplePackage();
+  pkg.services.push({ id: 'T', days: Buffer.from([0xfd, 0x03]).toString('base64') });
+  pkg.trips[1].service = 1;
+  const changes: ServiceChanges = {
+    stops: [],
+    changes: [{ lake: 'lake-zurich', line: '1', from: '2026-10-19', until: '2026-10-20', sameAs: '2026-10-16', note: 'test' }],
+  };
+  const out = applyServiceChanges(pkg, changes);
+  assert.deepEqual(daysOf(out, out.trips.find((t) => t.id === 't1')!.service), [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(daysOf(out, out.trips.find((t) => t.id === 't2')!.service), [0, 2, 3, 6, 7, 8, 9]);
+  assert.deepEqual(daysOf(out, out.trips.find((t) => t.id === 't3')!.service), [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  // A reference outside the package changes nothing rather than emptying the line.
+  const outside = applyServiceChanges(samplePackage(), { stops: [], changes: [{ ...changes.changes[0], sameAs: '2027-01-01' }] });
+  assert.deepEqual(outside.trips.map((t) => daysOf(outside, t.service).length), [10, 10, 10]);
+  // Not judged on answers from the public API: it cannot know the reference day's trips.
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', 12 * 3600, changes), false);
 });

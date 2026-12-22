@@ -130,6 +130,84 @@
           ]
         }
       }
+    },
+    {
+      "id": "mouettes-holiday-weekend-timetable-2026",
+      "lakeId": "lake-geneva",
+      "from": "2026-12-24",
+      "until": "2027-01-03",
+      "title": "Mouettes: weekend timetable",
+      "details": [
+        "From 24 December 2026 to 3 January 2027, the Mouettes genevoises run their weekend timetable every day, on all four lines (M1 to M4).",
+        "The boats run from about 10:00 to 18:00, with no early-morning or evening boats. Lacus already shows this timetable."
+      ],
+      "source": {
+        "name": "Mouettes genevoises",
+        "url": "https://www.mouettesgenevoises.ch/"
+      },
+      "updated": "2026-12-22",
+      "i18n": {
+        "de": {
+          "title": "Mouettes: Wochenendfahrplan",
+          "details": [
+            "Vom 24. Dezember 2026 bis 3. Januar 2027 fahren die Mouettes genevoises täglich nach dem Wochenendfahrplan, auf allen vier Linien (M1 bis M4).",
+            "Die Schiffe fahren etwa von 10.00 bis 18.00 Uhr, ohne Fahrten am frühen Morgen und am Abend. Lacus zeigt diesen Fahrplan bereits an."
+          ]
+        },
+        "fr": {
+          "title": "Mouettes : horaire du week-end",
+          "details": [
+            "Du 24 décembre 2026 au 3 janvier 2027, les Mouettes genevoises circulent tous les jours selon l’horaire du week-end, sur les quatre lignes (M1 à M4).",
+            "Les bateaux circulent d’environ 10 h 00 à 18 h 00, sans départs tôt le matin ni le soir. Lacus affiche déjà cet horaire."
+          ]
+        },
+        "it": {
+          "title": "Mouettes: orario del fine settimana",
+          "details": [
+            "Dal 24 dicembre 2026 al 3 gennaio 2027 le Mouettes genevoises circolano ogni giorno secondo l'orario del fine settimana, su tutte e quattro le linee (da M1 a M4).",
+            "I battelli circolano all'incirca dalle 10:00 alle 18:00, senza corse al mattino presto né la sera. Lacus mostra già questo orario."
+          ]
+        }
+      }
+    },
+    {
+      "id": "bsb-ferry-defect-2026",
+      "lakeId": "lake-constance",
+      "from": "2026-11-18",
+      "until": null,
+      "title": "Romanshorn ferry: passenger boats only",
+      "details": [
+        "Because the ferry between Friedrichshafen and Romanshorn has a technical fault, BSB runs the hourly crossing with the passenger boats MS Lindau and MS Säntis until further notice. The times stay as Lacus shows them.",
+        "No cars can be taken on these boats; bicycles can. In Friedrichshafen the boats leave from berth 2 in the harbour. BSB asks passengers to check the boat and berth at the harbour before departure."
+      ],
+      "source": {
+        "name": "Bodensee-Schiffsbetriebe (BSB)",
+        "url": "https://www.bsb.de/de/fahrplan"
+      },
+      "updated": "2026-12-22",
+      "i18n": {
+        "de": {
+          "title": "Fähre Romanshorn: nur Personenschiffe",
+          "details": [
+            "Wegen eines technischen Defekts der Fähre zwischen Friedrichshafen und Romanshorn fahren die BSB die stündliche Überfahrt bis auf Weiteres mit den Personenschiffen MS Lindau und MS Säntis. Die Zeiten bleiben so, wie Lacus sie anzeigt.",
+            "Autos können auf diesen Schiffen nicht mitgenommen werden, Velos schon. In Friedrichshafen fahren die Schiffe im Hafen an Platz 2 ab. Die BSB bitten, sich vor der Abfahrt im Hafen über Schiff und Platz zu informieren."
+          ]
+        },
+        "fr": {
+          "title": "Bac de Romanshorn : bateaux passagers",
+          "details": [
+            "En raison d’une panne technique du bac entre Friedrichshafen et Romanshorn, la BSB assure jusqu’à nouvel avis la traversée horaire avec les bateaux à passagers MS Lindau et MS Säntis. Les horaires restent ceux qu’affiche Lacus.",
+            "Les voitures ne peuvent pas être embarquées sur ces bateaux, les vélos oui. À Friedrichshafen, les bateaux partent de la place 2 du port. La BSB demande aux passagers de se renseigner au port sur le bateau et la place avant le départ."
+          ]
+        },
+        "it": {
+          "title": "Traghetto Romanshorn: solo battelli",
+          "details": [
+            "A causa di un guasto tecnico del traghetto tra Friedrichshafen e Romanshorn, la BSB effettua fino a nuovo avviso la traversata oraria con i battelli passeggeri MS Lindau e MS Säntis. Gli orari restano quelli indicati da Lacus.",
+            "Su questi battelli non si possono trasportare automobili, le biciclette sì. A Friedrichshafen i battelli partono dal posto 2 del porto. La BSB chiede ai passeggeri di informarsi al porto su battello e posto prima della partenza."
+          ]
+        }
+      }
     }
   ]
 }
