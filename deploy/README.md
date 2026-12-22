@@ -159,6 +159,12 @@ stay on GitHub, where a late run does little harm.
 | `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json`, then `check-piers.mjs`: emails a pier in the timetable that riders can't pick |
 | `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators; then `operator-pages.mjs`: the operators' own disruption pages (14 of the 18 sources), emailed when their notice text changes |
 
+- **Automatic changes** (`deploy/jobs/autoChanges.mjs`, run by `lacus-disruptions`): an official
+  message "pier X not served" (with its lines) or "service interrupted between ..." naming its trips
+  becomes a timetable change and a notice in `ops/auto-changes.json`, and the job starts
+  `lacus-publish` at once (`lacus-ingest@` has Cloud Run Invoker on that job only); `deploy/publish.sh`
+  merges the file (`AUTO_CHANGES_URL`). The alert email lists them as "APPLIED AUTOMATICALLY".
+  `src/data/autoChanges.json` switches it off (`enabled`) or ignores single message ids.
 - **Four operator pages refuse Google Cloud** (ZSG a bot check, BSB HTTP 406, SNL Maggiore and the
   Konstanz ferry no connection; never worked around). GitHub's servers get them normally, so
   `.github/workflows/watch-operator-pages.yml` reads those four hourly (about 06:00 to 22:00) as

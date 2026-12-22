@@ -13,6 +13,7 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { NOTICES_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import type { NoticesManifest } from '../src/timetable/types.ts';
+import { loadAutoChanges } from './autoChanges.ts';
 import { readNotices, validateNotices } from './notices.ts';
 
 const { values } = parseArgs({
@@ -24,6 +25,15 @@ const problems = validateNotices(pkg);
 if (problems.length) {
   console.error(`src/data/notices.json is not publishable:\n  ${problems.join('\n  ')}`);
   process.exit(1);
+}
+
+// Automatic notices (pipeline/autoChanges.ts) join the hand-made ones; one that fails the same
+// checks, or reuses an id, is left out rather than blocking the rest.
+for (const notice of (await loadAutoChanges()).notices) {
+  const trial = { ...pkg, notices: [...pkg.notices, notice] };
+  const issues = validateNotices(trial);
+  if (issues.length) console.error(`!! automatic notice ${notice?.id} left out: ${issues.join('; ')}`);
+  else pkg.notices.push(notice);
 }
 
 const outDir = join(resolve(values.out!), 'notices');

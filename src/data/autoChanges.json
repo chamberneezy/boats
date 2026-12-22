@@ -1,0 +1,5 @@
+{
+  "note": "Automatic timetable changes and notices from official disruption messages (deploy/jobs/autoChanges.mjs, run hourly by the lacus-disruptions job). enabled: false stops them all at the next run; a message id (from the alert email or gs://lacus-data/ops/auto-changes.json) in ignore stops that one. A push to main takes effect at the next hourly run.",
+  "enabled": true,
+  "ignore": []
+}

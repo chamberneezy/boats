@@ -13,6 +13,10 @@ set -uo pipefail
 
 : "${DATA_BUCKET:?set DATA_BUCKET, e.g. gs://lacus-data}"
 
+# Automatic changes and notices from official disruption messages (pipeline/autoChanges.ts),
+# written hourly by the Cloud Run job lacus-disruptions; empty to publish without them.
+export AUTO_CHANGES_URL="${AUTO_CHANGES_URL-https://storage.googleapis.com/lacus-data/ops/auto-changes.json}"
+
 OUT="$(mktemp -d)"
 trap 'rm -rf "$OUT"' EXIT
 

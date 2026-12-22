@@ -82,3 +82,15 @@ export async function writeObject(name, value) {
   });
   if (!response.ok) throw new Error(`write gs://${BUCKET}/${name}: HTTP ${response.status} ${(await response.text()).slice(0, 200)}`);
 }
+
+// Starts a Cloud Run job of this project (the disruption check starts the publish when its automatic
+// changes change). Needs Cloud Run Invoker on that job.
+export async function runJob(name, region = 'europe-west4', project = process.env.LACUS_PROJECT ?? 'lacus-app-509713') {
+  if (DRY) return;
+  const response = await fetch(`https://run.googleapis.com/v2/projects/${project}/locations/${region}/jobs/${name}:run`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${await accessToken()}`, 'Content-Type': 'application/json' },
+    body: '{}',
+  });
+  if (!response.ok) throw new Error(`start job ${name}: HTTP ${response.status} ${(await response.text()).slice(0, 200)}`);
+}

@@ -26,6 +26,11 @@ test('serviceChanges.json names real lakes, piers and dates', () => {
     }
     assert.ok(change.note.length > 0, `${where}: every change says where it comes from`);
     for (const day of change.weekdays ?? []) assert.ok(day >= 1 && day <= 7, `${where}: weekday ${day}`);
+    for (const id of change.skipStops ?? []) assert.ok(findPierInLake(change.lake, id), `${where}: skips ${id}, not a pier of the lake`);
+    for (const d of change.departures ?? []) {
+      assert.ok(findPierInLake(change.lake, d.pier), `${where}: departure from ${d.pier}, not a pier of the lake`);
+      assert.match(d.time, /^([01]\d|2[0-3]):[0-5]\d$/, `${where}: departure time must be HH:MM`);
+    }
     if (change.sameAs !== undefined) {
       assert.match(change.sameAs, ISO_DATE, `${where}: sameAs`);
       assert.ok(!change.keep && !change.moveStops && !change.after, `${where}: sameAs stands alone`);
@@ -164,4 +169,33 @@ test('a change with `sameAs` runs the reference day\'s trips on its days', () =>
   assert.deepEqual(outside.trips.map((t) => daysOf(outside, t.service).length), [10, 10, 10]);
   // Not judged on answers from the public API: it cannot know the reference day's trips.
   assert.equal(isWithdrawnLeg('lake-zurich', '1', '11', 'A', 'C', '2026-10-19', 12 * 3600, changes), false);
+});
+
+test('closed piers add up, and `departures` names single trips', () => {
+  // B closed 10-19..10-22, C closed 10-21..10-24 on line 1: t1 (A-B-C) runs A-C, then A-B, then is
+  // dropped where both are closed (one call left); t2 (A-C) is dropped where C is closed.
+  const changes: ServiceChanges = {
+    stops: [],
+    changes: [
+      { lake: 'lake-zurich', line: '1', from: '2026-10-19', until: '2026-10-22', skipStops: ['B'], note: 'test', auto: 'x1' },
+      { lake: 'lake-zurich', line: '1', from: '2026-10-21', until: '2026-10-24', skipStops: ['C'], note: 'test', auto: 'x2' },
+      // Line 2's 14:00 from A does not run on 2026-10-16 (index 1).
+      { lake: 'lake-zurich', line: '2', from: '2026-10-16', until: '2026-10-16', departures: [{ pier: 'A', time: '14:00' }], note: 'test' },
+    ],
+  };
+  const out = applyServiceChanges(samplePackage(), changes);
+  const trip = (id: string) => out.trips.find((t) => t.id === id)!;
+  assert.deepEqual(daysOf(out, trip('t1').service), [0, 1, 2, 3]);
+  assert.deepEqual(trip('t1~skip-B').stops.map((c) => c[0]), [0, 2]);
+  assert.deepEqual(daysOf(out, trip('t1~skip-B').service), [4, 5]);
+  assert.equal(out.trips.some((t) => t.id === 't1~skip-B.C'), false);
+  assert.deepEqual(trip('t1~skip-C').stops.map((c) => c[0]), [0, 1]);
+  assert.deepEqual(daysOf(out, trip('t1~skip-C').service), [8, 9]);
+  assert.deepEqual(daysOf(out, trip('t2').service), [0, 1, 2, 3, 4, 5]);
+  assert.equal(out.trips.filter((t) => t.id.startsWith('t2~')).length, 0);
+  assert.deepEqual(daysOf(out, trip('t3').service), [0, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'B', '2026-10-19', 10 * 3600, changes), true);
+  assert.equal(isWithdrawnLeg('lake-zurich', '1', '10', 'A', 'C', '2026-10-19', 10 * 3600, changes), false);
+  assert.equal(isWithdrawnLeg('lake-zurich', '2', '20', 'A', 'B', '2026-10-16', 14 * 3600, changes), true);
+  assert.equal(isWithdrawnLeg('lake-zurich', '2', '20', 'A', 'B', '2026-10-16', 15 * 3600, changes), false);
 });

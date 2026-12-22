@@ -3,8 +3,10 @@
 // Reads the official Swiss disruption messages (SIRI-SX, opentransportdata.swiss; the public copy its
 // own demo app uses, no key) and keeps those about Lacus's boat operators. A new, changed or ended
 // message is logged as one WARNING with `lacusAlert: "disruption"`, which a Cloud Monitoring alert
-// emails to the owner. Nothing reaches riders by itself: a notice (src/data/notices.json) or a
-// withdrawn trip (src/data/serviceChanges.json) is still added by hand, after review.
+// emails to the owner. Two kinds of message reach riders by themselves (autoChanges.mjs: a pier not
+// served, named trips interrupted): they are written to ops/auto-changes.json, the timetable publish
+// is started at once, and the email says what was applied. Everything else is still added by hand
+// (src/data/notices.json, src/data/serviceChanges.json) after review.
 //
 // It also raises the alarm (severity ERROR, emailed by the second alert) when the source has not
 // changed for SOURCE_STALE_HOURS, or when the timetable publish (deploy/jobs/publish.sh writes
@@ -16,12 +18,14 @@
 //
 // node deploy/jobs/disruptions.mjs [--dry-run]   (locally: uses gcloud's sign-in; --dry-run writes nothing)
 import { readFileSync } from 'node:fs';
-import { BUCKET, DRY, hoursSince, log, readObject, writeObject } from './lib.mjs';
+import { autoChanges } from './autoChanges.mjs';
+import { BUCKET, DRY, hoursSince, log, readObject, runJob, writeObject } from './lib.mjs';
 
 const SOURCE = 'https://tools.opentransportdata.swiss/data/siri-sx/siri_sx-latest-prod.xml';
 const STATE = 'ops/disruptions-state.json';
 const CURRENT = 'ops/disruptions.json';
 const LAST_PUBLISH = 'ops/last-publish.json';
+const AUTO = 'ops/auto-changes.json';
 const SOURCE_STALE_HOURS = 12;
 const PUBLISH_STALE_HOURS = 14;
 
@@ -90,6 +94,12 @@ function parseSituation(xml) {
   const lines = [...new Set(all(xml, 'LineRef'))];
   const agencies = [...new Set(lines.map((line) => line.split(':')[1]).filter(Boolean))];
   const stops = [...new Set([...all(xml, 'StopPlaceRef'), ...all(xml, 'StopPointRef')].map(stopId).filter(Boolean))];
+  // Single trips a message names: date, first pier and departure, and the line when given.
+  const journeys = [...xml.matchAll(/<AffectedVehicleJourney>([\s\S]*?)<\/AffectedVehicleJourney>/g)].map((match) => ({
+    line: first(match[1], 'LineRef'),
+    origin: stopId(first(match[1].match(/<Origins>([\s\S]*?)<\/Origins>/)?.[1] ?? '', 'StopPlaceRef') ?? ''),
+    departure: first(match[1], 'OriginAimedDepartureTime'),
+  }));
   const periods = [...xml.matchAll(/<ValidityPeriod>([\s\S]*?)<\/ValidityPeriod>/g)].map((match) => ({
     from: first(match[1], 'StartTime'),
     until: first(match[1], 'EndTime'),
@@ -102,6 +112,7 @@ function parseSituation(xml) {
     lines,
     stops,
     periods,
+    journeys,
     // Messages put their title in Summary, or only in the passenger texts' SummaryText.
     summary: { ...byLanguage(xml, 'SummaryText'), ...byLanguage(xml, 'Summary') },
     consequence: { ...byLanguage(xml, 'DescriptionText'), ...byLanguage(xml, 'ConsequenceText') },
@@ -138,6 +149,7 @@ function describe(situation) {
     consequence: situation.consequence,
     reason: situation.reason,
     link: situation.link,
+    journeys: situation.journeys,
   };
 }
 
@@ -193,12 +205,34 @@ async function main() {
   const ended = Object.keys(seen).filter((id) => !current.some((item) => item.id === id));
   const now = new Date().toISOString();
 
+  // Automatic changes: written, and the publish started, only when they differ from the last run's.
+  const settings = JSON.parse(readFileSync(new URL('../../src/data/autoChanges.json', import.meta.url), 'utf8'));
+  const auto = autoChanges(current, { piers, agencyLakes: AGENCY_LAKES, settings, now: new Date() });
+  const previousAuto = await readObject(AUTO);
+  const sameAuto = JSON.stringify({ changes: auto.changes, notices: auto.notices.map(({ updated, ...rest }) => rest) }) ===
+    JSON.stringify({ changes: previousAuto?.changes ?? [], notices: (previousAuto?.notices ?? []).map(({ updated, ...rest }) => rest) });
+  const newlyApplied = auto.applied.filter((line) => !(previousAuto?.applied ?? []).includes(line));
+  if (!sameAuto) {
+    await writeObject(AUTO, { updatedAt: now, changes: auto.changes, notices: auto.notices, applied: auto.applied });
+    try {
+      await runJob('lacus-publish');
+      log('INFO', `Automatic changes updated (${auto.changes.length} changes, ${auto.notices.length} notices); timetable publish started`);
+    } catch (error) {
+      log('ERROR', `Lacus: automatic changes were updated but the publish could not be started: ${error.message}. They go out with the next scheduled publish.`, { lacusAlert: 'job-failed' });
+    }
+  }
+
   if (!state) {
     log('INFO', `Disruption check, first run: ${current.length} current messages about our boat operators recorded, no alert`, {
       messages: current.map(oneLine),
     });
-  } else if (added.length || changed.length) {
-    const parts = [...added.map((item) => `NEW ${oneLine(item)}`), ...changed.map((item) => `CHANGED ${oneLine(item)}`)];
+  } else if (added.length || changed.length || newlyApplied.length) {
+    const parts = [
+      ...added.map((item) => `NEW ${oneLine(item)}`),
+      ...changed.map((item) => `CHANGED ${oneLine(item)}`),
+      ...newlyApplied.map((line) => `APPLIED AUTOMATICALLY ${line}`),
+    ];
+    if (newlyApplied.length) parts.push('Applied changes reach riders with the publish just started. To take one back, add its message id to "ignore" in src/data/autoChanges.json');
     log('WARNING', `Lacus: boat disruption messages: ${parts.join(' | ')}`, {
       lacusAlert: 'disruption',
       added: added.length,

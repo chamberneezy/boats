@@ -10,7 +10,8 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, w
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import type { TimetableManifest } from '../src/timetable/types.ts';
-import { applyServiceChanges } from '../src/timetable/serviceChanges.ts';
+import { SERVICE_CHANGES, applyServiceChanges } from '../src/timetable/serviceChanges.ts';
+import { loadAutoChanges } from './autoChanges.ts';
 import { TIMETABLE_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import { buildPackage } from './build-package.ts';
 import { addGermanTrips, readGermanTrips } from './german.ts';
@@ -64,7 +65,11 @@ if (ferryJson) {
   built = addKonstanzFerry(built, JSON.parse(ferryJson) as KonstanzFerryData, log);
   built = { ...built, source: { name: `${built.source.name} + Stadtwerke Konstanz`, feed: `${built.source.feed}+${ferryName}` } };
 }
-const timetable = applyServiceChanges(built);
+// ... and so are the automatic ones from official disruption messages (pipeline/autoChanges.ts).
+const auto = await loadAutoChanges();
+const autoForLake = auto.changes.filter((change) => change.lake === lake.id);
+if (autoForLake.length) log(`${autoForLake.length} automatic change(s) from official messages`);
+const timetable = applyServiceChanges(built, { stops: SERVICE_CHANGES.stops, changes: [...SERVICE_CHANGES.changes, ...autoForLake] });
 const json = JSON.stringify(timetable);
 const sha256 = createHash('sha256').update(json).digest('hex');
 

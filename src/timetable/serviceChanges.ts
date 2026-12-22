@@ -13,7 +13,10 @@
 // earlier trips run as normal. With `sameAs` ("YYYY-MM-DD") the line runs, on the change's days,
 // exactly the trips it runs on that reference date (an operator's "weekend timetable over the
 // holidays"): only the feed's own trips, never a new one, and nothing at all if the reference date is
-// outside the package. A pier that exists only because of a change (no GTFS stop) is listed in `stops`.
+// outside the package. `skipStops` takes calls at those piers out of the line's trips (a pier not
+// served; a trip left with fewer than two calls is dropped), and `departures` limits a change to the
+// named trips (first pier and its "HH:MM" departure). Changes with `auto` were written by the
+// disruption check from an official message (deploy/jobs/autoChanges.mjs), not by hand. A pier that exists only because of a change (no GTFS stop) is listed in `stops`.
 
 import data from '../data/serviceChanges.json' with { type: 'json' };
 import type { TimetablePackage, TimetableService, TimetableStop, TimetableTrip } from './types.ts';
@@ -28,6 +31,12 @@ export interface ServiceChange {
   after?: string;
   /** "YYYY-MM-DD": on the change's days the line runs the trips it runs on this date. */
   sameAs?: string;
+  /** Piers the line's trips no longer call at; a trip left with fewer than two calls is dropped. */
+  skipStops?: string[];
+  /** Only these trips: first pier and its departure ("HH:MM"). */
+  departures?: { pier: string; time: string }[];
+  /** The official message (SIRI-SX situation id) an automatic change was made from. */
+  auto?: string;
   note: string;
   moveStops?: Record<string, string>;
   keep?: Record<string, string[]>;
@@ -66,10 +75,20 @@ function afterSec(change: ServiceChange): number {
   return h * 3600 + m * 60;
 }
 
-/** Whether a trip (or, for answers from the public API, a leg) leaving at `departureSec` is one the change touches. */
-function touches(change: ServiceChange, departureSec: number | null): boolean {
+const hhmm = (sec: number) => `${String(Math.floor(sec / 3600) % 24).padStart(2, '0')}:${String(Math.floor(sec / 60) % 60).padStart(2, '0')}`;
+
+/**
+ * Whether a trip (or, for answers from the public API, a leg) leaving `pierId` at `departureSec` is
+ * one the change touches. Unknown values (null) count as touched for `after`, never for `departures`.
+ */
+function touches(change: ServiceChange, pierId: string | null, departureSec: number | null): boolean {
   const after = afterSec(change);
-  return after < 0 || departureSec === null || departureSec > after;
+  if (after >= 0 && departureSec !== null && departureSec <= after) return false;
+  if (change.departures) {
+    if (departureSec === null || pierId === null) return false;
+    return change.departures.some((d) => d.pier === pierId && d.time === hhmm(departureSec));
+  }
+  return true;
 }
 
 function keptPiers(change: ServiceChange, kurs: string | null): string[] | undefined {
@@ -96,11 +115,14 @@ export function isWithdrawnLeg(
 ): boolean {
   const ms = dateMs(date);
   const change = changes.find(
-    (c) => !c.sameAs && (lakeId === null || c.lake === lakeId) && c.line === line && covers(c, date, ms) && touches(c, departureSec),
+    (c) => !c.sameAs && (lakeId === null || c.lake === lakeId) && c.line === line && covers(c, date, ms) && touches(c, fromPierId, departureSec),
   );
   if (!change) return false;
   const piers = keptPiers(change, kurs);
-  return !piers || !piers.includes(fromPierId) || !piers.includes(toPierId);
+  const skip = change.skipStops ?? [];
+  if (skip.includes(fromPierId) || skip.includes(toPierId)) return true;
+  if (!piers) return skip.length === 0;
+  return !piers.includes(fromPierId) || !piers.includes(toPierId);
 }
 
 /**
@@ -139,7 +161,7 @@ export function applyServiceChanges(pkg: TimetablePackage, { stops: changeStops,
   const trips: TimetableTrip[] = [];
   for (const trip of pkg.trips) {
     const swaps = forLake.filter((c) => c.sameAs && c.line === trip.line);
-    const lineChanges = forLake.filter((c) => !c.sameAs && c.line === trip.line && touches(c, trip.stops[0][2]));
+    const lineChanges = forLake.filter((c) => !c.sameAs && c.line === trip.line && touches(c, pkg.stops[trip.stops[0][0]].id, trip.stops[0][2]));
     if (lineChanges.length === 0 && swaps.length === 0) {
       trips.push(trip);
       continue;
@@ -159,37 +181,48 @@ export function applyServiceChanges(pkg: TimetablePackage, { stops: changeStops,
       }
     }
     const daysChanged = days.some((b, i) => b !== original[i]);
-    // Each running day goes to the first change that covers it, or stays as it was (-1).
-    const daysByOutcome = new Map<number, Uint8Array>();
+    // `skipStops`-only changes add up (several piers closed at once, each by its own message); any
+    // other change takes a day on its own: the first one that covers it.
+    const skipOnly = (c: ServiceChange) => Boolean(c.skipStops?.length) && !c.keep && !c.moveStops;
+    const rules = lineChanges.filter((c) => !skipOnly(c));
+    // Only piers this trip calls at count, so a trip a closure doesn't touch stays one trip.
+    const calls = new Set(trip.stops.map((call) => pkg.stops[call[0]].id));
+    const skips = lineChanges.filter(skipOnly).filter((c) => c.skipStops!.some((id) => calls.has(id)));
+    // Each running day gets an outcome: "r<index>" (a rule), "s<pier ids>" (piers skipped) or "" (as it was).
+    const daysByOutcome = new Map<string, Uint8Array>();
     for (let i = 0; i < byteCount * 8; i++) {
       const bit = 1 << (i & 7);
       if (!(days[i >> 3] & bit)) continue;
       const ms = validFromMs + i * DAY_MS;
       const date = new Date(ms).toISOString().slice(0, 10);
-      const outcome = lineChanges.findIndex((c) => covers(c, date, ms));
+      const rule = rules.findIndex((c) => covers(c, date, ms));
+      const skipped = [...new Set(skips.filter((c) => covers(c, date, ms)).flatMap((c) => c.skipStops!.filter((id) => calls.has(id))))].sort();
+      const outcome = rule >= 0 ? `r${rule}` : skipped.length ? `s${skipped.join('.')}` : '';
       const bytes = daysByOutcome.get(outcome) ?? new Uint8Array(byteCount);
       bytes[i >> 3] |= bit;
       daysByOutcome.set(outcome, bytes);
     }
-    if (!daysByOutcome.has(-1) || daysByOutcome.size > 1) {
-      for (const [outcome, bytes] of [...daysByOutcome].sort(([a], [b]) => a - b)) {
-        if (outcome === -1) {
+    if (!daysByOutcome.has('') || daysByOutcome.size > 1) {
+      for (const [outcome, bytes] of [...daysByOutcome].sort(([a], [b]) => a.localeCompare(b))) {
+        if (outcome === '') {
           trips.push({ ...trip, service: serviceFor(bytes, services[trip.service].id) });
           continue;
         }
-        const change = lineChanges[outcome];
-        const piers = keptPiers(change, trip.kurs);
-        if (!piers) continue;
+        const change: ServiceChange | null = outcome[0] === 'r' ? rules[Number(outcome.slice(1))] : null;
+        const skipIds = change ? (change.skipStops ?? []) : outcome.slice(1).split('.');
+        const piers = change ? keptPiers(change, trip.kurs) : undefined;
+        const skip = new Set(skipIds.map((id) => stopIndex.get(id)).filter((index) => index !== undefined));
+        if (!piers && skipIds.length === 0) continue;
         const moved = trip.stops.map((call): typeof call => {
-          const to = change.moveStops?.[pkg.stops[call[0]].id];
+          const to = change?.moveStops?.[pkg.stops[call[0]].id];
           return to ? [stopIndex.get(to)!, call[1], call[2], null] : call;
         });
-        const wanted = new Set(piers.map((id) => stopIndex.get(id)));
-        const kept = moved.filter((call) => wanted.has(call[0]));
+        const wanted = piers ? new Set(piers.map((id) => stopIndex.get(id))) : null;
+        const kept = moved.filter((call) => (!wanted || wanted.has(call[0])) && !skip.has(call[0]));
         if (kept.length < 2) continue;
         trips.push({
           ...trip,
-          id: `${trip.id}~${change.from}${change.weekdays ? `-${change.weekdays.join('')}` : ''}`,
+          id: change ? `${trip.id}~${change.from}${change.weekdays ? `-${change.weekdays.join('')}` : ''}` : `${trip.id}~skip-${skipIds.join('.')}`,
           headsign: stops[kept[kept.length - 1][0]].name,
           service: serviceFor(bytes, `${services[trip.service].id}~changed`),
           stops: kept,
