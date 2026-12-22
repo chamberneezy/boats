@@ -91,6 +91,45 @@
           ]
         }
       }
+    },
+    {
+      "id": "mouettes-m4-staff-2026-12-22",
+      "lakeId": "lake-geneva",
+      "from": "2026-12-22",
+      "until": "2026-12-22",
+      "title": "Line M4: last boat at 11:00",
+      "details": [
+        "Because of a shortage of crew, the Mouettes genevoises close line M4 (Châteaubriand – Port-Noir) on Tuesday 22 December 2026. Its last boat leaves at 11:00.",
+        "Lacus still shows the M4 boats after 11:00. They don't run."
+      ],
+      "source": {
+        "name": "Mouettes genevoises",
+        "url": "https://www.mouettesgenevoises.ch/"
+      },
+      "updated": "2026-12-22",
+      "i18n": {
+        "de": {
+          "title": "Linie M4: letztes Schiff um 11.00 Uhr",
+          "details": [
+            "Wegen Personalmangels schliessen die Mouettes genevoises die Linie M4 (Châteaubriand – Port-Noir) am Dienstag, 22. Dezember 2026. Das letzte Schiff fährt um 11.00 Uhr ab.",
+            "Lacus zeigt die M4-Schiffe nach 11.00 Uhr noch an. Sie fahren nicht."
+          ]
+        },
+        "fr": {
+          "title": "Ligne M4 : dernier bateau à 11 h 00",
+          "details": [
+            "En raison d’un manque de personnel navigant, les Mouettes genevoises ferment la ligne M4 (Châteaubriand – Port-Noir) le mardi 22 décembre 2026. Le dernier bateau part à 11 h 00.",
+            "Lacus affiche encore les bateaux M4 après 11 h 00. Ils ne circulent pas."
+          ]
+        },
+        "it": {
+          "title": "Linea M4: ultimo battello alle 11:00",
+          "details": [
+            "Per mancanza di personale di bordo, le Mouettes genevoises chiudono la linea M4 (Châteaubriand – Port-Noir) martedì 22 dicembre 2026. L'ultimo battello parte alle 11:00.",
+            "Lacus mostra ancora i battelli M4 dopo le 11:00. Non circolano."
+          ]
+        }
+      }
     }
   ]
 }
