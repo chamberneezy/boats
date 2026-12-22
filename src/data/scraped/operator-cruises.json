@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-21T13:29:48.375Z",
+   "fetchedAt": "2026-12-22T12:57:06.835Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1029,52 +1029,6 @@
      ]
     },
     {
-     "id": "bsg:silvester-chateaubriand-schiff",
-     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-chateaubriand-schiff",
-     "title": {
-      "de": "Silvester Chateaubriand-Schiff"
-     },
-     "description": {
-      "de": "Geniessen Sie zum Jahresabschluss eine Chateaubriand-Platte an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli im Chalet des Restaurants Joran."
-     },
-     "price": {
-      "amount": 99,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Biel/Bienne",
-       "depart": "19:45",
-       "to": "Biel/Bienne",
-       "arrive": "23:30"
-      }
-     ]
-    },
-    {
-     "id": "bsg:silvester-schiff-aare",
-     "url": "https://www.bielersee.ch/events/themenfahrten/silvester-schiff-aare",
-     "title": {
-      "de": "Silvester-Schiff Aare"
-     },
-     "description": {
-      "de": "Geniessen Sie zum Jahresabschluss ein festliches Menü an Bord und begrüssen Sie anschliessend das neue Jahr mit einem Mitternachtscüpli an der Schiffländte in Solothurn."
-     },
-     "price": {
-      "amount": 99,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Solothurn",
-       "depart": "19:45",
-       "to": "Solothurn",
-       "arrive": "23:30"
-      }
-     ]
-    },
-    {
      "id": "bsg:sonntags-brunch",
      "url": "https://www.bielersee.ch/events/themenfahrten/sonntags-brunch",
      "title": {
@@ -1657,7 +1611,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-21T13:29:52.348Z",
+   "fetchedAt": "2026-12-22T12:57:10.818Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1798,7 +1752,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-21T13:30:33.668Z",
+   "fetchedAt": "2026-12-22T12:57:50.691Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -2375,28 +2329,12 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21813/74?lang=en"
       },
       {
-       "date": "2027-07-18",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21883/74?lang=en"
-      },
-      {
        "date": "2027-07-19",
        "from": "Zug Bahnhofsteg",
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21814/74?lang=en"
-      },
-      {
-       "date": "2027-07-19",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21889/74?lang=en"
       },
       {
        "date": "2027-07-20",
@@ -2751,14 +2689,6 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21872/74?lang=en"
       },
       {
-       "date": "2027-09-17",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21879/74?lang=en"
-      },
-      {
        "date": "2027-09-19",
        "from": "Zug Bahnhofsteg",
        "depart": "14:00",
@@ -2775,12 +2705,36 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21876/74?lang=en"
       },
       {
+       "date": "2027-09-22",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21879/74?lang=en"
+      },
+      {
+       "date": "2027-09-26",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21883/74?lang=en"
+      },
+      {
        "date": "2027-09-29",
        "from": "Zug Bahnhofsteg",
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21886/74?lang=en"
+      },
+      {
+       "date": "2027-10-02",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21889/74?lang=en"
       },
       {
        "date": "2027-10-03",
@@ -3078,6 +3032,14 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21740/68?lang=en"
+      },
+      {
+       "date": "2027-05-07",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21741/68?lang=en"
       },
       {
        "date": "2027-05-08",
@@ -3690,12 +3652,36 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21803/68?lang=en"
       },
       {
+       "date": "2027-07-09",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21804/68?lang=en"
+      },
+      {
        "date": "2027-07-10",
        "from": "Zug Bahnhofsteg",
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21805/68?lang=en"
+      },
+      {
+       "date": "2027-07-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "14:00",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "16:45",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/609/21914/68?lang=en"
+      },
+      {
+       "date": "2027-07-11",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21806/68?lang=en"
       },
       {
        "date": "2027-07-12",
@@ -3768,22 +3754,6 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21813/68?lang=en"
-      },
-      {
-       "date": "2027-07-19",
-       "from": "Zug Bahnhofsteg",
-       "depart": "14:00",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "16:45",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/609/21914/68?lang=en"
-      },
-      {
-       "date": "2027-07-19",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21806/68?lang=en"
       },
       {
        "date": "2027-07-19",
@@ -4138,14 +4108,6 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21848/68?lang=en"
       },
       {
-       "date": "2027-08-22",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21855/68?lang=en"
-      },
-      {
        "date": "2027-08-23",
        "from": "Zug Bahnhofsteg",
        "depart": "15:15",
@@ -4178,6 +4140,14 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21852/68?lang=en"
       },
       {
+       "date": "2027-08-27",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21853/68?lang=en"
+      },
+      {
        "date": "2027-08-28",
        "from": "Zug Bahnhofsteg",
        "depart": "15:15",
@@ -4194,6 +4164,14 @@
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/609/21921/68?lang=en"
       },
       {
+       "date": "2027-08-29",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21855/68?lang=en"
+      },
+      {
        "date": "2027-08-30",
        "from": "Zug Bahnhofsteg",
        "depart": "15:15",
@@ -4208,6 +4186,14 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21857/68?lang=en"
+      },
+      {
+       "date": "2027-09-01",
+       "from": "Zug Bahnhofsteg",
+       "depart": "15:15",
+       "to": "Zug Bahnhofsteg",
+       "arrive": "17:30",
+       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21858/68?lang=en"
       },
       {
        "date": "2027-09-02",
@@ -4336,14 +4322,6 @@
        "depart": "15:15",
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21741/68?lang=en"
-      },
-      {
-       "date": "2027-09-15",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21872/68?lang=en"
       },
       {
@@ -4361,14 +4339,6 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21874/68?lang=en"
-      },
-      {
-       "date": "2027-09-18",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21804/68?lang=en"
       },
       {
        "date": "2027-09-18",
@@ -4409,22 +4379,6 @@
        "to": "Zug Bahnhofsteg",
        "arrive": "17:30",
        "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21878/68?lang=en"
-      },
-      {
-       "date": "2027-09-22",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21853/68?lang=en"
-      },
-      {
-       "date": "2027-09-22",
-       "from": "Zug Bahnhofsteg",
-       "depart": "15:15",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "17:30",
-       "booking": "https://reservation.zvb.ch/buchung-tischplatz/608/21858/68?lang=en"
       },
       {
        "date": "2027-09-22",
@@ -13351,7 +13305,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-21T13:31:47.348Z",
+   "fetchedAt": "2026-12-22T12:58:54.837Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -15162,8 +15116,7 @@
          "pier": "Bregenz",
          "time": "01:30"
         }
-       ],
-       "soldOut": true
+       ]
       }
      ]
     },
@@ -15755,7 +15708,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-21T13:32:44.930Z",
+   "fetchedAt": "2026-12-22T13:00:03.382Z",
    "cruises": [
     {
      "id": "sgv:brunch-cruise",
