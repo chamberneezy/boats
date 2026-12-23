@@ -64,7 +64,7 @@ test('closures become pier skips with one merged notice; extra boats stay email-
   assert.equal(out.notices.length, 1);
   assert.equal(out.notices[0].title, 'Not served: Konstanz, Mammern');
   assert.equal(out.notices[0].details[0], 'These piers are not served: Konstanz, Mammern.');
-  assert.deepEqual(validateNotices({ schemaVersion: NOTICES_SCHEMA_VERSION, notices: out.notices }), []);
+  assert.deepEqual(validateNotices({ schemaVersion: NOTICES_SCHEMA_VERSION, note: '', notices: out.notices }), []);
   assert.equal(out.applied.length, 2);
 });
 
@@ -76,7 +76,7 @@ test('an interruption naming its trips withdraws them that day', () => {
   assert.ok(out.changes.every(validAutoChange));
   assert.equal(out.notices[0].title, 'Some trips do not run');
   assert.equal(out.notices[0].i18n.fr.details[0], 'Interruption entre Corsier et Bellevue.');
-  assert.deepEqual(validateNotices({ schemaVersion: NOTICES_SCHEMA_VERSION, notices: out.notices }), []);
+  assert.deepEqual(validateNotices({ schemaVersion: NOTICES_SCHEMA_VERSION, note: '', notices: out.notices }), []);
   // Without named trips it is only an email.
   assert.equal(autoChanges([{ ...interruption, journeys: [] }], { piers, agencyLakes, settings: on, now }).changes.length, 0);
 });

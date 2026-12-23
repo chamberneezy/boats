@@ -47,7 +47,7 @@ export function loadAutoChanges(): Promise<AutoChanges> {
       const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(20_000) });
       if (response.status === 404) return none;
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
+      const data = (await response.json()) as { changes?: ServiceChange[]; notices?: LakeNotice[] };
       const changes = (data.changes ?? []).filter(validAutoChange);
       const dropped = (data.changes ?? []).length - changes.length;
       if (dropped) console.error(`!! ${dropped} automatic change(s) not valid; left out`);
