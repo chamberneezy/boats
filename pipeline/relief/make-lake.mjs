@@ -68,6 +68,9 @@ const lons = main.segments.flatMap(([a, b]) => [a[0], b[0]]), lats = main.segmen
 // `bbox` ([west, south, east, north] in degrees) frames a part of the lake instead: a lake we serve one end of.
 const box = lake.bbox ? { west: lake.bbox[0], south: lake.bbox[1], east: lake.bbox[2], north: lake.bbox[3] }
   : { west: Math.min(...lons), east: Math.max(...lons), south: Math.min(...lats), north: Math.max(...lats) };
+// `extend` ([west, south, east, north]) widens the frame to take in piers beyond the lake (Lake
+// Constance's boats run down the Rhine to Schaffhausen).
+if (lake.extend) { box.west = Math.min(box.west, lake.extend[0]); box.south = Math.min(box.south, lake.extend[1]); box.east = Math.max(box.east, lake.extend[2]); box.north = Math.max(box.north, lake.extend[3]); }
 
 // The frame: the outline's box plus the margin, on whole pixels.
 let z = lake.zoom ?? 12;
@@ -117,6 +120,46 @@ for (const body of bodies) {
   }
   for (let i = 0; i < fill.length; i++) if (fill[i]) big[i] = 1;
   ownBig ??= fill;
+}
+// `rivers` (OSM ids of river areas) count as the lake's own water, so its piers and routes may sit on
+// them, drawn `riverWiden` pixels wider on each side than they are (default 2): a river is only a pixel
+// or two across, too narrow for a path that keeps off the shore. `widen` boxes ([west, south, east,
+// north]) widen the lake's own narrows the same way (Lake Constance's Seerhein).
+if (lake.rivers?.length || lake.widen?.length) {
+  const river = new Uint8Array(W * S * H * S);
+  for (const [west, south, east, north] of lake.widen ?? []) {
+    const xa = Math.max(0, Math.floor((lonToX(west, z) - x0) * S)), xb = Math.min(W * S - 1, Math.ceil((lonToX(east, z) - x0) * S));
+    const ya = Math.max(0, Math.floor((latToY(north, z) - y0) * S)), yb = Math.min(H * S - 1, Math.ceil((latToY(south, z) - y0) * S));
+    for (let y = ya; y <= yb; y++) for (let x = xa; x <= xb; x++) if (ownBig[y * W * S + x]) river[y * W * S + x] = 1;
+  }
+  for (const body of await Promise.all((lake.rivers ?? []).map(outline))) {
+    bodies.push(body);
+    const edges = body.segments.map(([a, b]) => [(lonToX(a[0], z) - x0) * S, (latToY(a[1], z) - y0) * S, (lonToX(b[0], z) - x0) * S, (latToY(b[1], z) - y0) * S]).filter(([, ya, , yb]) => ya !== yb);
+    for (let row = 0; row < H * S; row++) {
+      const yc = row + 0.5, xs = [];
+      for (const [xa, ya, xb, yb] of edges) if ((ya <= yc && yb > yc) || (yb <= yc && ya > yc)) xs.push(xa + ((yc - ya) / (yb - ya)) * (xb - xa));
+      xs.sort((p, q) => p - q);
+      for (let i = 0; i + 1 < xs.length; i += 2) for (let x = Math.max(0, Math.ceil(xs[i] - 0.5)); x <= Math.min(W * S - 1, Math.floor(xs[i + 1] - 0.5)); x++) river[row * W * S + x] = 1;
+    }
+  }
+  // Widen: every cell within the radius of the river (a disc, by distance from the nearest river cell).
+  const r = (lake.riverWiden ?? 2) * S, WS = W * S, HS = H * S;
+  let ring = [];
+  const dist = new Uint16Array(WS * HS).fill(65535), nearest = new Int32Array(WS * HS).fill(-1);
+  for (let i = 0; i < river.length; i++) if (river[i]) { dist[i] = 0; nearest[i] = i; ring.push(i); }
+  while (ring.length) {
+    const next = [];
+    for (const k of ring) {
+      const x = k % WS, y = (k - x) / WS, src = nearest[k], sx = src % WS, sy = (src - sx) / WS;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        const nx = x + dx, ny = y + dy; if (nx < 0 || ny < 0 || nx >= WS || ny >= HS) continue;
+        const j = ny * WS + nx, d = Math.hypot(nx - sx, ny - sy);
+        if (d <= r && nearest[j] === -1) { nearest[j] = src; next.push(j); }
+      }
+    }
+    ring = next;
+  }
+  for (let i = 0; i < river.length; i++) if (nearest[i] !== -1) { big[i] = 1; ownBig[i] = 1; }
 }
 const mask = Buffer.alloc(W * H);
 for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {

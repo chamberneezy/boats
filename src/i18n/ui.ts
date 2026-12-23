@@ -108,6 +108,9 @@ const EN = {
   close: 'Close',
   // The words around the linked name "OpenStreetMap" in the map credit.
   osmCredit: ['© ', ' contributors'] as [string, string],
+  // The ⓘ in a map's corner and the relief maps' credit it shows (words around the linked "OpenStreetMap").
+  mapCredits: 'Map credits',
+  reliefCredit: ['Elevation: Mapzen Terrain Tiles · Lakes © ', ' contributors'] as [string, string],
   // The lake's map beside the search
   mapTitle: (lake: string) => `${lake}: its piers and boat routes`,
   openLargerMap: (lake: string) => `Open a larger view of the ${lake} map`,
@@ -249,6 +252,8 @@ const DE: UiStrings = {
   pierMapHint: 'Ihr Schiff fährt am markierten Steg ab.',
   close: 'Schliessen',
   osmCredit: ['© ', '-Mitwirkende'],
+  mapCredits: 'Kartenquellen',
+  reliefCredit: ['Höhendaten: Mapzen Terrain Tiles · Seen © ', '-Mitwirkende'],
   mapTitle: (lake) => `${lake}: Stege und Schiffsrouten`,
   openLargerMap: (lake) => `Grössere Karte öffnen: ${lake}`,
   mapDialog: (lake) => `Karte ${lake}`,
@@ -383,6 +388,8 @@ const FR: UiStrings = {
   pierMapHint: 'Votre bateau part du débarcadère indiqué.',
   close: 'Fermer',
   osmCredit: ['© les contributeurs d’', ''],
+  mapCredits: 'Sources de la carte',
+  reliefCredit: [`Altitudes${NB}: Mapzen Terrain Tiles · Lacs © les contributeurs d’`, ''],
   mapTitle: (lake) => `${lake}${NB}: débarcadères et itinéraires des bateaux`,
   openLargerMap: (lake) => `Agrandir la carte du ${lakeInSentence(lake, 'fr')}`,
   mapDialog: (lake) => `Carte du ${lakeInSentence(lake, 'fr')}`,
@@ -518,6 +525,8 @@ const IT: UiStrings = {
   pierMapHint: 'Il tuo battello parte dall’approdo segnato.',
   close: 'Chiudi',
   osmCredit: ['© i contributori di ', ''],
+  mapCredits: 'Fonti della mappa',
+  reliefCredit: ['Altitudini: Mapzen Terrain Tiles · Laghi © i contributori di ', ''],
   mapTitle: (lake) => `${lake}: approdi e rotte dei battelli`,
   openLargerMap: (lake) => `Ingrandisci la mappa del ${lakeInSentence(lake, 'it')}`,
   mapDialog: (lake) => `Mappa del ${lakeInSentence(lake, 'it')}`,

@@ -608,7 +608,7 @@
 .hm-map-hint {
   position: absolute;
   left: 16px;
-  bottom: 30px;
+  bottom: 40px;
   font: 400 12px/1.4 var(--font-body);
   color: var(--color-chalk);
   text-shadow: 0 1px 6px rgba(12, 36, 49, 0.9);
@@ -635,18 +635,6 @@
   font: 400 14px/1.4 var(--font-body);
   color: var(--hm-muted);
 }
-.hm-map-caption {
-  position: absolute;
-  left: 16px;
-  bottom: 10px;
-  text-shadow: 0 1px 6px rgba(12, 36, 49, 0.9);
-  font: 400 11px/1.4 var(--font-body);
-  color: var(--color-stone-grey);
-}
-.hm .hm-map-caption a {
-  text-decoration: underline;
-}
-
 /* "In the app" card with the store badges */
 .hm-app {
   display: flex;
@@ -1312,10 +1300,7 @@
     top: 12px;
   }
   .hm-map-hint,
-  .hm-map-caption {
-    left: 12px;
-  }
-  .hm-map-foot {
+    .hm-map-foot {
     padding: 12px 16px;
   }
   .hm-map-foot > span {

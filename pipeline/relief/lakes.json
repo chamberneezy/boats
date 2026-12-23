@@ -365,7 +365,7 @@
       "id": 1156846
     },
     "zoom": 11,
-    "margin": 220,
+    "margin": 180,
     "exaggeration": 3.5,
     "routes": [
       [
@@ -389,7 +389,11 @@
         "1101894"
       ]
     ],
-    "distance": 0.72
+    "extend": [8.62, 47.46, 9.75, 47.8],
+    "rivers": [{ "type": "relation", "id": 1679977 }, { "type": "relation", "id": 1685222 }, { "type": "relation", "id": 8889702 }, { "type": "relation", "id": 1667691 }],
+    "widen": [[9.11, 47.655, 9.178, 47.675], [8.84, 47.65, 8.9, 47.67], [9.55, 47.46, 9.6, 47.505]],
+    "riverWiden": 3,
+    "distance": 0.64
   },
   "lugano": {
     "lakeId": "lake-lugano",

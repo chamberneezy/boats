@@ -4,6 +4,7 @@ import { Close, Expand } from '../icons/lacus';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { RELIEF_LAKES } from '../data/reliefLakes';
 import { useUi } from '../i18n/useUi';
+import { MapCredit, ReliefCredit } from './MapCredit';
 import { StoreBadges } from './StoreBadges';
 
 const BASE = import.meta.env.BASE_URL;
@@ -69,6 +70,9 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
               aria-label={t.openLargerMap(lakeName)}
               className="absolute inset-0 cursor-pointer border-0 bg-transparent p-0"
             />
+            <MapCredit>
+              <ReliefCredit />
+            </MapCredit>
           </>
         ) : (
           photo && (
@@ -131,6 +135,9 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
               >
                 <Close className="h-6 w-6" />
               </button>
+              <MapCredit>
+                <ReliefCredit />
+              </MapCredit>
             </div>
             <div className="flex flex-col gap-3 p-4 md:flex-row md:items-center md:justify-between md:gap-6 md:p-5">
               <div>

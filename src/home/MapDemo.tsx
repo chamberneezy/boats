@@ -4,6 +4,7 @@
 // water. It plays Luzern to Vitznau by itself until a pier is tapped. This component keeps the
 // choice; the map reports taps (postMessage) and is told what to show (its window.__map).
 import { useEffect, useRef, useState } from 'react';
+import { MapCredit, ReliefCredit } from '../components/MapCredit';
 import { findPierInLake } from '../piers';
 import { EXAMPLE_FROM, EXAMPLE_TO, MAP_LAKE_ID, MAP_PIERS, MAP_SRC, dur } from './data';
 import { useInterval, useIsMobile, useOnScreen, useReducedMotion } from './hooks';
@@ -125,13 +126,9 @@ export function MapDemo() {
         </button>
       </div>
       <span className="hm-map-hint">{touch ? 'Two fingers move and zoom the map' : 'Drag to move · Ctrl + scroll to zoom'}</span>
-      <span className="hm-map-caption">
-        Elevation: Mapzen Terrain Tiles · Lakes ©{' '}
-        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
-          OpenStreetMap
-        </a>{' '}
-        contributors
-      </span>
+      <MapCredit className="hm-map-credit">
+        <ReliefCredit />
+      </MapCredit>
       {!mobile && (
         <div className="hm-card hm-map-card">
           {fields}

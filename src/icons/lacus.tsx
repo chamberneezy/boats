@@ -47,6 +47,7 @@ export const Footbath = make('<path d="M8 3.5 V12 C8 14 9 15 11 15 H17.5 A1.5 1.
 export const Halloween = make('<path d="M12 7 C7 7 4 9.5 4 13.5 C4 17.5 7 20 12 20 C17 20 20 17.5 20 13.5 C20 9.5 17 7 12 7 Z"/><path d="M12 7 C9.5 9 9.5 18 12 20 C14.5 18 14.5 9 12 7"/><path d="M12 7 V5 C12 4 13 3.5 14 3.5"/>');
 export const HighSpeed = make('<path d="M7 15 H21.5 L18.5 19 H8.5 Z"/><path d="M11 15 L13.5 11.5 H18 L19 15"/><path d="M2.5 13 H6 M3.5 16 H6 M2.5 19 H7"/>');
 export const Home = make('<path d="M3.5 11.5 L12 4 L20.5 11.5"/><path d="M5.5 9.8 V20 H18.5 V9.8"/><path d="M10.25 20 V15 H13.75 V20"/>');
+export const Info = make('<circle cx="12" cy="12" r="9"/><path d="M12 11 V16.5"/><circle cx="12" cy="7.8" r="0.6" fill="currentColor"/>');
 export const Lift = make('<path d="M5 3.5 H19 V20.5 H5 Z"/><path d="M9 10 L12 6.5 L15 10 Z M9 14 L12 17.5 L15 14 Z"/>');
 export const Maps = make('<path d="M3 6 L8.5 4 L15.5 6 L21 4 V18 L15.5 20 L8.5 18 L3 20 Z"/><path d="M8.5 4 V18 M15.5 6 V20"/><path d="M12 15.5 V8.5 M12 8.5 H14.2 L13.4 9.6 L14.2 10.7 H12"/>');
 export const Menu = make('<path d="M4 7 H20 M4 12 H20 M4 17 H20"/>');

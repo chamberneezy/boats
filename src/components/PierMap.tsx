@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Close } from '../icons/lacus';
 import { useUi } from '../i18n/useUi';
+import { MapCredit } from './MapCredit';
 import type { TimetablePier } from '../timetable/types';
 
 // A close-up of one stop's piers: a street map (OpenStreetMap tiles) cut around them, every pier
@@ -97,13 +98,13 @@ export function PierMap({ stopName, piers, code, onClose }: { stopName: string; 
               </span>
             )}
           </div>
-          <span className="absolute bottom-1 right-2 rounded bg-surface-card/80 px-1.5 font-body text-[11px] leading-5 text-deep-lake">
+          <MapCredit side="right" tone="light">
             {t.osmCredit[0]}
-            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer" className="text-deep-lake underline">
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
               OpenStreetMap
             </a>
             {t.osmCredit[1]}
-          </span>
+          </MapCredit>
         </div>
       </div>
     </div>,

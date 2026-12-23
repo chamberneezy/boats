@@ -28,6 +28,14 @@ lake mask that matches on 99.8% of pixels.
 3. **Mask.** The lake, plus the other lakes in the frame (`alsoWater`, each an OSM id; without them
    they would show as dry valleys), drawn at double size and averaged down. Rivers are left out, so
    they do not cut channels through the towns.
+   **Rivers the boats use** (owner, 2026-12-22, Lake Constance): `extend` (`[west, south, east,
+   north]`) widens the frame beyond the lake's outline (to Schaffhausen); `rivers` (OSM ids of river
+   *areas*, `natural=water` + `water=river`) count as the lake's own water, so its piers and routes may
+   sit on them; `widen` boxes do the same for narrows of the lake's own outline (the Seerhein, Stein am
+   Rhein). Both are drawn `riverWiden` pixels wider on each side than they are (default 2), on purpose:
+   a real river is a pixel or two across at these zooms, too narrow for a route that keeps off the
+   shore. Lake Constance: the Hochrhein to Schaffhausen and the Old Rhine to Rheineck, all 48 piers on
+   the water. Its example routes stay on the lake (owner: river trips are not intuitive as an animation).
 4. **Piers and routes** (when `lakeId` names one of our lakes). From that lake's published timetable
    package: every pier on the lake itself (`piers`, with how many trips call there), and up to five
    real trips as example `routes` with their stops and times. A route is a path through the water
