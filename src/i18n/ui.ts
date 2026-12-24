@@ -5,6 +5,11 @@
 // French, vous, a no-break space before : ; ? ! and inside « »; trajet, débarcadère, billet.
 // Italian: tu, as the website's guides; corsa, approdo, battello.
 import { lakeInSentence, type UiLang } from './i18n.ts';
+// Arabic, Japanese, Chinese and Hindi (2026-12-24): each language's site words in its own file.
+import * as AR from './lang/ar.site.ts';
+import * as HI from './lang/hi.site.ts';
+import * as JA from './lang/ja.site.ts';
+import * as ZH from './lang/zh.site.ts';
 
 const NB = ' ';
 
@@ -568,4 +573,4 @@ const IT: UiStrings = {
   noDepartures: 'Nessuna partenza prevista.',
 };
 
-export const UI: Record<UiLang, UiStrings> = { en: EN, de: DE, fr: FR, it: IT };
+export const UI: Record<UiLang, UiStrings> = { en: EN, de: DE, fr: FR, it: IT, ar: AR.ui, ja: JA.ui, zh: ZH.ui, hi: HI.ui };

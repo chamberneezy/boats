@@ -107,7 +107,7 @@ export function SiteSearch({ open, onNavigate }: { open: boolean; onNavigate: ()
                 <button
                   type="button"
                   onClick={() => go(result)}
-                  className="flex w-full cursor-pointer items-center gap-3 border-0 border-b border-hairline bg-transparent px-1 py-3 text-left"
+                  className="flex w-full cursor-pointer items-center gap-3 border-0 border-b border-hairline bg-transparent px-1 py-3 text-start"
                 >
                   <Icon className="h-5 w-5 flex-shrink-0 text-stone-grey" aria-hidden="true" />
                   <span className="min-w-0 flex-1">

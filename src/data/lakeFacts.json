@@ -16,25 +16,37 @@
           "en": "Its German name, Vierwaldstättersee, means the lake of the four forest cantons: Uri, Schwyz, Unterwalden and Lucerne.",
           "de": "Der Name Vierwaldstättersee bedeutet See der vier Waldstätten: Uri, Schwyz, Unterwalden und Luzern.",
           "fr": "Son nom allemand, Vierwaldstättersee, signifie lac des quatre cantons forestiers : Uri, Schwytz, Unterwald et Lucerne.",
-          "it": "Il suo nome tedesco, Vierwaldstättersee, significa lago dei quattro cantoni forestali: Uri, Svitto, Untervaldo e Lucerna."
+          "it": "Il suo nome tedesco, Vierwaldstättersee, significa lago dei quattro cantoni forestali: Uri, Svitto, Untervaldo e Lucerna.",
+          "ar": "اسمها الألماني، Vierwaldstättersee، يعني بحيرة الكانتونات الغابية الأربعة: أوري وشفيتس وأونترفالدن ولوسيرن.",
+          "ja": "ドイツ語名のVierwaldstätterseeは「4つの森の州の湖」という意味で、ウーリ、シュヴィーツ、ウンターヴァルデン、ルツェルンの4州を指します。",
+          "zh": "它的德语名称 Vierwaldstättersee 意为“四森林州之湖”，四州即乌里、施维茨、翁特瓦尔登和卢塞恩。",
+          "hi": "इसका जर्मन नाम Vierwaldstättersee है, जिसका मतलब है चार वन कैंटनों की झील: उरी, श्विज़, उन्टरवाल्डन और ल्यूसर्न।"
         },
         {
           "en": "The Rütli meadow on its shore is the traditional founding place of the Swiss Confederation.",
           "de": "Die Rütliwiese an seinem Ufer gilt als Gründungsort der Schweizerischen Eidgenossenschaft.",
           "fr": "La prairie du Grütli, sur sa rive, est le lieu de fondation traditionnel de la Confédération suisse.",
-          "it": "Il prato del Grütli, sulla sua riva, è il luogo tradizionale di fondazione della Confederazione svizzera."
+          "it": "Il prato del Grütli, sulla sua riva, è il luogo tradizionale di fondazione della Confederazione svizzera.",
+          "ar": "مرج روتلي على ضفتها هو المكان التقليدي لتأسيس الاتحاد السويسري.",
+          "ja": "湖畔のリュトリの草原は、伝承でスイス連邦誕生の地とされています。",
+          "zh": "湖畔的吕特利草地（Rütli）被视为瑞士联邦传统上的建国之地。",
+          "hi": "इसके किनारे का Rütli मैदान परंपरा के अनुसार स्विस परिसंघ की स्थापना की जगह है।"
         },
         {
           "en": "The lake has several arms, so a boat from Luzern to Flüelen changes direction again and again.",
           "de": "Der See hat mehrere Arme, deshalb ändert ein Schiff von Luzern nach Flüelen immer wieder die Richtung.",
           "fr": "Le lac a plusieurs bras : un bateau de Luzern à Flüelen change donc sans cesse de direction.",
-          "it": "Il lago ha diversi bracci, quindi un battello da Luzern a Flüelen cambia direzione più e più volte."
+          "it": "Il lago ha diversi bracci, quindi un battello da Luzern a Flüelen cambia direzione più e più volte.",
+          "ar": "للبحيرة عدة أذرع، لذلك يغيّر القارب من Luzern إلى Flüelen اتجاهه مرة بعد مرة.",
+          "ja": "湖にはいくつもの入り江があるため、LuzernからFlüelenへ向かう船は何度も向きを変えます。",
+          "zh": "湖有好几条湖汊，因此从 Luzern 开往 Flüelen 的船会一次又一次改变方向。",
+          "hi": "झील की कई भुजाएँ हैं, इसलिए Luzern से Flüelen जाने वाली नाव बार-बार दिशा बदलती है।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Lucerne"
     },
     "lake-geneva": {
-      "areaKm2": 580.0,
+      "areaKm2": 580,
       "maxDepthM": 310,
       "elevationM": 372,
       "lengthKm": 73,
@@ -47,19 +59,31 @@
           "en": "It is shared by Switzerland and France, and is one of the largest lakes in Western Europe.",
           "de": "Er gehört zur Schweiz und zu Frankreich und ist einer der grössten Seen Westeuropas.",
           "fr": "Il est partagé entre la Suisse et la France et compte parmi les plus grands lacs d’Europe occidentale.",
-          "it": "È condiviso tra Svizzera e Francia ed è uno dei laghi più grandi dell’Europa occidentale."
+          "it": "È condiviso tra Svizzera e Francia ed è uno dei laghi più grandi dell’Europa occidentale.",
+          "ar": "تتقاسمها سويسرا وفرنسا، وهي من أكبر البحيرات في أوروبا الغربية.",
+          "ja": "スイスとフランスにまたがる湖で、西ヨーロッパ有数の大きな湖です。",
+          "zh": "它由瑞士和法国共有，是西欧最大的湖泊之一。",
+          "hi": "यह झील स्विट्ज़रलैंड और फ़्रांस की साझा है, और पश्चिमी यूरोप की सबसे बड़ी झीलों में से एक है।"
         },
         {
           "en": "The Rhône flows in at the eastern end and leaves the lake in Geneva.",
           "de": "Die Rhone fliesst am östlichen Ende in den See und verlässt ihn in Genf.",
           "fr": "Le Rhône s’y jette à l’extrémité est et quitte le lac à Genève.",
-          "it": "Il Rodano vi entra all’estremità orientale ed esce dal lago a Ginevra."
+          "it": "Il Rodano vi entra all’estremità orientale ed esce dal lago a Ginevra.",
+          "ar": "يصبّ نهر الرون فيها من طرفها الشرقي ويغادرها في جنيف.",
+          "ja": "ローヌ川が東端から流れ込み、ジュネーブで湖から流れ出ます。",
+          "zh": "罗讷河（Rhône）从东端流入，在日内瓦流出湖泊。",
+          "hi": "रोन नदी पूर्वी छोर पर झील में आती है और जिनेवा में झील से निकलती है।"
         },
         {
           "en": "Chillon Castle stands on a rock at the water's edge near Montreux.",
           "de": "Das Schloss Chillon steht bei Montreux auf einem Felsen direkt am Wasser.",
           "fr": "Le château de Chillon se dresse sur un rocher au bord de l’eau, près de Montreux.",
-          "it": "Il castello di Chillon sorge su uno scoglio in riva al lago, vicino a Montreux."
+          "it": "Il castello di Chillon sorge su uno scoglio in riva al lago, vicino a Montreux.",
+          "ar": "تقف قلعة شيون على صخرة عند حافة الماء قرب مونترو.",
+          "ja": "シヨン城は、モントルー近くの水辺の岩の上に建っています。",
+          "zh": "西庸城堡（Chillon）坐落在蒙特勒（Montreux）附近湖边的一块岩石上。",
+          "hi": "Chillon किला मॉन्ट्रो के पास पानी के किनारे एक चट्टान पर खड़ा है।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Geneva"
@@ -77,19 +101,31 @@
           "en": "The lake is long and narrow: about 40 km from end to end and only about 3 km wide.",
           "de": "Der See ist lang und schmal: rund 40 km von einem Ende zum anderen und nur etwa 3 km breit.",
           "fr": "Le lac est long et étroit : environ 40 km d’un bout à l’autre et seulement 3 km de large environ.",
-          "it": "Il lago è lungo e stretto: circa 40 km da un capo all’altro e solo 3 km circa di larghezza."
+          "it": "Il lago è lungo e stretto: circa 40 km da un capo all’altro e solo 3 km circa di larghezza.",
+          "ar": "البحيرة طويلة وضيقة: حوالي 40 كم من طرف إلى طرف، وعرضها حوالي 3 كم فقط.",
+          "ja": "細長い湖で、端から端まで約40 kmありますが、幅は約3 kmしかありません。",
+          "zh": "湖泊狭长：全长约40公里，宽仅约3公里。",
+          "hi": "झील लंबी और संकरी है: एक छोर से दूसरे छोर तक लगभग 40 किमी, और चौड़ाई सिर्फ़ लगभग 3 किमी।"
         },
         {
           "en": "Its water leaves through the Limmat, in the middle of the city of Zurich.",
           "de": "Sein Wasser fliesst mitten in der Stadt Zürich durch die Limmat ab.",
           "fr": "Ses eaux s’écoulent par la Limmat, en plein centre de la ville de Zurich.",
-          "it": "Le sue acque escono attraverso la Limmat, nel centro della città di Zurigo."
+          "it": "Le sue acque escono attraverso la Limmat, nel centro della città di Zurigo.",
+          "ar": "تغادرها مياهها عبر نهر ليمات، في وسط مدينة زيورخ.",
+          "ja": "湖の水は、チューリッヒ市の中心部でリマト川となって流れ出ます。",
+          "zh": "湖水经利马特河（Limmat）在苏黎世市中心流出。",
+          "hi": "इसका पानी ज़्यूरिख़ शहर के बीचोंबीच Limmat नदी से होकर निकलता है।"
         },
         {
           "en": "Ufenau and Lützelau are its two islands, near Rapperswil.",
           "de": "Ufenau und Lützelau, beide nahe Rapperswil, sind seine zwei Inseln.",
           "fr": "Ufenau et Lützelau, près de Rapperswil, sont ses deux îles.",
-          "it": "Ufenau e Lützelau, vicino a Rapperswil, sono le sue due isole."
+          "it": "Ufenau e Lützelau, vicino a Rapperswil, sono le sue due isole.",
+          "ar": "أوفناو ولوتسلاو جزيرتاها الاثنتان، قرب رابرسفيل.",
+          "ja": "ウーフェナウ島とリュッツェラウ島の2つの島が、ラッパースヴィルの近くにあります。",
+          "zh": "乌费瑙岛（Ufenau）和吕策劳岛（Lützelau）是湖中的两座岛屿，位于拉珀斯维尔（Rapperswil）附近。",
+          "hi": "Ufenau और Lützelau इसके दो द्वीप हैं, रैपर्सविल के पास।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Zurich"
@@ -107,19 +143,31 @@
           "en": "The lake lies in three cantons: Zug, Schwyz and Lucerne.",
           "de": "Der See liegt in drei Kantonen: Zug, Schwyz und Luzern.",
           "fr": "Le lac s’étend sur trois cantons : Zoug, Schwytz et Lucerne.",
-          "it": "Il lago si trova in tre cantoni: Zugo, Svitto e Lucerna."
+          "it": "Il lago si trova in tre cantoni: Zugo, Svitto e Lucerna.",
+          "ar": "تقع البحيرة في ثلاثة كانتونات: تسوغ وشفيتس ولوسيرن.",
+          "ja": "湖はツーク、シュヴィーツ、ルツェルンの3つの州にまたがっています。",
+          "zh": "湖泊分属三个州：楚格、施维茨和卢塞恩。",
+          "hi": "यह झील तीन कैंटनों में फैली है: ज़ुग, श्विज़ और ल्यूसर्न।"
         },
         {
           "en": "The Rigi rises directly from its southern shore.",
           "de": "Die Rigi erhebt sich direkt über seinem Südufer.",
           "fr": "Le Rigi s’élève directement depuis sa rive sud.",
-          "it": "Il Rigi si innalza direttamente dalla sua sponda meridionale."
+          "it": "Il Rigi si innalza direttamente dalla sua sponda meridionale.",
+          "ar": "يرتفع جبل ريغي مباشرةً من ضفتها الجنوبية.",
+          "ja": "南岸からはリギ山が直接そびえ立っています。",
+          "zh": "瑞吉山（Rigi）从南岸拔地而起。",
+          "hi": "Rigi पर्वत इसके दक्षिणी किनारे से सीधे ऊपर उठता है।"
         },
         {
           "en": "The river Lorze flows both into and out of the lake.",
           "de": "Die Lorze fliesst in den See hinein und auch wieder hinaus.",
           "fr": "La Lorze s’y jette et en ressort aussi.",
-          "it": "Il fiume Lorze è sia immissario sia emissario del lago."
+          "it": "Il fiume Lorze è sia immissario sia emissario del lago.",
+          "ar": "يصبّ نهر لورتسه في البحيرة ويخرج منها أيضًا.",
+          "ja": "ローツェ川（Lorze）は湖に流れ込み、また湖から流れ出ています。",
+          "zh": "洛尔策河（Lorze）既流入湖中，也从湖中流出。",
+          "hi": "Lorze नदी झील में आती भी है और उससे निकलती भी है।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Zug"
@@ -137,19 +185,31 @@
           "en": "The Aare flows in from Lake Brienz and leaves the lake at Thun.",
           "de": "Die Aare kommt vom Brienzersee her und verlässt den See in Thun.",
           "fr": "L’Aar arrive du lac de Brienz et quitte le lac à Thoune.",
-          "it": "L’Aar arriva dal lago di Brienz ed esce dal lago a Thun."
+          "it": "L’Aar arriva dal lago di Brienz ed esce dal lago a Thun.",
+          "ar": "يصبّ نهر الآر فيها قادمًا من بحيرة برينز ويغادرها عند تون.",
+          "ja": "アーレ川がブリエンツ湖から流れ込み、トゥーンで湖から流れ出ます。",
+          "zh": "阿勒河（Aare）从布里恩茨湖流入，在图恩（Thun）流出湖泊。",
+          "hi": "Aare नदी ब्रिएंज़ झील से आती है और थून में झील से निकलती है।"
         },
         {
           "en": "The lake lies entirely in the canton of Bern, at the foot of the Bernese Alps.",
           "de": "Der See liegt ganz im Kanton Bern, am Fuss der Berner Alpen.",
           "fr": "Le lac se trouve entièrement dans le canton de Berne, au pied des Alpes bernoises.",
-          "it": "Il lago si trova interamente nel Canton Berna, ai piedi delle Alpi bernesi."
+          "it": "Il lago si trova interamente nel Canton Berna, ai piedi delle Alpi bernesi.",
+          "ar": "تقع البحيرة بالكامل في كانتون برن، عند سفح جبال الألب البرنية.",
+          "ja": "湖はすべてベルン州にあり、ベルナーアルプスのふもとに広がっています。",
+          "zh": "湖泊完全位于伯尔尼州，坐落在伯尔尼阿尔卑斯山脚下。",
+          "hi": "पूरी झील बर्न कैंटन में है, बर्नीज़ आल्प्स की तलहटी में।"
         },
         {
           "en": "Thun and Spiez are its main towns.",
           "de": "Thun und Spiez sind seine wichtigsten Orte.",
           "fr": "Thoune et Spiez sont ses principales localités.",
-          "it": "Thun e Spiez sono i suoi centri principali."
+          "it": "Thun e Spiez sono i suoi centri principali.",
+          "ar": "تون وشبيتس أهم بلداتها.",
+          "ja": "主な町はトゥーンとシュピーツです。",
+          "zh": "图恩（Thun）和施皮茨（Spiez）是湖畔的主要城镇。",
+          "hi": "थून और स्पीज़ इसके मुख्य शहर हैं।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Thun"
@@ -167,19 +227,31 @@
           "en": "For its size it is very deep: 260 m at the deepest point.",
           "de": "Für seine Grösse ist er sehr tief: 260 m an der tiefsten Stelle.",
           "fr": "Pour sa taille, il est très profond : 260 m au point le plus profond.",
-          "it": "Per le sue dimensioni è molto profondo: 260 m nel punto più profondo."
+          "it": "Per le sue dimensioni è molto profondo: 260 m nel punto più profondo.",
+          "ar": "إنها عميقة جدًا بالنسبة إلى حجمها: 260 م في أعمق نقطة.",
+          "ja": "大きさのわりにとても深く、最も深い所で260 mあります。",
+          "zh": "就面积而言，它非常深：最深处达260米。",
+          "hi": "अपने आकार के हिसाब से यह बहुत गहरी है: सबसे गहरी जगह पर 260 मीटर।"
         },
         {
           "en": "Rivers from the glaciers carry fine rock flour into it, which gives the water its turquoise colour.",
           "de": "Gletscherflüsse tragen feines Gesteinsmehl in den See, das dem Wasser seine Türkisfarbe gibt.",
           "fr": "Les rivières venues des glaciers y charrient une fine farine de roche, qui donne à l’eau sa couleur turquoise.",
-          "it": "I fiumi che scendono dai ghiacciai vi portano una fine farina di roccia, che dà all’acqua il suo colore turchese."
+          "it": "I fiumi che scendono dai ghiacciai vi portano una fine farina di roccia, che dà all’acqua il suo colore turchese.",
+          "ar": "تحمل الأنهار القادمة من الأنهار الجليدية إليها دقيق الصخور الناعم، الذي يمنح الماء لونه الفيروزي.",
+          "ja": "氷河から流れ出る川が細かい岩の粉を運び込むため、湖水がターコイズ色に見えます。",
+          "zh": "来自冰川的河流把细腻的岩粉带入湖中，使湖水呈现绿松石色。",
+          "hi": "ग्लेशियरों से आने वाली नदियाँ इसमें चट्टानों का बारीक चूरा लाती हैं, जिससे पानी को उसका फ़िरोज़ी रंग मिलता है।"
         },
         {
           "en": "The Giessbach falls drop towards the lake on its southern shore.",
           "de": "An seinem Südufer stürzen die Giessbachfälle zum See hinab.",
           "fr": "Les chutes du Giessbach dévalent vers le lac sur sa rive sud.",
-          "it": "Le cascate del Giessbach scendono verso il lago sulla sua sponda meridionale."
+          "it": "Le cascate del Giessbach scendono verso il lago sulla sua sponda meridionale.",
+          "ar": "تنحدر شلالات غيسباخ نحو البحيرة على ضفتها الجنوبية.",
+          "ja": "南岸では、ギースバッハの滝が湖に向かって流れ落ちています。",
+          "zh": "吉斯巴赫瀑布（Giessbach）在南岸奔流而下，注入湖中。",
+          "hi": "Giessbach झरने इसके दक्षिणी किनारे पर झील की ओर गिरते हैं।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Brienz"
@@ -197,19 +269,31 @@
           "en": "It is the largest lake that lies entirely in Switzerland.",
           "de": "Er ist der grösste See, der ganz in der Schweiz liegt.",
           "fr": "C’est le plus grand lac entièrement situé en Suisse.",
-          "it": "È il lago più grande situato interamente in Svizzera."
+          "it": "È il lago più grande situato interamente in Svizzera.",
+          "ar": "إنها أكبر بحيرة تقع بالكامل في سويسرا.",
+          "ja": "全域がスイス国内にある湖としては最大の湖です。",
+          "zh": "它是完全位于瑞士境内的最大湖泊。",
+          "hi": "यह पूरी तरह स्विट्ज़रलैंड के भीतर स्थित सबसे बड़ी झील है।"
         },
         {
           "en": "Canals link it to Lake Biel and Lake Murten, so boats pass between the three lakes.",
           "de": "Kanäle verbinden ihn mit dem Bielersee und dem Murtensee, sodass Schiffe zwischen den drei Seen verkehren.",
           "fr": "Des canaux le relient aux lacs de Bienne et de Morat : les bateaux passent ainsi d’un lac à l’autre.",
-          "it": "Dei canali lo collegano ai laghi di Bienne e di Morat, così i battelli passano da un lago all’altro."
+          "it": "Dei canali lo collegano ai laghi di Bienne e di Morat, così i battelli passano da un lago all’altro.",
+          "ar": "تربطها قنوات ببحيرة بيل وبحيرة مورتن، فتتنقل القوارب بين البحيرات الثلاث.",
+          "ja": "運河でビール湖とムルテン湖につながっており、船は三つの湖の間を行き来します。",
+          "zh": "运河把它与比尔湖和穆尔滕湖相连，船可在三湖之间往来。",
+          "hi": "नहरें इसे बील झील और मुर्टेन झील से जोड़ती हैं, इसलिए नावें तीनों झीलों के बीच आती-जाती हैं।"
         },
         {
           "en": "Neuchâtel, Yverdon-les-Bains and Estavayer-le-Lac lie on its shores.",
           "de": "Neuchâtel, Yverdon-les-Bains und Estavayer-le-Lac liegen an seinen Ufern.",
           "fr": "Neuchâtel, Yverdon-les-Bains et Estavayer-le-Lac se trouvent sur ses rives.",
-          "it": "Neuchâtel, Yverdon-les-Bains ed Estavayer-le-Lac si affacciano sulle sue rive."
+          "it": "Neuchâtel, Yverdon-les-Bains ed Estavayer-le-Lac si affacciano sulle sue rive.",
+          "ar": "تقع نوشاتيل وإيفردون-لي-بان وإستافاييه-لو-لاك على ضفافها.",
+          "ja": "湖岸にはヌーシャテル、イヴェルドン＝レ＝バン（Yverdon-les-Bains）、エスタヴァイエ＝ル＝ラック（Estavayer-le-Lac）の町があります。",
+          "zh": "纳沙泰尔（Neuchâtel）、伊韦尔东莱班（Yverdon-les-Bains）和埃斯塔瓦耶勒拉克（Estavayer-le-Lac）位于湖畔。",
+          "hi": "नोशातेल, इवरदों-ले-बैं और एस्टावायेर-ले-लाक इसके किनारों पर बसे हैं।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Neuch%C3%A2tel"
@@ -227,19 +311,31 @@
           "en": "St. Peter's Island, where Jean-Jacques Rousseau stayed in 1765, is its best-known place.",
           "de": "Die St. Petersinsel, wo sich Jean-Jacques Rousseau 1765 aufhielt, ist sein bekanntester Ort.",
           "fr": "L’île Saint-Pierre, où Jean-Jacques Rousseau séjourna en 1765, en est le lieu le plus connu.",
-          "it": "L’isola di San Pietro, dove Jean-Jacques Rousseau soggiornò nel 1765, è il suo luogo più noto."
+          "it": "L’isola di San Pietro, dove Jean-Jacques Rousseau soggiornò nel 1765, è il suo luogo più noto.",
+          "ar": "جزيرة القديس بطرس، حيث أقام جان جاك روسو عام 1765، أشهر أماكنها.",
+          "ja": "最も有名な場所は、1765年にジャン＝ジャック・ルソーが滞在したサンピエール島です。",
+          "zh": "圣彼得岛（St. Petersinsel）是湖上最著名的地方，让-雅克·卢梭曾于1765年在此居住。",
+          "hi": "St. Petersinsel, जहाँ ज़्याँ-ज़ाक रूसो 1765 में ठहरे थे, इसकी सबसे जानी-मानी जगह है।"
         },
         {
           "en": "The lake lies on the language border: German is spoken on one side, French on the other.",
           "de": "Der See liegt an der Sprachgrenze: Auf der einen Seite spricht man Deutsch, auf der anderen Französisch.",
           "fr": "Le lac se trouve sur la frontière linguistique : on parle allemand d’un côté et français de l’autre.",
-          "it": "Il lago si trova sul confine linguistico: da una parte si parla tedesco, dall’altra francese."
+          "it": "Il lago si trova sul confine linguistico: da una parte si parla tedesco, dall’altra francese.",
+          "ar": "تقع البحيرة على الحدود اللغوية: يُتحدَّث بالألمانية على جانب، وبالفرنسية على الجانب الآخر.",
+          "ja": "湖は言語境界にあり、一方の岸ではドイツ語、もう一方の岸ではフランス語が話されています。",
+          "zh": "湖泊位于语言分界线上：一侧讲德语，另一侧讲法语。",
+          "hi": "झील भाषा की सीमा पर है: एक तरफ़ जर्मन बोली जाती है, दूसरी तरफ़ फ़्रेंच।"
         },
         {
           "en": "Vineyards cover the northern shore between Biel/Bienne and La Neuveville.",
           "de": "Zwischen Biel/Bienne und La Neuveville bedecken Reben das Nordufer.",
           "fr": "Entre Biel/Bienne et La Neuveville, les vignes couvrent la rive nord.",
-          "it": "Tra Biel/Bienne e La Neuveville, i vigneti ricoprono la sponda settentrionale."
+          "it": "Tra Biel/Bienne e La Neuveville, i vigneti ricoprono la sponda settentrionale.",
+          "ar": "تكسو الكروم الضفة الشمالية بين بيل/بيين ولا نوفيل.",
+          "ja": "ビール（Biel/Bienne）とラ・ヌーヴヴィル（La Neuveville）の間の北岸はブドウ畑に覆われています。",
+          "zh": "比尔（Biel/Bienne）与拉讷沃维尔（La Neuveville）之间的北岸遍布葡萄园。",
+          "hi": "बील/बिएन और ला नूवविल के बीच उत्तरी किनारे पर अंगूर के बाग़ फैले हैं।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Biel"
@@ -257,19 +353,31 @@
           "en": "It is the smallest of the three lakes at the foot of the Jura.",
           "de": "Er ist der kleinste der drei Seen am Fuss des Juras.",
           "fr": "C’est le plus petit des trois lacs au pied du Jura.",
-          "it": "È il più piccolo dei tre laghi ai piedi del Giura."
+          "it": "È il più piccolo dei tre laghi ai piedi del Giura.",
+          "ar": "إنها أصغر البحيرات الثلاث عند سفح جبال الجورا.",
+          "ja": "ジュラ山脈のふもとにある三つの湖のうち最も小さな湖です。",
+          "zh": "它是汝拉山脚下三个湖中最小的一个。",
+          "hi": "यह जूरा पर्वत की तलहटी की तीन झीलों में सबसे छोटी है।"
         },
         {
           "en": "The Broye canal links it to Lake Neuchâtel.",
           "de": "Der Broyekanal verbindet ihn mit dem Neuenburgersee.",
           "fr": "Le canal de la Broye le relie au lac de Neuchâtel.",
-          "it": "Il canale della Broye lo collega al lago di Neuchâtel."
+          "it": "Il canale della Broye lo collega al lago di Neuchâtel.",
+          "ar": "تربطها قناة البروا ببحيرة نوشاتيل.",
+          "ja": "ブロイエ運河でヌーシャテル湖とつながっています。",
+          "zh": "Broye 运河把它与纳沙泰尔湖相连。",
+          "hi": "Broye नहर इसे नोशातेल झील से जोड़ती है।"
         },
         {
           "en": "The walled medieval town of Murten gives the lake its name.",
           "de": "Das ummauerte mittelalterliche Städtchen Murten gibt dem See seinen Namen.",
           "fr": "La petite ville médiévale fortifiée de Morat donne son nom au lac.",
-          "it": "La cittadina medievale fortificata di Morat dà il nome al lago."
+          "it": "La cittadina medievale fortificata di Morat dà il nome al lago.",
+          "ar": "تمنح بلدة مورتن المسوّرة التي تعود إلى القرون الوسطى البحيرة اسمها.",
+          "ja": "湖の名前は、城壁に囲まれた中世の町ムルテンに由来します。",
+          "zh": "湖泊得名于城墙环绕的中世纪小城穆尔滕（Murten）。",
+          "hi": "परकोटे से घिरा मध्ययुगीन शहर मुर्टेन ही झील को उसका नाम देता है।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Morat"
@@ -289,19 +397,31 @@
           "en": "Three countries share the lake: Switzerland, Germany and Austria.",
           "de": "Drei Länder teilen sich den See: die Schweiz, Deutschland und Österreich.",
           "fr": "Trois pays se partagent le lac : la Suisse, l’Allemagne et l’Autriche.",
-          "it": "Tre paesi si dividono il lago: Svizzera, Germania e Austria."
+          "it": "Tre paesi si dividono il lago: Svizzera, Germania e Austria.",
+          "ar": "تتقاسم البحيرة ثلاث دول: سويسرا وألمانيا والنمسا.",
+          "ja": "湖はスイス、ドイツ、オーストリアの3か国にまたがっています。",
+          "zh": "三个国家共享此湖：瑞士、德国和奥地利。",
+          "hi": "तीन देश इस झील को साझा करते हैं: स्विट्ज़रलैंड, जर्मनी और ऑस्ट्रिया।"
         },
         {
           "en": "The Rhine flows in near Bregenz and leaves the lake again on its way to the Rhine Falls.",
           "de": "Der Rhein fliesst bei Bregenz in den See und verlässt ihn wieder auf seinem Weg zum Rheinfall.",
           "fr": "Le Rhin s’y jette près de Bregenz et en ressort en direction des chutes du Rhin.",
-          "it": "Il Reno vi entra vicino a Bregenz e ne esce di nuovo, diretto verso le cascate del Reno."
+          "it": "Il Reno vi entra vicino a Bregenz e ne esce di nuovo, diretto verso le cascate del Reno.",
+          "ar": "يصبّ نهر الراين فيها قرب بريغنز، ثم يغادرها من جديد في طريقه إلى شلالات الراين.",
+          "ja": "ライン川はブレゲンツの近くで湖に流れ込み、ラインの滝へ向かって再び湖から流れ出ます。",
+          "zh": "莱茵河在布雷根茨（Bregenz）附近流入，又从湖中流出，奔向莱茵瀑布。",
+          "hi": "राइन नदी ब्रेगेंज़ के पास झील में आती है और राइन जलप्रपात की ओर जाते हुए फिर झील से निकलती है।"
         },
         {
           "en": "Mainau, Reichenau and Lindau are its best-known islands.",
           "de": "Mainau, Reichenau und Lindau sind seine bekanntesten Inseln.",
           "fr": "Mainau, Reichenau et Lindau sont ses îles les plus connues.",
-          "it": "Mainau, Reichenau e Lindau sono le sue isole più note."
+          "it": "Mainau, Reichenau e Lindau sono le sue isole più note.",
+          "ar": "مايناو ورايشناو ولينداو أشهر جزرها.",
+          "ja": "最もよく知られた島は、マイナウ島、ライヒェナウ島（Reichenau）、リンダウ島（Lindau）です。",
+          "zh": "迈瑙岛（Mainau）、赖兴瑙岛（Reichenau）和林道岛（Lindau）是湖上最著名的岛屿。",
+          "hi": "Mainau, Reichenau और Lindau इसके सबसे जाने-माने द्वीप हैं।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Constance"
@@ -320,19 +440,31 @@
           "en": "The lake winds between Switzerland and Italy.",
           "de": "Der See schlängelt sich zwischen der Schweiz und Italien hindurch.",
           "fr": "Le lac serpente entre la Suisse et l’Italie.",
-          "it": "Il lago si snoda tra Svizzera e Italia."
+          "it": "Il lago si snoda tra Svizzera e Italia.",
+          "ar": "تتعرّج البحيرة بين سويسرا وإيطاليا.",
+          "ja": "湖はスイスとイタリアの間を曲がりくねるように広がっています。",
+          "zh": "湖泊在瑞士和意大利之间蜿蜒。",
+          "hi": "यह झील स्विट्ज़रलैंड और इटली के बीच घुमावदार रूप में फैली है।"
         },
         {
           "en": "Campione d'Italia, on its shore, is Italian territory surrounded by Switzerland.",
           "de": "Campione d’Italia an seinem Ufer ist italienisches Gebiet, von der Schweiz umgeben.",
           "fr": "Campione d’Italia, sur sa rive, est un territoire italien entouré par la Suisse.",
-          "it": "Campione d’Italia, sulla sua riva, è territorio italiano circondato dalla Svizzera."
+          "it": "Campione d’Italia, sulla sua riva, è territorio italiano circondato dalla Svizzera.",
+          "ar": "كامبيوني ديتاليا، على ضفتها، أرض إيطالية تحيط بها سويسرا.",
+          "ja": "湖岸のカンピオーネ・ディターリア（Campione d'Italia）は、スイスに囲まれたイタリア領です。",
+          "zh": "湖畔的意大利坎皮奥内（Campione d'Italia）是被瑞士包围的意大利领土。",
+          "hi": "इसके किनारे पर बसा काम्पियोने दिताल्या, स्विट्ज़रलैंड से घिरा इतालवी इलाक़ा है।"
         },
         {
           "en": "A causeway at Melide carries the road and the railway across the lake.",
           "de": "Bei Melide führt ein Damm Strasse und Bahn über den See.",
           "fr": "À Melide, une digue porte la route et le chemin de fer d’une rive à l’autre.",
-          "it": "A Melide il ponte-diga porta la strada e la ferrovia da una sponda all’altra del lago."
+          "it": "A Melide il ponte-diga porta la strada e la ferrovia da una sponda all’altra del lago.",
+          "ar": "يحمل جسر ترابي عند ميليدي الطريق والسكة الحديدية عبر البحيرة.",
+          "ja": "メリデの堤道（コーズウェイ）が、道路と鉄道を湖の向こう岸へ渡しています。",
+          "zh": "在梅利德（Melide），一条堤道载着公路和铁路穿过湖面。",
+          "hi": "मेलीदे पर बना एक पुल-बाँध सड़क और रेल को झील के पार ले जाता है।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Lugano"
@@ -351,19 +483,31 @@
           "en": "Its shore, at 193 m above sea level, is the lowest point in Switzerland.",
           "de": "Sein Ufer liegt auf 193 m ü. M. und ist der tiefste Punkt der Schweiz.",
           "fr": "Sa rive, à 193 m d’altitude, est le point le plus bas de Suisse.",
-          "it": "La sua riva, a 193 m sul livello del mare, è il punto più basso della Svizzera."
+          "it": "La sua riva, a 193 m sul livello del mare, è il punto più basso della Svizzera.",
+          "ar": "ضفتها، على ارتفاع 193 م فوق سطح البحر، أدنى نقطة في سويسرا.",
+          "ja": "海抜193 mの湖岸は、スイスで最も低い地点です。",
+          "zh": "湖岸海拔193米，是瑞士的最低点。",
+          "hi": "समुद्र तल से 193 मीटर ऊपर इसका किनारा स्विट्ज़रलैंड का सबसे निचला बिंदु है।"
         },
         {
           "en": "Only the northern end is Swiss; most of the lake lies in Italy.",
           "de": "Nur das nördliche Ende ist schweizerisch; der grösste Teil des Sees liegt in Italien.",
           "fr": "Seule l’extrémité nord est suisse ; la plus grande partie du lac se trouve en Italie.",
-          "it": "Solo l’estremità settentrionale è svizzera; la maggior parte del lago si trova in Italia."
+          "it": "Solo l’estremità settentrionale è svizzera; la maggior parte del lago si trova in Italia.",
+          "ar": "طرفها الشمالي وحده سويسري؛ ومعظم البحيرة يقع في إيطاليا.",
+          "ja": "スイス領なのは北端だけで、湖の大部分はイタリアにあります。",
+          "zh": "只有北端属于瑞士，湖的大部分位于意大利。",
+          "hi": "सिर्फ़ उत्तरी छोर स्विट्ज़रलैंड में है; झील का ज़्यादातर हिस्सा इटली में है।"
         },
         {
           "en": "The Brissago Islands, near the Swiss shore, hold a botanical garden.",
           "de": "Auf den Brissago-Inseln nahe dem Schweizer Ufer liegt ein botanischer Garten.",
           "fr": "Les îles de Brissago, près de la rive suisse, abritent un jardin botanique.",
-          "it": "Le Isole di Brissago, vicino alla sponda svizzera, ospitano un giardino botanico."
+          "it": "Le Isole di Brissago, vicino alla sponda svizzera, ospitano un giardino botanico.",
+          "ar": "تضم جزر بريساغو، قرب الضفة السويسرية، حديقة نباتية.",
+          "ja": "スイス側の湖岸近くにあるブリッサーゴ諸島には植物園があります。",
+          "zh": "靠近瑞士湖岸的布里萨戈群岛（Isole di Brissago）上有一座植物园。",
+          "hi": "स्विस किनारे के पास स्थित ब्रिसागो द्वीपों पर एक वनस्पति उद्यान है।"
         }
       ],
       "source": "https://en.wikipedia.org/wiki/Lake_Maggiore"

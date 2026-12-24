@@ -19,7 +19,6 @@ import { GuideBody, GuideSearchCard } from '../guides/GuideBody';
 import { guideFaq, parseGuide } from '../guides/markdown';
 import { lakePhotoLarge } from '../home/data';
 import { searchPath } from '../routes';
-import { useDocumentLang } from '../useDocumentLang';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
 
@@ -30,7 +29,6 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
   const blocks = useMemo(() => (guide ? parseGuide(guide.markdown) : []), [guide]);
   useDocumentTitle(guide?.title ?? 'Lakes — Lacus');
   useMetaDescription(guide?.description ?? null);
-  useDocumentLang(lang);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
@@ -70,7 +68,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
             href={photo.sourceUrl}
             target="_blank"
             rel="noreferrer"
-            className="absolute right-3 top-3 font-body text-[11px] text-chalk/80 no-underline [text-shadow:0_1px_3px_rgba(0,0,0,0.7)]"
+            className="absolute end-3 top-3 font-body text-[11px] text-chalk/80 no-underline [text-shadow:0_1px_3px_rgba(0,0,0,0.7)]"
           >
             {t.photo}{t.colon} {photo.author}, {photo.license}
           </a>

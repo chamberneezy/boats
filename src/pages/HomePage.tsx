@@ -9,16 +9,21 @@ import { CRUISE_LAKES, useCruiseSets } from '../home/cruises';
 import { HERO_SRC, LOGO_SRC } from '../home/data';
 import { LakeDirectory } from '../home/LakeDirectory';
 import { HomeGuide } from '../home/HomeGuide';
+import { useHomeText } from '../home/homeText';
 import { MapDemo } from '../home/MapDemo';
 import { SearchDemo } from '../home/SearchDemo';
 import '../home/home.css';
 import { MenuButton } from '../components/Menu';
 import { useDocumentTitle } from '../useDocumentTitle';
+import { useMetaDescription } from '../useMetaDescription';
+import { lakeNameIn, pagePathIn } from '../i18n/i18n';
 
 const CREDITS = PHOTO_CREDITS;
 
 export function HomePage() {
-  useDocumentTitle('Lacus — Boat timetables for every Swiss lake');
+  const { lang, ui, h, t } = useHomeText();
+  useDocumentTitle(h.docTitle);
+  useMetaDescription(lang === 'en' ? null : h.description);
   const cruiseSets = useCruiseSets();
 
   // Until the cruises have loaded, the lakes the teaser covers carry the tag; then the lakes that
@@ -64,8 +69,15 @@ export function HomePage() {
       <div className="hm-hero">
         {/* The hero's headline is drawn inside its frame; the page's own heading says the same for
             search engines and screen readers. */}
-        <h1 className="sr-only">Every pier. Every boat. Boat timetables for every Swiss lake.</h1>
-        <iframe ref={hero} src={HERO_SRC} title="Lake Lucerne, its piers and boat routes" onLoad={(event) => wireHero(event.currentTarget)} />
+        <h1 className="sr-only">{h.srH1}</h1>
+        {/* The hero writes its own copy in the page's language (?lang=, its HERO_TEXT). */}
+        <iframe
+          key={lang}
+          ref={hero}
+          src={lang === 'en' ? HERO_SRC : `${HERO_SRC}?lang=${lang}`}
+          title={h.heroFrameTitle}
+          onLoad={(event) => wireHero(event.currentTarget)}
+        />
         {/* The menu, level with the hero's own logo; it scrolls away with the hero. */}
         <div className="hm-hero-menu">
           <MenuButton large />
@@ -76,8 +88,8 @@ export function HomePage() {
         <div ref={features} className="hm-dark">
           <div className="hm-wrap">
             <div className="hm-intro">
-              <span className="hm-eyebrow">What Lacus does</span>
-              <h2 className="hm-intro-title">Search it. Point at it. Book the evening.</h2>
+              <span className="hm-eyebrow">{h.featuresEyebrow}</span>
+              <h2 className="hm-intro-title">{h.featuresTitle}</h2>
             </div>
             <SearchDemo />
             <div className="hm-rule" />
@@ -92,19 +104,20 @@ export function HomePage() {
           <HomeGuide />
 
           <details className="hm-credits">
-            <summary>Photo credits</summary>
+            <summary>{h.photoCredits}</summary>
             <ul>
-              {CREDITS.map(({ label, photo }) => (
+              {CREDITS.map(({ lakeId, photo }) => (
                 <li key={photo.sourceUrl}>
-                  {label}:{' '}
+                  {lakeId ? lakeNameIn(lakeId, lang) : h.cruisesLabel}
+                  {lang === 'fr' ? '\u00a0:' : ':'}{' '}
                   <a href={photo.sourceUrl} target="_blank" rel="noreferrer">
                     {photo.title}
                   </a>{' '}
-                  by {photo.author},{' '}
+                  {h.creditBy} {photo.author},{' '}
                   <a href={photo.licenseUrl} target="_blank" rel="noreferrer">
                     {photo.license}
                   </a>
-                  . Resized and cropped.
+                  . {h.resized}
                 </li>
               ))}
             </ul>
@@ -113,10 +126,10 @@ export function HomePage() {
           <footer className="hm-foot">
             <div>
               <img src={LOGO_SRC} alt="" />
-              <span>Lacus · lake transit, Switzerland.</span>
+              <span>{h.tagline}</span>
             </div>
             <span>
-              <Link to="/legal">Legal notice</Link> · <Link to="/privacy">Privacy</Link> · Photos: Wikimedia Commons contributors
+              <Link to={pagePathIn('legal', ui)}>{t.navLegal}</Link> · <Link to={pagePathIn('privacy', ui)}>{t.navPrivacy}</Link> · {h.photosFrom}
             </span>
           </footer>
         </div>

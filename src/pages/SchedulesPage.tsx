@@ -5,7 +5,6 @@ import { lakeNameIn } from '../i18n/i18n';
 import { useUi } from '../i18n/useUi';
 import { getHubPier, pierLabel } from '../piers';
 import { useDocumentTitle } from '../useDocumentTitle';
-import { useDocumentLang } from '../useDocumentLang';
 import { useMetaDescription } from '../useMetaDescription';
 import { formatShortDate, formatTime, isSameDay } from '../utils';
 
@@ -85,7 +84,6 @@ export function SchedulesPage() {
   const { lang, t } = useUi();
   useDocumentTitle(t.timetablesPageTitle);
   useMetaDescription(t.timetablesDescription);
-  useDocumentLang(lang);
 
   return (
     <main className="mx-auto max-w-[1440px] px-5 pb-16 pt-5 md:px-16 md:pt-14">

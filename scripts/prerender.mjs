@@ -29,7 +29,7 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { preview } from 'vite';
 // The app's own table of languages, words and lake slugs (plain TypeScript, run by Node directly).
-import { LANGS, LAKE_SLUGS, UI_LANGS, guidePathIn, lakeInSentence, lakeNameIn, lakeSlugIn, lakesPathIn, pagePathIn, stringsFor } from '../src/i18n/i18n.ts';
+import { LANGS, LAKE_SLUGS, UI_LANGS, dirOf, htmlLangOf, guidePathIn, lakeInSentence, lakeNameIn, lakeSlugIn, lakesPathIn, pagePathIn, stringsFor } from '../src/i18n/i18n.ts';
 import { UI } from '../src/i18n/ui.ts';
 import { allPierPlaces, pierPagePath, pierPlace, popularRoutes, routePagePath } from '../src/places.ts';
 
@@ -86,11 +86,23 @@ const routes = popularRoutes(
 );
 
 /** The file a page is saved as: /de/see/vierwaldstaettersee -> de/see/vierwaldstaettersee.html. */
+/** Home's address in a language, as src/siteHome.ts (which reads Vite's env, so is not imported here). */
+const homePathIn = (lang) => (lang === 'en' ? '/' : `/${lang}`);
 const fileFor = (path) => (path === '/' ? 'index.html' : `${path.slice(1)}.html`);
 
 const pages = [
   // Home is in the sitemap either way.
-  { key: 'home', lang: 'en', path: '/', image: '/og-image.jpg', priority: '1.0', skipRender: !RENDER_HOME },
+  // Home in every language (2026-12-24): /, /de, /fr, /it, /gsw (src/siteHome.ts homePathIn); a
+  // language's Home also as <lang>/index.html, since its other pages live in a folder of that name.
+  ...LANGUAGES.map((lang) => ({
+    key: 'home',
+    lang,
+    path: homePathIn(lang),
+    alsoIndex: lang !== 'en',
+    image: '/og-image.jpg',
+    priority: '1.0',
+    skipRender: !RENDER_HOME,
+  })),
   // An overview also as <dir>/index.html: its guides live in a folder of the same name.
   ...guideLangs.map((lang) => ({ key: 'lakes', lang, path: lakesPathIn(lang), alsoIndex: true, priority: '0.9' })),
   ...guides.map(({ lakeId, lang, file }) => ({
@@ -305,7 +317,7 @@ function alternates(page) {
   if (versions.length < 2) return [];
   const english = versions.find((version) => version.lang === 'en') ?? versions[0];
   return [
-    ...versions.map((version) => ({ lang: version.lang, url: pageUrl(version) })),
+    ...versions.map((version) => ({ lang: htmlLangOf(version.lang), url: pageUrl(version) })),
     { lang: 'x-default', url: pageUrl(english) },
   ];
 }
@@ -318,7 +330,7 @@ const ORGANIZATION = { '@type': 'Organization', '@id': `${SITE_URL}/#organizatio
 function breadcrumbs(page, h1) {
   const t = stringsFor(page.lang);
   const overview = { name: t.allLakes, url: SITE_URL + lakesPathIn(page.lang) };
-  const trail = [{ name: 'Lacus', url: `${SITE_URL}/` }];
+  const trail = [{ name: 'Lacus', url: SITE_URL + homePathIn(page.lang) }];
   const ui = UI[page.lang] ?? UI.de; // Swiss German pages use Standard German words
   if (page.key === 'lakes') trail.push(overview);
   else if (page.key.startsWith('guide:')) trail.push(overview, { name: lakeNameIn(page.lakeId, page.lang), url: pageUrl(page) });
@@ -359,7 +371,7 @@ function structuredData(page, { title, description, h1 }) {
         url: `${SITE_URL}/`,
         description: 'Boat timetables for every Swiss lake: every pier, every boat, on all twelve lakes.',
         publisher: { '@id': ORGANIZATION['@id'] },
-        inLanguage: ['en', 'de', 'fr', 'it'],
+        inLanguage: ['en', 'de', 'fr', 'it', 'ar', 'ja', 'zh-Hans', 'hi'],
       },
     );
   }
@@ -368,7 +380,7 @@ function structuredData(page, { title, description, h1 }) {
       '@type': 'Article',
       headline: h1 || title,
       description: description || undefined,
-      inLanguage: page.lang === 'gsw' ? 'gsw' : page.lang,
+      inLanguage: htmlLangOf(page.lang),
       url: pageUrl(page),
       mainEntityOfPage: pageUrl(page),
       image: page.image && existsSync(join(DIST, page.image)) ? SITE_URL + page.image : undefined,
@@ -393,7 +405,7 @@ function withHeadTags(html, page, { title, description, h1 }) {
     ...(NOINDEX ? [] : alternates(page)).map((alt) => `<link rel="alternate" hreflang="${alt.lang}" href="${escapeAttr(alt.url)}" />`),
     `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="Lacus" />`,
-    `<meta property="og:locale" content="${{ en: 'en_GB', de: 'de_CH', fr: 'fr_CH', it: 'it_CH', gsw: 'de_CH' }[page.lang] ?? page.lang}" />`,
+    `<meta property="og:locale" content="${{ en: 'en_GB', de: 'de_CH', fr: 'fr_CH', it: 'it_CH', gsw: 'de_CH', ar: 'ar_AR', ja: 'ja_JP', zh: 'zh_CN', hi: 'hi_IN' }[page.lang] ?? page.lang}" />`,
     `<meta property="og:title" content="${escapeAttr(title)}" />`,
     description && `<meta property="og:description" content="${escapeAttr(description)}" />`,
     `<meta property="og:url" content="${escapeAttr(url)}" />`,
@@ -403,7 +415,7 @@ function withHeadTags(html, page, { title, description, h1 }) {
     !NOINDEX && `<script type="application/ld+json">${structuredData(page, { title, description, h1 })}</script>`,
   ].filter(Boolean);
   return html
-    .replace(/<html lang="[^"]*"/, `<html lang="${page.lang}"`)
+    .replace(/<html lang="[^"]*"( dir="[^"]*")?/, `<html lang="${htmlLangOf(page.lang)}" dir="${dirOf(page.lang)}"`)
     // A function, so a `$` in a title or description is not read as a replacement pattern.
     .replace('</head>', () => `    ${tags.join('\n    ')}\n  </head>`);
 }

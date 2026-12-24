@@ -9,7 +9,7 @@ import { pierNamed, routePagePath } from '../places';
 import { stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
 import { inline, tableRows, type GuideBlock } from './markdown';
 
-const TH = 'border-b border-hairline px-4 py-3 text-left align-bottom font-display text-[13px] font-medium text-stone-grey';
+const TH = 'border-b border-hairline px-4 py-3 text-start align-bottom font-display text-[13px] font-medium text-stone-grey';
 const BODY = 'm-0 font-body text-[16px] leading-[26px] text-deep-lake md:text-[17px] md:leading-[27px]';
 
 /** "Find your trip": into the lake's search, in the text (`[[search]]`) and at the guide's end. */
@@ -51,7 +51,7 @@ export function GuideBody({ blocks, lakeId, lakeName, lang = 'en' }: { blocks: G
             );
           case 'ul':
             return (
-              <ul key={i} className={`${BODY} flex list-disc flex-col gap-1.5 pl-5 marker:text-alpine-sky`}>
+              <ul key={i} className={`${BODY} flex list-disc flex-col gap-1.5 ps-5 marker:text-alpine-sky`}>
                 {block.lines.map((line, j) => (
                   <li key={j}>{inline(line)}</li>
                 ))}
@@ -146,7 +146,7 @@ function TripTable({ lakeId, head, rows, lang }: { lakeId: string; head: string[
             <th className={TH}>{t.trip}</th>
             <th className={TH}>{t.time}</th>
             {counts.map((label) => (
-              <th key={label} className={`${TH} text-right`}>
+              <th key={label} className={`${TH} text-end`}>
                 <span className="hidden md:inline">{t.boatsADay}</span>
                 {short(label)}
               </th>
@@ -178,7 +178,7 @@ function TripTable({ lakeId, head, rows, lang }: { lakeId: string; head: string[
                   {fastest !== usual && <div className="text-[12px] text-stone-grey">{t.fastest} {withoutAbout(fastest)}</div>}
                 </td>
                 {perDay.map((count, k) => (
-                  <td key={k} className="px-3 py-3 text-right align-top tabular-nums md:px-4">
+                  <td key={k} className="px-3 py-3 text-end align-top tabular-nums md:px-4">
                     {count}
                   </td>
                 ))}

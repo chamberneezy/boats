@@ -51,15 +51,15 @@ function RouteTrack({ departure, arrival, isDirect, transferTimestamps, classNam
     <div className={`relative flex w-full items-center ${className}`}>
       <span className="h-0.5 flex-1 bg-hairline" />
       {isDirect && (
-        <span className="absolute left-0 top-1/2 h-0.5 -translate-y-1/2 bg-alpine-sky" style={{ width: `${progress * 100}%` }} />
+        <span className="absolute start-0 top-1/2 h-0.5 -translate-y-1/2 bg-alpine-sky" style={{ width: `${progress * 100}%` }} />
       )}
-      {!isDirect && <span className="absolute left-0 top-1/2 h-2 w-2 -translate-y-1/2 rounded-full bg-stone-grey" />}
+      {!isDirect && <span className="absolute start-0 top-1/2 h-2 w-2 -translate-y-1/2 rounded-full bg-stone-grey" />}
       {transferPositions.map((pos, idx) => (
         <span
           key={idx}
           aria-hidden="true"
-          className="absolute top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-stone-grey bg-surface-card"
-          style={{ left: `${pos}%` }}
+          className="absolute top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-stone-grey bg-surface-card rtl:translate-x-1/2"
+          style={{ insetInlineStart: `${pos}%` }}
         />
       ))}
       <span className="h-2 w-2 flex-shrink-0 rounded-full bg-deep-lake md:h-2.5 md:w-2.5" />
@@ -82,7 +82,7 @@ interface ConnectionSummaryProps {
 
 // Departure / arrival times, the route track and the "Direct · 57 min" footer.
 export function ConnectionSummary({ entry, size }: ConnectionSummaryProps) {
-  const { t } = useUi();
+  const { lang, t } = useUi();
   const { boatSections, connection } = entry;
   const first = boatSections[0];
   const last = boatSections[boatSections.length - 1];
@@ -103,7 +103,7 @@ export function ConnectionSummary({ entry, size }: ConnectionSummaryProps) {
             {formatTime(first.departure.departureTimestamp)}
           </div>
         </div>
-        <div className="min-w-0 text-right">
+        <div className="min-w-0 text-end">
           <div className={`font-display font-medium tabular-nums leading-none text-deep-lake ${s.time}`}>
             {formatTime(last.arrival.arrivalTimestamp)}
           </div>
@@ -117,7 +117,7 @@ export function ConnectionSummary({ entry, size }: ConnectionSummaryProps) {
         className={s.track}
       />
       <div className="font-display text-[13px] font-medium text-deep-lake/75 md:text-sm">
-        {transferLabel} · {formatDuration(connection.duration)}
+        {transferLabel} · {formatDuration(connection.duration, lang)}
       </div>
     </div>
   );

@@ -1,3 +1,4 @@
+import { minutesIn, type UiLang } from '../i18n/i18n.ts';
 import { zurichNow, zurichParts } from '../timetable/zurich.ts';
 
 export function formatTime(timestamp: number | null): string {
@@ -9,15 +10,14 @@ export function formatTime(timestamp: number | null): string {
   });
 }
 
-export function formatDuration(duration: string): string {
+export function formatDuration(duration: string, lang: UiLang = 'en'): string {
   const match = duration.match(/(?:(\d+)d)?(\d{2}):(\d{2}):(\d{2})/);
   if (!match) return duration;
   const days = Number(match[1] ?? 0);
   const hours = Number(match[2]) + days * 24;
   const minutes = Number(match[3]);
 
-  if (hours > 0) return `${hours} h ${minutes} min`;
-  return `${minutes} min`;
+  return minutesIn(hours * 60 + minutes, lang);
 }
 
 // FAE = car ferry (Zurich's Horgen-Meilen, Lucerne's Beckenried-Gersau, Constance's

@@ -2,8 +2,13 @@
 // site and the apps really do (see CLAUDE.md): keep every language in step when a rule changes.
 // Wording as the apps' (design/translations/GLOSSARY.md in each app): German Swiss Standard German,
 // ss, Sie; French vous; Italian tu. In a text, {key|words} is a link the page fills in.
-import { lakeInSentence, lakeNameIn, type UiLang } from '../i18n/i18n';
+import { lakeInSentence, lakeNameIn, LOCALES, type UiLang } from '../i18n/i18n';
 import { HOME_LAKES } from '../home/data';
+// Arabic, Japanese, Chinese and Hindi (2026-12-24): in their own files.
+import * as AR from '../i18n/lang/ar.pages.ts';
+import * as HI from '../i18n/lang/hi.pages.ts';
+import * as JA from '../i18n/lang/ja.pages.ts';
+import * as ZH from '../i18n/lang/zh.pages.ts';
 
 export interface HelpContent {
   eyebrow: string;
@@ -37,12 +42,15 @@ export interface AboutContent {
   by: string;
 }
 
-const AND: Record<UiLang, string> = { en: 'and', de: 'und', fr: 'et', it: 'e' };
+const AND: Partial<Record<UiLang, string>> = { en: 'and', de: 'und', fr: 'et', it: 'e' };
 
-/** "Lake Lucerne, Lake Geneva ... and Lake Maggiore", in a language, as written inside a sentence. */
+/** "Lake Lucerne, Lake Geneva ... and Lake Maggiore", in a language, as written inside a sentence
+ *  (the newer languages join it their own way, with Intl.ListFormat). */
 function lakeList(lang: UiLang): string {
   const names = HOME_LAKES.map((lake) => lakeInSentence(lakeNameIn(lake.id, lang), lang));
-  return `${names.slice(0, -1).join(', ')} ${AND[lang]} ${names[names.length - 1]}`;
+  const and = AND[lang];
+  if (!and) return new Intl.ListFormat(LOCALES[lang], { type: 'conjunction' }).format(names);
+  return `${names.slice(0, -1).join(', ')} ${and} ${names[names.length - 1]}`;
 }
 
 // French puts a no-break space before : ; ? ! % and inside « »; written here with plain spaces.
@@ -460,7 +468,16 @@ const HELP_IT: HelpContent = {
   outro: 'Pronto a partire? {search|Cerca corse} o leggi le {guides|guide dei laghi}.',
 };
 
-export const HELP: Record<UiLang, HelpContent> = { en: HELP_EN, de: HELP_DE, fr: HELP_FR, it: HELP_IT };
+export const HELP: Record<UiLang, HelpContent> = {
+  en: HELP_EN,
+  de: HELP_DE,
+  fr: HELP_FR,
+  it: HELP_IT,
+  ar: AR.help(lakeList('ar')),
+  ja: JA.help(lakeList('ja')),
+  zh: ZH.help(lakeList('zh')),
+  hi: HI.help(lakeList('hi')),
+};
 
 // ---- About ------------------------------------------------------------------------------------
 
@@ -474,7 +491,7 @@ const ABOUT_EN: AboutContent = {
   whatTitle: 'What Lacus is',
   what: [
     `Lacus brings together the boat timetables of twelve Swiss lakes: ${lakeList('en')}. That is about 240 piers and every public boat on them, from the paddle steamers to the harbour shuttles and car ferries. Pick two piers and a date, and Lacus finds the trips between them, direct or with changes between boats.`,
-    'This website has the trip search, the departures from each lake’s main pier and a {guides|guide to each lake}, in English, German, French and Italian. The Lacus apps for iPhone and Android, coming soon, are free and need no account; they add a 3D map of each lake to pick piers on and the special cruises of every lake.',
+    'This website has the trip search, the departures from each lake’s main pier and a {guides|guide to each lake}, in English, German, French, Italian, Arabic, Japanese, Chinese and Hindi. The Lacus apps for iPhone and Android, coming soon, are free and need no account; they add a 3D map of each lake to pick piers on and the special cruises of every lake.',
   ],
   dataTitle: 'Where the data comes from',
   data: [
@@ -521,7 +538,7 @@ const ABOUT_DE: AboutContent = {
   whatTitle: 'Was Lacus ist',
   what: [
     `Lacus vereint die Schiffsfahrpläne von zwölf Schweizer Seen: ${lakeList('de')}. Das sind rund 240 Anlegestellen und alle öffentlichen Schiffe, die dort verkehren, von den Raddampfern bis zu den Hafenshuttles und Autofähren. Wählen Sie zwei Stege und ein Datum, und Lacus findet die Fahrten dazwischen, direkt oder mit Umsteigen.`,
-    'Diese Website bietet die Fahrtensuche, die Abfahrten ab dem Hauptsteg jedes Sees und einen {guides|Reiseführer zu jedem See}, auf Englisch, Deutsch, Französisch und Italienisch. Die Lacus-Apps für iPhone und Android erscheinen bald, sind kostenlos und brauchen kein Konto; sie bieten zusätzlich eine 3D-Karte jedes Sees, auf der Sie Stege wählen, und die Sonderfahrten aller Seen.',
+    'Diese Website bietet die Fahrtensuche, die Abfahrten ab dem Hauptsteg jedes Sees und einen {guides|Reiseführer zu jedem See}, auf Englisch, Deutsch, Französisch, Italienisch, Arabisch, Japanisch, Chinesisch und Hindi. Die Lacus-Apps für iPhone und Android erscheinen bald, sind kostenlos und brauchen kein Konto; sie bieten zusätzlich eine 3D-Karte jedes Sees, auf der Sie Stege wählen, und die Sonderfahrten aller Seen.',
   ],
   dataTitle: 'Woher die Daten stammen',
   data: [
@@ -568,7 +585,7 @@ const ABOUT_FR: AboutContent = frenchSpaces({
   whatTitle: 'Ce qu’est Lacus',
   what: [
     `Lacus réunit les horaires des bateaux de douze lacs suisses : ${lakeList('fr')}. Cela représente environ 240 débarcadères et tous les bateaux publics qui les desservent, des bateaux à vapeur à roues aux navettes portuaires et aux bacs pour voitures. Choisissez deux débarcadères et une date, et Lacus trouve les trajets entre les deux, directs ou avec changement.`,
-    'Ce site propose la recherche de trajets, les départs du débarcadère principal de chaque lac et un {guides|guide de chaque lac}, en anglais, en allemand, en français et en italien. Les apps Lacus pour iPhone et Android, bientôt disponibles, sont gratuites et sans compte ; elles ajoutent une carte 3D de chaque lac pour choisir les débarcadères, et les croisières spéciales de tous les lacs.',
+    'Ce site propose la recherche de trajets, les départs du débarcadère principal de chaque lac et un {guides|guide de chaque lac}, en anglais, allemand, français, italien, arabe, japonais, chinois et hindi. Les apps Lacus pour iPhone et Android, bientôt disponibles, sont gratuites et sans compte ; elles ajoutent une carte 3D de chaque lac pour choisir les débarcadères, et les croisières spéciales de tous les lacs.',
   ],
   dataTitle: 'D’où viennent les données',
   data: [
@@ -615,7 +632,7 @@ const ABOUT_IT: AboutContent = {
   whatTitle: 'Cos’è Lacus',
   what: [
     `Lacus riunisce gli orari dei battelli di dodici laghi svizzeri: ${lakeList('it')}. Sono circa 240 approdi e tutti i battelli pubblici che li servono, dai piroscafi a ruote alle navette portuali e ai traghetti per auto. Scegli due approdi e una data, e Lacus trova le corse tra i due, dirette o con cambi.`,
-    'Questo sito offre la ricerca delle corse, le partenze dall’approdo principale di ogni lago e una {guides|guida per ogni lago}, in inglese, tedesco, francese e italiano. Le app Lacus per iPhone e Android, in arrivo a breve, sono gratis e senza account; aggiungono una mappa 3D di ogni lago su cui scegliere gli approdi, e le crociere speciali di tutti i laghi.',
+    'Questo sito offre la ricerca delle corse, le partenze dall’approdo principale di ogni lago e una {guides|guida per ogni lago}, in inglese, tedesco, francese, italiano, arabo, giapponese, cinese e hindi. Le app Lacus per iPhone e Android, in arrivo a breve, sono gratis e senza account; aggiungono una mappa 3D di ogni lago su cui scegliere gli approdi, e le crociere speciali di tutti i laghi.',
   ],
   dataTitle: 'Da dove vengono i dati',
   data: [
@@ -652,4 +669,13 @@ const ABOUT_IT: AboutContent = {
   by: 'di',
 };
 
-export const ABOUT: Record<UiLang, AboutContent> = { en: ABOUT_EN, de: ABOUT_DE, fr: ABOUT_FR, it: ABOUT_IT };
+export const ABOUT: Record<UiLang, AboutContent> = {
+  en: ABOUT_EN,
+  de: ABOUT_DE,
+  fr: ABOUT_FR,
+  it: ABOUT_IT,
+  ar: AR.about(lakeList('ar')),
+  ja: JA.about(lakeList('ja')),
+  zh: ZH.about(lakeList('zh')),
+  hi: HI.about(lakeList('hi')),
+};

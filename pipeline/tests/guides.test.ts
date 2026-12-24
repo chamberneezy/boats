@@ -117,7 +117,7 @@ test('the directory’s lake names in each language are the website’s', async 
   const { LAKE_NAMES } = await import('../../src/i18n/i18n.ts');
   const directory = JSON.parse(readFileSync(new URL('../../src/data/directory.json', import.meta.url), 'utf8'));
   for (const lake of directory.lakes) {
-    for (const lang of ['de', 'fr', 'it'] as const) {
+    for (const lang of ['de', 'fr', 'it', 'ar', 'ja', 'zh', 'hi'] as const) {
       assert.equal(lake.names?.[lang], LAKE_NAMES[lake.id]?.[lang], `${lake.id}: directory.json names.${lang} vs src/i18n/i18n.ts`);
     }
   }

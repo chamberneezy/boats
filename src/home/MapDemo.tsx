@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from 'react';
 import { MapCredit, ReliefCredit } from '../components/MapCredit';
 import { findPierInLake } from '../piers';
 import { EXAMPLE_FROM, EXAMPLE_TO, MAP_LAKE_ID, MAP_PIERS, MAP_SRC, dur } from './data';
+import { useHomeText } from './homeText';
 import { useInterval, useIsMobile, useOnScreen, useReducedMotion } from './hooks';
 import { AppCard, Field, StepRail, type Step } from './parts';
 
@@ -29,6 +30,7 @@ export function MapDemo() {
   const frame = useRef<HTMLIFrameElement>(null);
   const mobile = useIsMobile();
   const reduce = useReducedMotion();
+  const { lang, ui, h } = useHomeText();
   const onScreen = useOnScreen(ref);
   const [step, setStep] = useState(0);
   const [manual, setManual] = useState<{ from: string | null; to: string | null } | null>(null);
@@ -84,48 +86,44 @@ export function MapDemo() {
   }, [ready, onScreen]);
 
   const minutes = both ? minutesBetween(from!, to!) : null;
-  const summary = both ? (minutes !== null ? `Direct · about ${dur(minutes)}` : 'Route set') : 'Two piers needed';
+  const summary = both ? (minutes !== null ? h.directAbout(dur(minutes, ui)) : h.routeSet) : h.twoPiersNeeded;
 
   const stepIndex = !fromPier ? 0 : !toPier ? 1 : 2;
   const steps: Step[] = [
-    { label: 'Tap a departure pier', value: fromPier?.name ?? '' },
-    { label: 'Tap an arrival pier', value: toPier?.name ?? '' },
-    { label: 'See the trips between them', value: both && minutes !== null ? `about ${dur(minutes)}` : '' },
+    { label: h.stepTapFrom, value: fromPier?.name ?? '' },
+    { label: h.stepTapTo, value: toPier?.name ?? '' },
+    { label: h.stepSeeBetween, value: both && minutes !== null ? h.about(dur(minutes, ui)) : '' },
   ].map((s, i) => ({ ...s, state: i < stepIndex || (i === 2 && both) ? 'done' : i === stepIndex ? 'current' : 'todo' }));
 
 
   const heading = (
     <div className="hm-head">
-      <span className="hm-eyebrow">Select on map · in the app</span>
-      <h2 className="hm-h2">Tap two piers. That is the route.</h2>
-      <p className="hm-p">
-        {mobile
-          ? 'The first pier is the departure, the second the arrival.'
-          : 'The first pier is the departure, the second the arrival. In the Lacus app for iOS and Android, coming soon; tap any pier here to try it.'}
-      </p>
+      <span className="hm-eyebrow">{h.mapEyebrow}</span>
+      <h2 className="hm-h2">{h.mapTitle}</h2>
+      <p className="hm-p">{mobile ? h.mapText : h.mapTextTry}</p>
     </div>
   );
 
   const fields = (
     <div className="hm-fields">
-      <Field label="From" value={fromPier?.name ?? 'Tap a pier'} filled={!!fromPier} />
+      <Field label={h.fieldFrom} value={fromPier?.name ?? h.tapAPier} filled={!!fromPier} />
       <div className="hm-vhair" />
-      <Field label="To" value={toPier?.name ?? 'Tap a pier'} filled={!!toPier} />
+      <Field label={h.fieldTo} value={toPier?.name ?? h.tapAPier} filled={!!toPier} />
     </div>
   );
 
   const panel = (
     <div className="hm-map">
-      {mounted && <iframe ref={frame} className="hm-map-frame" src={MAP_SRC} title="Map of Lake Lucerne and its piers" />}
+      {mounted && <iframe ref={frame} className="hm-map-frame" src={lang === 'en' ? MAP_SRC : `${MAP_SRC}?lang=${lang}`} title={h.mapFrameTitle} />}
       <div className="hm-map-tools">
-        <button type="button" aria-label="Zoom in" onClick={() => map()?.__map?.zoomBy(0.65)}>
+        <button type="button" aria-label={h.zoomIn} onClick={() => map()?.__map?.zoomBy(0.65)}>
           +
         </button>
-        <button type="button" aria-label="Zoom out" onClick={() => map()?.__map?.zoomBy(1.5)}>
+        <button type="button" aria-label={h.zoomOut} onClick={() => map()?.__map?.zoomBy(1.5)}>
           −
         </button>
       </div>
-      <span className="hm-map-hint">{touch ? 'Two fingers move and zoom the map' : 'Drag to move · Ctrl + scroll to zoom'}</span>
+      <span className="hm-map-hint">{touch ? h.hintTouch : h.hintMouse}</span>
       <MapCredit className="hm-map-credit">
         <ReliefCredit />
       </MapCredit>
@@ -142,8 +140,8 @@ export function MapDemo() {
   );
 
   const app = (
-    <AppCard title="Pick piers on the map in the app">
-      {mobile ? 'On iOS and Android, on every lake.' : 'On iOS and Android, on every lake, with the trips between your two piers.'}
+    <AppCard title={h.mapAppTitle}>
+      {mobile ? h.mapAppText : h.mapAppTextLong}
     </AppCard>
   );
 

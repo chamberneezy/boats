@@ -74,6 +74,29 @@ h1{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(40px
   <script>{const box=document.getElementById("attr"),b=box.querySelector("button"),t=document.getElementById("attrText");const set=o=>{t.hidden=!o;b.setAttribute("aria-expanded",String(o));};
     b.addEventListener("click",e=>{e.stopPropagation();set(t.hidden);});document.addEventListener("pointerdown",e=>{if(!box.contains(e.target))set(false);});document.addEventListener("keydown",e=>{if(e.key==="Escape")set(false);});}</script>
 </section>
+<!-- Lacus web (2026-12-24): Home in German, French, Italian and Swiss German. ?lang= swaps the copy, nothing else; English is the page as written. -->
+<script>{const HERO_TEXT={
+de:{eyebrow:"Schweizer Seen",h1:"Jeder Steg.<br>Jedes Schiff.",p:"Alle zwölf Schweizer Seen, in einer Suche.",cta:"Lacus entdecken",bar:"Jeder Steg, jedes Schiff. Alle Schweizer Seen dabei.",home:"Lacus-Startseite",lake:"Vierwaldstättersee",credits:"Kartenquellen",attr:["Höhendaten: Mapzen Terrain Tiles · Seen © ","-Mitwirkende"]},
+fr:{eyebrow:"Lacs suisses",h1:"Chaque débarcadère.<br>Chaque bateau.",p:"Les douze lacs suisses, en une seule recherche.",cta:"Découvrir Lacus",bar:"Chaque débarcadère, chaque bateau. Tous les lacs suisses.",home:"Accueil Lacus",lake:"Lac des Quatre-Cantons",credits:"Sources de la carte",attr:["Altitudes\u00a0: Mapzen Terrain Tiles · Lacs © les contributeurs d’",""]},
+it:{eyebrow:"Laghi svizzeri",h1:"Ogni approdo.<br>Ogni battello.",p:"Tutti i dodici laghi svizzeri, in una sola ricerca.",cta:"Scopri Lacus",bar:"Ogni approdo, ogni battello. Tutti i laghi svizzeri.",home:"Home di Lacus",lake:"Lago dei Quattro Cantoni",credits:"Fonti della mappa",attr:["Altitudini: Mapzen Terrain Tiles · Laghi © i contributori di ",""]},
+gsw:{eyebrow:"Schwiizer Seeä",h1:"Jede Steg.<br>Jedes Schiff.",p:"Alli zwölf Schwiizer Seeä, i eire Suechi.",cta:"Lacus entdecke",bar:"Jede Steg, jedes Schiff. Alli Schwiizer Seeä debii.",home:"Lacus-Startsiite",lake:"Vierwaldstättersee",credits:"Kartenquellen",attr:["Höhendaten: Mapzen Terrain Tiles · Seen © ","-Mitwirkende"]},
+ar:{"eyebrow":"البحيرات السويسرية","h1":"كل مرسى.<br>كل قارب.","p":"البحيرات السويسرية الاثنتا عشرة كلها، في بحث واحد.","cta":"استكشف Lacus","bar":"كل مرسى، كل قارب. كل البحيرات السويسرية متاحة.","home":"الصفحة الرئيسية لـ Lacus","lake":"بحيرة لوسيرن","credits":"مصادر الخريطة","attr":["الارتفاعات: Mapzen Terrain Tiles · البحيرات © مساهمو ",""]},
+ja:{"eyebrow":"スイスの湖","h1":"すべての船着き場。<br>すべての船。","p":"スイスの12の湖すべてを、ひとつの検索で。","cta":"Lacusを見る","bar":"すべての船着き場、すべての船。スイスの湖をすべて網羅。","home":"Lacusホーム","lake":"ルツェルン湖","credits":"地図のクレジット","attr":["標高：Mapzen Terrain Tiles · 湖 © ","貢献者"]},
+zh:{"eyebrow":"瑞士湖泊","h1":"每个码头。<br>每班船。","p":"瑞士全部十二个湖泊，一次搜索。","cta":"探索 Lacus","bar":"每个码头，每班船。涵盖瑞士所有湖泊。","home":"Lacus 首页","lake":"卢塞恩湖","credits":"地图来源","attr":["高程：Mapzen Terrain Tiles · 湖泊 © "," 贡献者"]},
+hi:{"eyebrow":"स्विस झीलें","h1":"हर घाट।<br>हर नाव।","p":"सभी बारह स्विस झीलें, एक ही खोज में।","cta":"Lacus देखें","bar":"हर घाट, हर नाव। सभी स्विस झीलें उपलब्ध।","home":"Lacus होम","lake":"ल्यूसर्न झील","credits":"नक्शे के स्रोत","attr":["ऊँचाई: Mapzen Terrain Tiles · झीलें © "," योगदानकर्ता"]}};
+const lang=new URLSearchParams(location.search).get("lang"),x=HERO_TEXT[lang];
+if(x){document.documentElement.lang=lang==="zh"?"zh-Hans":lang;
+// Arabic, Japanese, Chinese, Hindi (2026-12-24): the script's Noto Sans after the Lacus fonts, and Arabic's text right to left (the layout itself stays).
+const NOTO={ar:"Noto Sans Arabic",ja:"Noto Sans JP",zh:"Noto Sans SC",hi:"Noto Sans Devanagari"}[lang];
+if(NOTO){const l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family="+NOTO.replace(/ /g,"+")+":wght@400;500;600&display=swap";document.head.appendChild(l);
+const r=document.documentElement.style;r.setProperty("--font-display",'"Kanit","'+NOTO+'",sans-serif');r.setProperty("--font-body",'"Karma","'+NOTO+'",sans-serif');}
+if(lang==="ar"){document.getElementById("copy").dir="rtl";document.getElementById("bar").dir="rtl";document.getElementById("lakeTitle").dir="rtl";}
+const copy=document.getElementById("copy"),bar=document.getElementById("bar"),eb=copy.querySelector(".eyebrow");
+eb.lastChild.textContent=x.eyebrow;copy.querySelector("h1").innerHTML=x.h1;copy.querySelector("p").textContent=x.p;
+document.querySelectorAll("button.cta").forEach(b=>{b.textContent=x.cta;});bar.querySelector("h2").textContent=x.bar;
+document.getElementById("brand").setAttribute("aria-label",x.home);document.getElementById("lakeTitle").lastChild.textContent=x.lake;
+document.querySelector("#attr button").setAttribute("aria-label",x.credits);
+const t=document.getElementById("attrText"),a=t.querySelector("a");t.textContent="";t.append(x.attr[0],a,x.attr[1]);}}</script>
 <script>{const q=new URLSearchParams(location.search);const r=document.documentElement.style;r.setProperty("--st",(q.get("st")||0)+"px");r.setProperty("--sb",(q.get("sb")||0)+"px");}</script>
 <script type="module">import { mountRelief } from './lacus-3d.js'; // Lacus web (owner, 2026-10-11): on wide screens the camera comes closer so the map fills the hero; a little less
 // while the headline shares the screen (kept close to the later zoom, so the move between them is small), and on screens narrower than 16:9 (the routes must stay in view top to bottom,

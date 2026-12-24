@@ -7,6 +7,8 @@
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const POLAR = 0.68; // the hero's resting tilt
 const TURN = 0.18; // and its slight turn to the east
+// Lacus web (2026-12-24): the From/To tags in Home's language (map.html?lang=), as Home's search fields say them.
+const TAGS = { de: { from: 'Von', to: 'Nach' }, fr: { from: 'De', to: 'À' }, it: { from: 'Da', to: 'A' }, gsw: { from: 'Vo', to: 'Bis' }, ar: { from: 'من', to: 'إلى' }, ja: { from: '出発', to: '到着' }, zh: { from: '出发', to: '到达' }, hi: { from: 'से', to: 'तक' } }[new URLSearchParams(location.search).get('lang')] ?? { from: 'From', to: 'To' };
 
 export function interactiveMap(ctx, opts = {}) {
   const { THREE, scene, camera, renderer, size, uniforms, toWorld, meta, mask, W, H, unit, HEX, labelsEl, chalk } = ctx;
@@ -125,7 +127,7 @@ export function interactiveMap(ctx, opts = {}) {
     if (a === from && b === to) return;
     const routeChanged = !(a === from && b === to);
     from = a; to = b;
-    for (const p of piers) { const chosen = p === from || p === to; p.head.scale.setScalar(chosen ? 1.7 : 1); p.tag.style.display = chosen ? '' : 'none'; p.tag.textContent = p === from ? 'From' : p === to ? 'To' : ''; }
+    for (const p of piers) { const chosen = p === from || p === to; p.head.scale.setScalar(chosen ? 1.7 : 1); p.tag.style.display = chosen ? '' : 'none'; p.tag.textContent = p === from ? TAGS.from : p === to ? TAGS.to : ''; }
     if (routeChanged) setRoute(from, to);
     invalidate();
   }

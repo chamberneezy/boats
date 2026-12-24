@@ -6,9 +6,10 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { DATA_LANGS } from '../../src/timetable/types.ts';
 
 const FILE = new URL('../../src/data/lakeFacts.json', import.meta.url).pathname;
-const LANGS = ['en', 'de', 'fr', 'it'] as const;
+const LANGS = ['en', ...DATA_LANGS] as const;
 
 type Fact = Record<string, string>;
 const file = JSON.parse(readFileSync(FILE, 'utf8')) as { lakes: Record<string, { facts: Fact[]; source: string }> };

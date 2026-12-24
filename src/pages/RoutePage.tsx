@@ -6,7 +6,7 @@ import { useMemo } from 'react';
 import { Link, Navigate, useParams } from 'react-router';
 import { LakeNotices } from '../components/LakeNotices';
 import { WaterTaxis } from '../components/WaterTaxis';
-import { guidePathIn, lakeNameIn, lakesPathIn, stringsFor } from '../i18n/i18n';
+import { commaIn, guidePathIn, lakeNameIn, lakesPathIn, stringsFor } from '../i18n/i18n';
 import { PLACES_TEXT } from '../i18n/placesText';
 import { useUi } from '../i18n/useUi';
 import { parseRouteSlug, pierPagePath, routePagePath } from '../places';
@@ -66,7 +66,7 @@ export function RoutePage() {
           <p className={`${INFO_BODY} mt-4`}>
             {found.date !== today && `${text.noTripsToday} ${text.nextTripsOn(dayLabel(found.date, locale))} `}
             {text.routeSummary(trips.length, clock(trips[0].departureSec), clock(trips[trips.length - 1].departureSec))}{' '}
-            {text.routeTakes(tripLength(usualDuration(trips)), tripLength(fastest))}{' '}
+            {text.routeTakes(tripLength(usualDuration(trips), lang), tripLength(fastest, lang))}{' '}
             {direct === 0 ? text.routeNoDirect : direct < trips.length ? text.routeSomeDirect(direct) : ''}
           </p>
           <div className="mt-4 overflow-hidden rounded-[14px] bg-surface-card shadow-card">
@@ -75,7 +75,7 @@ export function RoutePage() {
                 <tr>
                   <th className={PLACE_TH}>{text.departure}</th>
                   <th className={PLACE_TH}>{text.arrival}</th>
-                  <th className={`${PLACE_TH} text-right`}>{text.duration}</th>
+                  <th className={`${PLACE_TH} text-end`}>{text.duration}</th>
                   <th className={PLACE_TH}>{text.changes}</th>
                 </tr>
               </thead>
@@ -84,11 +84,11 @@ export function RoutePage() {
                   <tr key={trip.legs.map((leg) => `${leg.tripId}@${leg.departureSec}`).join('|')} className="last:[&>td]:border-0">
                     <td className={`${PLACE_TD} font-display font-medium tabular-nums`}>{clock(trip.departureSec)}</td>
                     <td className={`${PLACE_TD} tabular-nums`}>{clock(trip.arrivalSec)}</td>
-                    <td className={`${PLACE_TD} whitespace-nowrap text-right tabular-nums`}>{tripLength(trip.arrivalSec - trip.departureSec)}</td>
+                    <td className={`${PLACE_TD} whitespace-nowrap text-end tabular-nums`}>{tripLength(trip.arrivalSec - trip.departureSec, lang)}</td>
                     <td className={`${PLACE_TD} text-stone-grey`}>
                       {trip.transfers === 0
                         ? text.direct
-                        : `${t.changes(trip.transfers)}, ${text.via(trip.legs.slice(1).map((leg) => stopName(indexes!, leg.fromStopId)).join(', '))}`}
+                        : `${t.changes(trip.transfers)}${commaIn(lang)}${text.via(trip.legs.slice(1).map((leg) => stopName(indexes!, leg.fromStopId)).join(', '))}`}
                     </td>
                   </tr>
                 ))}

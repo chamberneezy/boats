@@ -3,6 +3,7 @@ import { Navigate, Outlet, Route, Routes, useLocation, useNavigationType } from 
 import { AppHeader, HomeBar } from './components/AppHeader';
 import { MenuPanel, MenuProvider } from './components/Menu';
 import { useMenu } from './menu';
+import { useDocumentLang } from './useDocumentLang';
 import { AboutPage } from './pages/AboutPage';
 import { LegalPage } from './pages/LegalPage';
 import { PierPage } from './pages/PierPage';
@@ -18,8 +19,8 @@ import { SearchPage } from './pages/SearchPage';
 import { TripPage } from './pages/TripPage';
 import { ABOUT_PATH, ACCOUNT_PATH, COMING_SOON_PATH, HELP_PATH } from './routes';
 import { GUIDE_LANGS } from './guides/guides';
-import { guideRouteIn, lakePageRouteIn, lakesPathIn, pagePathIn, UI_LANGS } from './i18n/i18n';
-import { HOME_IS_COMING_SOON as COMING_SOON_HOME } from './siteHome';
+import { guideRouteIn, lakePageRouteIn, lakesPathIn, LANGS, pagePathIn, UI_LANGS } from './i18n/i18n';
+import { HOME_IS_COMING_SOON as COMING_SOON_HOME, homePathIn } from './siteHome';
 
 // New pages open at the top; going back or forward keeps the browser's own scroll position.
 function ScrollToTop() {
@@ -33,6 +34,7 @@ function ScrollToTop() {
 
 function Layout() {
   const { open } = useMenu();
+  useDocumentLang();
   return (
     <>
       <MenuPanel />
@@ -42,7 +44,7 @@ function Layout() {
           the screen), on desktop the page narrows by the drawer's 400px so nothing is covered. */}
       <div
         className={`relative min-h-screen bg-surface-page text-deep-lake transition-[margin,translate] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
-          open ? '-translate-x-full md:translate-x-0 md:mr-[400px]' : ''
+          open ? '-translate-x-full rtl:translate-x-full md:translate-x-0 md:rtl:translate-x-0 md:me-[400px]' : ''
         }`}
       >
         <ScrollToTop />
@@ -64,6 +66,9 @@ function App() {
         {/* lacusapp.ch before launch (VITE_COMING_SOON_HOME, `npm run build:site`): Home is the
             coming-soon page, served as the domain's own index.html; everything else is live. */}
         {!COMING_SOON_HOME && <Route path="/" element={<HomePage />} />}
+        {/* Home in German, French, Italian and Swiss German (2026-12-24): /de, /fr, /it, /gsw. */}
+        {!COMING_SOON_HOME &&
+          LANGS.filter((lang) => lang !== 'en').map((lang) => <Route key={`${lang}-home`} path={homePathIn(lang)} element={<HomePage key={lang} />} />)}
         <Route path="/schedules" element={<SchedulesPage />} />
         <Route path={HELP_PATH} element={<HelpPage />} />
         <Route path={ABOUT_PATH} element={<AboutPage />} />

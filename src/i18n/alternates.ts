@@ -1,12 +1,12 @@
 // The page on show in another language, for the menu's language switch: the same search, trip,
-// Timetables, Help or About page, the same lake's guide (or that language's lakes overview when the
+// Timetables, Help, About page or Home, the same lake's guide (or that language's lakes overview when the
 // guide is not written in it yet), keeping the search's query. English, German, French and Italian:
 // the languages the whole site is in.
 import { matchPath } from 'react-router';
 import { guideForLake } from '../guides/guides';
 import { parseRouteSlug, pierPagePath, pierPlaceBySlug, routePagePath } from '../places';
 import { ACCOUNT_PATH } from '../routes';
-import { pageLang } from '../siteHome';
+import { homePathIn, isHomePath, pageLang } from '../siteHome';
 import {
   guideRouteIn,
   lakeIdForSlug,
@@ -50,8 +50,9 @@ export function pathInLang(pathname: string, search: string, target: UiLang): st
   for (const page of SIMPLE_PAGES) {
     if (pathname === pagePathIn(page, ui)) return pagePathIn(page, target);
   }
-  // Home and the account page are in English only.
-  if (pathname === '/' || pathname.startsWith(ACCOUNT_PATH)) return target === 'en' ? pathname : overview;
+  // Home is in every language (2026-12-24); the account page is in English only.
+  if (isHomePath(pathname)) return homePathIn(target);
+  if (pathname.startsWith(ACCOUNT_PATH)) return target === 'en' ? pathname : overview;
   return overview;
 }
 

@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import type { TimetableManifest, TimetablePackage } from '../../src/timetable/types.ts';
+import { DATA_LANGS } from '../../src/timetable/types.ts';
 import type { CruiseTranslations } from '../cruises.ts';
 import { CRUISE_DESCRIPTIONS_FILE, CRUISE_SOURCES, CRUISE_TITLES_FILE, CRUISE_TRANSLATIONS_FILE, missingLanguages, withTranslations, OPERATOR_CRUISES_FILE, detectCruises, englishDescription, englishTitle, nameDeployedCruises, operatorCruises, pierResolver } from '../cruises.ts';
 // @ts-expect-error - plain JavaScript script, no type declarations
@@ -163,7 +164,7 @@ test('every operator-listed cruise has German, French and Italian (its own or re
 test('the operator\'s own text wins over a translation, and English stays', () => {
   const table = { 'Fondue boat': { de: 'Fondue-Schiff (übersetzt)', fr: 'Bateau fondue', it: 'Battello della fondue' } };
   assert.deepEqual(withTranslations({ de: 'Fondue-Schiff', en: 'Fondue boat' }, table), { de: 'Fondue-Schiff', en: 'Fondue boat', fr: 'Bateau fondue', it: 'Battello della fondue' });
-  assert.deepEqual(missingLanguages({ en: 'Mittagsfahrt' }, table), ['de', 'fr', 'it']);
+  assert.deepEqual(missingLanguages({ en: 'Mittagsfahrt' }, table), [...DATA_LANGS]);
 });
 
 test("SGV's date wording", () => {

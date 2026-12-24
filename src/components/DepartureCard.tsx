@@ -43,7 +43,7 @@ export function DepartureCard({ entry, variant, onOpen }: DepartureCardProps) {
           }`}
         >
           <span className="truncate">{pierLabel(first.departure.station)}</span>
-          <Back className="h-4 w-4 flex-shrink-0 -scale-x-100 text-stone-grey" aria-hidden="true" />
+          <Back className="h-4 w-4 flex-shrink-0 -scale-x-100 text-stone-grey rtl:scale-x-100" aria-hidden="true" />
           <span className="truncate">{pierLabel(last.arrival.station)}</span>
         </div>
         <span className="inline-flex flex-shrink-0 items-center gap-1.5 md:gap-2">

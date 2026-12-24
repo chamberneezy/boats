@@ -1,12 +1,16 @@
 // The words of the pier and route pages (src/pages/PierPage.tsx, RoutePage.tsx), in English, German,
 // French and Italian, with the glossary of ui.ts: German Steg, Fahrt, Sie; French débarcadère,
 // trajet, vous, a no-break space before : ; ? !; Italian approdo, corsa, battello, tu.
-import { lakeInSentence, type UiLang } from './i18n.ts';
+import { lakeInSentence, LOCALES, type UiLang } from './i18n.ts';
+import * as AR from './lang/ar.site.ts';
+import * as HI from './lang/hi.site.ts';
+import * as JA from './lang/ja.site.ts';
+import * as ZH from './lang/zh.site.ts';
 
 const NB = '\u00a0';
 
 /** "A, B and C" in the language. */
-const list = (items: string[], lang: UiLang) => new Intl.ListFormat({ en: 'en-GB', de: 'de-CH', fr: 'fr-CH', it: 'it-CH' }[lang], { type: 'conjunction' }).format(items);
+const list = (items: string[], lang: UiLang) => new Intl.ListFormat(LOCALES[lang], { type: 'conjunction' }).format(items);
 
 const EN = {
   // Pier page
@@ -240,4 +244,4 @@ const IT: PlacesText = {
   searchThisTrip: 'Cerca questa corsa',
 };
 
-export const PLACES_TEXT: Record<UiLang, PlacesText> = { en: EN, de: DE, fr: FR, it: IT };
+export const PLACES_TEXT: Record<UiLang, PlacesText> = { en: EN, de: DE, fr: FR, it: IT, ar: AR.places, ja: JA.places, zh: ZH.places, hi: HI.places };

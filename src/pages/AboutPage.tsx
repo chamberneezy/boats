@@ -9,7 +9,7 @@ import { useUi } from '../i18n/useUi';
 import { ABOUT } from './infoContent';
 import { INFO_BODY, INFO_H2, InfoPage, richText } from './InfoPage';
 
-const LIST = `${INFO_BODY} mt-4 flex list-disc flex-col gap-2 pl-5 marker:text-alpine-sky`;
+const LIST = `${INFO_BODY} mt-4 flex list-disc flex-col gap-2 ps-5 marker:text-alpine-sky`;
 
 export function AboutPage() {
   const { lang, t } = useUi();

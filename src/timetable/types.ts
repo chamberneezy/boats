@@ -162,11 +162,12 @@ export interface CruiseStop {
 // the operator's own text in that language, else a reviewed translation of the English (since
 // 2026-12-13: src/data/cruiseTranslations.json, filled in at publish time). An app shows its own
 // language, else `en`; Swiss German (gsw) shows `de`.
-export type LocalizedText = Partial<Record<'en' | 'de' | 'fr' | 'it', string>>;
+export type LocalizedText = Partial<Record<'en' | DataLang, string>>;
 
 /** The languages other than English that data texts are translated into (see LocalizedText). */
-export type DataLang = 'de' | 'fr' | 'it';
-export const DATA_LANGS: readonly DataLang[] = ['de', 'fr', 'it'];
+// Arabic, Japanese, Simplified Chinese and Hindi since 2026-12-24 (additive: older readers ignore them).
+export type DataLang = 'de' | 'fr' | 'it' | 'ar' | 'ja' | 'zh' | 'hi';
+export const DATA_LANGS: readonly DataLang[] = ['de', 'fr', 'it', 'ar', 'ja', 'zh', 'hi'];
 
 export interface Cruise {
   date: string; // YYYY-MM-DD, Swiss service day
@@ -304,6 +305,11 @@ export interface DirectoryNames {
   de: string;
   fr: string;
   it: string;
+  // Since 2026-12-24 (additive; older apps read de/fr/it only).
+  ar?: string;
+  ja?: string;
+  zh?: string;
+  hi?: string;
 }
 
 export interface DirectoryPackage {
@@ -419,7 +425,7 @@ export interface LakeFactsEntry {
   elevationM?: number | null;
   lengthKm?: number | null;
   countries?: string[]; // ISO codes of the shore countries, e.g. ["CH", "IT"]
-  facts: (Record<'en' | DataLang, string>)[]; // in order; every fact in all four languages
+  facts: (Record<'en' | DataLang, string>)[]; // in order; every fact in all eight languages
   source: string; // https link the figures come from
 }
 
@@ -450,8 +456,9 @@ export interface LakeFactsManifest {
 export const APP_TEXTS_SCHEMA_VERSION = 1;
 
 /** The languages the apps are in; Swiss German (gsw) has texts of its own. */
-export type AppTextLang = 'en' | 'de' | 'fr' | 'it' | 'gsw';
-export const APP_TEXT_LANGS: readonly AppTextLang[] = ['en', 'de', 'fr', 'it', 'gsw'];
+// Arabic, Japanese, Simplified Chinese (zh) and Hindi since 2026-12-24 (iOS build 55, Android versionCode 17).
+export type AppTextLang = 'en' | 'de' | 'fr' | 'it' | 'gsw' | 'ar' | 'ja' | 'zh' | 'hi';
+export const APP_TEXT_LANGS: readonly AppTextLang[] = ['en', 'de', 'fr', 'it', 'gsw', 'ar', 'ja', 'zh', 'hi'];
 
 export interface AppTextCorrection {
   english: string; // the app's bundled English for this key, exactly as the app has it (escapes resolved)

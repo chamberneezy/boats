@@ -30,6 +30,24 @@
   --shadow-card: 0 1px 2px rgba(22, 56, 74, 0.06), 0 4px 12px rgba(22, 56, 74, 0.06);
 }
 
+/* Scripts Kanit and Karma lack (2026-12-24): Noto Sans after them, so Latin text keeps the Lacus
+   fonts (src/useDocumentLang.ts loads the Noto font on that language's pages only). */
+:lang(ar) {
+  --font-display: "Kanit", "Noto Sans Arabic", sans-serif;
+  --font-body: "Karma", "Noto Sans Arabic", sans-serif;
+}
+:lang(ja) {
+  --font-display: "Kanit", "Noto Sans JP", sans-serif;
+  --font-body: "Karma", "Noto Sans JP", sans-serif;
+}
+:lang(zh-Hans) {
+  --font-display: "Kanit", "Noto Sans SC", sans-serif;
+  --font-body: "Karma", "Noto Sans SC", sans-serif;
+}
+:lang(hi) {
+  --font-display: "Kanit", "Noto Sans Devanagari", sans-serif;
+}
+
 @keyframes lacus-status-blink {
   0%,
   100% {

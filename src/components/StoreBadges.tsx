@@ -40,7 +40,7 @@ export function StoreBadges({ tone = 'light', className = '' }: { tone?: Tone; c
   const label = (store: string, url: string | null) => (url ? store : `${store}, ${t.comingSoon.toLowerCase()}`);
   return (
     <div className={`flex shrink-0 items-center gap-2 ${className}`}>
-      <span className={`mr-1 font-body text-[13px] leading-5 ${WORD[tone]}`}>{live ? t.download : t.comingSoon}</span>
+      <span className={`me-1 font-body text-[13px] leading-5 ${WORD[tone]}`}>{live ? t.download : t.comingSoon}</span>
       <Store label={label(t.appStore, STORE_URLS.ios)} path={APPLE} url={STORE_URLS.ios} tone={tone} />
       <Store label={label(t.googlePlay, STORE_URLS.android)} path={PLAY} url={STORE_URLS.android} tone={tone} />
     </div>

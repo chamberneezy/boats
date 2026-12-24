@@ -8,6 +8,8 @@ import { DEFAULT_LAKE_ID } from '../lakes';
 import { searchPath } from '../routes';
 import { zurichNow } from '../timetable/zurich';
 import { EXAMPLE_FROM, EXAMPLE_TO, dur, hm, homeLake } from './data';
+import { lakeNameIn } from '../i18n/i18n';
+import { useHomeText } from './homeText';
 import { useInterval, useIsMobile, useOnScreen, useReducedMotion } from './hooks';
 import { Field, StepRail, type Step } from './parts';
 
@@ -33,6 +35,7 @@ const matches = (text: string) => PIERS.filter((name) => name.toLowerCase().star
 export function SearchDemo() {
   const ref = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
+  const { lang, ui, h } = useHomeText();
   const mobile = useIsMobile();
   const reduce = useReducedMotion();
   const [tick, setTick] = useState(0);
@@ -59,31 +62,33 @@ export function SearchDemo() {
   })();
 
   const steps: Step[] = [
-    { label: 'Type a departure pier', value: fromDone ? FROM : '' },
-    { label: 'Type an arrival pier', value: toDone ? TO : '' },
-    { label: 'See the next trips', value: searched ? '3 trips' : '' },
+    { label: h.stepTypeFrom, value: fromDone ? FROM : '' },
+    { label: h.stepTypeTo, value: toDone ? TO : '' },
+    { label: h.stepSeeTrips, value: searched ? h.tripsCount(trips.length) : '' },
   ].map((s, i) => ({ ...s, state: i < stepIndex || searched ? 'done' : i === stepIndex ? 'current' : 'todo' }));
 
   const heading = (
     <div className="hm-head">
-      <span className="hm-eyebrow">How search works</span>
-      <h2 className="hm-h2">Two piers to a trip.</h2>
-      <p className="hm-p">Type where you board and where you get off. The next trips follow, with arrival times.</p>
+      <span className="hm-eyebrow">{h.searchEyebrow}</span>
+      <h2 className="hm-h2">{h.searchTitle}</h2>
+      <p className="hm-p">{h.searchText}</p>
     </div>
   );
   const action = (
     <>
-      <Button fullWidth={mobile} onClick={() => navigate(searchPath(DEFAULT_LAKE_ID))}>
-        Start your search
+      <Button fullWidth={mobile} onClick={() => navigate(searchPath(DEFAULT_LAKE_ID, undefined, ui))}>
+        {h.startSearch}
       </Button>
-      <span className="hm-note">All 12 lakes. No account needed.</span>
+      <span className="hm-note">{h.searchNote}</span>
     </>
   );
 
-  const lakeField = <Field label="Lake" value={LAKE?.name ?? ''} className="hm-field--lake" />;
-  const fromField = <Field label="From" value={fromText || (typing === 'from' ? '' : 'Pier')} filled={!!fromText} highlighted={typing === 'from'} caret={typing === 'from'} />;
-  const toField = <Field label="To" value={toText || (typing === 'to' ? '' : 'Pier')} filled={!!toText} highlighted={typing === 'to'} caret={typing === 'to'} />;
-  const dateField = <Field label="Date" value="Today" />;
+  const lakeField = <Field label={h.fieldLake} value={LAKE ? lakeNameIn(LAKE.id, lang) : ''} className="hm-field--lake" />;
+  const fromField = (
+    <Field label={h.fieldFrom} value={fromText || (typing === 'from' ? '' : h.pierPlaceholder)} filled={!!fromText} highlighted={typing === 'from'} caret={typing === 'from'} />
+  );
+  const toField = <Field label={h.fieldTo} value={toText || (typing === 'to' ? '' : h.pierPlaceholder)} filled={!!toText} highlighted={typing === 'to'} caret={typing === 'to'} />;
+  const dateField = <Field label={h.fieldDate} value={h.today} />;
 
   const below = (
     <div className="hm-sd-below" aria-hidden="true">
@@ -103,7 +108,7 @@ export function SearchDemo() {
               <span>{trip.time}</span>
               {mobile ? (
                 <span>
-                  {TO} {trip.arrives} · {dur(MINUTES)}
+                  {TO} {trip.arrives} · {dur(MINUTES, ui)}
                 </span>
               ) : (
                 <>
@@ -111,13 +116,13 @@ export function SearchDemo() {
                     {FROM} → {TO}
                   </span>
                   <span>
-                    Arrives {trip.arrives} · {dur(MINUTES)}
+                    {h.arrives(trip.arrives)} · {dur(MINUTES, ui)}
                   </span>
                 </>
               )}
             </div>
           ))}
-          <span className="hm-results-note">Times are examples.</span>
+          <span className="hm-results-note">{h.timesAreExamples}</span>
         </div>
       )}
     </div>

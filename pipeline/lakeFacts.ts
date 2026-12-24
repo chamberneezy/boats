@@ -4,11 +4,11 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { LakeFactsPackage } from '../src/timetable/types.ts';
-import { LAKE_FACTS_SCHEMA_VERSION } from '../src/timetable/types.ts';
+import { DATA_LANGS, LAKE_FACTS_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import { LAKES } from './lakes.ts';
 
 export const LAKE_FACTS_PATH = join(import.meta.dirname, '..', 'src', 'data', 'lakeFacts.json');
-const LANGS = ['en', 'de', 'fr', 'it'] as const;
+const LANGS = ['en', ...DATA_LANGS] as const;
 const FIGURES = ['areaKm2', 'maxDepthM', 'elevationM', 'lengthKm'] as const;
 
 export function readLakeFacts(): LakeFactsPackage {

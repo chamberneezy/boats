@@ -6,7 +6,7 @@ import { guideRouteIn, lakePageRouteIn, lakesPathIn, LANGS, pagePathIn, UI_LANGS
 import { useUi } from '../i18n/useUi';
 import { ACCOUNT_PATH, searchPath } from '../routes';
 import { MenuButton } from './Menu';
-import { HOME_IS_COMING_SOON, homePathFor, pageLang } from '../siteHome';
+import { HOME_IS_COMING_SOON, homePathFor, isHomePath, pageLang } from '../siteHome';
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}logo-mark.svg`;
 
@@ -22,7 +22,7 @@ const SEARCH_PATTERNS = PATTERNS((lang) => lakePageRouteIn('search', lang));
 const matchesAny = (patterns: string[], pathname: string) => patterns.some((pattern) => matchPath(pattern, pathname));
 
 function sectionOf(pathname: string): Section {
-  if (pathname === '/') return 'home';
+  if (isHomePath(pathname)) return 'home';
   if (matchesAny(SCHEDULES_PATTERNS, pathname)) return 'schedules';
   if (pathname.startsWith('/lakes') || matchesAny(LAKES_PATTERNS, pathname)) return 'lakes';
   if (pathname.startsWith(ACCOUNT_PATH)) return 'account';
@@ -82,16 +82,16 @@ function SiteBar({ section }: { section: Section }) {
         shown ? 'translate-y-0' : '-translate-y-full'
       }`}
     >
-      <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between pl-5 pr-[9px] md:h-16 md:pl-16 md:pr-[52px]">
+      <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between ps-5 pe-[9px] md:h-16 md:ps-16 md:pe-[52px]">
         <div className="flex items-center gap-3">
           {section === 'trip' && (
             <button
               type="button"
               onClick={goBack}
               aria-label={t.back}
-              className="-ml-1 flex h-9 w-9 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-chalk md:hidden"
+              className="-ms-1 flex h-9 w-9 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-chalk md:hidden"
             >
-              <Back className="h-6 w-6" />
+              <Back className="h-6 w-6 rtl:-scale-x-100" />
             </button>
           )}
           <Link to={homePathFor(lang)} className="flex items-center gap-2.5 text-chalk no-underline">
@@ -103,7 +103,7 @@ function SiteBar({ section }: { section: Section }) {
         <div className="flex items-center gap-4">
           <nav className="hidden gap-6 md:flex" aria-label={t.mainNav}>
             {!HOME_IS_COMING_SOON && (
-              <Link to="/" className={linkClass(false)}>
+              <Link to={homePathFor(lang)} className={linkClass(false)}>
                 {t.navHome}
               </Link>
             )}
@@ -130,7 +130,7 @@ function SiteBar({ section }: { section: Section }) {
 // when it moves up, so it never lies on what is being read. Desktop has no bar on Home.
 export function HomeBar() {
   const { pathname } = useLocation();
-  const isHome = pathname === '/';
+  const isHome = isHomePath(pathname);
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
@@ -166,7 +166,7 @@ export function HomeBar() {
         shown ? 'visible translate-y-0 opacity-100' : 'invisible -translate-y-full opacity-0'
       }`}
     >
-      <div className="flex h-14 items-center justify-between pl-5 pr-[9px]">
+      <div className="flex h-14 items-center justify-between ps-5 pe-[9px]">
         <button type="button" onClick={toTop} aria-label="Lacus, back to the top" className="flex cursor-pointer items-center gap-2.5 border-0 bg-transparent p-0 text-inherit">
           <img src={LOGO_SRC} alt="" className="h-7 w-7 rounded-md" />
           <span className="font-display text-lg font-medium leading-6">Lacus</span>

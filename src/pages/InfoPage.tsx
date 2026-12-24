@@ -3,8 +3,6 @@
 // page's language (src/pages/infoContent.ts).
 import { Fragment, type ReactNode } from 'react';
 import { Link } from 'react-router';
-import { useUi } from '../i18n/useUi';
-import { useDocumentLang } from '../useDocumentLang';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
 
@@ -55,7 +53,6 @@ export function InfoPage({
 }) {
   useDocumentTitle(pageTitle);
   useMetaDescription(description);
-  useDocumentLang(useUi().lang);
 
   return (
     <main className="pb-16">

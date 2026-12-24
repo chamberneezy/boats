@@ -25,7 +25,7 @@ html,body{margin:0;height:100%;background:var(--deep-lake);overflow:hidden}
 <div class="labels" id="labels"></div>
 <script type="module">
 import { mountRelief } from './lacus-3d.js';
-import { interactiveMap } from './relief-map.js';
+import { interactiveMap } from './relief-map.js?v=3'; // ?v=: /hero/ is cached a week; bump it when relief-map.js changes
 const q = new URLSearchParams(location.search);
 // The wider cut of the lake (more of the mountains around it), on a finer surface; its elevation
 // image is the half-size one on every device, which already holds more than the surface shows.

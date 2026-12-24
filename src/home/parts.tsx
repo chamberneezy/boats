@@ -7,7 +7,13 @@ const SKY = 'var(--color-alpine-sky)';
 const DEEP = 'var(--color-deep-lake)';
 
 /** "Available" (green) or "Sold out" (red), as the cruise cards show it. */
-export function Availability({ soldOut }: { soldOut: boolean }) {
+export function Availability({
+  soldOut,
+  labels = { soldOut: 'Sold out', available: 'Available' },
+}: {
+  soldOut: boolean;
+  labels?: { soldOut: string; available: string };
+}) {
   return (
     <span
       className="hm-avail"
@@ -17,7 +23,7 @@ export function Availability({ soldOut }: { soldOut: boolean }) {
           : { color: 'var(--color-status-on-time)', background: 'rgba(63,143,92,0.12)' }
       }
     >
-      {soldOut ? 'Sold out' : 'Available'}
+      {soldOut ? labels.soldOut : labels.available}
     </span>
   );
 }

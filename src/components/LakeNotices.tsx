@@ -1,6 +1,7 @@
 // A lake's notices (src/notices.ts): a slim bar with the title on the lake's search and guide, only
 // on the days a notice covers; a tap opens the details, the operator's page and when it was last
 // checked. Calm, not an alarm: the delayed colour marks it, the trips themselves are already right.
+import { dataLangOf } from '../i18n/i18n';
 import { TriangleAlert, ChevronDown, ExternalLink } from 'lucide-react';
 import { useId, useState, useSyncExternalStore } from 'react';
 import { useUi } from '../i18n/useUi';
@@ -14,17 +15,18 @@ const longDate = (date: string, locale: string) =>
 function NoticeBar({ notice }: { notice: LakeNotice }) {
   const { lang, t, locale } = useUi();
   // The notice in the page's language (every published notice carries de, fr and it), else English.
-  const text = (lang !== 'en' && notice.i18n?.[lang]) || { title: notice.title, details: notice.details };
+  const data = dataLangOf(lang);
+  const text = (data && notice.i18n?.[data]) || { title: notice.title, details: notice.details };
   const [open, setOpen] = useState(false);
   const panelId = useId();
   return (
-    <div className="overflow-hidden rounded-[14px] border-l-4 border-status-delayed bg-surface-card shadow-card">
+    <div className="overflow-hidden rounded-[14px] border-s-4 border-status-delayed bg-surface-card shadow-card">
       <button
         type="button"
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((value) => !value)}
-        className="flex w-full cursor-pointer items-center gap-3 border-0 bg-transparent px-4 py-3 text-left"
+        className="flex w-full cursor-pointer items-center gap-3 border-0 bg-transparent px-4 py-3 text-start"
       >
         <TriangleAlert aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-status-delayed" strokeWidth={2} />
         <span className="flex-1 font-display text-[15px] font-medium leading-5 text-deep-lake">{text.title}</span>
@@ -36,7 +38,7 @@ function NoticeBar({ notice }: { notice: LakeNotice }) {
         />
       </button>
       {open && (
-        <div id={panelId} className="flex flex-col gap-2 px-4 pb-4 pl-[46px]">
+        <div id={panelId} className="flex flex-col gap-2 px-4 pb-4 ps-[46px]">
           {text.details.map((line, i) => (
             <p key={i} className="m-0 font-body text-[15px] leading-[22px] text-deep-lake/85">
               {line}

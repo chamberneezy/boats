@@ -7,6 +7,7 @@ import { test } from 'node:test';
 import { activeNotices } from '../../src/notices.ts';
 import { SERVICE_CHANGES } from '../../src/timetable/serviceChanges.ts';
 import type { LakeNotice, NoticesPackage } from '../../src/timetable/types.ts';
+import { DATA_LANGS } from '../../src/timetable/types.ts';
 import { readNotices, validateNotices } from '../notices.ts';
 
 test('notices.json passes validation', () => {
@@ -59,6 +60,6 @@ test('a notice shows on its lake on the days it covers, and nowhere else', () =>
 
 test('every notice is in German, French and Italian too (the apps are)', () => {
   for (const notice of readNotices().notices) {
-    for (const lang of ['de', 'fr', 'it'] as const) assert.ok(notice.i18n?.[lang], `${notice.id}: add i18n.${lang} (title and details)`);
+    for (const lang of DATA_LANGS) assert.ok(notice.i18n?.[lang], `${notice.id}: add i18n.${lang} (title and details)`);
   }
 });

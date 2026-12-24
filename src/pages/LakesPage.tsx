@@ -8,7 +8,6 @@ import { guideForLake } from '../guides/guides';
 import { FALLBACK_LANG, lakeNameIn, stringsFor, type Lang } from '../i18n/i18n';
 import { lakePhoto, lakePhotoLarge } from '../home/data';
 import { LAKES } from '../lakes';
-import { useDocumentLang } from '../useDocumentLang';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
 
@@ -59,7 +58,6 @@ export function LakesPage({ lang = 'en' }: { lang?: Lang }) {
   const t = stringsFor(lang);
   useDocumentTitle(t.lakesTitle);
   useMetaDescription(t.lakesDescription);
-  useDocumentLang(lang);
 
   return (
     <main className="pb-16">

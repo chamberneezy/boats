@@ -2,6 +2,7 @@
 // and trip lengths.
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
+import { minutesIn, type UiLang } from '../i18n/i18n';
 import { pierPlace } from '../places';
 import { getTimetable } from '../timetable/client';
 import type { SearchIndex } from '../timetable/search';
@@ -41,14 +42,12 @@ export function clock(seconds: number): string {
 }
 
 /** "41 min", "2 h 5 min": the site's way of writing a trip's length. */
-export function tripLength(seconds: number): string {
-  const minutes = Math.round(seconds / 60);
-  if (minutes < 60) return `${minutes} min`;
-  return minutes % 60 ? `${Math.floor(minutes / 60)} h ${minutes % 60} min` : `${Math.floor(minutes / 60)} h`;
+export function tripLength(seconds: number, lang: UiLang = 'en'): string {
+  return minutesIn(Math.round(seconds / 60), lang);
 }
 
 export const PLACE_TABLE = 'w-full border-collapse font-body text-[14px] leading-5 text-deep-lake md:text-[15px]';
-export const PLACE_TH = 'border-b border-hairline px-3 py-3 text-left align-bottom font-display text-[13px] font-medium text-stone-grey md:px-4';
+export const PLACE_TH = 'border-b border-hairline px-3 py-3 text-start align-bottom font-display text-[13px] font-medium text-stone-grey md:px-4';
 export const PLACE_TD = 'border-b border-hairline px-3 py-2.5 align-top md:px-4';
 export const PLACE_LINK = 'text-alpine-sky underline-offset-2';
 

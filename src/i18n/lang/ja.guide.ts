@@ -1,0 +1,52 @@
+// Japanese: the guide pages' words and the lake names (2026-12-24). The rest of the site's Japanese
+// is in ja.site.ts and ja.pages.ts. Drafts for the owner's review, like every translation.
+import type { Strings } from '../i18n.ts';
+
+export const lakeNames: Record<string, string> = {
+  'lake-lucerne': 'ルツェルン湖',
+  'lake-geneva': 'レマン湖',
+  'lake-zurich': 'チューリッヒ湖',
+  'lake-zug': 'ツーク湖',
+  'lake-thun': 'トゥーン湖',
+  'lake-brienz': 'ブリエンツ湖',
+  'lake-neuchatel': 'ヌーシャテル湖',
+  'lake-biel': 'ビール湖',
+  'lake-murten': 'ムルテン湖',
+  'lake-constance': 'ボーデン湖',
+  'lake-lugano': 'ルガーノ湖',
+  'lake-maggiore': 'マッジョーレ湖',
+};
+
+export const strings: Strings = {
+  allLakes: '湖ガイド',
+  planYourTrip: '移動を計画する',
+  planYourTripText: '選んだ日の、湖のすべての船着き場とすべての船。',
+  searchTrips: '便を検索',
+  findYourTripOn: (lake) => `${lake}の便を探す`,
+  searchCardText: '好きな2つの船着き場と、時刻表にある好きな日付で検索できます。運航する船も表示します。',
+  photo: '写真',
+  alsoIn: 'ほかの言語',
+  colon: '：',
+  faqHeading: 'よくある質問',
+  tableFrom: '出発',
+  tableTo: '到着',
+  perDayPrefix: '1日の便数、',
+  about: '約',
+  trip: '区間',
+  time: '所要時間',
+  boatsADay: '1日の便数、',
+  fastest: '最短',
+  lakesTitle: '船で巡るスイスの湖：湖のガイド — Lacus',
+  lakesDescription: 'スイスの12の湖を船で。各湖の船、船着き場、時刻表、パス、特別クルーズのガイドと、すべての便の検索。',
+  lakesHeading: '船で巡るスイスの湖',
+  lakesIntro: '船の行き先、所要時間、運航時期、使えるパスを湖ごとに。あとは一つの検索で便を見つけるだけです。',
+  statLakes: '湖',
+  statPiers: '船着き場',
+  statSearch: 'すべてを一つの検索で',
+  readGuide: 'ガイドを読む →',
+  readGuideIn: (lake) => `${lake}：ガイドを読む`,
+  guideInFallback: '英語のガイド →',
+  guideSoon: 'ガイドは近日公開',
+  piersOn: (lake) => `${lake}の船着き場`,
+  piersOnText: '各船着き場のページに、船の行き先とその日のすべての船を表示しています。',
+};

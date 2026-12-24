@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { DirectoryNames, DirectoryPackage } from '../src/timetable/types.ts';
-import { DIRECTORY_SCHEMA_VERSION } from '../src/timetable/types.ts';
+import { DATA_LANGS, DIRECTORY_SCHEMA_VERSION } from '../src/timetable/types.ts';
 import { LAKES } from './lakes.ts';
 
 export const DIRECTORY_PATH = join(import.meta.dirname, '..', 'src', 'data', 'directory.json');
@@ -15,14 +15,14 @@ export function readDirectory(): DirectoryPackage {
 
 /** Every language present and non-empty (the apps show these names as they are). */
 function namesComplete(names: DirectoryNames): boolean {
-  return (['de', 'fr', 'it'] as const).every((lang) => typeof names[lang] === 'string' && names[lang].trim() !== '');
+  return DATA_LANGS.every((lang) => typeof names[lang] === 'string' && names[lang].trim() !== '');
 }
 
 export function validateDirectory(pkg: DirectoryPackage): string[] {
   const problems: string[] = [];
   if (pkg.schemaVersion !== DIRECTORY_SCHEMA_VERSION) problems.push(`schemaVersion ${pkg.schemaVersion}, expected ${DIRECTORY_SCHEMA_VERSION}`);
   const regionIds = new Set(pkg.regions.map((r) => r.id));
-  for (const region of pkg.regions) if (region.labels && !namesComplete(region.labels)) problems.push(`region ${region.id}: labels needs de, fr and it, none empty`);
+  for (const region of pkg.regions) if (region.labels && !namesComplete(region.labels)) problems.push(`region ${region.id}: labels needs ${DATA_LANGS.join(', ')}, none empty`);
   const lakeIds = new Set<string>();
   for (const lake of pkg.lakes) {
     const where = `lake ${lake.id}`;
@@ -30,7 +30,7 @@ export function validateDirectory(pkg: DirectoryPackage): string[] {
     lakeIds.add(lake.id);
     if (!LAKES[lake.id]) problems.push(`${where}: not a lake the pipeline builds (pipeline/lakes.ts)`);
     if (!lake.name.trim() || !lake.localName.trim()) problems.push(`${where}: empty name`);
-    if (lake.names && !namesComplete(lake.names)) problems.push(`${where}: names needs de, fr and it, none empty`);
+    if (lake.names && !namesComplete(lake.names)) problems.push(`${where}: names needs ${DATA_LANGS.join(', ')}, none empty`);
     if (lake.region !== null && !regionIds.has(lake.region)) problems.push(`${where}: unknown region ${lake.region}`);
     const piers = pkg.pierLists[lake.piers];
     if (!piers) {

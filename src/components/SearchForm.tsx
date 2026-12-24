@@ -61,7 +61,7 @@ function PierPicker({ lakeId, align, query, excludeId, allowedIds, onPick }: Pie
             onMouseDown={(e) => e.preventDefault()}
             onClick={() => onPick(pier)}
             className={`block w-full cursor-pointer border-0 bg-transparent py-0.5 font-body text-base text-deep-lake ${
-              align === 'right' ? 'text-right' : 'text-left'
+              align === 'right' ? 'text-end' : 'text-start'
             }`}
           >
             {pier.name}
@@ -94,7 +94,7 @@ interface PierFieldProps {
 function PierField({ label, align, pier, draft, inputRef, onFocus, onBlur, onDraftChange, onEnter, onEscape }: PierFieldProps) {
   const { t } = useUi();
   return (
-    <label className={`block min-w-0 flex-1 ${align === 'right' ? 'text-right' : ''}`}>
+    <label className={`block min-w-0 flex-1 ${align === 'right' ? 'text-end' : ''}`}>
       <span className="block font-body text-[13px] text-stone-grey">{label}</span>
       <input
         ref={inputRef}
@@ -118,7 +118,7 @@ function PierField({ label, align, pier, draft, inputRef, onFocus, onBlur, onDra
           }
         }}
         className={`mt-0.5 w-full min-w-0 truncate border-0 bg-transparent p-0 font-display text-lg font-semibold text-deep-lake outline-none placeholder:text-stone-grey md:text-2xl ${
-          align === 'right' ? 'text-right' : ''
+          align === 'right' ? 'text-end' : ''
         }`}
       />
     </label>
@@ -277,7 +277,7 @@ export function SearchForm({
         <button
           type="button"
           onClick={onExpand}
-          className="min-w-0 flex-1 cursor-pointer border-0 bg-transparent p-0 text-left"
+          className="min-w-0 flex-1 cursor-pointer border-0 bg-transparent p-0 text-start"
         >
           <div className="font-body text-[10px] text-stone-grey md:text-[11px]">{t.origin}</div>
           <div className="truncate font-display text-sm font-semibold text-deep-lake md:text-base">{origin.name}</div>
@@ -295,7 +295,7 @@ export function SearchForm({
         <button
           type="button"
           onClick={onExpand}
-          className="min-w-0 flex-1 cursor-pointer border-0 bg-transparent p-0 text-right"
+          className="min-w-0 flex-1 cursor-pointer border-0 bg-transparent p-0 text-end"
         >
           <div className="font-body text-[10px] text-stone-grey md:text-[11px]">{t.destination}</div>
           <div className="truncate font-display text-sm font-semibold text-deep-lake md:text-base">{destination.name}</div>
@@ -315,7 +315,7 @@ export function SearchForm({
             setTab(tab === 'route' ? 'datetime' : 'route');
             closePicker();
           }}
-          className="absolute left-0 top-0 z-[1] max-w-[62%] cursor-pointer truncate rounded-[14px] border-0 bg-surface-card px-5 pb-5 pt-2 text-left font-display text-sm font-semibold text-deep-lake shadow-card md:max-w-[50%] md:px-8 md:pb-[22px] md:pt-3 md:text-[15px]"
+          className="absolute start-0 top-0 z-[1] max-w-[62%] cursor-pointer truncate rounded-[14px] border-0 bg-surface-card px-5 pb-5 pt-2 text-start font-display text-sm font-semibold text-deep-lake shadow-card md:max-w-[50%] md:px-8 md:pb-[22px] md:pt-3 md:text-[15px]"
         >
           {tab === 'route' ? dateTimeLabel : routeLabel}
         </button>

@@ -111,8 +111,8 @@ export function PierPage() {
               <thead>
                 <tr>
                   <th className={PLACE_TH}>{text.pierColumn}</th>
-                  <th className={`${PLACE_TH} text-right`}>{text.fastest}</th>
-                  <th className={`${PLACE_TH} text-right`}>{text.boats}</th>
+                  <th className={`${PLACE_TH} text-end`}>{text.fastest}</th>
+                  <th className={`${PLACE_TH} text-end`}>{text.boats}</th>
                 </tr>
               </thead>
               <tbody>
@@ -127,8 +127,8 @@ export function PierPage() {
                         stopName(indexes!, destination.stopId)
                       )}
                     </td>
-                    <td className={`${PLACE_TD} whitespace-nowrap text-right tabular-nums`}>{tripLength(destination.fastestSec)}</td>
-                    <td className={`${PLACE_TD} text-right tabular-nums`}>{destination.boats}</td>
+                    <td className={`${PLACE_TD} whitespace-nowrap text-end tabular-nums`}>{tripLength(destination.fastestSec, lang)}</td>
+                    <td className={`${PLACE_TD} text-end tabular-nums`}>{destination.boats}</td>
                   </tr>
                 ))}
               </tbody>
@@ -181,7 +181,7 @@ export function PierPage() {
                 <tr>
                   <th className={PLACE_TH}>{text.departure}</th>
                   <th className={PLACE_TH}>{text.towards}</th>
-                  {place.hasMultiplePiers && <th className={`${PLACE_TH} text-right`}>{text.pierColumn}</th>}
+                  {place.hasMultiplePiers && <th className={`${PLACE_TH} text-end`}>{text.pierColumn}</th>}
                 </tr>
               </thead>
               <tbody>
@@ -189,7 +189,7 @@ export function PierPage() {
                   <tr key={`${departure.departureSec}-${departure.tripId}`} className="last:[&>td]:border-0">
                     <td className={`${PLACE_TD} w-24 font-display font-medium tabular-nums`}>{clock(departure.departureSec)}</td>
                     <td className={PLACE_TD}>{stopName(indexes!, departure.destinationStopId)}</td>
-                    {place.hasMultiplePiers && <td className={`${PLACE_TD} text-right tabular-nums`}>{departure.platform ?? ''}</td>}
+                    {place.hasMultiplePiers && <td className={`${PLACE_TD} text-end tabular-nums`}>{departure.platform ?? ''}</td>}
                   </tr>
                 ))}
               </tbody>

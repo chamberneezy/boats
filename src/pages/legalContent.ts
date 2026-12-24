@@ -6,6 +6,11 @@
 // date in `updated`. In a text, {key|words} is a link the page fills in (about, help, legal,
 // privacy, mail, fdpic).
 import type { UiLang } from '../i18n/i18n';
+// Arabic, Japanese, Chinese and Hindi (2026-12-24): in their own files.
+import * as AR from '../i18n/lang/ar.pages.ts';
+import * as HI from '../i18n/lang/hi.pages.ts';
+import * as JA from '../i18n/lang/ja.pages.ts';
+import * as ZH from '../i18n/lang/zh.pages.ts';
 
 export const CONTACT_EMAIL = 'info@lacusapp.ch';
 
@@ -179,7 +184,7 @@ const PRIVACY_EN: LegalContent = {
   intro: 'What happens to your data when you use lacusapp.ch. In short: no account, no cookies, no analytics, no advertising.',
   pageTitle: 'Privacy — Lacus',
   description: 'How lacusapp.ch handles your data: no account, no cookies, no analytics or advertising; which services your browser contacts and what stays on your device.',
-  updated: 'Last updated: 18 December 2026',
+  updated: 'Last updated: 24 December 2026',
   sections: [
     {
       title: 'Who is responsible',
@@ -200,7 +205,7 @@ const PRIVACY_EN: LegalContent = {
     {
       title: 'Other services the site loads',
       paragraphs: [
-        'Fonts: the site’s two typefaces are loaded from Google Fonts; your browser sends Google your IP address.',
+        'Fonts: the site’s typefaces are loaded from Google Fonts (on Arabic, Japanese, Chinese and Hindi pages also a Noto Sans typeface for that script); your browser sends Google your IP address.',
         '3D lake maps: the maps load the program library three.js from unpkg.com, a public service for program code, which receives your IP address.',
         'Pier maps: on a trip with numbered piers, the pier map loads map tiles from the servers of the OpenStreetMap Foundation (tile.openstreetmap.org), which receive your IP address.',
         'Timetable fallback: when the site’s own timetable cannot answer, which is rare, your browser asks transport.opendata.ch, the public Swiss timetable service of Opendata.ch, sending the piers, date and time of your search and your IP address.',
@@ -241,7 +246,7 @@ const PRIVACY_DE: LegalContent = {
   intro: 'Was mit Ihren Daten geschieht, wenn Sie lacusapp.ch nutzen. Kurz: kein Konto, keine Cookies, keine Analyse, keine Werbung.',
   pageTitle: 'Datenschutz — Lacus',
   description: 'Wie lacusapp.ch mit Ihren Daten umgeht: kein Konto, keine Cookies, keine Analyse oder Werbung; welche Dienste Ihr Browser kontaktiert und was auf Ihrem Gerät bleibt.',
-  updated: 'Stand: 18. Dezember 2026',
+  updated: 'Stand: 24. Dezember 2026',
   sections: [
     {
       title: 'Verantwortlich',
@@ -262,7 +267,7 @@ const PRIVACY_DE: LegalContent = {
     {
       title: 'Weitere Dienste, die die Website lädt',
       paragraphs: [
-        'Schriften: Die beiden Schriften der Website werden von Google Fonts geladen; Ihr Browser übermittelt Google dabei Ihre IP-Adresse.',
+        'Schriften: Die Schriften der Website werden von Google Fonts geladen (auf den arabischen, japanischen, chinesischen und Hindi-Seiten zusätzlich eine Noto-Sans-Schrift für diese Schrift); Ihr Browser übermittelt Google dabei Ihre IP-Adresse.',
         '3D-Seekarten: Die Karten laden die Programmbibliothek three.js von unpkg.com, einem öffentlichen Dienst für Programmcode, der Ihre IP-Adresse erhält.',
         'Stegkarten: Bei einer Fahrt mit nummerierten Stegen lädt die Stegkarte Kartenkacheln von den Servern der OpenStreetMap Foundation (tile.openstreetmap.org), die Ihre IP-Adresse erhalten.',
         'Ersatz-Fahrplan: Kann der eigene Fahrplan der Website nicht antworten, was selten ist, fragt Ihr Browser transport.opendata.ch, den öffentlichen Schweizer Fahrplandienst von Opendata.ch, und übermittelt dabei die Stege, das Datum und die Zeit Ihrer Suche sowie Ihre IP-Adresse.',
@@ -304,7 +309,7 @@ const PRIVACY_FR: LegalContent = {
   pageTitle: 'Protection des données — Lacus',
   description:
     'Comment lacusapp.ch traite vos données\u00a0: pas de compte, pas de cookies, ni mesure d’audience ni publicité\u00a0; les services que votre navigateur contacte et ce qui reste sur votre appareil.',
-  updated: 'Dernière mise à jour\u00a0: 18 décembre 2026',
+  updated: 'Dernière mise à jour\u00a0: 24 décembre 2026',
   sections: [
     {
       title: 'Responsable',
@@ -325,7 +330,7 @@ const PRIVACY_FR: LegalContent = {
     {
       title: 'Autres services chargés par le site',
       paragraphs: [
-        'Polices\u00a0: les deux polices du site sont chargées depuis Google Fonts\u00a0; votre navigateur transmet alors votre adresse IP à Google.',
+        'Polices\u00a0: les polices du site sont chargées depuis Google Fonts (sur les pages en arabe, japonais, chinois et hindi, également une police Noto Sans pour cette écriture)\u00a0; votre navigateur transmet alors votre adresse IP à Google.',
         'Cartes 3D des lacs\u00a0: les cartes chargent la bibliothèque logicielle three.js depuis unpkg.com, un service public de code informatique, qui reçoit votre adresse IP.',
         'Cartes des débarcadères\u00a0: lors d’un trajet avec des débarcadères numérotés, la carte charge des tuiles depuis les serveurs de l’OpenStreetMap Foundation (tile.openstreetmap.org), qui reçoivent votre adresse IP.',
         'Horaire de secours\u00a0: lorsque l’horaire propre au site ne peut pas répondre, ce qui est rare, votre navigateur interroge transport.opendata.ch, le service public d’horaires suisses d’Opendata.ch, en transmettant les débarcadères, la date et l’heure de votre recherche ainsi que votre adresse IP.',
@@ -369,7 +374,7 @@ const PRIVACY_IT: LegalContent = {
   pageTitle: 'Protezione dei dati — Lacus',
   description:
     'Come lacusapp.ch tratta i tuoi dati: nessun account, nessun cookie, nessuna analisi né pubblicità; quali servizi contatta il tuo browser e che cosa resta sul tuo dispositivo.',
-  updated: 'Ultimo aggiornamento: 18 dicembre 2026',
+  updated: 'Ultimo aggiornamento: 24 dicembre 2026',
   sections: [
     {
       title: 'Responsabile',
@@ -390,7 +395,7 @@ const PRIVACY_IT: LegalContent = {
     {
       title: 'Altri servizi caricati dal sito',
       paragraphs: [
-        'Caratteri: i due caratteri del sito sono caricati da Google Fonts; il tuo browser trasmette così a Google il tuo indirizzo IP.',
+        'Caratteri: i caratteri del sito sono caricati da Google Fonts (nelle pagine in arabo, giapponese, cinese e hindi anche un carattere Noto Sans per quella scrittura); il tuo browser trasmette così a Google il tuo indirizzo IP.',
         'Carte 3D dei laghi: le carte caricano la libreria di programmi three.js da unpkg.com, un servizio pubblico per codice informatico, che riceve il tuo indirizzo IP.',
         'Carte degli approdi: in una corsa con approdi numerati, la carta carica i riquadri della mappa (tile) dai server della OpenStreetMap Foundation (tile.openstreetmap.org), che ricevono il tuo indirizzo IP.',
         'Orario di riserva: quando l’orario del sito non può rispondere, cosa rara, il tuo browser interroga transport.opendata.ch, il servizio pubblico di orari svizzeri di Opendata.ch, trasmettendo gli approdi, la data e l’ora della tua ricerca e il tuo indirizzo IP.',
@@ -427,8 +432,17 @@ const PRIVACY_IT: LegalContent = {
   ],
 };
 
-export const LEGAL: Record<UiLang, LegalContent> = { en: LEGAL_EN, de: LEGAL_DE, fr: LEGAL_FR, it: LEGAL_IT };
-export const PRIVACY: Record<UiLang, LegalContent> = { en: PRIVACY_EN, de: PRIVACY_DE, fr: PRIVACY_FR, it: PRIVACY_IT };
+export const LEGAL: Record<UiLang, LegalContent> = { en: LEGAL_EN, de: LEGAL_DE, fr: LEGAL_FR, it: LEGAL_IT, ar: AR.legal, ja: JA.legal, zh: ZH.legal, hi: HI.legal };
+export const PRIVACY: Record<UiLang, LegalContent> = {
+  en: PRIVACY_EN,
+  de: PRIVACY_DE,
+  fr: PRIVACY_FR,
+  it: PRIVACY_IT,
+  ar: AR.privacy,
+  ja: JA.privacy,
+  zh: ZH.privacy,
+  hi: HI.privacy,
+};
 
 /** The FDPIC's own site (it opens in the visitor's language). */
 export const FDPIC_URL = 'https://www.edoeb.admin.ch/';

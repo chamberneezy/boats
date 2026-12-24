@@ -1,0 +1,52 @@
+// Hindi: the guide pages' words and the lake names (2026-12-24). The rest of the site's Hindi is
+// in hi.site.ts and hi.pages.ts. Drafts for the owner's review.
+import type { Strings } from '../i18n.ts';
+
+export const lakeNames: Record<string, string> = {
+  'lake-lucerne': 'ल्यूसर्न झील',
+  'lake-geneva': 'जिनेवा झील',
+  'lake-zurich': 'ज़्यूरिख़ झील',
+  'lake-zug': 'ज़ुग झील',
+  'lake-thun': 'थून झील',
+  'lake-brienz': 'ब्रिएंज़ झील',
+  'lake-neuchatel': 'नोशातेल झील',
+  'lake-biel': 'बील झील',
+  'lake-murten': 'मुर्टेन झील',
+  'lake-constance': 'कॉन्स्टेंस झील',
+  'lake-lugano': 'लुगानो झील',
+  'lake-maggiore': 'मैजोरे झील',
+};
+
+export const strings: Strings = {
+  allLakes: 'झीलों की गाइड',
+  planYourTrip: 'अपनी यात्रा की योजना बनाएँ',
+  planYourTripText: 'आपके चुने हुए दिन पर झील का हर घाट और हर नाव।',
+  searchTrips: 'यात्राएँ खोजें',
+  findYourTripOn: (lake) => `${lake} पर अपनी यात्रा खोजें`,
+  searchCardText: 'कोई भी दो घाट, समय-सारणी की कोई भी तारीख़, और वह नाव जो यह यात्रा करती है।',
+  photo: 'फ़ोटो',
+  alsoIn: 'इन भाषाओं में भी',
+  colon: ':',
+  faqHeading: 'अक्सर पूछे जाने वाले सवाल',
+  tableFrom: 'से',
+  tableTo: 'तक',
+  perDayPrefix: 'प्रतिदिन नावें,',
+  about: 'लगभग ',
+  trip: 'यात्रा',
+  time: 'समय',
+  boatsADay: 'प्रतिदिन नावें, ',
+  fastest: 'सबसे तेज़',
+  lakesTitle: 'नाव से स्विस झीलें: झीलों की गाइड — Lacus',
+  lakesDescription: 'स्विट्ज़रलैंड की बारह झीलों पर नाव यात्राएँ: हर झील की नावों, घाटों, समय-सारणी, पास और विशेष क्रूज़ की गाइड, और हर यात्रा की खोज।',
+  lakesHeading: 'नाव से स्विस झीलें',
+  lakesIntro: 'नावें कहाँ जाती हैं, यात्रा में कितना समय लगता है, वे कब चलती हैं और कौन-से पास मान्य हैं, झील-दर-झील। फिर एक ही खोज में अपनी यात्रा खोजें।',
+  statLakes: 'झीलें',
+  statPiers: 'घाट',
+  statSearch: 'सबके लिए एक खोज',
+  readGuide: 'गाइड पढ़ें →',
+  readGuideIn: (lake) => `${lake}: गाइड पढ़ें`,
+  guideInFallback: 'अंग्रेज़ी में गाइड →',
+  guideSoon: 'गाइड जल्द आ रही है',
+  piersOn: (lake) => `${lake} के घाट`,
+  piersOnText: 'हर घाट के पेज पर दिखता है कि वहाँ से नावें कहाँ जाती हैं और उस दिन की हर नाव।',
+};

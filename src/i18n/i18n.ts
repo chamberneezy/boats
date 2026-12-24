@@ -10,25 +10,52 @@
 // gsw = Swiss German (owner, 2026-12-13: for local readers, written in Lucerne dialect). Google's
 // hreflang takes two-letter codes only, so gsw pages are listed in the sitemap but not linked as
 // language versions (scripts/prerender.mjs); their addresses use Standard German words.
-export const LANGS = ['en', 'de', 'fr', 'it', 'gsw'] as const;
+import * as AR from './lang/ar.guide.ts';
+import * as HI from './lang/hi.guide.ts';
+import * as JA from './lang/ja.guide.ts';
+import * as ZH from './lang/zh.guide.ts';
+
+export const LANGS = ['en', 'de', 'fr', 'it', 'gsw', 'ar', 'ja', 'zh', 'hi'] as const;
 export type Lang = (typeof LANGS)[number];
 
 export const isLang = (value: string | undefined): value is Lang => LANGS.includes(value as Lang);
 
 /** Each language in its own name, for the links between versions. */
-export const LANG_NAMES: Record<Lang, string> = { en: 'English', de: 'Deutsch', fr: 'Français', it: 'Italiano', gsw: 'Schwiizerdütsch' };
+export const LANG_NAMES: Record<Lang, string> = {
+  en: 'English',
+  de: 'Deutsch',
+  fr: 'Français',
+  it: 'Italiano',
+  gsw: 'Schwiizerdütsch',
+  ar: 'العربية',
+  ja: '日本語',
+  zh: '中文',
+  hi: 'हिन्दी',
+};
+
+/** Arabic reads right to left; the page's `dir` follows (useDocumentLang, the pre-render). */
+export const RTL_LANGS: readonly Lang[] = ['ar'];
+export const dirOf = (lang: Lang): 'rtl' | 'ltr' => (RTL_LANGS.includes(lang) ? 'rtl' : 'ltr');
+
+/** The <html lang> / hreflang code: Chinese is Simplified Chinese (zh-Hans); the rest their own. */
+export const htmlLangOf = (lang: Lang) => (lang === 'zh' ? 'zh-Hans' : lang);
 
 /** Where a page not yet written in a language links instead: Swiss German readers to Standard German. */
-export const FALLBACK_LANG: Record<Lang, Lang> = { en: 'en', de: 'en', fr: 'en', it: 'en', gsw: 'de' };
+export const FALLBACK_LANG: Record<Lang, Lang> = { en: 'en', de: 'en', fr: 'en', it: 'en', gsw: 'de', ar: 'en', ja: 'en', zh: 'en', hi: 'en' };
 
 // ---- Addresses ---------------------------------------------------------------------------------
 
 /** The word for "lakes" (the overview) and for one lake (a guide) in each language's addresses. */
-const LAKES_WORD: Record<Lang, string> = { en: 'lakes', de: 'seen', fr: 'lacs', it: 'laghi', gsw: 'seen' };
-const LAKE_WORD: Record<Lang, string> = { en: 'lakes', de: 'see', fr: 'lac', it: 'lago', gsw: 'see' };
+// Arabic, Japanese, Chinese and Hindi (2026-12-24) use the English words and slugs after their
+// prefix (/ja/lakes/lucerne, /ar/search/lucerne, /hi/pier/weggis): plain ASCII addresses.
+const LAKES_WORD: Record<Lang, string> = { en: 'lakes', de: 'seen', fr: 'lacs', it: 'laghi', gsw: 'seen', ar: 'lakes', ja: 'lakes', zh: 'lakes', hi: 'lakes' };
+const LAKE_WORD: Record<Lang, string> = { en: 'lakes', de: 'see', fr: 'lac', it: 'lago', gsw: 'see', ar: 'lakes', ja: 'lakes', zh: 'lakes', hi: 'lakes' };
+
+const NEW_LANGS = { ar: AR, ja: JA, zh: ZH, hi: HI } as const;
+type NewLang = keyof typeof NEW_LANGS;
 
 /** Each lake's name in each language: as riders search for it. */
-export const LAKE_NAMES: Record<string, Record<Lang, string>> = {
+const BASE_LAKE_NAMES: Record<string, Record<Exclude<Lang, NewLang>, string>> = {
   'lake-lucerne': { en: 'Lake Lucerne', de: 'Vierwaldstättersee', fr: 'Lac des Quatre-Cantons', it: 'Lago dei Quattro Cantoni', gsw: 'Vierwaldstättersee' },
   'lake-geneva': { en: 'Lake Geneva', de: 'Genfersee', fr: 'Lac Léman', it: 'Lago Lemano', gsw: 'Genfersee' },
   'lake-zurich': { en: 'Lake Zurich', de: 'Zürichsee', fr: 'Lac de Zurich', it: 'Lago di Zurigo', gsw: 'Zürisee' },
@@ -44,7 +71,7 @@ export const LAKE_NAMES: Record<string, Record<Lang, string>> = {
 };
 
 /** Each lake's part of a guide's address. English keeps the slugs it has always had. */
-export const LAKE_SLUGS: Record<string, Record<Lang, string>> = {
+const BASE_LAKE_SLUGS: Record<string, Record<Exclude<Lang, NewLang>, string>> = {
   'lake-lucerne': { en: 'lucerne', de: 'vierwaldstaettersee', fr: 'quatre-cantons', it: 'quattro-cantoni', gsw: 'vierwaldstaettersee' },
   'lake-geneva': { en: 'geneva', de: 'genfersee', fr: 'leman', it: 'lemano', gsw: 'genfersee' },
   'lake-zurich': { en: 'zurich', de: 'zuerichsee', fr: 'zurich', it: 'zurigo', gsw: 'zuerichsee' },
@@ -58,6 +85,20 @@ export const LAKE_SLUGS: Record<string, Record<Lang, string>> = {
   'lake-lugano': { en: 'lugano', de: 'luganersee', fr: 'lugano', it: 'lugano', gsw: 'luganersee' },
   'lake-maggiore': { en: 'maggiore', de: 'lago-maggiore', fr: 'majeur', it: 'maggiore', gsw: 'lago-maggiore' },
 };
+
+/** Each lake's name in each language: as riders search for it. */
+export const LAKE_NAMES: Record<string, Record<Lang, string>> = Object.fromEntries(
+  Object.entries(BASE_LAKE_NAMES).map(([id, names]) => [
+    id,
+    { ...names, ...Object.fromEntries(Object.entries(NEW_LANGS).map(([lang, m]) => [lang, m.lakeNames[id] ?? names.en])) } as Record<Lang, string>,
+  ]),
+);
+
+/** Each lake's part of a guide's address. English keeps the slugs it has always had; the new
+ *  languages use the English slug. */
+export const LAKE_SLUGS: Record<string, Record<Lang, string>> = Object.fromEntries(
+  Object.entries(BASE_LAKE_SLUGS).map(([id, slugs]) => [id, { ...slugs, ar: slugs.en, ja: slugs.en, zh: slugs.en, hi: slugs.en }]),
+);
 
 const prefix = (lang: Lang) => (lang === 'en' ? '' : `/${lang}`);
 
@@ -81,13 +122,39 @@ export const lakeNameIn = (lakeId: string, lang: Lang) => LAKE_NAMES[lakeId]?.[l
 // Search, trips, Timetables, Help, About, the legal notice, privacy and the pier and route pages exist in English, German, French and Italian. Swiss
 // German has guides only; a Swiss German reader's links lead to the Standard German pages.
 
-export const UI_LANGS = ['en', 'de', 'fr', 'it'] as const;
+export const UI_LANGS = ['en', 'de', 'fr', 'it', 'ar', 'ja', 'zh', 'hi'] as const;
 export type UiLang = (typeof UI_LANGS)[number];
+/** The comma between two parts of a phrase: Arabic, Japanese and Chinese have their own. */
+export const commaIn = (lang: UiLang) => ({ ar: '، ', ja: '、', zh: '，' } as Partial<Record<UiLang, string>>)[lang] ?? ', ';
+
+/** A trip's length, "1 h 5 min" / "40 min" (English, German, French and Italian all write it so);
+ *  Japanese, Chinese, Arabic and Hindi in their own units (2026-12-24). */
+export function minutesIn(minutes: number, lang: UiLang = 'en'): string {
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  const units: Partial<Record<UiLang, [(h: number) => string, (m: number) => string, string]>> = {
+    ja: [(n) => `${n}時間`, (n) => `${n}分`, ''],
+    zh: [(n) => `${n}小时`, (n) => `${n}分钟`, ''],
+    ar: [(n) => `${n} س`, (n) => `${n} د`, ' '],
+    hi: [(n) => `${n} ${n === 1 ? 'घंटा' : 'घंटे'}`, (n) => `${n} मिनट`, ' '],
+  };
+  const [hours, mins, gap] = units[lang] ?? [(n: number) => `${n} h`, (n: number) => `${n} min`, ' '];
+  if (h === 0) return mins(m);
+  return m ? `${hours(h)}${gap}${mins(m)}` : hours(h);
+}
+
+/** The language a published data text (notice, water taxi, cruise) carries for a page; English has
+ *  none (the text itself), Swiss German reads the German (since 2026-12-24 all seven others exist). */
+export const dataLangOf = (lang: Lang): Exclude<UiLang, 'en'> | null => {
+  const ui = lang === 'gsw' ? 'de' : lang;
+  return ui === 'en' ? null : ui;
+};
+
 /** The language of the site's own words on a page in `lang`: Swiss German pages use Standard German. */
 export const uiLangOf = (lang: Lang): UiLang => (lang === 'gsw' ? 'de' : lang);
 
 /** Each page's word in the address, per language. English keeps the addresses it has always had. */
-const PAGE_WORDS = {
+const BASE_PAGE_WORDS = {
   search: { en: 'search', de: 'suche', fr: 'recherche', it: 'ricerca' },
   trip: { en: 'trip', de: 'fahrt', fr: 'trajet', it: 'corsa' },
   schedules: { en: 'schedules', de: 'fahrplaene', fr: 'horaires', it: 'orari' },
@@ -99,8 +166,12 @@ const PAGE_WORDS = {
   // A pier's page and a route's page (src/places.ts): /pier/weggis, /de/schiff/luzern-nach-weggis.
   pier: { en: 'pier', de: 'steg', fr: 'debarcadere', it: 'approdo' },
   boat: { en: 'boat', de: 'schiff', fr: 'bateau', it: 'battello' },
-} satisfies Record<string, Record<UiLang, string>>;
-export type PageKind = keyof typeof PAGE_WORDS;
+} satisfies Record<string, Record<Exclude<UiLang, NewLang>, string>>;
+export type PageKind = keyof typeof BASE_PAGE_WORDS;
+/** The new languages (2026-12-24) use the English words after their prefix: /ja/search, /ar/help. */
+const PAGE_WORDS = Object.fromEntries(
+  Object.entries(BASE_PAGE_WORDS).map(([page, words]) => [page, { ...words, ar: words.en, ja: words.en, zh: words.en, hi: words.en }]),
+) as Record<PageKind, Record<UiLang, string>>;
 
 /** A page's address in a language: /schedules, /de/fahrplaene, /fr/horaires ... */
 export const pagePathIn = (page: PageKind, lang: UiLang) => `${prefix(lang)}/${PAGE_WORDS[page][lang]}`;
@@ -120,7 +191,8 @@ export const lakePageRouteIn = (page: 'search' | 'trip', lang: UiLang) => `${pag
 export const lakeInSentence = (lake: string, lang: Lang) => (lang === 'fr' || lang === 'it' ? lake.replace(/^(Lac|Lago)\b/, (word) => word.toLowerCase()) : lake);
 
 /** Dates and numbers are written the way each language's Swiss readers write them. */
-export const LOCALES: Record<UiLang, string> = { en: 'en-GB', de: 'de-CH', fr: 'fr-CH', it: 'it-CH' };
+// Arabic keeps Western digits, as the timetable's times (owner's site style), hence -u-nu-latn.
+export const LOCALES: Record<UiLang, string> = { en: 'en-GB', de: 'de-CH', fr: 'fr-CH', it: 'it-CH', ar: 'ar-u-nu-latn', ja: 'ja-JP', zh: 'zh-CN', hi: 'hi-IN' };
 
 // ---- Words on the pages ------------------------------------------------------------------------
 
@@ -317,6 +389,6 @@ const GSW: Strings = {
   piersOnText: 'Uf de Siite vo jedem Steg gsehsch, wo siini Schiff hifahred, und jedes Schiff vom Tag.',
 };
 
-const STRINGS: Record<Lang, Strings> = { en: EN, de: DE, fr: FR, it: IT, gsw: GSW };
+const STRINGS: Record<Lang, Strings> = { en: EN, de: DE, fr: FR, it: IT, gsw: GSW, ar: AR.strings, ja: JA.strings, zh: ZH.strings, hi: HI.strings };
 
 export const stringsFor = (lang: Lang): Strings => STRINGS[lang];

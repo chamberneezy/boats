@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { Back, Notice, OpenExternal } from '../icons/lacus';
+import { minutesIn } from '../i18n/i18n';
 import { useUi } from '../i18n/useUi';
 import { hasMultiplePiers, pierLabel } from '../piers';
 import { shopTicketUrl } from '../shopLink';
@@ -35,23 +36,16 @@ function pierPlatform(section: Section): string | null {
   return hasMultiplePiers(section.departure.station) ? section.departure.platform : null;
 }
 
-// "2 h 5 min" / "18 min"
-function formatWait(minutes: number): string {
-  if (minutes < 60) return `${minutes} min`;
-  const hours = Math.floor(minutes / 60);
-  return minutes % 60 === 0 ? `${hours} h` : `${hours} h ${minutes % 60} min`;
-}
-
 // Between two boats: where riders change and how long they wait there.
 function ChangeNote({ arriving, next }: { arriving: Section; next: Section }) {
-  const { t } = useUi();
+  const { lang, t } = useUi();
   const arrival = arriving.arrival.arrivalTimestamp;
   const departure = next.departure.departureTimestamp;
   const wait = arrival !== null && departure !== null ? Math.round((departure - arrival) / 60) : null;
   return (
     <div className="mt-5 rounded-[10px] bg-surface-sunken px-3.5 py-2.5 font-body text-xs text-deep-lake md:text-sm">
       {t.changeAt} <span className="font-display font-medium">{pierLabel(arriving.arrival.station)}</span>
-      {wait !== null && <> · {t.wait(formatWait(wait))}</>}
+      {wait !== null && <> · {t.wait(minutesIn(wait, lang))}</>}
     </div>
   );
 }
@@ -59,7 +53,7 @@ function ChangeNote({ arriving, next }: { arriving: Section; next: Section }) {
 function StopList({ section }: { section: Section }) {
   const stops = section.journey?.passList?.length ? section.journey.passList : [section.departure, section.arrival];
   return (
-    <ol className="m-0 list-none p-0 pl-[22px]">
+    <ol className="m-0 list-none p-0 ps-[22px]">
       {stops.map((stop, idx) => {
         const isEndpoint = idx === 0 || idx === stops.length - 1;
         return (
@@ -67,11 +61,11 @@ function StopList({ section }: { section: Section }) {
             {/* One segment per gap, dot-to-dot, anchored to this li's own box edges - so it
                 can't run past the last stop's dot regardless of that stop's text height. */}
             {idx < stops.length - 1 && (
-              <span aria-hidden="true" className="absolute -left-[17px] top-1.5 -bottom-1.5 w-px bg-hairline" />
+              <span aria-hidden="true" className="absolute -start-[17px] top-1.5 -bottom-1.5 w-px bg-hairline" />
             )}
             <span
               aria-hidden="true"
-              className={`absolute -left-[22px] top-[3px] box-border md:top-1 h-2.5 w-2.5 rounded-full border-2 ${
+              className={`absolute -start-[22px] top-[3px] box-border md:top-1 h-2.5 w-2.5 rounded-full border-2 ${
                 isEndpoint ? 'border-alpine-sky bg-alpine-sky' : 'border-stone-grey bg-surface-card'
               }`}
             />
@@ -123,7 +117,7 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
         <div className={`flex items-start justify-between gap-3 ${entry.disruptionReason ? 'mb-1.5 md:mb-2' : 'mb-3 md:mb-4'}`}>
           <div className="flex min-w-0 flex-wrap items-center gap-x-2 font-display text-base font-medium text-deep-lake md:text-2xl">
             <span>{pierLabel(first.departure.station)}</span>
-            <Back className="h-4 w-4 flex-shrink-0 -scale-x-100 text-stone-grey" aria-hidden="true" />
+            <Back className="h-4 w-4 flex-shrink-0 -scale-x-100 text-stone-grey rtl:scale-x-100" aria-hidden="true" />
             <span>{pierLabel(last.arrival.station)}</span>
           </div>
           {/* Same height as the title's first line, so the dot is centred on the title text. */}

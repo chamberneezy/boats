@@ -1,0 +1,52 @@
+// Arabic: the guide pages' words and the lake names (2026-12-24). The rest of the site's Arabic is
+// in ar.site.ts and ar.pages.ts. Drafts for the owner's review.
+import type { Strings } from '../i18n.ts';
+
+export const lakeNames: Record<string, string> = {
+  'lake-lucerne': 'بحيرة لوسيرن',
+  'lake-geneva': 'بحيرة جنيف',
+  'lake-zurich': 'بحيرة زيورخ',
+  'lake-zug': 'بحيرة تسوغ',
+  'lake-thun': 'بحيرة تون',
+  'lake-brienz': 'بحيرة برينز',
+  'lake-neuchatel': 'بحيرة نوشاتيل',
+  'lake-biel': 'بحيرة بيل',
+  'lake-murten': 'بحيرة مورتن',
+  'lake-constance': 'بحيرة كونستانس',
+  'lake-lugano': 'بحيرة لوغانو',
+  'lake-maggiore': 'بحيرة ماجوري',
+};
+
+export const strings: Strings = {
+  allLakes: 'أدلة البحيرات',
+  planYourTrip: 'خطّط لرحلتك',
+  planYourTripText: 'كل مرسى وكل قارب على البحيرة، في اليوم الذي تختاره.',
+  searchTrips: 'ابحث عن رحلات',
+  findYourTripOn: (lake) => `ابحث عن رحلتك على ${lake}`,
+  searchCardText: 'أي مرسيين، وأي تاريخ في جدول المواعيد، مع القارب الذي يقوم بالرحلة.',
+  photo: 'صورة',
+  alsoIn: 'متوفر أيضًا باللغات',
+  colon: ':',
+  faqHeading: 'الأسئلة الشائعة',
+  tableFrom: 'من',
+  tableTo: 'إلى',
+  perDayPrefix: 'القوارب يوميًا،',
+  about: 'حوالي ',
+  trip: 'الرحلة',
+  time: 'المدة',
+  boatsADay: 'القوارب يوميًا، ',
+  fastest: 'الأسرع',
+  lakesTitle: 'البحيرات السويسرية بالقارب: أدلة البحيرات — Lacus',
+  lakesDescription: 'رحلات القوارب على البحيرات السويسرية الاثنتي عشرة: أدلة لقوارب كل بحيرة ومراسيها وجداول مواعيدها وبطاقاتها ورحلاتها الخاصة، وبحث عن كل رحلة.',
+  lakesHeading: 'البحيرات السويسرية بالقارب',
+  lakesIntro: 'إلى أين تذهب القوارب، وكم تستغرق الرحلات، ومتى تعمل، وأي البطاقات صالحة، بحيرةً بحيرة. ثم ابحث عن رحلتك في بحث واحد.',
+  statLakes: 'بحيرة',
+  statPiers: 'مرسى',
+  statSearch: 'بحث للجميع',
+  readGuide: 'اقرأ الدليل ←',
+  readGuideIn: (lake) => `${lake}: اقرأ الدليل`,
+  guideInFallback: 'الدليل بالإنجليزية ←',
+  guideSoon: 'الدليل قريبًا',
+  piersOn: (lake) => `مراسي ${lake}`,
+  piersOnText: 'تعرض صفحة كل مرسى إلى أين تذهب قواربه وكل قوارب اليوم.',
+};

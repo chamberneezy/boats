@@ -46,6 +46,42 @@
             "La crociera breve sul lago circola solo tra Bürkliplatz e Kilchberg. La crociera lunga sul lago è un giro con partenza e arrivo a Bürkliplatz, via Horgen o Meilen; Lacus mostra solo l'andata, perché l'orario ufficiale non contiene il ritorno.",
             "A causa delle rampe ripide, la ZSG sconsiglia di salire sui suoi battelli con sedie a rotelle o passeggini."
           ]
+        },
+        "ar": {
+          "title": "انخفاض المياه: جدول مواعيد مخفّض",
+          "details": [
+            "منذ 19 أكتوبر 2026، تُسيّر ZSG جدول مواعيد خاصًا بانخفاض منسوب المياه في بحيرة زيورخ. ولم يُعلَن عن موعد لانتهائه.",
+            "لا تتوقف القوارب في Küsnacht وErlenbach. ويتوقف قارب Thalwil بدلًا من ذلك في Küsnacht Goldbach.",
+            "لا تسير الرحلة القصيرة على البحيرة إلا بين Bürkliplatz وKilchberg. أما الرحلة الطويلة على البحيرة فهي رحلة ذهاب وعودة من Bürkliplatz عبر Horgen أو Meilen؛ ويعرض Lacus رحلة الذهاب فقط، لأن جدول المواعيد الرسمي لا يتضمن رحلة العودة.",
+            "بسبب المنحدرات الشديدة، تنصح ZSG بعدم اصطحاب الكراسي المتحركة أو عربات الأطفال على قواربها."
+          ]
+        },
+        "ja": {
+          "title": "渇水：時刻表を縮小して運航",
+          "details": [
+            "2026年10月19日から、ZSGはチューリッヒ湖で渇水時の時刻表により運航しています。終了日は発表されていません。",
+            "KüsnachtとErlenbachには寄港しません。Thalwil行きの船は、代わりにKüsnacht Goldbachに寄港します。",
+            "湖の短距離周遊クルーズは、BürkliplatzとKilchbergの間のみの運航です。長距離周遊クルーズはBürkliplatzからHorgenまたはMeilenを経由する往復ですが、公式時刻表に復路が含まれていないため、Lacusでは往路のみを表示しています。",
+            "乗降用の傾斜路が急なため、ZSGは車いすやベビーカーでの乗船をお勧めしていません。"
+          ]
+        },
+        "zh": {
+          "title": "低水位：时刻表缩减",
+          "details": [
+            "自2026年10月19日起，ZSG 在苏黎世湖实行低水位时刻表，尚未公布结束日期。",
+            "Küsnacht 和 Erlenbach 不停靠。往返 Thalwil 的船改停 Küsnacht Goldbach。",
+            "短途环湖游只在 Bürkliplatz 和 Kilchberg 之间运行。长途环湖游是从 Bürkliplatz 出发、经 Horgen 或 Meilen 的往返游；Lacus 只显示去程，因为官方时刻表中没有回程。",
+            "由于坡道陡峭，ZSG 建议不要携带轮椅或婴儿车乘船。"
+          ]
+        },
+        "hi": {
+          "title": "कम पानी: घटाई गई समय-सारणी",
+          "details": [
+            "19 अक्टूबर 2026 से ZSG ज़्यूरिख़ झील पर कम पानी वाली समय-सारणी चला रही है। इसके ख़त्म होने की कोई तारीख़ घोषित नहीं हुई है।",
+            "Küsnacht और Erlenbach पर नावें नहीं रुकतीं। Thalwil वाली नाव इनकी जगह Küsnacht Goldbach पर रुकती है।",
+            "छोटा झील क्रूज़ सिर्फ़ Bürkliplatz और Kilchberg के बीच चलता है। लंबा झील क्रूज़ Bürkliplatz से Horgen या Meilen होकर जाने-लौटने वाली राउंड ट्रिप है; Lacus सिर्फ़ जाने का हिस्सा दिखाता है, क्योंकि आधिकारिक समय-सारणी में वापसी का हिस्सा नहीं है।",
+            "खड़े रैंप की वजह से ZSG सलाह देती है कि उसकी नावों पर व्हीलचेयर या बच्चों की गाड़ी न लाएँ।"
+          ]
         }
       }
     },
@@ -89,6 +125,38 @@
             "I battelli circolano con un'unità più piccola, quindi i posti sono limitati e la BLS non può garantire l'imbarco.",
             "A Ringgenberg e Oberried si sale a bordo solo tramite scale, quindi non in sedia a rotelle. A Iseltwald e Bönigen l'accesso a bordo è molto ripido."
           ]
+        },
+        "ar": {
+          "title": "انخفاض المياه: لا توقف في Niederried",
+          "details": [
+            "بسبب انخفاض منسوب المياه، لا تستطيع BLS خدمة مرسى Niederried. ولم يُعلَن عن موعد لانتهاء ذلك، ويعرض Lacus القوارب من دون التوقف في Niederried.",
+            "تسير القوارب بسفينة أصغر، لذا فالأماكن محدودة ولا تستطيع BLS ضمان الصعود.",
+            "في Ringgenberg وOberried لا يمكن الصعود إلا عبر الدرج، وبالتالي لا يمكن الصعود بكرسي متحرك. والصعود في Iseltwald وBönigen شديد الانحدار."
+          ]
+        },
+        "ja": {
+          "title": "渇水：Niederriedは寄港なし",
+          "details": [
+            "渇水のため、BLSはNiederriedの船着き場に寄港できません。終了日は発表されておらず、LacusではNiederriedに寄港しない形で船を表示しています。",
+            "小型の船で運航するため座席に限りがあり、BLSは乗船を保証できません。",
+            "RinggenbergとOberriedでは階段でしか乗船できないため、車いすでは乗船できません。IseltwaldとBönigenでの乗船は傾斜がとても急です。"
+          ]
+        },
+        "zh": {
+          "title": "低水位：Niederried 不停靠",
+          "details": [
+            "由于水位低，BLS 无法停靠 Niederried 的码头。尚未公布结束日期，Lacus 显示的船不含 Niederried 这一站。",
+            "这些班次改用较小的船，空间有限，BLS 无法保证每位乘客都能登船。",
+            "在 Ringgenberg 和 Oberried 只能经台阶登船，因此轮椅无法登船。在 Iseltwald 和 Bönigen 登船坡度很陡。"
+          ]
+        },
+        "hi": {
+          "title": "कम पानी: Niederried पर नाव नहीं रुकती",
+          "details": [
+            "कम पानी की वजह से BLS, Niederried के घाट पर नाव नहीं रोक पा रही है। इसके ख़त्म होने की कोई तारीख़ घोषित नहीं हुई है, और Lacus नावों को Niederried के ठहराव के बिना दिखाता है।",
+            "इन यात्राओं पर एक छोटी नाव चलती है, इसलिए जगह सीमित है और BLS नाव पर चढ़ पाने की गारंटी नहीं दे सकती।",
+            "Ringgenberg और Oberried पर सिर्फ़ सीढ़ियों से नाव पर चढ़ा जा सकता है, इसलिए व्हीलचेयर के साथ नहीं। Iseltwald और Bönigen पर नाव पर चढ़ने का रास्ता बहुत खड़ा है।"
+          ]
         }
       }
     },
@@ -127,6 +195,34 @@
           "details": [
             "Per mancanza di personale di bordo, le Mouettes genevoises chiudono la linea M4 (Châteaubriand – Port-Noir) martedì 22 dicembre 2026. L'ultimo battello parte alle 11:00.",
             "Lacus mostra i battelli M4 solo fino alle 11:00."
+          ]
+        },
+        "ar": {
+          "title": "الخط M4: آخر قارب الساعة 11:00",
+          "details": [
+            "بسبب نقص في الطاقم، تُغلق Mouettes genevoises الخط M4 (Châteaubriand – Port-Noir) يوم الثلاثاء 22 ديسمبر 2026. ويغادر آخر قارب فيه الساعة 11:00.",
+            "يعرض Lacus قوارب الخط M4 حتى الساعة 11:00 فقط."
+          ]
+        },
+        "ja": {
+          "title": "M4線：最終便は11:00",
+          "details": [
+            "乗組員不足のため、Mouettes genevoisesは2026年12月22日（火）にM4線（Châteaubriand – Port-Noir）の運航を途中で終了します。最終便は11:00に出発します。",
+            "LacusではM4線の船を11:00までのみ表示しています。"
+          ]
+        },
+        "zh": {
+          "title": "M4 线：末班船11:00",
+          "details": [
+            "由于船员短缺，Mouettes genevoises 于2026年12月22日（星期二）停开 M4 线（Châteaubriand – Port-Noir），末班船11:00出发。",
+            "Lacus 只显示 M4 线11:00及以前的船。"
+          ]
+        },
+        "hi": {
+          "title": "लाइन M4: आख़िरी नाव 11:00 बजे",
+          "details": [
+            "कर्मचारियों की कमी की वजह से Mouettes genevoises मंगलवार 22 दिसंबर 2026 को लाइन M4 (Châteaubriand – Port-Noir) बंद कर रही है। इसकी आख़िरी नाव 11:00 बजे रवाना होती है।",
+            "Lacus, M4 की नावें सिर्फ़ 11:00 बजे तक दिखाता है।"
           ]
         }
       }
@@ -167,6 +263,34 @@
             "Dal 24 dicembre 2026 al 3 gennaio 2027 le Mouettes genevoises circolano ogni giorno secondo l'orario del fine settimana, su tutte e quattro le linee (da M1 a M4).",
             "I battelli circolano all'incirca dalle 10:00 alle 18:00, senza corse al mattino presto né la sera. Lacus mostra già questo orario."
           ]
+        },
+        "ar": {
+          "title": "Mouettes: جدول نهاية الأسبوع",
+          "details": [
+            "من 24 ديسمبر 2026 إلى 3 يناير 2027، تُسيّر Mouettes genevoises جدول مواعيد نهاية الأسبوع كل يوم، على خطوطها الأربعة كلها (من M1 إلى M4).",
+            "تسير القوارب من الساعة 10:00 تقريبًا إلى 18:00، من دون قوارب في الصباح الباكر أو في المساء. ويعرض Lacus هذا الجدول بالفعل."
+          ]
+        },
+        "ja": {
+          "title": "Mouettes：週末ダイヤで運航",
+          "details": [
+            "2026年12月24日から2027年1月3日まで、Mouettes genevoisesは全4路線（M1〜M4）で毎日週末の時刻表により運航します。",
+            "船はおよそ10:00から18:00まで運航し、早朝便と夜の便はありません。Lacusではすでにこの時刻表を表示しています。"
+          ]
+        },
+        "zh": {
+          "title": "Mouettes：周末时刻表",
+          "details": [
+            "2026年12月24日至2027年1月3日，Mouettes genevoises 每天在全部四条线路（M1 至 M4）上执行周末时刻表。",
+            "船约从10:00运行到18:00，没有清晨和晚间的船。Lacus 已显示这一时刻表。"
+          ]
+        },
+        "hi": {
+          "title": "Mouettes: सप्ताहांत की समय-सारणी",
+          "details": [
+            "24 दिसंबर 2026 से 3 जनवरी 2027 तक Mouettes genevoises हर दिन, चारों लाइनों (M1 से M4) पर, अपनी सप्ताहांत वाली समय-सारणी चला रही है।",
+            "नावें लगभग 10:00 से 18:00 बजे तक चलती हैं, सुबह जल्दी या शाम को कोई नाव नहीं है। Lacus यही समय-सारणी पहले से दिखा रहा है।"
+          ]
         }
       }
     },
@@ -205,6 +329,34 @@
           "details": [
             "A causa di un guasto tecnico del traghetto tra Friedrichshafen e Romanshorn, la BSB effettua fino a nuovo avviso la traversata oraria con i battelli passeggeri MS Lindau e MS Säntis. Gli orari restano quelli indicati da Lacus.",
             "Su questi battelli non si possono trasportare automobili, le biciclette sì. A Friedrichshafen i battelli partono dal posto 2 del porto. La BSB chiede ai passeggeri di informarsi al porto su battello e posto prima della partenza."
+          ]
+        },
+        "ar": {
+          "title": "عبّارة Romanshorn: قوارب ركاب فقط",
+          "details": [
+            "بسبب عطل تقني في العبّارة بين Friedrichshafen وRomanshorn، تُسيّر BSB الرحلة كل ساعة بقاربي الركاب MS Lindau وMS Säntis حتى إشعار آخر. وتبقى المواعيد كما يعرضها Lacus.",
+            "لا يمكن نقل السيارات على هذين القاربين، أما الدراجات فيمكن نقلها. وفي فريدريشسهافن تغادر القوارب من الرصيف 2 في الميناء. وتطلب BSB من الركاب التحقق من القارب والرصيف في الميناء قبل المغادرة."
+          ]
+        },
+        "ja": {
+          "title": "Romanshornフェリー：旅客船のみ",
+          "details": [
+            "フリードリヒスハーフェンとロマンスホルンを結ぶフェリーに技術的な故障が発生したため、BSBは当面のあいだ、毎時の便を旅客船MS LindauとMS Säntisで運航します。時刻はLacusの表示どおりです。",
+            "これらの船には車は載せられませんが、自転車は載せられます。フリードリヒスハーフェンでは、船は港の2番乗り場から出発します。BSBは、出発前に港で船と乗り場を確認するよう乗客にお願いしています。"
+          ]
+        },
+        "zh": {
+          "title": "Romanshorn 渡轮：仅客船运营",
+          "details": [
+            "由于 Friedrichshafen 与 Romanshorn 之间的渡轮出现技术故障，BSB 在另行通知前改用客船 MS Lindau 和 MS Säntis 执行每小时一班的班次。时刻不变，与 Lacus 显示的相同。",
+            "这些船不能载运汽车，但可以携带自行车。在 Friedrichshafen，船从港口的2号泊位出发。BSB 请乘客在开船前于港口确认船只和泊位。"
+          ]
+        },
+        "hi": {
+          "title": "Romanshorn फ़ेरी: सिर्फ़ यात्री नावें",
+          "details": [
+            "Friedrichshafen और Romanshorn के बीच की फ़ेरी में तकनीकी ख़राबी है, इसलिए BSB अगली सूचना तक हर घंटे की यह यात्रा यात्री नावों MS Lindau और MS Säntis से चला रही है। समय वही रहते हैं जो Lacus दिखाता है।",
+            "इन नावों पर कारें नहीं ले जाई जा सकतीं; साइकिलें ले जाई जा सकती हैं। Friedrichshafen में नावें बंदरगाह के घाट 2 से रवाना होती हैं। BSB यात्रियों से कहती है कि रवाना होने से पहले बंदरगाह पर नाव और घाट ज़रूर जाँच लें।"
           ]
         }
       }

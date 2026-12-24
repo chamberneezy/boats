@@ -30,6 +30,22 @@
         "it": {
           "area": "Ovunque sul lago, dalla sua base a Brunnen",
           "hours": "Corse a qualsiasi ora, anche di notte; prenotazioni per telefono 09:00–18:00"
+        },
+        "ar": {
+          "area": "في أي مكان على البحيرة، انطلاقًا من مقرّه في Brunnen",
+          "hours": "رحلات في أي وقت، ليلًا أيضًا؛ الحجز بالهاتف 09:00–18:00"
+        },
+        "ja": {
+          "area": "ブルンネン（Brunnen）を拠点に、湖のどこへでも",
+          "hours": "24時間いつでも運航、夜間も可。電話予約は09:00–18:00"
+        },
+        "zh": {
+          "area": "湖上任意地点，基地位于 Brunnen",
+          "hours": "随时出行，夜间亦可；电话预订时间09:00–18:00"
+        },
+        "hi": {
+          "area": "पूरी झील पर कहीं भी, ब्रुनेन में अपने ठिकाने से",
+          "hours": "किसी भी समय सवारी, रात में भी; फ़ोन से बुकिंग 09:00–18:00"
         }
       }
     },
@@ -65,6 +81,26 @@
           "area": "Ovunque sul lago, salita a bordo a un approdo concordato",
           "hours": "Tutto l'anno",
           "price": "Tariffa per percorso sulla pagina dell'operatore; dopo l'imbrunire +20%"
+        },
+        "ar": {
+          "area": "في أي مكان على البحيرة، مع الركوب من مرسى يُتفق عليه",
+          "hours": "طوال العام",
+          "price": "الأجرة لكل مسار على صفحة الشركة المشغّلة؛ بعد الغسق +20%"
+        },
+        "ja": {
+          "area": "湖のどこへでも。乗船は打ち合わせた船着き場で",
+          "hours": "通年",
+          "price": "区間ごとの料金は運航会社のページに掲載。日没後は+20%"
+        },
+        "zh": {
+          "area": "湖上任意地点，在约定的码头接人",
+          "hours": "全年",
+          "price": "各线路价格见船运公司页面；黄昏后加价20%"
+        },
+        "hi": {
+          "area": "पूरी झील पर कहीं भी, तय किए गए घाट से पिकअप",
+          "hours": "पूरे साल",
+          "price": "हर रूट का किराया संचालक कंपनी के पेज पर; अंधेरा होने के बाद +20%"
         }
       }
     },
@@ -100,6 +136,22 @@
         "it": {
           "area": "Intorno al lago, per esempio da Luzern a Weggis, Vitznau o Bürgenstock",
           "hours": "Da aprile a ottobre, 24 ore su 24"
+        },
+        "ar": {
+          "area": "حول البحيرة، مثلًا من Luzern إلى Weggis أو Vitznau أو Bürgenstock",
+          "hours": "من أبريل إلى أكتوبر، على مدار الساعة"
+        },
+        "ja": {
+          "area": "湖の各地へ。例：ルツェルン（Luzern）からヴェッギス（Weggis）、フィッツナウ（Vitznau）、ビュルゲンシュトック（Bürgenstock）",
+          "hours": "4月から10月まで、24時間"
+        },
+        "zh": {
+          "area": "环湖各地，例如 Luzern 至 Weggis、Vitznau 或 Bürgenstock",
+          "hours": "4月至10月，全天24小时"
+        },
+        "hi": {
+          "area": "झील के आसपास, जैसे Luzern से Weggis, Vitznau या Bürgenstock",
+          "hours": "अप्रैल से अक्टूबर, चौबीसों घंटे"
         }
       }
     },
@@ -138,6 +190,18 @@
         },
         "it": {
           "area": "Da Weggis a Vitznau, Beckenried, Kehrsiten, Luzern, Hertenstein e altri ancora"
+        },
+        "ar": {
+          "area": "من Weggis إلى Vitznau وBeckenried وKehrsiten وLuzern وHertenstein وغيرها"
+        },
+        "ja": {
+          "area": "ヴェッギス（Weggis）から、フィッツナウ（Vitznau）、ベッケンリート（Beckenried）、ケールジーテン（Kehrsiten）、ルツェルン（Luzern）、ヘルテンシュタイン（Hertenstein）などへ"
+        },
+        "zh": {
+          "area": "从 Weggis 前往 Vitznau、Beckenried、Kehrsiten、Luzern、Hertenstein 等地"
+        },
+        "hi": {
+          "area": "Weggis से Vitznau, Beckenried, Kehrsiten, Luzern, Hertenstein और दूसरी जगहों तक"
         }
       }
     },
@@ -169,6 +233,22 @@
         "it": {
           "area": "Zurigo e il lago fino a Schmerikon, ovunque il battello possa approdare",
           "price": "Corsa condivisa nel bacino di Zurigo da CHF 20 a persona (minimo CHF 60); trasferimento privato nel bacino CHF 140, fino a Küsnacht o Thalwil CHF 250, fino a Rapperswil CHF 680"
+        },
+        "ar": {
+          "area": "زيورخ والبحيرة حتى Schmerikon، أينما يستطيع القارب الرسو",
+          "price": "رحلة مشتركة في حوض زيورخ من CHF 20 للشخص (CHF 60 على الأقل)؛ نقل خاص في الحوض CHF 140، وإلى Küsnacht أو Thalwil CHF 250، وإلى Rapperswil CHF 680"
+        },
+        "ja": {
+          "area": "チューリッヒ（Zürich）と、シュメリコン（Schmerikon）までの湖。船が着岸できる場所ならどこでも",
+          "price": "チューリッヒ市内の湖域での相乗りは1人CHF 20から（最低CHF 60）。市内の湖域での貸切送迎はCHF 140、キュスナハト（Küsnacht）またはタールヴィル（Thalwil）までCHF 250、ラッパースヴィル（Rapperswil）までCHF 680"
+        },
+        "zh": {
+          "area": "苏黎世及湖上直至 Schmerikon，凡船能靠岸之处",
+          "price": "苏黎世湖湾内拼船每人 CHF 20 起（至少 CHF 60）；湖湾内包船 CHF 140，至 Küsnacht 或 Thalwil CHF 250，至 Rapperswil CHF 680"
+        },
+        "hi": {
+          "area": "ज़्यूरिख़ और Schmerikon तक की पूरी झील, जहाँ भी नाव किनारे लग सके",
+          "price": "ज़्यूरिख़ बेसिन में साझा सवारी CHF 20 प्रति व्यक्ति से (कम से कम CHF 60); बेसिन के भीतर निजी ट्रांसफ़र CHF 140, Küsnacht या Thalwil तक CHF 250, Rapperswil तक CHF 680"
         }
       }
     },
@@ -210,6 +290,26 @@
           "area": "Dallo Stadthausquai o dall'Utoquai di Zurigo verso qualsiasi punto del lago",
           "hours": "MS Rosa in estate e in inverno; la Sloep solo in estate",
           "price": "CHF 380–450 all'ora, minimo un'ora"
+        },
+        "ar": {
+          "area": "من Stadthausquai أو Utoquai في زيورخ إلى أي مكان على البحيرة",
+          "hours": "MS Rosa صيفًا وشتاءً؛ وقارب Sloep في الصيف فقط",
+          "price": "CHF 380–450 في الساعة، ساعة واحدة على الأقل"
+        },
+        "ja": {
+          "area": "チューリッヒのStadthausquaiまたはUtoquaiから、湖のどこへでも",
+          "hours": "MS Rosaは夏も冬も運航、Sloepは夏のみ",
+          "price": "1時間あたりCHF 380–450、最低1時間"
+        },
+        "zh": {
+          "area": "从苏黎世的 Stadthausquai 或 Utoquai 前往湖上任意地点",
+          "hours": "MS Rosa 夏冬两季运营；Sloep 仅限夏季",
+          "price": "每小时 CHF 380–450，至少一小时"
+        },
+        "hi": {
+          "area": "ज़्यूरिख़ में Stadthausquai या Utoquai से झील पर कहीं भी",
+          "hours": "MS Rosa गर्मी और सर्दी में; Sloep सिर्फ़ गर्मी में",
+          "price": "CHF 380–450 प्रति घंटा, कम से कम एक घंटा"
         }
       }
     },
@@ -248,6 +348,22 @@
         "it": {
           "area": "Da Pfäffikon o Rapperswil all'isola di Ufenau",
           "price": "Pfäffikon–Ufenau andata e ritorno CHF 9 a persona; Rapperswil–Ufenau andata e ritorno CHF 150 per corsa"
+        },
+        "ar": {
+          "area": "من Pfäffikon أو Rapperswil إلى جزيرة Ufenau",
+          "price": "Pfäffikon–Ufenau ذهابًا وإيابًا CHF 9 للشخص؛ Rapperswil–Ufenau ذهابًا وإيابًا CHF 150 للرحلة"
+        },
+        "ja": {
+          "area": "プフェフィコン（Pfäffikon）またはラッパースヴィル（Rapperswil）からウーフェナウ島へ",
+          "price": "プフェフィコン–ウーフェナウ島の往復は1人CHF 9、ラッパースヴィル–ウーフェナウ島の往復は1回CHF 150"
+        },
+        "zh": {
+          "area": "从 Pfäffikon 或 Rapperswil 前往 Ufenau 岛",
+          "price": "Pfäffikon–Ufenau 往返每人 CHF 9；Rapperswil–Ufenau 往返每趟 CHF 150"
+        },
+        "hi": {
+          "area": "Pfäffikon या Rapperswil से Ufenau द्वीप तक",
+          "price": "Pfäffikon–Ufenau आना-जाना CHF 9 प्रति व्यक्ति; Rapperswil–Ufenau आना-जाना CHF 150 प्रति यात्रा"
         }
       }
     },
@@ -299,6 +415,22 @@
         "it": {
           "area": "L'Untersee e il Reno: Schaffhausen, Stein am Rhein, Konstanz, Reichenau",
           "price": "CHF 150 all'ora"
+        },
+        "ar": {
+          "area": "بحيرة Untersee ونهر الراين: Schaffhausen وStein am Rhein وKonstanz وReichenau",
+          "price": "CHF 150 في الساعة"
+        },
+        "ja": {
+          "area": "ウンター湖（Untersee）とライン川：シャフハウゼン（Schaffhausen）、シュタイン・アム・ライン（Stein am Rhein）、コンスタンツ（Konstanz）、ライヒェナウ島（Reichenau）",
+          "price": "1時間あたりCHF 150"
+        },
+        "zh": {
+          "area": "下湖（Untersee）和莱茵河：Schaffhausen、Stein am Rhein、Konstanz、Reichenau",
+          "price": "每小时 CHF 150"
+        },
+        "hi": {
+          "area": "Untersee और राइन नदी: Schaffhausen, Stein am Rhein, Konstanz, Reichenau",
+          "price": "CHF 150 प्रति घंटा"
         }
       }
     },
@@ -365,6 +497,22 @@
         "it": {
           "area": "Da Bregenz attraverso il lago di Costanza",
           "hours": "Da aprile a metà ottobre, ogni giorno dalle 09:00 al tramonto, se il tempo lo permette"
+        },
+        "ar": {
+          "area": "من Bregenz عبر بحيرة كونستانس",
+          "hours": "من أبريل إلى منتصف أكتوبر، يوميًا من 09:00 حتى الغروب، إذا سمح الطقس"
+        },
+        "ja": {
+          "area": "ブレゲンツ（Bregenz）からボーデン湖の各地へ",
+          "hours": "4月から10月中旬まで、毎日09:00から日没まで（天候による）"
+        },
+        "zh": {
+          "area": "从 Bregenz 出发，前往博登湖各处",
+          "hours": "4月至10月中旬，每天09:00至日落，视天气而定"
+        },
+        "hi": {
+          "area": "ब्रेगेंज़ से कॉन्स्टेंस झील के पार",
+          "hours": "अप्रैल से मध्य अक्टूबर तक, रोज़ 09:00 से सूर्यास्त तक, मौसम ठीक रहने पर"
         }
       }
     },
@@ -399,6 +547,26 @@
           "area": "Tutto il lago, da Porlezza a Ponte Tresa",
           "hours": "Ogni giorno, 24 ore su 24; solo in contanti",
           "price": "Da CHF 280 all'ora, pilota e carburante inclusi; +40% dopo mezzanotte"
+        },
+        "ar": {
+          "area": "البحيرة كلها، من Porlezza إلى Ponte Tresa",
+          "hours": "كل يوم، على مدار الساعة؛ الدفع نقدًا فقط",
+          "price": "من CHF 280 في الساعة، شاملًا الربّان والوقود؛ +40% بعد منتصف الليل"
+        },
+        "ja": {
+          "area": "ポルレッツァ（Porlezza）からポンテ・トレーザ（Ponte Tresa）まで、湖全域",
+          "hours": "毎日24時間。現金のみ",
+          "price": "1時間あたりCHF 280から（船長・燃料込み）。深夜0時以降は+40%"
+        },
+        "zh": {
+          "area": "整个湖区，从 Porlezza 到 Ponte Tresa",
+          "hours": "每天全天24小时；仅收现金",
+          "price": "每小时 CHF 280 起，含船长和燃油；午夜后加价40%"
+        },
+        "hi": {
+          "area": "पूरी झील, Porlezza से Ponte Tresa तक",
+          "hours": "हर दिन, चौबीसों घंटे; सिर्फ़ नक़द",
+          "price": "CHF 280 प्रति घंटा से, कप्तान और ईंधन शामिल; आधी रात के बाद +40%"
         }
       }
     },
@@ -442,6 +610,22 @@
         "it": {
           "area": "Da Lugano a Gandria, Caprino e Morcote",
           "price": "Sola andata per 4 persone: Caprino CHF 50, Gandria CHF 70, Morcote CHF 150; CHF 5 per ogni persona in più"
+        },
+        "ar": {
+          "area": "من Lugano إلى Gandria وCaprino وMorcote",
+          "price": "اتجاه واحد لـ4 أشخاص: Caprino CHF 50، وGandria CHF 70، وMorcote CHF 150؛ CHF 5 لكل شخص إضافي"
+        },
+        "ja": {
+          "area": "ルガーノ（Lugano）からガンドリア（Gandria）、カプリーノ（Caprino）、モルコーテ（Morcote）へ",
+          "price": "4人までの片道：カプリーノCHF 50、ガンドリアCHF 70、モルコーテCHF 150。1人追加ごとにCHF 5"
+        },
+        "zh": {
+          "area": "从 Lugano 前往 Gandria、Caprino 和 Morcote",
+          "price": "4人单程：Caprino CHF 50，Gandria CHF 70，Morcote CHF 150；每增加一人 CHF 5"
+        },
+        "hi": {
+          "area": "लुगानो से Gandria, Caprino और Morcote तक",
+          "price": "4 लोगों के लिए एक तरफ़: Caprino CHF 50, Gandria CHF 70, Morcote CHF 150; हर अतिरिक्त व्यक्ति के लिए CHF 5"
         }
       }
     },
@@ -473,6 +657,22 @@
         "it": {
           "area": "Salita a bordo a Locarno, Ascona, Brissago, Tenero, Magadino e lungo la riva del Gambarogno; fino a Cannobio",
           "price": "CHF 3 per minuto di viaggio, CHF 1 per minuto di attesa; +50% dalle 22:00, +100% da mezzanotte"
+        },
+        "ar": {
+          "area": "الركوب في Locarno وAscona وBrissago وTenero وMagadino وعلى طول ضفة Gambarogno؛ وحتى Cannobio",
+          "price": "CHF 3 لكل دقيقة سير، وCHF 1 لكل دقيقة انتظار؛ +50% من 22:00، و+100% من منتصف الليل"
+        },
+        "ja": {
+          "area": "ロカルノ（Locarno）、アスコナ（Ascona）、ブリッサーゴ（Brissago）、テネロ（Tenero）、マガディーノ（Magadino）、ガンバロニョ（Gambarogno）の湖岸沿いで乗船。カンノービオ（Cannobio）まで",
+          "price": "乗船1分あたりCHF 3、待機1分あたりCHF 1。22:00から+50%、深夜0時から+100%"
+        },
+        "zh": {
+          "area": "可在 Locarno、Ascona、Brissago、Tenero、Magadino 及 Gambarogno 沿岸上船；最远至 Cannobio",
+          "price": "行驶每分钟 CHF 3，等候每分钟 CHF 1；22:00起加价50%，午夜起加价100%"
+        },
+        "hi": {
+          "area": "Locarno, Ascona, Brissago, Tenero, Magadino और Gambarogno के किनारे पर पिकअप; Cannobio तक",
+          "price": "यात्रा के हर मिनट के CHF 3, इंतज़ार के हर मिनट के CHF 1; 22:00 से +50%, आधी रात से +100%"
         }
       }
     }

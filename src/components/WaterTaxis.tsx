@@ -2,6 +2,7 @@
 // whose area covers both piers, each opening to what its operator publishes (price, hours, boat
 // size) and how to book it. No time and no status dot: a taxi has no timetable, and the card must
 // never look like a trip. Nothing is shown when no taxi covers the search.
+import { dataLangOf } from '../i18n/i18n';
 import { ChevronDown, ExternalLink, MessageCircle, Phone, Sailboat } from 'lucide-react';
 import { useId, useState, useSyncExternalStore } from 'react';
 import { getWaterTaxis, subscribeWaterTaxis, waterTaxisFor, waterTaxisFrom, waterTaxisOnLake } from '../waterTaxis';
@@ -22,7 +23,8 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
   const [open, setOpen] = useState(false);
   const panelId = useId();
   // The operator's area, hours and price in the page's language (published taxis carry de, fr and it).
-  const local = lang === 'en' ? undefined : taxi.i18n?.[lang];
+  const data = dataLangOf(lang);
+  const local = data ? taxi.i18n?.[data] : undefined;
   const area = local?.area ?? taxi.area;
   const price = taxi.price && (local?.price ?? taxi.price);
   const hours = taxi.hours && (local?.hours ?? taxi.hours);
@@ -38,7 +40,7 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((value) => !value)}
-        className="flex w-full cursor-pointer items-center gap-3 border-0 bg-transparent px-4 py-3 text-left"
+        className="flex w-full cursor-pointer items-center gap-3 border-0 bg-transparent px-4 py-3 text-start"
       >
         <span className="flex min-w-0 flex-1 flex-col">
           <span className="font-display text-[15px] font-medium leading-5 text-deep-lake">{taxi.name}</span>

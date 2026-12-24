@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { waterTaxisFor, waterTaxisFrom, waterTaxisOnLake } from '../../src/waterTaxis.ts';
 import type { WaterTaxi, WaterTaxisPackage } from '../../src/timetable/types.ts';
+import { DATA_LANGS } from '../../src/timetable/types.ts';
 import { readWaterTaxis, validateWaterTaxis } from '../waterTaxis.ts';
 
 test('waterTaxis.json passes validation', () => {
@@ -72,6 +73,6 @@ test('real data: a few searches riders will make', () => {
 test('every water taxi is in German, French and Italian too (the apps are)', () => {
   const pkg = JSON.parse(readFileSync(new URL('../../src/data/waterTaxis.json', import.meta.url), 'utf8')) as WaterTaxisPackage;
   for (const taxi of pkg.taxis) {
-    for (const lang of ['de', 'fr', 'it'] as const) assert.ok(taxi.i18n?.[lang], `${taxi.id}: add i18n.${lang} (area, and hours/price where set)`);
+    for (const lang of DATA_LANGS) assert.ok(taxi.i18n?.[lang], `${taxi.id}: add i18n.${lang} (area, and hours/price where set)`);
   }
 });

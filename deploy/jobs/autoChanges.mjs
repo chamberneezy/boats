@@ -40,7 +40,9 @@ export const AGENCY_SOURCES = {
   3190: { name: 'Fähre Beckenried-Gersau', url: 'https://www.autofaehre.ch/' },
 };
 
-const LANGS = ['de', 'fr', 'it'];
+// Arabic, Japanese, Chinese and Hindi since 2026-12-24 (the apps and the site show them); the operator's
+// official reason has no such language, so those notices quote it in English (textIn's fallback).
+const LANGS = ['de', 'fr', 'it', 'ar', 'ja', 'zh', 'hi'];
 const MAX_TITLE = 40;
 const WORDS = {
   closedTitle: {
@@ -48,26 +50,42 @@ const WORDS = {
     de: (names) => `Nicht bedient: ${names}`,
     fr: (names) => `Non desservi : ${names}`,
     it: (names) => `Non servito: ${names}`,
+    ar: (names) => `لا تتوقف القوارب في: ${names}`,
+    ja: (names) => `寄港なし：${names}`,
+    zh: (names) => `暂停停靠：${names}`,
+    hi: (names) => `सेवा बंद: ${names}`,
   },
-  closedTitleShort: { en: 'Some piers not served', de: 'Einzelne Stege nicht bedient', fr: 'Débarcadères non desservis', it: 'Alcuni approdi non serviti' },
+  closedTitleShort: { en: 'Some piers not served', de: 'Einzelne Stege nicht bedient', fr: 'Débarcadères non desservis', it: 'Alcuni approdi non serviti', ar: 'بعض المراسي دون توقف', ja: '一部の船着き場に寄港しません', zh: '部分码头暂停停靠', hi: 'कुछ घाटों पर सेवा बंद' },
   closedList: {
     en: (names, many) => (many ? `These piers are not served: ${names}.` : `${names} is not served.`),
     de: (names, many) => (many ? `Diese Stege werden nicht bedient: ${names}.` : `${names} wird nicht bedient.`),
     fr: (names, many) => (many ? `Ces débarcadères ne sont pas desservis : ${names}.` : `${names} n’est pas desservi.`),
     it: (names, many) => (many ? `Questi approdi non sono serviti: ${names}.` : `${names} non è servito.`),
+    ar: (names, many) => (many ? `لا تتوقف القوارب في هذه المراسي: ${names}.` : `لا تتوقف القوارب في المرسى ${names}.`),
+    ja: (names, many) => (many ? `次の船着き場には寄港しません：${names}。` : `${names}には寄港しません。`),
+    zh: (names, many) => (many ? `以下码头暂停停靠：${names}。` : `${names} 暂停停靠。`),
+    hi: (names, many) => (many ? `इन घाटों पर नावें नहीं रुकतीं: ${names}।` : `${names} पर नावें नहीं रुकतीं।`),
   },
   closedLine: {
     en: (many) => `Lacus shows the boats without ${many ? 'these stops' : 'this stop'}.`,
     de: (many) => `Lacus zeigt die Schiffe ohne ${many ? 'diese Halte' : 'diesen Halt'}.`,
     fr: (many) => `Lacus affiche les bateaux sans ${many ? 'ces arrêts' : 'cet arrêt'}.`,
     it: (many) => `Lacus mostra i battelli senza ${many ? 'queste fermate' : 'questa fermata'}.`,
+    ar: (many) => `يعرض Lacus القوارب دون ${many ? 'هذه المراسي' : 'هذا المرسى'}.`,
+    ja: (many) => `Lacusは${many ? 'これらの船着き場' : 'この船着き場'}に寄港しない船を表示しています。`,
+    zh: (many) => `Lacus 显示的船班不停靠${many ? '这些码头' : '该码头'}。`,
+    hi: (many) => `Lacus ${many ? 'इन ठहरावों' : 'इस ठहराव'} के बिना नावें दिखाता है।`,
   },
-  tripsTitle: { en: 'Some trips do not run', de: 'Einzelne Fahrten fallen aus', fr: 'Certains trajets supprimés', it: 'Alcune corse soppresse' },
+  tripsTitle: { en: 'Some trips do not run', de: 'Einzelne Fahrten fallen aus', fr: 'Certains trajets supprimés', it: 'Alcune corse soppresse', ar: 'بعض الرحلات لا تعمل', ja: '一部の便は運休します', zh: '部分班次停航', hi: 'कुछ यात्राएँ नहीं चलेंगी' },
   tripsLine: {
     en: 'Lacus no longer shows these trips.',
     de: 'Lacus zeigt diese Fahrten nicht mehr an.',
     fr: 'Lacus n’affiche plus ces trajets.',
     it: 'Lacus non mostra più queste corse.',
+    ar: 'لم يعد Lacus يعرض هذه الرحلات.',
+    ja: 'Lacusではこれらの便を表示していません。',
+    zh: 'Lacus 不再显示这些班次。',
+    hi: 'Lacus अब ये यात्राएँ नहीं दिखाता।',
   },
 };
 

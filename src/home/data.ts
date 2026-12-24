@@ -4,6 +4,7 @@ import { findPierInLake, getPopularPiers } from '../piers';
 import { searchPath } from '../routes';
 import { zurichNow } from '../timetable/zurich';
 import type { PierOption } from '../types';
+import { minutesIn, type UiLang } from '../i18n/i18n';
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -27,14 +28,13 @@ export const homeLake = (id: string | null) => HOME_LAKES.find((lake) => lake.id
 
 const pad = (n: number) => String(n).padStart(2, '0');
 export const hm = (minutes: number) => `${pad(Math.floor(minutes / 60) % 24)}:${pad(minutes % 60)}`;
-export const dur = (minutes: number) =>
-  [minutes >= 60 ? `${Math.floor(minutes / 60)} h` : '', minutes % 60 ? `${minutes % 60} min` : ''].filter(Boolean).join(' ');
+export const dur = (minutes: number, lang: UiLang = 'en') => (minutes > 0 ? minutesIn(minutes, lang) : '');
 
 /** A link into the search: the lake alone, or a search for now when both piers are given. */
-export function searchHref(lakeId: string, from?: PierOption | null, to?: PierOption | null): string {
-  if (!from || !to || from.id === to.id) return searchPath(lakeId);
+export function searchHref(lakeId: string, from?: PierOption | null, to?: PierOption | null, lang: UiLang = 'en'): string {
+  if (!from || !to || from.id === to.id) return searchPath(lakeId, undefined, lang);
   const now = zurichNow();
-  return searchPath(lakeId, { from: from.id, to: to.id, date: now.date, time: now.time.slice(0, 5) });
+  return searchPath(lakeId, { from: from.id, to: to.id, date: now.date, time: now.time.slice(0, 5) }, lang);
 }
 
 // The map demo: eight Lake Lucerne piers, in lake order from Luzern to Flüelen, with the minutes a

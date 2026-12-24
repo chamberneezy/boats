@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { type CruiseCard, useLakeCruises } from '../home/cruises';
 import { useUi } from '../i18n/useUi';
-import type { UiLang } from '../i18n/i18n';
+import { dataLangOf, type UiLang } from '../i18n/i18n';
 import type { UiStrings } from '../i18n/ui';
 import { useInterval, useOnScreen, useReducedMotion } from '../home/hooks';
 import { StoreBadges } from './StoreBadges';
@@ -15,7 +15,7 @@ function shown(card: CruiseCard, lang: UiLang, t: UiStrings, locale: string) {
     .toLocaleDateString(locale, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
     .replace(',', '');
   return {
-    title: card.titles[lang] ?? card.title,
+    title: card.titles[dataLangOf(lang) ?? 'en'] ?? card.title,
     day,
     price: card.priceValue ? t.priceFrom(card.priceValue.currency, card.priceValue.amount) : t.priceWithOperator,
   };
@@ -89,7 +89,7 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
               type="button"
               onClick={() => setPicked(i)}
               aria-pressed={i === current}
-              className={`flex w-[200px] shrink-0 items-center gap-2.5 rounded-[12px] p-2 text-left transition-colors md:w-auto ${i === current ? 'bg-chalk/12' : 'hover:bg-chalk/6'}`}
+              className={`flex w-[200px] shrink-0 items-center gap-2.5 rounded-[12px] p-2 text-start transition-colors md:w-auto ${i === current ? 'bg-chalk/12' : 'hover:bg-chalk/6'}`}
             >
               <img src={item.img} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded-[8px] object-cover" />
               <span className="min-w-0">

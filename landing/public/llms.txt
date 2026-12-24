@@ -26,7 +26,7 @@
 
 ## Links
 
-- [Lacus](https://lacusapp.ch/): home page
+- [Lacus](https://lacusapp.ch/): home page (German https://lacusapp.ch/de, French https://lacusapp.ch/fr, Italian https://lacusapp.ch/it, Swiss German https://lacusapp.ch/gsw, Arabic https://lacusapp.ch/ar, Japanese https://lacusapp.ch/ja, Chinese https://lacusapp.ch/zh, Hindi https://lacusapp.ch/hi). The whole site, lake guides included, is also in Arabic, Japanese, Simplified Chinese and Hindi under /ar, /ja, /zh and /hi, with the English address words (https://lacusapp.ch/ja/lakes/lucerne, https://lacusapp.ch/zh/search/lucerne)
 - Pier pages, one per pier (about 265): where its boats go, how long each trip takes, and every boat of the day, for example https://lacusapp.ch/pier/weggis (German /de/steg/weggis, French /fr/debarcadere/weggis, Italian /it/approdo/weggis)
 - Route pages for the popular trips of each lake guide, both ways: how long the trip takes, how many boats run, the first and last boat and every trip of the day, for example https://lacusapp.ch/boat/luzern-to-weggis (German /de/schiff/luzern-nach-weggis, French /fr/bateau/luzern-a-weggis, Italian /it/battello/luzern-a-weggis)
 - [Help](https://lacusapp.ch/help): how to find a trip, changes between boats, tickets, pier numbers, what the coloured dot means, why a trip or pier has no boats

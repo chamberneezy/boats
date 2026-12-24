@@ -33,6 +33,11 @@ export interface CruiseCard {
   date: string; // YYYY-MM-DD
   titles: LocalizedText;
   priceValue: { amount: number; currency: string } | null;
+  // The route's parts, for Home's summary in another language.
+  fromName: string;
+  toName: string;
+  roundTrip: boolean;
+  minutes: number;
 }
 
 export interface CruiseSet {
@@ -74,7 +79,8 @@ function toCard(lakeId: string, lake: string, cruise: Cruise): CruiseCard | null
   const first = cruise.stops[0];
   const last = cruise.stops[cruise.stops.length - 1];
   if (!title || !first || !last) return null;
-  const length = dur(Math.round((last.time - first.time) / 60));
+  const minutes = Math.round((last.time - first.time) / 60);
+  const length = dur(minutes);
   const sameEnds = first.pierId !== null ? first.pierId === last.pierId : first.name === last.name;
   const route = sameEnds ? `Round trip from ${first.name}` : `From ${first.name} · ends at ${last.name}`;
   return {
@@ -89,6 +95,10 @@ function toCard(lakeId: string, lake: string, cruise: Cruise): CruiseCard | null
     date: cruise.date,
     titles: cruise.title ?? { en: title },
     priceValue: cruise.price ?? null,
+    fromName: first.name,
+    toName: last.name,
+    roundTrip: sameEnds,
+    minutes,
   };
 }
 

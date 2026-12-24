@@ -7,7 +7,7 @@ import { searchPath } from '../routes';
 import { LANG_NAMES, lakesPathIn, pagePathIn, uiLangOf } from '../i18n/i18n';
 import { pageInEveryLang } from '../i18n/alternates';
 import { useUi } from '../i18n/useUi';
-import { HOME_IS_COMING_SOON, pageLang } from '../siteHome';
+import { HOME_IS_COMING_SOON, homePathFor, pageLang } from '../siteHome';
 import { SiteSearch } from './SiteSearch';
 import { StoreBadges } from './StoreBadges';
 
@@ -60,8 +60,8 @@ export function MenuPanel() {
       aria-modal={open}
       aria-label={t.menu}
       aria-hidden={!open}
-      className={`fixed inset-y-0 right-0 z-50 flex w-full flex-col overflow-y-auto bg-surface-page text-deep-lake transition-[translate,visibility] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:w-[400px] md:shadow-card ${
-        open ? 'visible translate-x-0' : 'invisible translate-x-full'
+      className={`fixed inset-y-0 end-0 z-50 flex w-full flex-col overflow-y-auto bg-surface-page text-deep-lake transition-[translate,visibility] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:w-[400px] md:shadow-card ${
+        open ? 'visible translate-x-0' : 'invisible translate-x-full rtl:-translate-x-full'
       }`}
     >
       <div className="flex items-center justify-between gap-3 px-5 pb-2 pt-4 md:px-8 md:pt-6">
@@ -83,7 +83,7 @@ export function MenuPanel() {
 
         <nav aria-label={t.menu} className="flex flex-col border-t border-hairline">
           {!HOME_IS_COMING_SOON && (
-            <Link to="/" onClick={close} className={`${row} text-deep-lake`}>
+            <Link to={homePathFor(lang)} onClick={close} className={`${row} text-deep-lake`}>
               {t.navHome}
             </Link>
           )}

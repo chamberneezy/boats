@@ -39,7 +39,7 @@ export interface RoutePlace {
 }
 
 /** The word between the two piers of a route address. */
-const ROUTE_JOIN: Record<UiLang, string> = { en: 'to', de: 'nach', fr: 'a', it: 'a' };
+const ROUTE_JOIN: Record<UiLang, string> = { en: 'to', de: 'nach', fr: 'a', it: 'a', ar: 'to', ja: 'to', zh: 'to', hi: 'to' };
 
 export function slugify(name: string): string {
   return name
