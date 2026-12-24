@@ -8,7 +8,7 @@ import { SearchForm } from '../components/SearchForm';
 import { SearchLayout } from '../components/SearchLayout';
 import { WaterTaxis } from '../components/WaterTaxis';
 import { loadLaterConnections, searchConnections, TIMEOUT_ERROR_MESSAGE } from '../connections';
-import { lakeIdFromSlug, lakeNameIn } from '../i18n/i18n';
+import { lakeIdFromSlug, lakeNameIn, routeText } from '../i18n/i18n';
 import { useUi } from '../i18n/useUi';
 import { findActiveLake } from '../lakes';
 import { findPier, parseOriginPreset, parseSearchQuery, searchPath, tripPath, type SearchQuery } from '../routes';
@@ -251,7 +251,7 @@ export function SearchPage() {
           <>
             <div>
               <div className="font-display text-xl font-medium leading-tight text-deep-lake">
-                {findPier(searchedQuery.from)?.name} → {findPier(searchedQuery.to)?.name}
+                {routeText(findPier(searchedQuery.from)?.name ?? '', findPier(searchedQuery.to)?.name ?? '', lang)}
               </div>
               <div className="mt-1 font-display text-sm font-medium leading-5 text-alpine-sky">
                 {formatShortDate(firstDepartureDate(nextDeparture, searchedQuery.date), locale)}

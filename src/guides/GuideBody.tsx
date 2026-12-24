@@ -6,7 +6,7 @@ import { HOME_PHOTOS } from '../data/homePhotos';
 import { homePhoto } from '../home/data';
 import { searchPath } from '../routes';
 import { pierNamed, routePagePath } from '../places';
-import { stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
+import { routeText, stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
 import { inline, tableRows, type GuideBlock } from './markdown';
 
 const TH = 'border-b border-hairline px-4 py-3 text-start align-bottom font-display text-[13px] font-medium text-stone-grey';
@@ -158,9 +158,7 @@ function TripTable({ lakeId, head, rows, lang }: { lakeId: string; head: string[
             const from = pierNamed(lakeId, fromName);
             const to = pierNamed(lakeId, toName);
             const trip = (
-              <>
-                {fromName} → {toName}
-              </>
+              <>{routeText(fromName, toName, lang)}</>
             );
             return (
               <tr key={j} className="border-b border-hairline last:border-0">

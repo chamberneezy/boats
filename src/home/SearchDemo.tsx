@@ -8,7 +8,7 @@ import { DEFAULT_LAKE_ID } from '../lakes';
 import { searchPath } from '../routes';
 import { zurichNow } from '../timetable/zurich';
 import { EXAMPLE_FROM, EXAMPLE_TO, dur, hm, homeLake } from './data';
-import { lakeNameIn } from '../i18n/i18n';
+import { lakeNameIn, routeText } from '../i18n/i18n';
 import { useHomeText } from './homeText';
 import { useInterval, useIsMobile, useOnScreen, useReducedMotion } from './hooks';
 import { Field, StepRail, type Step } from './parts';
@@ -113,7 +113,7 @@ export function SearchDemo() {
               ) : (
                 <>
                   <span>
-                    {FROM} → {TO}
+                    {routeText(FROM, TO, lang)}
                   </span>
                   <span>
                     {h.arrives(trip.arrives)} · {dur(MINUTES, ui)}

@@ -67,7 +67,7 @@ function RouteTrack({ departure, arrival, isDirect, transferTimestamps, classNam
         <Ship
           aria-hidden="true"
           className="boat-marker absolute bottom-1/2 h-[14px] w-[14px] origin-bottom text-deep-lake"
-          style={{ left: boatLeft }}
+          style={{ insetInlineStart: boatLeft }}
           strokeWidth={2}
         />
       )}

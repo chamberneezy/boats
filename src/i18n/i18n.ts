@@ -37,6 +37,15 @@ export const LANG_NAMES: Record<Lang, string> = {
 export const RTL_LANGS: readonly Lang[] = ['ar'];
 export const dirOf = (lang: Lang): 'rtl' | 'ltr' => (RTL_LANGS.includes(lang) ? 'rtl' : 'ltr');
 
+/** "Luzern → Weggis" as a line of text. Right to left the origin stands on the right and the arrow
+ *  points left ("Weggis ← Luzern" on screen), like the trip cards and the apps; each name is isolated
+ *  (U+2068 ... U+2069) so the Latin names don't run together into one left-to-right stretch. */
+export const routeText = (from: string, to: string, lang: Lang): string =>
+  dirOf(lang) === 'rtl' ? `\u2068${from}\u2069 ← \u2068${to}\u2069` : `${from} → ${to}`;
+
+/** The arrow before a destination ("→ Weggis"), pointing the way the line reads. */
+export const toArrow = (lang: Lang): string => (dirOf(lang) === 'rtl' ? '←' : '→');
+
 /** The <html lang> / hreflang code: Chinese is Simplified Chinese (zh-Hans); the rest their own. */
 export const htmlLangOf = (lang: Lang) => (lang === 'zh' ? 'zh-Hans' : lang);
 

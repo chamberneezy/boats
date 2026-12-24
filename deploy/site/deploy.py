@@ -7,7 +7,8 @@ Not the project's default site: that one holds the app-link files for email
 sign-in (deploy/link-domain/). Uses gcloud's login, like that script.
 Run: npm run build:site && python3 deploy/site/deploy.py
 """
-import gzip, hashlib, json, os, subprocess, urllib.request
+import gzip, hashlib, json, os, subprocess, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 P = 'lacus-app-509713'
 SITE = 'lacusapp-ch'
@@ -60,11 +61,27 @@ print('version', name.split('/')[-1], '-', len(files), 'files')
 pop = call('POST', f'{API}/{name}:populateFiles', {'files': hashes})
 need = set(pop.get('uploadRequiredHashes', []))
 up_h = {'Authorization': H['Authorization'], 'x-goog-user-project': P, 'Content-Type': 'application/octet-stream'}
+# Eight at a time: one by one, a release that changes every page (about 4,300 files) took 1.5 hours.
+todo = {}
 for p, h in hashes.items():
     if h in need:
-        call('POST', f"{pop['uploadUrl']}/{h}", headers=up_h, raw=gz[p])
-        need.discard(h)
-        print('uploaded', p)
+        todo.setdefault(h, p)
+
+
+def upload(h):
+    for attempt in range(4):
+        try:
+            call('POST', f"{pop['uploadUrl']}/{h}", headers=up_h, raw=gz[todo[h]])
+            return todo[h]
+        except Exception:
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+
+
+with ThreadPoolExecutor(max_workers=8) as pool:
+    for done in pool.map(upload, todo):
+        print('uploaded', done, flush=True)
 call('PATCH', f'{API}/{name}?update_mask=status', {'status': 'FINALIZED'})
 rel = call('POST', f'{API}/sites/{SITE}/releases?versionName={name}', {'message': 'Lacus site'})
 print('released', rel.get('name', rel))

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { loadUpcomingDepartures, type UpcomingDeparture } from '../connections';
 import { SAMPLE_SCHEDULES } from '../data/sampleSchedules';
-import { lakeNameIn } from '../i18n/i18n';
+import { lakeNameIn, toArrow } from '../i18n/i18n';
 import { useUi } from '../i18n/useUi';
 import { getHubPier, pierLabel } from '../piers';
 import { useDocumentTitle } from '../useDocumentTitle';
@@ -25,7 +25,7 @@ function nextPerDestination(departures: UpcomingDeparture[]): UpcomingDeparture[
 }
 
 function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<typeof getHubPier> }) {
-  const { t, locale } = useUi();
+  const { lang, t, locale } = useUi();
   const [departures, setDepartures] = useState<UpcomingDeparture[] | null>(null);
   const [failed, setFailed] = useState(false);
 
@@ -68,7 +68,7 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
       {departures.map((departure) => (
         <li key={`${departure.timestamp}-${departure.destination}`} className={ROW}>
           <span className={TIME}>{formatTime(departure.timestamp)}</span>
-          <span className="flex-1 font-body text-[13px] text-deep-lake">→ {pierLabel({ name: departure.destination })}</span>
+          <span className="flex-1 font-body text-[13px] text-deep-lake">{toArrow(lang)} {pierLabel({ name: departure.destination })}</span>
           {!isSameDay(departure.timestamp, nowSeconds) && (
             <span className="font-body text-xs text-stone-grey">
               {formatShortDate(new Date(departure.timestamp * 1000).toLocaleDateString('sv-SE'), locale)}
@@ -109,7 +109,7 @@ export function SchedulesPage() {
                 departures.map((departure) => (
                   <li key={departure.time} className={ROW}>
                     <span className={TIME}>{departure.time}</span>
-                    <span className="flex-1 font-body text-[13px] text-deep-lake">→ {departure.destination}</span>
+                    <span className="flex-1 font-body text-[13px] text-deep-lake">{toArrow(lang)} {departure.destination}</span>
                   </li>
                 ))
               )}

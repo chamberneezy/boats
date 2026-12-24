@@ -4,6 +4,7 @@ import { loadConnectedPiers } from '../connections';
 import { isExactPierName, searchPiers } from '../piers';
 import type { PierOption } from '../types';
 import { useUi } from '../i18n/useUi';
+import { routeText } from '../i18n/i18n';
 import { formatDateTimeLabel } from '../utils';
 import { Button } from './Button';
 
@@ -142,7 +143,7 @@ export function SearchForm({
   onSwapSearch,
   openDestinationFor,
 }: SearchFormProps) {
-  const { t, locale } = useUi();
+  const { lang, t, locale } = useUi();
   const [tab, setTab] = useState<Tab>('route');
   const [activeField, setActiveField] = useState<Field | null>(null);
   // What the user has typed into the active field. null = untouched, so the suggestions
@@ -213,7 +214,7 @@ export function SearchForm({
   }, [openDestinationFor]);
 
   const dateTimeLabel = formatDateTimeLabel(date, time, locale);
-  const routeLabel = `${origin.name || t.origin} → ${destination.name || t.destination}`;
+  const routeLabel = routeText(origin.name || t.origin, destination.name || t.destination, lang);
   const canSearch = Boolean(origin.id && destination.id) && !isLoading;
 
   function closePicker() {
