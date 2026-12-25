@@ -311,6 +311,73 @@
       }
     },
     {
+      "id": "mouettes-m4-closing-2026-12-25",
+      "lakeId": "lake-geneva",
+      "from": "2026-12-25",
+      "until": "2026-12-25",
+      "title": "Line M4 closes at 16:30 today",
+      "details": [
+        "On Friday 25 December 2026 the Mouettes genevoises close line M4 (Châteaubriand – Port-Noir) from 16:30. The last boat from Châteaubriand leaves at 16:05.",
+        "Lacus shows no M4 boats after that."
+      ],
+      "source": {
+        "name": "Mouettes genevoises",
+        "url": "https://www.mouettesgenevoises.ch/"
+      },
+      "updated": "2026-12-25",
+      "i18n": {
+        "de": {
+          "title": "Linie M4 schliesst heute um 16.30 Uhr",
+          "details": [
+            "Am Freitag, 25. Dezember 2026, schliessen die Mouettes genevoises die Linie M4 (Châteaubriand – Port-Noir) ab 16.30 Uhr. Das letzte Schiff ab Châteaubriand fährt um 16.05 Uhr.",
+            "Lacus zeigt danach keine M4-Schiffe mehr."
+          ]
+        },
+        "fr": {
+          "title": "La ligne M4 ferme à 16 h 30",
+          "details": [
+            "Le vendredi 25 décembre 2026, les Mouettes genevoises ferment la ligne M4 (Châteaubriand – Port-Noir) à partir de 16 h 30. Le dernier bateau au départ de Châteaubriand part à 16 h 05.",
+            "Lacus n’affiche plus de bateaux M4 après cette heure."
+          ]
+        },
+        "it": {
+          "title": "La linea M4 chiude alle 16:30",
+          "details": [
+            "Venerdì 25 dicembre 2026 le Mouettes genevoises chiudono la linea M4 (Châteaubriand – Port-Noir) dalle 16:30. L'ultimo battello da Châteaubriand parte alle 16:05.",
+            "Dopo quell'ora Lacus non mostra più battelli M4."
+          ]
+        },
+        "ar": {
+          "title": "الخط M4 يُغلق اليوم الساعة 16:30",
+          "details": [
+            "يوم الجمعة 25 ديسمبر 2026 تُغلق Mouettes genevoises الخط M4 (Châteaubriand – Port-Noir) ابتداءً من الساعة 16:30. ويغادر آخر قارب من Châteaubriand الساعة 16:05.",
+            "لا يعرض Lacus أي قوارب للخط M4 بعد ذلك."
+          ]
+        },
+        "ja": {
+          "title": "M4線は本日16:30で運航終了",
+          "details": [
+            "2026年12月25日（金）、Mouettes genevoisesはM4線（Châteaubriand – Port-Noir）の運航を16:30で終了します。Châteaubriand発の最終便は16:05です。",
+            "LacusではそれよりあとのM4線の船は表示していません。"
+          ]
+        },
+        "zh": {
+          "title": "M4 线今天16:30停航",
+          "details": [
+            "2026年12月25日（星期五），Mouettes genevoises 从16:30起停开 M4 线（Châteaubriand – Port-Noir）。Châteaubriand 末班船16:05出发。",
+            "此后 Lacus 不再显示 M4 线的船。"
+          ]
+        },
+        "hi": {
+          "title": "लाइन M4 आज 16:30 बजे बंद",
+          "details": [
+            "शुक्रवार 25 दिसंबर 2026 को Mouettes genevoises लाइन M4 (Châteaubriand – Port-Noir) 16:30 बजे से बंद कर रही है। Châteaubriand से आख़िरी नाव 16:05 बजे रवाना होती है।",
+            "इसके बाद Lacus में M4 की कोई नाव नहीं दिखती।"
+          ]
+        }
+      }
+    },
+    {
       "id": "mouettes-holiday-weekend-timetable-2026",
       "lakeId": "lake-geneva",
       "from": "2026-12-24",

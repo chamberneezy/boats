@@ -272,6 +272,14 @@
     },
     {
       "lake": "lake-geneva",
+      "line": "M4",
+      "from": "2026-12-25",
+      "until": "2026-12-25",
+      "after": "16:20",
+      "note": "Mouettes genevoises (mouettesgenevoises.ch, read 2026-12-25): line M4 closes on 25 December 2026 from 16:30; last departure from Châteaubriand at 16:05 (the 16:20 from Port-Noir, arriving 16:30, is kept)."
+    },
+    {
+      "lake": "lake-geneva",
       "line": "M1",
       "from": "2026-12-24",
       "until": "2027-01-03",
