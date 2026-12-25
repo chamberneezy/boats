@@ -15,7 +15,7 @@
       "lake": "lake-zurich",
       "line": "3730",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "ZSG low-water timetable (zsg.ch/en/traffic-conditions/, PDF Niedrigwasser-Fahrplan_V7, valid from 19.10.26, no end date; read 2026-10-18). The Large Lake Cruise is a round trip from Bürkliplatz: 11:20 via Horgen, 13:20 via Meilen. Only the outward legs are in the public timetable; their returns (arriving Bürkliplatz 13:05 and 15:05) are not, so they can't be shown.",
       "keep": {
         "105": [
@@ -50,7 +50,7 @@
       "lake": "lake-zurich",
       "line": "3731",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "ZSG low-water timetable (as above): the Small lake cruise runs only Bürkliplatz - Kilchberg, daily 10:30, 11:30, 12:30, 14:30, 15:30, 16:30. The public timetable has 13:30 (Kurs 35) instead of 14:30 (Kurs 41), so 13:30 is withdrawn and 14:30 can't be shown.",
       "keep": {
         "17": [
@@ -83,7 +83,7 @@
       "lake": "lake-zurich",
       "line": "3732",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "weekdays": [
         1,
         2,
@@ -106,7 +106,7 @@
       "lake": "lake-zurich",
       "line": "3732",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "weekdays": [
         6,
         7
@@ -158,7 +158,7 @@
       "lake": "lake-brienz",
       "line": "59",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "BLS, current operating situation (bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz, last update 19 October 2026, read 2026-10-19): \"Niederried stop not served: Due to low water levels, the landing stage at Niederried cannot be served.\" No end date. The boat runs; it no longer calls at Niederried. Remove when BLS serves Niederried again.",
       "keep": {
         "*": [
@@ -176,7 +176,7 @@
       "lake": "lake-brienz",
       "line": "62",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "BLS, current operating situation (bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz, last update 19 October 2026, read 2026-10-19): \"Niederried stop not served: Due to low water levels, the landing stage at Niederried cannot be served.\" No end date. The boat runs; it no longer calls at Niederried. Remove when BLS serves Niederried again.",
       "keep": {
         "*": [
@@ -194,7 +194,7 @@
       "lake": "lake-brienz",
       "line": "66",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "BLS, current operating situation (bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz, last update 19 October 2026, read 2026-10-19): \"Niederried stop not served: Due to low water levels, the landing stage at Niederried cannot be served.\" No end date. The boat runs; it no longer calls at Niederried. Remove when BLS serves Niederried again.",
       "keep": {
         "*": [
@@ -212,7 +212,7 @@
       "lake": "lake-brienz",
       "line": "67",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "BLS, current operating situation (bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz, last update 19 October 2026, read 2026-10-19): \"Niederried stop not served: Due to low water levels, the landing stage at Niederried cannot be served.\" No end date. The boat runs; it no longer calls at Niederried. Remove when BLS serves Niederried again.",
       "keep": {
         "*": [
@@ -230,7 +230,7 @@
       "lake": "lake-brienz",
       "line": "73",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "BLS, current operating situation (bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz, last update 19 October 2026, read 2026-10-19): \"Niederried stop not served: Due to low water levels, the landing stage at Niederried cannot be served.\" No end date. The boat runs; it no longer calls at Niederried. Remove when BLS serves Niederried again.",
       "keep": {
         "*": [
@@ -248,7 +248,7 @@
       "lake": "lake-brienz",
       "line": "165",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "note": "BLS, current operating situation (bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz, last update 19 October 2026, read 2026-10-19): \"Niederried stop not served: Due to low water levels, the landing stage at Niederried cannot be served.\" No end date. The boat runs; it no longer calls at Niederried. Remove when BLS serves Niederried again.",
       "keep": {
         "*": [

@@ -89,7 +89,7 @@ export function detectCruises(lakeId: string, pkg: TimetablePackage, scraped: Sc
   const days = Object.keys(scraped.days)
     .filter((d) => d >= today && d >= pkg.validFrom && d <= pkg.validUntil)
     .sort();
-  const regularKurs = new Set(pkg.trips.map((trip) => trip.kurs));
+  const regularKurs = new Set(pkg.trips.flatMap((trip) => [trip.kurs, ...(trip.alsoKurs ?? [])]));
   const cruises: CruisesPackage['cruises'] = [];
   for (const date of days) {
     const publicTrips = new Set<string>();

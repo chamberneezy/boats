@@ -85,6 +85,10 @@ export interface TimetableTrip {
   headsign: string; // where the trip ends, as published
   service: number; // index into TimetablePackage.services
   stops: TimetableStopTime[];
+  // Optional (added 2026-12-25): the trip numbers the same boat goes on as, joined into this trip
+  // because riders stay on board (the feed's block_id, leaving the same pier the same minute it
+  // arrives, e.g. CGN 232 + 233 Ouchy - St-Gingolph - Montreux). Absent on most trips.
+  alsoKurs?: string[];
 }
 
 // Small file next to the package. It is the only thing that changes name-stably: clients fetch it

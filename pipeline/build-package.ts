@@ -51,6 +51,55 @@ function serviceBitmap(
   return Buffer.from(bytes).toString('base64');
 }
 
+export type BuiltTrip = TimetableTrip & { pierIds: string[]; block: string };
+
+/**
+ * Riders stay on board where the same boat (the feed's block_id) goes on, at the same minute, from
+ * the pier where its trip ends: CGN's 12:30 from Ouchy is trip 232 to St-Gingolph (13:25) and
+ * then trip 233 to Montreux, which the official timetable shows as one boat. Such trips become one,
+ * keeping the first trip number in `kurs` and the others in `alsoKurs`; a turnaround with a wait,
+ * like the Horgen-Meilen ferry's, stays two trips.
+ */
+export function joinThroughBoats(list: BuiltTrip[], log: (message: string) => void): BuiltTrip[] {
+  const groups = new Map<string, BuiltTrip[]>();
+  const result: BuiltTrip[] = [];
+  for (const trip of list) {
+    if (!trip.block) {
+      result.push(trip);
+      continue;
+    }
+    const key = `${trip.block}|${trip.service}|${trip.line}`;
+    groups.set(key, [...(groups.get(key) ?? []), trip]);
+  }
+  let joined = 0;
+  for (const group of groups.values()) {
+    group.sort((a, b) => a.stops[0][2] - b.stops[0][2]);
+    let current = group[0];
+    for (const next of group.slice(1)) {
+      const last = current.stops[current.stops.length - 1];
+      if (current.pierIds[current.pierIds.length - 1] === next.pierIds[0] && next.stops[0][2] === last[1]) {
+        const [, arrival] = last;
+        const [, , departure, platform] = next.stops[0];
+        current = {
+          ...current,
+          id: `${current.id}+${next.id}`,
+          headsign: next.headsign,
+          alsoKurs: [...(current.alsoKurs ?? []), next.kurs, ...(next.alsoKurs ?? [])].filter(Boolean),
+          stops: [...current.stops.slice(0, -1), [-1, arrival, departure, platform], ...next.stops.slice(1)],
+          pierIds: [...current.pierIds, ...next.pierIds.slice(1)],
+        };
+        joined++;
+      } else {
+        result.push(current);
+        current = next;
+      }
+    }
+    result.push(current);
+  }
+  if (joined) log(`${joined} trip(s) joined to the one before: the same boat goes on, riders stay on board`);
+  return result;
+}
+
 export async function buildPackage(
   zipPath: string,
   feedName: string,
@@ -120,7 +169,7 @@ export async function buildPackage(
     if (!/^\d{7}$/.test(didok)) throw new Error(`Stop ${stopId} has no usable didok number ("${didok}")`);
     return didok;
   };
-  const tripList: (TimetableTrip & { pierIds: string[] })[] = [];
+  let tripList: (TimetableTrip & { pierIds: string[]; block: string })[] = [];
   for (const [tripId, trip] of trips) {
     const route = routes.get(trip.route_id)!;
     const calls = [...(stopTimes.get(tripId) ?? [])].sort((a, b) => Number(a.stop_sequence) - Number(b.stop_sequence));
@@ -154,8 +203,10 @@ export async function buildPackage(
       service: serviceIndex.get(trip.service_id)!,
       stops,
       pierIds,
+      block: trip.block_id ?? '',
     });
   }
+  tripList = joinThroughBoats(tripList, log);
 
   const sortedIds = [...stopInfo.keys()].sort();
   const stopIndex = new Map(sortedIds.map((id, i) => [id, i]));
@@ -177,7 +228,7 @@ export async function buildPackage(
     };
   });
   const finishedTrips: TimetableTrip[] = tripList
-    .map(({ pierIds, ...trip }) => {
+    .map(({ pierIds, block: _block, ...trip }) => {
       trip.stops.forEach((call, i) => (call[0] = stopIndex.get(pierIds[i])!));
       return trip;
     })

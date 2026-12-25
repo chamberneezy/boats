@@ -6,7 +6,7 @@
       "id": "zsg-low-water-2026",
       "lakeId": "lake-zurich",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "title": "Low water: reduced timetable",
       "details": [
         "Since 19 October 2026, ZSG has run a low-water timetable on Lake Zurich. No end date has been announced.",
@@ -18,7 +18,7 @@
         "name": "ZSG traffic conditions",
         "url": "https://www.zsg.ch/en/traffic-conditions/"
       },
-      "updated": "2026-12-15",
+      "updated": "2026-12-25",
       "i18n": {
         "de": {
           "title": "Niedrigwasser: reduzierter Fahrplan",
@@ -86,10 +86,93 @@
       }
     },
     {
+      "id": "zsg-reduced-winter-2026",
+      "lakeId": "lake-zurich",
+      "from": "2026-12-13",
+      "until": "2026-12-31",
+      "title": "Reduced timetable until 31 December",
+      "details": [
+        "Until 31 December 2026, ZSG runs a reduced winter timetable on Lake Zurich. Lacus already shows it.",
+        "The short lake cruise runs only between Bürkliplatz and Kilchberg, every hour from 10:30 to 16:30 except at 13:30.",
+        "The long lake cruise is a round trip of about 1¾ hours from Bürkliplatz, turning at Horgen or Meilen.",
+        "From 1 January 2027, all boats run to the regular winter timetable."
+      ],
+      "source": {
+        "name": "ZSG traffic conditions",
+        "url": "https://www.zsg.ch/en/traffic-conditions/"
+      },
+      "updated": "2026-12-25",
+      "i18n": {
+        "de": {
+          "title": "Reduzierter Fahrplan bis 31. Dezember",
+          "details": [
+            "Bis 31. Dezember 2026 fährt die ZSG auf dem Zürichsee nach einem reduzierten Winterfahrplan. Lacus zeigt ihn bereits an.",
+            "Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg, stündlich von 10.30 bis 16.30 Uhr, ausser um 13.30 Uhr.",
+            "Die Grosse Seerundfahrt ist eine Rundfahrt von etwa 1¾ Stunden ab Bürkliplatz, mit Wende in Horgen oder Meilen.",
+            "Ab 1. Januar 2027 fahren alle Schiffe nach dem regulären Winterfahrplan."
+          ]
+        },
+        "fr": {
+          "title": "Horaire réduit jusqu’au 31 décembre",
+          "details": [
+            "Jusqu’au 31 décembre 2026, la ZSG applique un horaire d’hiver réduit sur le lac de Zurich. Lacus affiche déjà cet horaire.",
+            "Le petit tour du lac circule seulement entre Bürkliplatz et Kilchberg, toutes les heures de 10 h 30 à 16 h 30, sauf à 13 h 30.",
+            "Le grand tour du lac est une boucle d’environ 1 h 45 au départ de Bürkliplatz, avec demi-tour à Horgen ou à Meilen.",
+            "Dès le 1er janvier 2027, tous les bateaux circulent selon l’horaire d’hiver normal."
+          ]
+        },
+        "it": {
+          "title": "Orario ridotto fino al 31 dicembre",
+          "details": [
+            "Fino al 31 dicembre 2026 la ZSG applica sul lago di Zurigo un orario invernale ridotto. Lacus mostra già questo orario.",
+            "La crociera breve sul lago circola solo tra Bürkliplatz e Kilchberg, ogni ora dalle 10:30 alle 16:30, tranne alle 13:30.",
+            "La crociera lunga sul lago è un giro di circa 1¾ ore con partenza da Bürkliplatz e inversione a Horgen o Meilen.",
+            "Dal 1° gennaio 2027 tutti i battelli circolano secondo il normale orario invernale."
+          ]
+        },
+        "ar": {
+          "title": "جدول مواعيد مخفّض حتى 31 ديسمبر",
+          "details": [
+            "حتى 31 ديسمبر 2026، تُسيّر ZSG جدول مواعيد شتويًا مخفّضًا في بحيرة زيورخ. ويعرض Lacus هذا الجدول بالفعل.",
+            "لا تسير الرحلة القصيرة على البحيرة إلا بين Bürkliplatz وKilchberg، كل ساعة من 10:30 إلى 16:30، باستثناء الساعة 13:30.",
+            "أما الرحلة الطويلة على البحيرة فهي رحلة دائرية مدتها نحو ساعة و45 دقيقة من Bürkliplatz، تستدير عند Horgen أو Meilen.",
+            "اعتبارًا من 1 يناير 2027، تسير جميع القوارب وفق جدول المواعيد الشتوي المعتاد."
+          ]
+        },
+        "ja": {
+          "title": "12月31日まで縮小ダイヤ",
+          "details": [
+            "2026年12月31日まで、ZSGはチューリッヒ湖で縮小した冬ダイヤにより運航します。Lacusではすでにこのダイヤを表示しています。",
+            "湖の短距離周遊クルーズはBürkliplatzとKilchbergの間のみで、10:30から16:30まで毎時運航します（13:30を除く）。",
+            "長距離周遊クルーズはBürkliplatz発着の約1時間45分の周遊で、HorgenまたはMeilenで折り返します。",
+            "2027年1月1日からは、すべての船が通常の冬ダイヤで運航します。"
+          ]
+        },
+        "zh": {
+          "title": "12月31日前实行缩减时刻表",
+          "details": [
+            "2026年12月31日前，ZSG 在苏黎世湖实行缩减的冬季时刻表。Lacus 已显示这一时刻表。",
+            "短途环湖游只在 Bürkliplatz 和 Kilchberg 之间运行，10:30 至 16:30 每小时一班，13:30 除外。",
+            "长途环湖游是从 Bürkliplatz 出发的环线，约 1 小时 45 分钟，在 Horgen 或 Meilen 折返。",
+            "自2027年1月1日起，所有船只按正常冬季时刻表运行。"
+          ]
+        },
+        "hi": {
+          "title": "31 दिसंबर तक घटी हुई समय-सारणी",
+          "details": [
+            "31 दिसंबर 2026 तक ZSG ज़्यूरिख़ झील पर घटी हुई शीतकालीन समय-सारणी चला रही है। Lacus यही समय-सारणी पहले से दिखा रहा है।",
+            "छोटा झील क्रूज़ सिर्फ़ Bürkliplatz और Kilchberg के बीच चलता है, 10:30 से 16:30 तक हर घंटे, 13:30 को छोड़कर।",
+            "लंबा झील क्रूज़ Bürkliplatz से लगभग 1¾ घंटे की गोल यात्रा है, जो Horgen या Meilen पर मुड़कर लौटती है।",
+            "1 जनवरी 2027 से सभी नावें सामान्य शीतकालीन समय-सारणी के अनुसार चलती हैं।"
+          ]
+        }
+      }
+    },
+    {
       "id": "bls-brienz-low-water-2026",
       "lakeId": "lake-brienz",
       "from": "2026-10-19",
-      "until": null,
+      "until": "2026-12-12",
       "title": "Low water: Niederried not served",
       "details": [
         "Because of low water, BLS can't serve the landing stage at Niederried. No end date has been announced, and Lacus shows the boats without the Niederried stop.",
@@ -100,7 +183,7 @@
         "name": "BLS current operating situation",
         "url": "https://www.bls-schiff.ch/en/lake-cruise/timetable/current-operating-situation-lake-thun-and-lake-brienz"
       },
-      "updated": "2026-10-19",
+      "updated": "2026-12-25",
       "i18n": {
         "de": {
           "title": "Niedrigwasser: Niederried nicht bedient",
