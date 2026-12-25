@@ -24,7 +24,7 @@
 
 import { spawn } from 'node:child_process';
 import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { availableParallelism, tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { preview } from 'vite';
@@ -439,7 +439,9 @@ try {
   // (the daily refresh of the timetable pages, deploy/site/refresh.py); everything else is left as is.
   const only = (process.env.PRERENDER_ONLY ?? '').split(',').filter(Boolean);
   const queue = pages.filter((page) => !page.skipRender && (!only.length || only.some((prefix) => page.key.startsWith(prefix))));
-  const tabs = Math.max(1, Number(process.env.PRERENDER_TABS ?? 6));
+  // Twelve at once on this machine (12 cores: a full build 18 min -> about 10), six on GitHub's 4-core
+  // runners as before; PRERENDER_TABS overrides.
+  const tabs = Math.max(1, Number(process.env.PRERENDER_TABS ?? Math.min(12, Math.max(6, availableParallelism()))));
   const worker = async () => {
     for (let page = queue.shift(); page; page = queue.shift()) {
       const snapshot = await capture(cdp, `http://localhost:${PORT}${BASE}${page.path}`);

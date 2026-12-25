@@ -6,7 +6,8 @@ import { test } from 'node:test';
 import { autoChanges } from '../../deploy/jobs/autoChanges.mjs';
 import { validAutoChange } from '../autoChanges.ts';
 import { validateNotices } from '../notices.ts';
-import { NOTICES_SCHEMA_VERSION } from '../../src/timetable/types.ts';
+import { DATA_LANGS, NOTICES_SCHEMA_VERSION } from '../../src/timetable/types.ts';
+import officialTexts from '../../src/data/officialTexts.json' with { type: 'json' };
 
 const piers = new Map([
   ['8014587', { name: 'Konstanz', lakes: ['lake-constance'] }],
@@ -89,4 +90,41 @@ test('the switch file turns it off or skips single messages; past messages do no
   // A pier that isn't one of ours, or no line, is left to the email.
   assert.equal(autoChanges([{ ...closure('c', '8599999', 'Wangen'), piers: [{ id: '8599999', name: 'Wangen' }] }], { piers, agencyLakes, settings: on, now }).changes.length, 0);
   assert.equal(autoChanges([{ ...closure('d', '8014587', 'Konstanz'), lines: [] }], { piers, agencyLakes, settings: on, now }).changes.length, 0);
+});
+
+test('the operator sentence reaches every language: the feed, the reviewed table, or English and reported', () => {
+  const table = { texts: { 'Due to low water levels, not served until further notice': { ar: 'بسبب انخفاض منسوب المياه', ja: '水位低下のため', zh: '由于水位过低', hi: 'जल-स्तर कम होने के कारण' } } };
+  const out = autoChanges([closure('a', '8014587', 'Konstanz')], { piers, agencyLakes, settings: on, now, officialTexts: table });
+  const n = out.notices[0];
+  assert.equal(n.i18n.de.details[1], 'Wegen Niedrigwasser bis auf weiteres nicht bedient.');
+  assert.equal(n.i18n.ar.details[1], 'بسبب انخفاض منسوب المياه.');
+  assert.equal(n.i18n.ja.details[1], '水位低下のため。');
+  assert.equal(n.i18n.hi.details[1], 'जल-स्तर कम होने के कारण।');
+  assert.deepEqual(out.untranslated, []);
+  for (const lang of DATA_LANGS) assert.ok(n.i18n[lang]?.title && n.i18n[lang].details.length === 3, lang);
+  // Not in the table: English for the four, and named for the alert email.
+  const bare = autoChanges([closure('a', '8014587', 'Konstanz')], { piers, agencyLakes, settings: on, now, officialTexts: { texts: {} } });
+  assert.equal(bare.notices[0].i18n.hi.details[1], 'Due to low water levels, not served until further notice.');
+  assert.deepEqual(bare.untranslated, ['Due to low water levels, not served until further notice']);
+  // Several piers in each language's own punctuation.
+  const two = autoChanges([closure('a', '8014587', 'Konstanz'), closure('b', '8506155', 'Mammern')], { piers, agencyLakes, settings: on, now, officialTexts: table });
+  assert.equal(two.notices[0].i18n.ja.title, '寄港なし：Konstanz、Mammern');
+  assert.equal(two.notices[0].i18n.ar.title, 'لا تتوقف القوارب في: Konstanz، Mammern');
+});
+
+test('an interruption summary is in our own words in the four languages', () => {
+  const out = autoChanges([interruption], { piers, agencyLakes, settings: on, now, officialTexts: { texts: {} } });
+  assert.equal(out.notices[0].i18n.ja.details[0], 'Corsier GE (lac)とBellevue GE (lac)の間で運航を中止しています。');
+  assert.equal(out.notices[0].i18n.zh.details[0].startsWith('Corsier GE (lac)与Bellevue GE (lac)之间停航'), true);
+  assert.deepEqual(out.untranslated, []);
+});
+
+test('src/data/officialTexts.json: every sentence in Arabic, Japanese, Chinese and Hindi', () => {
+  const texts = (officialTexts as { texts: Record<string, Record<string, string>> }).texts;
+  assert.ok(Object.keys(texts).length > 0);
+  for (const [en, byLang] of Object.entries(texts)) {
+    assert.equal(en, en.trim().replace(/[.。]$/, ''), `key without a final full stop: ${en}`);
+    for (const lang of ['ar', 'ja', 'zh', 'hi']) assert.ok(byLang[lang]?.trim(), `${en}: ${lang} missing`);
+    for (const lang of Object.keys(byLang)) assert.ok(['ar', 'ja', 'zh', 'hi'].includes(lang), `${en}: ${lang} is given by the feed itself`);
+  }
 });

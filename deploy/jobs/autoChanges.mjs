@@ -40,9 +40,15 @@ export const AGENCY_SOURCES = {
   3190: { name: 'Fähre Beckenried-Gersau', url: 'https://www.autofaehre.ch/' },
 };
 
-// Arabic, Japanese, Chinese and Hindi since 2026-12-24 (the apps and the site show them); the operator's
-// official reason has no such language, so those notices quote it in English (textIn's fallback).
+// Arabic, Japanese, Chinese and Hindi since 2026-12-24 (the apps and the site show them). The feed gives
+// the operator's official sentences in de/fr/it/en only: for the other four they come from the reviewed
+// src/data/officialTexts.json (officialIn); one missing there is quoted in English and reported in the
+// alert email (`untranslated`) so it can be added.
 const LANGS = ['de', 'fr', 'it', 'ar', 'ja', 'zh', 'hi'];
+const FEED_LANGS = ['en', 'de', 'fr', 'it'];
+// How a list of pier names is joined in each language's own punctuation.
+const LIST_SEP = { ar: '، ', ja: '、', zh: '、' };
+const joinNames = (names, lang) => names.join(LIST_SEP[lang] ?? ', ');
 const MAX_TITLE = 40;
 const WORDS = {
   closedTitle: {
@@ -76,6 +82,13 @@ const WORDS = {
     zh: (many) => `Lacus 显示的船班不停靠${many ? '这些码头' : '该码头'}。`,
     hi: (many) => `Lacus ${many ? 'इन ठहरावों' : 'इस ठहराव'} के बिना नावें दिखाता है।`,
   },
+  // Our own words for the feed's "Interrupted service between A and B" summary.
+  interrupted: {
+    ar: (a, b) => `توقفت الخدمة بين ${a} و${b}`,
+    ja: (a, b) => `${a}と${b}の間で運航を中止しています`,
+    zh: (a, b) => `${a}与${b}之间停航`,
+    hi: (a, b) => `${a} और ${b} के बीच सेवा बंद है`,
+  },
   tripsTitle: { en: 'Some trips do not run', de: 'Einzelne Fahrten fallen aus', fr: 'Certains trajets supprimés', it: 'Alcune corse soppresse', ar: 'بعض الرحلات لا تعمل', ja: '一部の便は運休します', zh: '部分班次停航', hi: 'कुछ यात्राएँ नहीं चलेंगी' },
   tripsLine: {
     en: 'Lacus no longer shows these trips.',
@@ -101,6 +114,21 @@ const shortId = (text) => {
   for (const c of text) h = Math.imul(h ^ c.codePointAt(0), 16777619) >>> 0;
   return h.toString(36);
 };
+const officialKey = (text) => text.trim().replace(/[.。]$/, '');
+
+/** An official sentence in `lang`: the feed's own, else the reviewed table, else the English (noted). */
+function officialIn(texts, lang, table, untranslated) {
+  if (texts?.[lang] || FEED_LANGS.includes(lang)) return textIn(texts, lang);
+  const en = texts?.en;
+  if (!en) return textIn(texts, lang);
+  const interrupted = /^Interrupted service between (.+?) and (.+?)(?:\s*\[[^\]]*\])?\.?$/i.exec(en.trim());
+  if (interrupted && WORDS.interrupted[lang]) return WORDS.interrupted[lang](interrupted[1], interrupted[2]);
+  const known = table[officialKey(en)]?.[lang];
+  if (known) return known;
+  untranslated.add(officialKey(en));
+  return en;
+}
+
 const matches = (templates, summary) => Object.entries(templates).some(([lang, re]) => summary?.[lang] && re.test(summary[lang]));
 
 /**
@@ -109,9 +137,12 @@ const matches = (templates, summary) => Object.entries(templates).some(([lang, r
  * @param agencyLakes  agency id -> lake ids
  * @param settings  src/data/autoChanges.json ({ enabled, ignore })
  * @param now       Date
+ * @param officialTexts  src/data/officialTexts.json (the operators' sentences in ar/ja/zh/hi)
  */
-export function autoChanges(messages, { piers, agencyLakes, settings, now }) {
-  const out = { changes: [], notices: [], applied: [] };
+export function autoChanges(messages, { piers, agencyLakes, settings, now, officialTexts }) {
+  const out = { changes: [], notices: [], applied: [], untranslated: [] };
+  const table = officialTexts?.texts ?? {};
+  const untranslated = new Set();
   const closures = []; // grouped into one notice per lake, operator and reason after the loop
   if (!settings?.enabled) return out;
   const today = zurichDate(now.toISOString());
@@ -126,7 +157,8 @@ export function autoChanges(messages, { piers, agencyLakes, settings, now }) {
     const from = message.from ? zurichDate(message.from) : today;
     const until = !message.until || Date.parse(message.until) > openEnded.getTime() ? null : zurichDate(message.until);
     if (until !== null && until < today) continue;
-    const official = (lang) => [textIn(message.summary, lang), textIn(message.consequence, lang)].filter(Boolean).map(sentence);
+    const official = (lang) =>
+      [officialIn(message.summary, lang, table, untranslated), officialIn(message.consequence, lang, table, untranslated)].filter(Boolean).map(sentence);
 
     if (matches(CLOSED, message.summary)) {
       const closed = message.piers.filter((pier) => piers.has(pier.id));
@@ -206,12 +238,12 @@ export function autoChanges(messages, { piers, agencyLakes, settings, now }) {
     const until = group.some((closure) => closure.until === null) ? null : group.map((closure) => closure.until).sort().at(-1);
     const ids = group.map((closure) => closure.message.id).sort();
     const words = (lang) => {
-      const long = WORDS.closedTitle[lang](names.join(', '));
-      const consequence = textIn(group[0].message.consequence, lang);
+      const long = WORDS.closedTitle[lang](joinNames(names, lang));
+      const consequence = officialIn(group[0].message.consequence, lang, table, untranslated);
       return {
         title: long.length <= MAX_TITLE ? long : WORDS.closedTitleShort[lang],
         details: [
-          WORDS.closedList[lang](names.join(', '), names.length > 1),
+          WORDS.closedList[lang](joinNames(names, lang), names.length > 1),
           ...(consequence ? [sentence(consequence)] : []),
           WORDS.closedLine[lang](names.length > 1),
         ],
@@ -219,11 +251,21 @@ export function autoChanges(messages, { piers, agencyLakes, settings, now }) {
     };
     out.notices.push(notice(ids.join('+'), group[0].lake, from, until, today, group[0].source, words));
   }
+  out.untranslated = [...untranslated].sort();
   return out;
 }
 
 // The official texts often end without a full stop.
-const sentence = (text) => (/[.!?…]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
+// Each script's own full stop, by the sentence's script (an English fallback keeps its ".").
+const STOP = [
+  [/[\u3040-\u30ff\u4e00-\u9fff]/, '。'],
+  [/[\u0900-\u097f]/, '।'],
+];
+const sentence = (text) => {
+  const t = text.trim();
+  if (/[.!?…。！？।]$/.test(t)) return t;
+  return t + (STOP.find(([script]) => script.test(t))?.[1] ?? '.');
+};
 
 function notice(messageIds, lake, from, until, today, source, words) {
   const en = words('en');

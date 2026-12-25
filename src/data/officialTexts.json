@@ -1,0 +1,11 @@
+{
+  "note": "Reviewed translations of operators' official sentences that the automatic notices quote (deploy/jobs/autoChanges.mjs). The disruption feed gives them in German, French, Italian and English only; this table gives Arabic, Japanese, Chinese and Hindi. Keyed by the feed's English text, without a final full stop. A sentence that is missing here shows in English in those four languages, and the alert email names it so it can be added. Checked by npm run test:data; a push to main is used by the next hourly run.",
+  "texts": {
+    "Due to low water levels, the stop cannot be served until further notice": {
+      "ar": "بسبب انخفاض منسوب المياه، لا يمكن للقوارب التوقف في هذا المرسى حتى إشعار آخر",
+      "ja": "水位低下のため、当面の間この船着き場には寄港できません",
+      "zh": "由于水位过低，该码头暂停停靠，恢复时间另行通知",
+      "hi": "जल-स्तर कम होने के कारण अगली सूचना तक इस घाट पर नावें नहीं रुक सकतीं"
+    }
+  }
+}

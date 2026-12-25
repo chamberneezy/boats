@@ -207,13 +207,18 @@ async function main() {
 
   // Automatic changes: written, and the publish started, only when they differ from the last run's.
   const settings = JSON.parse(readFileSync(new URL('../../src/data/autoChanges.json', import.meta.url), 'utf8'));
-  const auto = autoChanges(current, { piers, agencyLakes: AGENCY_LAKES, settings, now: new Date() });
+  const officialTexts = JSON.parse(readFileSync(new URL('../../src/data/officialTexts.json', import.meta.url), 'utf8'));
+  const auto = autoChanges(current, { piers, agencyLakes: AGENCY_LAKES, settings, now: new Date(), officialTexts });
   const previousAuto = await readObject(AUTO);
   const sameAuto = JSON.stringify({ changes: auto.changes, notices: auto.notices.map(({ updated, ...rest }) => rest) }) ===
     JSON.stringify({ changes: previousAuto?.changes ?? [], notices: (previousAuto?.notices ?? []).map(({ updated, ...rest }) => rest) });
   const newlyApplied = auto.applied.filter((line) => !(previousAuto?.applied ?? []).includes(line));
+  // An official sentence riders read in English in ar/ja/zh/hi: emailed once, until it is translated.
+  const newlyUntranslated = auto.untranslated.filter((text) => !(previousAuto?.untranslated ?? []).includes(text));
+  if (!sameAuto || newlyUntranslated.length) {
+    await writeObject(AUTO, { updatedAt: now, changes: auto.changes, notices: auto.notices, applied: auto.applied, untranslated: auto.untranslated });
+  }
   if (!sameAuto) {
-    await writeObject(AUTO, { updatedAt: now, changes: auto.changes, notices: auto.notices, applied: auto.applied });
     try {
       await runJob('lacus-publish');
       log('INFO', `Automatic changes updated (${auto.changes.length} changes, ${auto.notices.length} notices); timetable publish started`);
@@ -226,11 +231,12 @@ async function main() {
     log('INFO', `Disruption check, first run: ${current.length} current messages about our boat operators recorded, no alert`, {
       messages: current.map(oneLine),
     });
-  } else if (added.length || changed.length || newlyApplied.length) {
+  } else if (added.length || changed.length || newlyApplied.length || newlyUntranslated.length) {
     const parts = [
       ...added.map((item) => `NEW ${oneLine(item)}`),
       ...changed.map((item) => `CHANGED ${oneLine(item)}`),
       ...newlyApplied.map((line) => `APPLIED AUTOMATICALLY ${line}`),
+      ...newlyUntranslated.map((text) => `NOT TRANSLATED (riders see it in English in Arabic, Japanese, Chinese and Hindi; add it to src/data/officialTexts.json): "${text}"`),
     ];
     if (newlyApplied.length) parts.push('Applied changes reach riders with the publish just started. To take one back, add its message id to "ignore" in src/data/autoChanges.json');
     log('WARNING', `Lacus: boat disruption messages: ${parts.join(' | ')}`, {
