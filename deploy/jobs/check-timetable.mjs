@@ -1,7 +1,8 @@
 // Timetable check (owner, 2026-12-25, after riders were missing boats for days: Lake Zurich's small
 // lake cruises, cut by low-water rules that outlived the timetable year, and CGN's 12:30 Ouchy -
 // Montreux, a through boat the build split in two). Run by deploy/jobs/publish.sh after a publish,
-// once a Swiss day (the first publish, 06:00).
+// once a Swiss day (the first publish, 06:00). Before every publish, gate-timetable.mjs holds back a
+// lake's new build that is worse than the live one; this check looks at everything, every day.
 //
 // It compares what Lacus publishes with the official timetable (transport.opendata.ch, the public
 // API riders' searches never call):
@@ -15,31 +16,40 @@
 // New findings are logged as one WARNING with `lacusAlert: "timetable-check"`, which the Cloud
 // Monitoring alert "Lacus: something to review" emails; each is reported once and again only after
 // 14 days without it (ops/timetable-check-state.json keeps them, and every open one).
-//
-// The API is shared by thousands of applications and has no fixed quota, but throttles clients that
-// repeat questions (its docs, read 2026-12-25). So: each question once a day, one call at a time
-// about a second apart, a pause on 429/5xx, a stop after 5 refusals in a row, and at most
-// MAX_CALLS calls and MAX_MINUTES minutes; whatever that leaves unchecked is named in the report.
+// API manners (timetableCompare.mjs): one call at a time about a second apart, a pause on 429/5xx,
+// a stop after 5 refusals in a row, at most MAX_CALLS calls and MAX_MINUTES minutes; whatever that
+// leaves unchecked is named in the report.
 //
 // node deploy/jobs/check-timetable.mjs [--dry-run] [--force] [--days=2] [--lakes=lake-geneva,lake-zurich]
 // CHECK_DATA=<folder of npm run build:data output> checks local packages before they are published.
 import { readdirSync, readFileSync } from 'node:fs';
-import { createSearchIndex, findDepartures, findItineraries } from '../../src/timetable/search.ts';
+import { createSearchIndex } from '../../src/timetable/search.ts';
 import { popularRoutes } from '../../src/places.ts';
-import { DRY, USER_AGENT, log, readObject, writeObject } from './lib.mjs';
+import { DRY, log, readObject, writeObject } from './lib.mjs';
+import {
+  DAY_MS,
+  boardDifferences,
+  connectionsPath,
+  createApi,
+  fetchJson,
+  officialDepartures,
+  officialDirect,
+  ourDepartures,
+  routeDifferences,
+  searchTrips,
+  stationboardPath,
+  swissDate,
+} from './timetableCompare.mjs';
 
 const BUCKET_URL = 'https://storage.googleapis.com/lacus-data/';
 const DATA = process.env.CHECK_DATA ? `${process.env.CHECK_DATA.replace(/\/$/, '')}/` : BUCKET_URL;
 const LAKE_IDS = process.argv.find((arg) => arg.startsWith('--lakes='))?.slice(8).split(',');
-const API = 'https://transport.opendata.ch/v1';
 const STATE = 'ops/timetable-check-state.json';
 const FORCE = process.argv.includes('--force');
 const DAYS = Number(process.argv.find((arg) => arg.startsWith('--days='))?.slice(7) ?? 2);
 const QUIET_DAYS = 14; // a finding is reported again after this many days without it
-const SPACING_MS = 800; // between API calls
 const MAX_CALLS = Number(process.env.CHECK_MAX_CALLS ?? 1000); // a day; about 740 are needed (the variable is for testing)
-const MAX_MINUTES = 20; // the publish job may run 30 minutes, the publish itself takes about 6
-const MAX_REFUSALS_IN_A_ROW = 5;
+const MAX_MINUTES = 15; // the publish job may run 30 minutes: the publish takes about 6, the holds before it up to 7
 
 const root = new URL('../../', import.meta.url);
 const directory = JSON.parse(readFileSync(new URL('src/data/directory.json', root), 'utf8'));
@@ -51,69 +61,6 @@ const routes = popularRoutes(
     .map((file) => ({ lakeId: file.slice(0, -'.en.md'.length), markdown: readFileSync(new URL(file, guidesDir), 'utf8') })),
 );
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-const hm = (sec) => `${String(Math.floor(sec / 3600)).padStart(2, '0')}:${String(Math.floor((sec % 3600) / 60)).padStart(2, '0')}`;
-const swissDate = (ms) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date(ms));
-const DAY_MS = 86_400_000;
-const isoWeekday = (date) => new Date(`${date}T00:00:00Z`).getUTCDay() || 7;
-// A trip from Switzerland's feed; the German boats ("de:") and the Konstanz ferry ("ferry:") come
-// from other sources the API doesn't have, so they are never "extra".
-const swissTrip = (tripId) => !tripId.startsWith('de:') && !tripId.startsWith('ferry:');
-
-const fetchJson = async (url) => {
-  if (!/^https?:/.test(url)) return JSON.parse(readFileSync(url, 'utf8'));
-  const response = await fetch(url, { cache: 'no-store' });
-  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
-  return response.json();
-};
-
-const startedAt = Date.now();
-let apiCalls = 0;
-let apiFailures = 0;
-let refusalsInARow = 0;
-let stopReason = null; // set once the budget is spent or the API keeps refusing: no more calls
-async function api(path) {
-  for (let attempt = 0; attempt < 3; attempt++) {
-    if (!stopReason && apiCalls >= MAX_CALLS) stopReason = `the daily budget of ${MAX_CALLS} calls was spent`;
-    if (!stopReason && Date.now() - startedAt > MAX_MINUTES * 60_000) stopReason = `the ${MAX_MINUTES}-minute limit was reached`;
-    if (!stopReason && refusalsInARow >= MAX_REFUSALS_IN_A_ROW) stopReason = `the API refused ${MAX_REFUSALS_IN_A_ROW} calls in a row (busy or throttling)`;
-    if (stopReason) return null;
-    await sleep(attempt ? 30_000 * attempt : SPACING_MS);
-    apiCalls++;
-    try {
-      const response = await fetch(`${API}${path}`, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(30_000) });
-      if (response.status === 429 || response.status >= 500) {
-        refusalsInARow++;
-        continue;
-      }
-      refusalsInARow = 0;
-      if (!response.ok) break;
-      return await response.json();
-    } catch {
-      refusalsInARow++;
-    }
-  }
-  apiFailures++;
-  return null;
-}
-
-/** Our own rules that change `line` on `lake` that day: what explains a boat we don't show. */
-function rulesFor(changes, lakes, line, date) {
-  return changes.filter(
-    (c) => lakes.includes(c.lake) && c.line === line && date >= c.from && (c.until === null || date <= c.until) && (!c.weekdays || c.weekdays.includes(isoWeekday(date))),
-  );
-}
-const ruleName = (c) => (c.auto ? `automatic change ${c.auto}` : `serviceChanges.json ${c.line} from ${c.from}${c.until ? ` until ${c.until}` : ''}`);
-
-/** What the search offers riders from `from` to `to` that day, as "HH:MM>HH:MM" (the platforms all port it). */
-function searchTrips(index, from, to, date) {
-  return new Set(
-    findItineraries(index, { from, to, date, afterSec: 0, limit: 200 })
-      .filter((it) => it.departureSec < 86_400)
-      .map((it) => `${hm(it.departureSec)}>${hm(it.arrivalSec)}`),
-  );
-}
-
 async function main() {
   const today = swissDate(Date.now());
   const state = (await readObject(STATE)) ?? { seen: {} };
@@ -121,12 +68,13 @@ async function main() {
     log('INFO', `Timetable check: already ran today (${today})`);
     return;
   }
+  const api = createApi({ maxCalls: MAX_CALLS, maxMinutes: MAX_MINUTES });
   const dates = Array.from({ length: DAYS }, (_, i) => swissDate(Date.now() + i * DAY_MS));
-  const auto = await fetchJson(`${BUCKET_URL}ops/auto-changes.json`).catch(() => ({ changes: [] }));
+  const auto = (await fetchJson(`${BUCKET_URL}ops/auto-changes.json`).catch(() => null)) ?? { changes: [] };
   const changes = [...manualChanges, ...(auto.changes ?? [])];
 
   const findings = new Map(); // key (no date) -> text
-  const add = (kind, key, text) => findings.set(`${kind}|${key}`, `${text}`);
+  const record = (list) => list.forEach(({ kind, key, text }) => findings.set(`${kind}|${key}`, text));
   const unchecked = []; // what the budget left out, named in the report
 
   // Every lake's package, and for each pier riders can pick, the packages that hold it.
@@ -145,43 +93,31 @@ async function main() {
       if (stops.has(pier.id)) piers.set(pier.id, [...(piers.get(pier.id) ?? []), entry]);
     }
   }
-
   const piersChecked = piers.size;
+
   // 1. Every pier's departures, today and tomorrow.
   for (const date of dates) {
     for (const [pier, holders] of piers) {
       const inDate = holders.filter(({ pkg }) => date >= pkg.validFrom && date <= pkg.validUntil);
       if (!inDate.length) continue;
-      const board = await api(`/stationboard?id=${pier}&transportations[]=ship&datetime=${date}%2000:00&limit=300`);
+      const board = await api.get(stationboardPath(pier, date));
       if (!board) {
         unchecked.push(`${name(pier)} ${date}`);
         continue;
       }
-      const lakeIds = inDate.map(({ lake }) => lake.id);
-      const lakeNames = inDate.map(({ lake }) => lake.name).join(' / ');
-      const official = new Map(); // "HH:MM line" -> { line, to }
-      for (const entry of board.stationboard ?? []) {
-        const departure = entry.stop?.departure;
-        if (!departure?.startsWith(date)) continue;
-        official.set(`${departure.slice(11, 16)} ${entry.number}`, { line: entry.number, to: entry.to });
-      }
-      const ours = new Map();
-      for (const { index } of inDate) {
-        for (const d of findDepartures(index, { from: pier, date, afterSec: 0, limit: 1000 })) {
-          if (d.departureSec < 86_400) ours.set(`${hm(d.departureSec)} ${d.line}`, d);
-        }
-      }
-      for (const [key, { line, to }] of official) {
-        if (ours.has(key)) continue;
-        const rules = rulesFor(changes, lakeIds, line, date);
-        const where = `${lakeNames}, ${name(pier)}: the ${key.slice(0, 5)} boat (line ${line}, to ${to})`;
-        if (rules.length) add('removed', `${pier}|${key}`, `${where} is removed by our rule (${rules.map(ruleName).join('; ')})`);
-        else add('missing', `${pier}|${key}`, `${where} is in the official timetable but not in Lacus (${date})`);
-      }
-      for (const [key, d] of ours) {
-        if (official.has(key) || !swissTrip(d.tripId)) continue;
-        add('extra', `${pier}|${key}`, `${lakeNames}, ${name(pier)}: Lacus shows a ${key.slice(0, 5)} boat (line ${d.line}, to ${name(d.destinationStopId)}) the official timetable doesn't have (${date})`);
-      }
+      record(
+        boardDifferences({
+          official: officialDepartures(board, date),
+          ours: ourDepartures(inDate.map(({ index }) => index), pier, date),
+          changes,
+          lakeIds: inDate.map(({ lake }) => lake.id),
+          lakeNames: inDate.map(({ lake }) => lake.name).join(' / '),
+          pierName: name(pier),
+          stopName: name,
+          pier,
+          date,
+        }),
+      );
     }
   }
 
@@ -190,26 +126,28 @@ async function main() {
   for (const { lake, pkg, index } of lakes) {
     if (date < pkg.validFrom || date > pkg.validUntil) continue;
     for (const route of routes.filter((r) => r.lakeId === lake.id)) {
-      const answer = await api(`/connections?from=${route.from}&to=${route.to}&date=${date}&time=00:00&limit=16&transportations[]=ship`);
+      const answer = await api.get(connectionsPath(route.from, route.to, date));
       if (!answer) {
         unchecked.push(`${name(route.from)} - ${name(route.to)} ${date}`);
         continue;
       }
-      const ours = searchTrips(index, route.from, route.to, date);
-      for (const c of answer.connections ?? []) {
-        const journeys = c.sections.filter((s) => s.journey);
-        if (journeys.length !== 1 || c.sections.length !== 1 || !c.from.departure?.startsWith(date)) continue;
-        if (c.from.station?.id !== route.from || c.to.station?.id !== route.to) continue;
-        const key = `${c.from.departure.slice(11, 16)}>${c.to.arrival.slice(11, 16)}`;
-        if (ours.has(key)) continue;
-        const line = journeys[0].journey.number;
-        const rules = rulesFor(changes, [lake.id], line, date);
-        const where = `${lake.name}, ${name(route.from)} to ${name(route.to)}: the direct boat ${key.replace('>', ' - ')} (line ${line})`;
-        if (rules.length) add('removed', `${route.from}>${route.to}|${key}`, `${where} is removed by our rule (${rules.map(ruleName).join('; ')})`);
-        else add('missing', `${route.from}>${route.to}|${key}`, `${where} is in the official timetable but not in Lacus (${date})`);
-      }
+      record(
+        routeDifferences({
+          direct: officialDirect(answer, route.from, route.to, date),
+          ours: searchTrips(index, route.from, route.to, date),
+          changes,
+          lakeId: lake.id,
+          lakeName: lake.name,
+          fromName: name(route.from),
+          toName: name(route.to),
+          from: route.from,
+          to: route.to,
+          date,
+        }),
+      );
     }
   }
+  const { calls: apiCalls, failures: apiFailures, stopReason, startedAt } = api;
 
   // Report what is new: not seen in the last QUIET_DAYS days.
   const seen = state.seen ?? {};

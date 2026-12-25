@@ -24,11 +24,16 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - uses: google-github-actions/auth@v3
+      - id: auth
+        uses: google-github-actions/auth@v3
         with:
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           service_account: ${{ vars.GCP_INGEST_SERVICE_ACCOUNT }}
+          token_format: access_token
       - uses: google-github-actions/setup-gcloud@v3
       - run: ./deploy/publish.sh
         env:
           DATA_BUCKET: gs://lacus-data
+          # The timetable hold's email goes through this Cloud Logging log (deploy/jobs/lib.mjs).
+          ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          LACUS_LOG_NAME: lacus-watch

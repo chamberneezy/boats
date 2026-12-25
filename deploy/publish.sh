@@ -25,11 +25,23 @@ LAKES="$(node --disable-warning=ExperimentalWarning -e 'import("./pipeline/lakes
 echo "Lakes: ${LAKES}"
 
 FAILED=""
+HELD=""
 for lake in ${LAKES}; do
   echo "== Building ${lake} timetable =="
   if ! npm run build:data -- --lake "${lake}" --out "${OUT}"; then
     echo "!! ${lake} timetable failed to build; skipping its publish, continuing with the rest." >&2
     FAILED="${FAILED} ${lake}"
+    continue
+  fi
+
+  # The hold (deploy/jobs/gate-timetable.mjs): a new build that gets boats wrong against the official
+  # timetable where the live one got them right is not published; riders keep the live version and
+  # the hold emails why. Exit 3 = hold; anything else publishes (the hold never blocks on its own
+  # failure or an unreachable API).
+  node deploy/jobs/gate-timetable.mjs --lake "${lake}" --out "${OUT}"
+  if [ $? -eq 3 ]; then
+    echo "!! ${lake}: new timetable held back (it differs from the official one where the live one doesn't); the live version stays." >&2
+    HELD="${HELD} ${lake}"
     continue
   fi
 
@@ -178,6 +190,11 @@ for KIND in lake-facts app-texts; do
   fi
 done
 
+# A held lake is not a failure of the job (the hold has emailed it, and a retry would only hold it
+# again), so it is reported here and the job still succeeds.
+if [ -n "${HELD}" ]; then
+  echo "Held back, the live timetable stays:${HELD}" >&2
+fi
 if [ -n "${FAILED}" ]; then
   echo "Done, but these did NOT publish:${FAILED}" >&2
   exit 1
