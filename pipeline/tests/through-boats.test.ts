@@ -1,6 +1,7 @@
-// The same boat going on from the pier where its trip ends, at the same minute, is one trip for
-// riders (CGN 232 + 233: Ouchy 12:30 - St-Gingolph 13:25 - Montreux 14:25, as the official
-// timetable shows it); a turnaround with a wait stays two trips.
+// The same boat (the feed's block_id) going on at the same minute from the pier where its trip
+// ends is one trip for riders, as the official timetable shows it (CGN 232 + 233: Ouchy 12:30 -
+// St-Gingolph 13:25 - Montreux 14:25). A wait at the pier, another boat, or a join that would make
+// a trip leave one pier twice stays separate (the search keys results by trip and piers).
 
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
@@ -34,12 +35,20 @@ test('a boat going on at the same minute becomes one trip', () => {
   assert.equal(joined[0].headsign, 'ouchy');
 });
 
-test('a turnaround with a wait, another boat or no block stays separate', () => {
-  const ferry = [
-    trip('a', '1', 'f', [['horgen', h(8), h(8)], ['meilen', h(8, 10), h(8, 10)]]),
-    trip('b', '2', 'f', [['meilen', h(8, 15), h(8, 15)], ['horgen', h(8, 25), h(8, 25)]]),
+test('a wait at the pier, or leaving one pier twice, stays separate', () => {
+  const ouchy = [
+    trip('a', '231', 'b', [['vevey', h(11, 23), h(11, 23)], ['ouchy', h(12, 20), h(12, 20)]]),
+    trip('b', '232', 'b', [['ouchy', h(12, 30), h(12, 30)], ['st-gingolph', h(13, 25), h(13, 25)]]),
   ];
-  assert.equal(joinThroughBoats(ferry, () => {}).length, 2);
+  assert.equal(joinThroughBoats(ouchy, () => {}).length, 2);
+  const shuttle = [
+    trip('a', '1', 'b', [['jardin', h(10), h(10)], ['paquis', h(10, 10), h(10, 10)]]),
+    trip('b', '2', 'b', [['paquis', h(10, 10), h(10, 10)], ['jardin', h(10, 20), h(10, 20)], ['eaux-vives', h(10, 30), h(10, 30)]]),
+  ];
+  assert.equal(joinThroughBoats(shuttle, () => {}).length, 2);
+});
+
+test('another boat or no block stays separate', () => {
   const otherBoat = [
     trip('a', '1', 'x', [['ouchy', h(12), h(12)], ['cully', h(12, 30), h(12, 30)]]),
     trip('b', '2', 'y', [['cully', h(12, 30), h(12, 30)], ['ouchy', h(13), h(13)]]),

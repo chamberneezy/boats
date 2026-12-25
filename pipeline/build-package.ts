@@ -55,10 +55,13 @@ export type BuiltTrip = TimetableTrip & { pierIds: string[]; block: string };
 
 /**
  * Riders stay on board where the same boat (the feed's block_id) goes on, at the same minute, from
- * the pier where its trip ends: CGN's 12:30 from Ouchy is trip 232 to St-Gingolph (13:25) and
- * then trip 233 to Montreux, which the official timetable shows as one boat. Such trips become one,
- * keeping the first trip number in `kurs` and the others in `alsoKurs`; a turnaround with a wait,
- * like the Horgen-Meilen ferry's, stays two trips.
+ * the pier where its trip ends: CGN's 12:30 from Ouchy is trip 232 to St-Gingolph (13:25) and then
+ * trip 233 to Montreux, which the official timetable shows as one boat. Such trips become one,
+ * keeping the first trip number in `kurs` and the others in `alsoKurs`.
+ * Not joined: a boat that waits at the pier (the official timetable joins those too, e.g. ten
+ * minutes at Ouchy, but that needs the search's results keyed by departure on every platform
+ * first: today one trip leaving a pier twice collapses into one result), and any join that would
+ * make a trip leave the same pier twice.
  */
 export function joinThroughBoats(list: BuiltTrip[], log: (message: string) => void): BuiltTrip[] {
   const groups = new Map<string, BuiltTrip[]>();
@@ -77,7 +80,12 @@ export function joinThroughBoats(list: BuiltTrip[], log: (message: string) => vo
     let current = group[0];
     for (const next of group.slice(1)) {
       const last = current.stops[current.stops.length - 1];
-      if (current.pierIds[current.pierIds.length - 1] === next.pierIds[0] && next.stops[0][2] === last[1]) {
+      const departsFrom = [...current.pierIds, ...next.pierIds.slice(1, -1)];
+      if (
+        current.pierIds[current.pierIds.length - 1] === next.pierIds[0] &&
+        next.stops[0][2] === last[1] &&
+        new Set(departsFrom).size === departsFrom.length
+      ) {
         const [, arrival] = last;
         const [, , departure, platform] = next.stops[0];
         current = {

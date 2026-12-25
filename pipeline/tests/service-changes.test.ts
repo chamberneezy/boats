@@ -73,6 +73,39 @@ const daysOf = (pkg: TimetablePackage, service: number): number[] => {
   return Array.from({ length: bytes.length * 8 }, (_, i) => i).filter((i) => bytes[i >> 3] & (1 << (i & 7)));
 };
 
+// Trip numbers belong to one timetable year: the next one (from the second Sunday of December)
+// renumbers them, and a rule naming them then removes the wrong boats (Lake Zurich's low-water rules,
+// written in October 2026 with no end, cut real boats from 13 December until 25 December).
+function lastDayOfTimetableYear(date: string): string {
+  const year = Number(date.slice(0, 4));
+  const changeDay = (y: number) => {
+    const first = new Date(Date.UTC(y, 11, 1));
+    const firstSunday = 1 + ((7 - first.getUTCDay()) % 7);
+    return new Date(Date.UTC(y, 11, firstSunday + 7));
+  };
+  const change = changeDay(year);
+  const end = date < change.toISOString().slice(0, 10) ? change : changeDay(year + 1);
+  return new Date(end.getTime() - 86_400_000).toISOString().slice(0, 10);
+}
+
+test('the timetable year ends the day before the second Sunday of December', () => {
+  assert.equal(lastDayOfTimetableYear('2026-10-19'), '2026-12-12');
+  assert.equal(lastDayOfTimetableYear('2026-12-13'), '2027-12-11');
+  assert.equal(lastDayOfTimetableYear('2027-12-12'), '2028-12-09');
+});
+
+test('a change naming trips by number ends within its timetable year', () => {
+  for (const change of SERVICE_CHANGES.changes) {
+    const byNumber = Object.keys(change.keep ?? {}).some((kurs) => kurs !== '*') || Boolean(change.departures);
+    if (!byNumber) continue;
+    const last = lastDayOfTimetableYear(change.from);
+    assert.ok(
+      change.until !== null && change.until <= last,
+      `${change.lake} line ${change.line} from ${change.from}: names trips by number, so it needs an "until" no later than ${last}`,
+    );
+  }
+});
+
 test('a change splits trips by day: dropped or cut on its days, untouched before', () => {
   const changes: ServiceChange[] = [
     { lake: 'lake-zurich', line: '1', from: '2026-10-19', until: '2026-10-21', note: 'test', keep: { '10': ['A', 'B'] } },

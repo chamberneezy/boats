@@ -15,3 +15,6 @@ printf '{"finishedAt":"%s","commit":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$
   | gcloud storage cp --cache-control=no-store - gs://lacus-data/ops/last-publish.json || fail "writing ops/last-publish.json"
 # Email when the timetable has a pier riders can't pick (deploy/jobs/check-piers.mjs).
 node deploy/jobs/check-piers.mjs || exit 1
+# Once a Swiss day, compare what was published with the official timetable and email what differs
+# (deploy/jobs/check-timetable.mjs). It never fails the job: its own errors go to the failure alert.
+node deploy/jobs/check-timetable.mjs

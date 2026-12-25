@@ -156,7 +156,7 @@ stay on GitHub, where a late run does little harm.
 
 | Job | Schedule (Europe/Zurich) | What |
 |---|---|---|
-| `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json`, then `check-piers.mjs`: emails a pier in the timetable that riders can't pick |
+| `lacus-publish` | 06:00, 12:00, 18:00 | `deploy/jobs/publish.sh`: the timetable data publish (`deploy/publish.sh`), then `ops/last-publish.json`, then `check-piers.mjs`: emails a pier in the timetable that riders can't pick, then once a Swiss day `check-timetable.mjs`: compares today's and tomorrow's published boats with the official timetable (transport.opendata.ch: every popular pier's departures and every guide's popular trip, about 500 calls) and emails boats missing in Lacus, boats our own rules remove (naming the rule) and Swiss boats Lacus shows that the official timetable lacks; each finding once, again after 14 days without it (`ops/timetable-check-state.json` lists every open one; `node deploy/jobs/check-timetable.mjs --dry-run --force` to try it) |
 | `lacus-disruptions` | hourly, 06:00 to 22:00 | `deploy/jobs/disruptions.mjs`: official disruption messages (SIRI-SX, public copy) about our boat operators; then `operator-pages.mjs`: the operators' own disruption pages (14 of the 18 sources), emailed when their notice text changes |
 
 - **Automatic changes** (`deploy/jobs/autoChanges.mjs`, run by `lacus-disruptions`): an official
@@ -182,7 +182,7 @@ stay on GitHub, where a late run does little harm.
   the image as `lacus-build@` (push to the image store, write build logs).
 - **Alerts** (Cloud Monitoring, emailed to the owner when they open, not when they close): "Lacus:
   something to review" (a new official message or one whose text changed, a changed operator page with its new and removed lines, or a
-  pier missing from `directory.json`; lists in `gs://lacus-data/ops/`; then add a notice, a service
+  pier missing from `directory.json`, or the daily timetable check's new findings (`lacusAlert: "timetable-check"`); lists in `gs://lacus-data/ops/`; then add a notice, a service
   change or the pier by hand) and "Lacus: scheduled job failed or data stale" (a job or its schedule
   failed, the feed stopped changing for 12 hours, no publish for 14 hours, or GitHub's page
   readings over 12 hours old).
