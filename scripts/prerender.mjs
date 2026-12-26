@@ -41,6 +41,24 @@ const RENDER_HOME = process.env.PRERENDER_HOME !== '0';
 /** The build says noindex (the GitHub Pages copy, vite.config.ts): no canonical, sitemap or robots.txt. */
 const NOINDEX = /<meta name="robots" content="noindex"/.test(readFileSync(join(DIST, 'index.html'), 'utf8'));
 const PORT = 4179;
+
+// ---- Faster lacusapp.ch deploys (owner, 2026-12-26) ---------------------------------------------
+// 1. Stable code addresses: every saved page loads /app.js (a one-line loader of the build's hashed
+//    entry) and /app.css (a copy of its stylesheet) instead of /assets/index-<hash>.*, so a code change
+//    no longer changes all ~4,000 pages and the deploy uploads only pages whose words changed.
+// 2. Pier and route pages (about 3,500 of them, dated with the day's boats) are kept from an earlier
+//    full render in .site-cache/ for up to PLACES_MAX_AGE_DAYS and redrawn only then, when new ones
+//    appear, or with SITE_PLACES=render. Visitors get live data either way (the page reads the bucket).
+// Only for the lacusapp.ch build; the noindex GitHub Pages copy is built as before.
+const SHELL = readFileSync(join(DIST, 'index.html'), 'utf8');
+const ENTRY_JS = /<script type="module"[^>]*src="([^"]+\.js)"/.exec(SHELL)?.[1];
+const ENTRY_CSS = /<link rel="stylesheet"[^>]*href="([^"]+\.css)"/.exec(SHELL)?.[1];
+const STABLE = !NOINDEX && Boolean(ENTRY_JS && ENTRY_CSS);
+const stableAssets = (html) => (STABLE ? html.split(ENTRY_JS).join(`${BASE}/app.js`).split(ENTRY_CSS).join(`${BASE}/app.css`) : html);
+const PLACES_CACHE = join(ROOT, '.site-cache', 'places');
+const PLACES_STAMP = join(ROOT, '.site-cache', 'places.json');
+const PLACES_MAX_AGE_DAYS = 7;
+const isPlace = (page) => page.key.startsWith('pier:') || page.key.startsWith('route:');
 /** Languages the web can be published in, English first (the default and x-default). */
 const LANGUAGES = [...LANGS];
 
@@ -429,6 +447,15 @@ if (process.env.SKIP_PRERENDER) {
   process.exit(0);
 }
 
+// Reuse the cached pier and route pages while they are fresh (a full site build, not PRERENDER_ONLY).
+const placesStamp = existsSync(PLACES_STAMP) ? JSON.parse(readFileSync(PLACES_STAMP, 'utf8')) : null;
+const REUSE_PLACES =
+  STABLE &&
+  !process.env.PRERENDER_ONLY &&
+  process.env.SITE_PLACES !== 'render' &&
+  Boolean(placesStamp) &&
+  (Date.now() - Date.parse(placesStamp.date)) / 86_400_000 < PLACES_MAX_AGE_DAYS;
+
 const server = await preview({ root: ROOT, base: `${BASE}/`, logLevel: 'warn', preview: { port: PORT, strictPort: true, open: false } });
 const chrome = await launchChrome();
 const cdp = await connect(chrome.wsUrl);
@@ -440,7 +467,10 @@ try {
   // PRERENDER_ONLY=pier:,route:,... re-renders only the pages whose key starts with one of these
   // (for a quick check of a few pages); everything else is left as is.
   const only = (process.env.PRERENDER_ONLY ?? '').split(',').filter(Boolean);
-  const queue = pages.filter((page) => !page.skipRender && (!only.length || only.some((prefix) => page.key.startsWith(prefix))));
+  const queue = pages.filter(
+    (page) => !page.skipRender && (!only.length || only.some((prefix) => page.key.startsWith(prefix))) && !(REUSE_PLACES && isPlace(page) && existsSync(join(PLACES_CACHE, page.file))),
+  );
+  if (REUSE_PLACES) console.log(`prerender: pier and route pages kept from ${placesStamp.date} (redrawn after ${PLACES_MAX_AGE_DAYS} days, or SITE_PLACES=render)`);
   // Twelve at once on this machine (12 cores: a full build 18 min -> about 10), six on GitHub's 4-core
   // runners as before; PRERENDER_TABS overrides.
   const tabs = Math.max(1, Number(process.env.PRERENDER_TABS ?? Math.min(12, Math.max(6, availableParallelism()))));
@@ -470,14 +500,39 @@ const ONLY = Boolean(process.env.PRERENDER_ONLY);
 // every address without a file of its own (trips, searches with their piers), never to be indexed.
 if (!NOINDEX && !ONLY) {
   const shell = readFileSync(join(DIST, 'index.html'), 'utf8');
-  writeFileSync(join(DIST, 'app.html'), shell.replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n    <meta name="robots" content="noindex" />'));
+  writeFileSync(join(DIST, 'app.html'), stableAssets(shell).replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n    <meta name="robots" content="noindex" />'));
 }
 
 for (const { page, snapshot } of results) {
-  const html = withHeadTags(snapshot.html, page, snapshot);
+  const html = stableAssets(withHeadTags(snapshot.html, page, snapshot));
   for (const file of [page.file, page.alsoFile].filter(Boolean)) {
     mkdirSync(dirname(join(DIST, file)), { recursive: true });
     writeFileSync(join(DIST, file), html);
+    // Keep pier and route pages for the next deploys.
+    if (STABLE && isPlace(page)) {
+      mkdirSync(dirname(join(PLACES_CACHE, file)), { recursive: true });
+      writeFileSync(join(PLACES_CACHE, file), html);
+    }
+  }
+}
+if (STABLE) {
+  // The stable loader and stylesheet the saved pages point at (see above).
+  writeFileSync(join(DIST, 'app.js'), `import ${JSON.stringify(ENTRY_JS)};\n`);
+  writeFileSync(join(DIST, 'app.css'), readFileSync(join(DIST, ENTRY_CSS.slice(BASE.length + 1))));
+  if (REUSE_PLACES) {
+    let kept = 0;
+    for (const page of pages.filter(isPlace)) {
+      for (const file of [page.file, page.alsoFile].filter(Boolean)) {
+        if (existsSync(join(DIST, file)) || !existsSync(join(PLACES_CACHE, file))) continue;
+        mkdirSync(dirname(join(DIST, file)), { recursive: true });
+        writeFileSync(join(DIST, file), readFileSync(join(PLACES_CACHE, file)));
+        kept++;
+      }
+    }
+    console.log(`prerender: ${kept} pier and route pages kept from ${placesStamp.date}`);
+  } else if (!process.env.PRERENDER_ONLY) {
+    mkdirSync(dirname(PLACES_STAMP), { recursive: true });
+    writeFileSync(PLACES_STAMP, `${JSON.stringify({ date: new Date().toISOString() })}\n`);
   }
 }
 

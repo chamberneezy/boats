@@ -53,6 +53,9 @@ config = {
         {'glob': '/hero/**', 'headers': {'Cache-Control': 'public, max-age=604800'}},
         {'glob': '/home/**', 'headers': {'Cache-Control': 'public, max-age=604800'}},
         {'glob': '**/*.html', 'headers': {'Cache-Control': 'public, max-age=300'}},
+        # The stable loader and stylesheet every saved page points at (scripts/prerender.mjs).
+        {'glob': '/app.js', 'headers': {'Cache-Control': 'public, max-age=300'}},
+        {'glob': '/app.css', 'headers': {'Cache-Control': 'public, max-age=300'}},
     ],
 }
 v = call('POST', f'{API}/sites/{SITE}/versions', {'config': config})

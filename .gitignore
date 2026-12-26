@@ -37,3 +37,4 @@ pipeline/out/
 CLAUDE.md
 pipeline/relief/.cache/
 pipeline/relief/out/
+.site-cache
