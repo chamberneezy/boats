@@ -1478,3 +1478,31 @@
     padding-left: 16px;
   }
 }
+
+/* ---- Owner, 2026-12-26: a calmer opening (headline, one sentence, one photo, side by side) and no
+   greetings. ---- */
+.pp-twelve-lakes .tl-intro-text .tl-lede {
+  margin-top: 28px;
+}
+.pp-twelve-lakes .tl-apps-grid {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 720px;
+}
+@media (min-width: 761px) {
+  .pp-twelve-lakes .tl-intro-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    margin-top: 0;
+  }
+  .pp-twelve-lakes .tl-intro-text .tl-head {
+    font-size: clamp(36px, 3.9vw, 60px);
+  }
+  .pp-twelve-lakes .tl-stack {
+    height: auto;
+  }
+  .pp-twelve-lakes .tl-stack-big {
+    position: relative;
+    width: 100%;
+    height: clamp(360px, 38vw, 520px);
+  }
+}

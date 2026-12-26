@@ -2,7 +2,7 @@
 // through all twelve with the photo changing behind it, then a chapter per lake with its photo, its
 // true shape, the boats on it right now and its real numbers from its own published package (loaded
 // only when the chapter comes near), then the whole in numbers, the named boats and the apps.
-import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router';
 import { StoreBadges } from '../../../components/StoreBadges';
 import { VESSELS } from '../../../data/vessels';
@@ -58,7 +58,7 @@ export default function TwelveLakes() {
       <Chapters lakes={lakes} reduce={reduce} pageVisible={pageVisible} />
       <Numbers reduce={reduce} pageVisible={pageVisible} />
       <Fleet reduce={reduce} pageVisible={pageVisible} />
-      <Apps reduce={reduce} pageVisible={pageVisible} />
+      <Apps />
     </div>
   );
 }
@@ -84,49 +84,32 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
     return () => window.clearInterval(id);
   }, [running, lakes.length]);
 
-  const pick = (i: number) => {
-    if (i === cur) return;
-    setPrev(cur);
-    setCur(i);
-    setPaused(true);
-  };
-
   const lake = lakes[cur];
-  const next = lakes[(cur + 1) % lakes.length];
   // Only the photos around the current one are in the page, so twelve photos don't load at once.
   const near = new Set([prev, cur, (cur + 1) % lakes.length, (cur + 2) % lakes.length]);
 
   return (
     <section ref={ref} className="tl-intro" aria-labelledby="tl-intro-title">
       <div className="tl-wrap">
-        <div className="tl-eb">Every public boat on twelve Swiss lakes</div>
-        <h2 id="tl-intro-title" className="tl-head">
-          <span className="tl-sr">Twelve lakes, each with its own character.</span>
-          <span className="tl-head-line" aria-hidden="true">
-            Twelve lakes.
-          </span>
-          <span className="tl-head-roll" aria-hidden="true">
-            <span className="tl-like">Like&nbsp;</span>
-            <span className="tl-roller">
-              {lakes.map((l, i) => (
-                <span key={l.id} className={`tl-word${i === cur ? ' is-cur' : i === prev ? ' is-prev' : ''}`}>
-                  {l.name}.
-                </span>
-              ))}
-            </span>
-          </span>
-        </h2>
-
         <div className="tl-intro-grid">
           <div className="tl-intro-text">
-            <div className="tl-hello-row">
-              {lake.character.hello && <span className="tl-pill tl-pill--xl">“{lake.character.hello}”</span>}
-              <span className="tl-hello-meta">
-                <span className="tl-hello-local">{lake.local}</span>
-                {lake.character.helloLang}
+            <div className="tl-eb">Every public boat on twelve Swiss lakes</div>
+            <h2 id="tl-intro-title" className="tl-head">
+              <span className="tl-sr">Twelve lakes, each with its own character.</span>
+              <span className="tl-head-line" aria-hidden="true">
+                Twelve lakes.
               </span>
-            </div>
-
+              <span className="tl-head-roll" aria-hidden="true">
+                <span className="tl-like">Like&nbsp;</span>
+                <span className="tl-roller">
+                  {lakes.map((l, i) => (
+                    <span key={l.id} className={`tl-word${i === cur ? ' is-cur' : i === prev ? ' is-prev' : ''}`}>
+                      {l.name}.
+                    </span>
+                  ))}
+                </span>
+              </span>
+            </h2>
             <div className="tl-photo-phone" aria-hidden="true">
               {lakes.map((l, i) =>
                 near.has(i) ? <img key={l.id} className={`tl-ph${i === cur ? ' is-cur' : ''}`} src={l.photo} alt="" decoding="async" /> : null,
@@ -134,22 +117,8 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
               <span className="tl-tag">{lake.name}</span>
             </div>
 
-            <p className="tl-or">
-              Or{' '}
-              {lakes.map((l, i) => (
-                <Fragment key={l.id}>
-                  <span className="tl-or-item">
-                    <button type="button" className="tl-or-btn" aria-pressed={i === cur} onClick={() => pick(i)}>
-                      {l.name}
-                    </button>
-                    {i === lakes.length - 1 ? '.' : i === lakes.length - 2 ? '' : ','}
-                  </span>
-                  {i === lakes.length - 1 ? '' : i === lakes.length - 2 ? ' or ' : ' '}
-                </Fragment>
-              ))}
-            </p>
             <p className="tl-lede">
-              One search for every public boat on twelve lakes: the operators’ own timetables, the pier you leave from, and the boat’s name where the operator publishes it.
+              Each one its own place, with its own boats. One search for all of them.
             </p>
             <div className="tl-cta-row">
               <a className="tl-cta" href={searchHref(lake.id)}>
@@ -179,10 +148,6 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
               )}
               <span className="tl-tag">{lake.name}</span>
             </div>
-            <div className="tl-stack-small" aria-hidden="true">
-              {lakes.map((l, i) => (near.has(i) ? <img key={l.id} className={`tl-ph${i === (cur + 1) % lakes.length ? ' is-cur' : ''}`} src={l.photo} alt="" decoding="async" /> : null))}
-            </div>
-            <div className="tl-eb tl-next">Next · {next.name}</div>
           </div>
         </div>
       </div>
@@ -262,7 +227,6 @@ function Chapters({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce:
         <div className="tl-bar-in">
           <span className="tl-bar-count">
             {pad2(act + 1)} / {lakes.length}
-            {lakes[act].character.hello && <span className="tl-bar-hello"> · {lakes[act].character.hello}</span>}
           </span>
           <div ref={chips} className="tl-chips">
             {lakes.map((l, i) => (
@@ -400,12 +364,6 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
           <div className="tl-dark-grid">
             <div className="tl-dark-left tl-rv tl-rv--late" data-rv="">
               <div className="tl-local">{lake.local}</div>
-              {lake.character.hello && (
-                <div className="tl-hello-block">
-                  <span className="tl-pill tl-pill--md tl-pill--dark">“{lake.character.hello}”</span>
-                  <span className="tl-hello-lang">{lake.character.helloLang}</span>
-                </div>
-              )}
               <div className="tl-dark-shape">{shapeCard('dark', 260)}</div>
             </div>
             <div className="tl-card tl-rv tl-rv--late" data-rv="">
@@ -449,12 +407,6 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
             {!isLucerne && <div className="tl-shape-inset">{shapeCard('light', 230)}</div>}
           </div>
           <div className="tl-copy tl-rv tl-rv--late" data-rv="">
-            {lake.character.hello && (
-              <div className="tl-hello-block">
-                <span className="tl-pill tl-pill--md">“{lake.character.hello}”</span>
-                <span className="tl-hello-lang">{lake.character.helloLang}</span>
-              </div>
-            )}
             <p className="tl-mood">{lake.character.mood}</p>
             {factLine}
             {statBlock}
@@ -588,21 +540,14 @@ function Fleet({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolean 
 
 // ---- 5. The apps ---------------------------------------------------------------------------------
 
-function Apps({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolean }) {
-  const [ref, inView] = useInView<HTMLElement>('0px');
-  const live = inView && pageVisible && !reduce;
+function Apps() {
   return (
-    <section ref={ref} className="tl-apps" aria-labelledby="tl-apps-title">
+    <section className="tl-apps" aria-labelledby="tl-apps-title">
       <div className="tl-wrap tl-apps-grid">
-        <div className={`tl-hellos${live ? ' is-live' : ''}`} aria-hidden="true">
-          <div>Grüezi.</div>
-          <div>Bonjour.</div>
-          <div>Buongiorno.</div>
-        </div>
         <div>
           <div className="tl-eb tl-eb--chalk">The Lacus app</div>
           <h2 id="tl-apps-title" className="tl-apps-title">
-            Every lake in your pocket, in your language.
+            Every lake in your pocket.
           </h2>
           <p className="tl-apps-text">Pick piers on the 3D map and browse the special cruises, in the app for iPhone and Android. Free.</p>
           <StoreBadges tone="dark" className="tl-apps-badges" />
