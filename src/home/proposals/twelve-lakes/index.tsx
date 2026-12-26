@@ -1,4 +1,4 @@
-// Proposal I, "Twelve characters" (design canvas round 2, R09): "Twelve lakes. Like Lake Thun." rolls
+// Proposal I, "Twelve characters" (design canvas round 2, R09): "Twelve lakes. Lake Thun." rolls
 // through all twelve with the photo changing behind it, then a chapter per lake with its photo, its
 // true shape, the boats on it right now and its real numbers from its own published package (loaded
 // only when the chapter comes near), then the whole in numbers, the named boats and the apps.
@@ -63,7 +63,7 @@ export default function TwelveLakes() {
   );
 }
 
-// ---- 1. "Twelve lakes. Like Lake …" ----------------------------------------------------------------
+// ---- 1. "Twelve lakes. Lake …" ----------------------------------------------------------------
 
 function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: boolean; pageVisible: boolean }) {
   const [ref, inView] = useInView<HTMLElement>('0px');
@@ -100,7 +100,6 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
                 Twelve lakes.
               </span>
               <span className="tl-head-roll" aria-hidden="true">
-                <span className="tl-like">Like&nbsp;</span>
                 <span className="tl-roller">
                   {lakes.map((l, i) => (
                     <span key={l.id} className={`tl-word${i === cur ? ' is-cur' : i === prev ? ' is-prev' : ''}`}>

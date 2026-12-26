@@ -21,6 +21,6 @@ export const PROPOSALS: Proposal[] = [
   { id: 'seasons', letter: 'F', title: 'Summer and winter', summary: 'A big switch fades the photo and recounts the real numbers: trips, piers, last boat.', load: () => import('./seasons') },
   { id: 'only-by-boat', letter: 'G', title: 'Only by boat', summary: 'Full-screen cards for places a boat reaches best, stacking as you scroll, each with its next real boat.', load: () => import('./only-by-boat') },
   { id: 'trip-phases', letter: 'H', title: 'Your trip, phase by phase', summary: 'A phone that steps through before you go, at the pier, on board and after the last boat.', load: () => import('./trip-phases') },
-  { id: 'twelve-lakes', letter: 'I', title: 'Twelve characters', summary: '“Twelve lakes. Like Lake Thun.” rolls through all twelve, then a chapter per lake.', load: () => import('./twelve-lakes') },
+  { id: 'twelve-lakes', letter: 'I', title: 'Twelve characters', summary: '“Twelve lakes.” with each lake’s name rolling through, then a chapter per lake.', load: () => import('./twelve-lakes') },
   { id: 'scroll-journey', letter: 'J', title: 'A scroll journey', summary: 'A drawn lake scene: your scrolling moves the boat from Brunnen to Flüelen as the sky turns to evening.', load: () => import('./scroll-journey') },
 ];
