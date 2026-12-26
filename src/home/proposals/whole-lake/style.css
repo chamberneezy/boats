@@ -1,0 +1,1133 @@
+/* E · The whole lake. Every rule is scoped under .pp-whole-lake. */
+.pp-whole-lake {
+  --wl-lake: #16384a;
+  --wl-sky: #4a90a4;
+  --wl-stone: #8d9a9c;
+  --wl-page: #edf3f4;
+  --wl-chalk: #f2f0e9;
+  --wl-card: #1d4459;
+  --wl-ice: #a9cfda;
+  --wl-mist: #cfe3ea;
+  --wl-teal: #3d6f80;
+  --wl-gold: #c99a4b;
+  font-family: var(--font-body);
+  color: var(--wl-lake);
+  background: var(--wl-page);
+  overflow-x: clip;
+}
+.pp-whole-lake *,
+.pp-whole-lake *::before,
+.pp-whole-lake *::after {
+  box-sizing: border-box;
+}
+.pp-whole-lake h2,
+.pp-whole-lake h3,
+.pp-whole-lake h4,
+.pp-whole-lake p {
+  margin: 0;
+}
+.pp-whole-lake a {
+  color: inherit;
+}
+.pp-whole-lake a:focus-visible,
+.pp-whole-lake button:focus-visible,
+.pp-whole-lake input:focus-visible {
+  outline: 2px solid var(--wl-sky);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+.pp-whole-lake .wl-scene-wrap a:focus-visible,
+.pp-whole-lake .wl-scene-wrap button:focus-visible,
+.pp-whole-lake .wl-scene-wrap input:focus-visible,
+.pp-whole-lake .wl-lakes a:focus-visible {
+  outline-color: var(--wl-ice);
+}
+.pp-whole-lake .wl-tn {
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.pp-whole-lake .wl-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.pp-whole-lake .wl-wide {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.pp-whole-lake .wl-two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px 56px;
+}
+.pp-whole-lake .wl-eyebrow {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wl-teal);
+}
+.pp-whole-lake .wl-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(52px, 8.4vw, 120px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+.pp-whole-lake .wl-h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(32px, 3.6vw, 48px);
+  line-height: 1.08;
+}
+.pp-whole-lake .wl-body-l {
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.55;
+}
+.pp-whole-lake .wl-body {
+  font-size: 17px;
+  line-height: 1.55;
+}
+.pp-whole-lake .wl-small {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--wl-teal);
+  margin-top: 14px;
+}
+.pp-whole-lake .wl-sky {
+  color: var(--wl-ice);
+}
+
+/* Loading placeholders: the same size as what replaces them, text hidden. */
+.pp-whole-lake .wl-skel {
+  color: transparent !important;
+  background: #dbe6e8;
+  border-radius: 10px;
+  animation: pp-whole-lake-breathe 1.6s ease-in-out infinite;
+}
+.pp-whole-lake .wl-skel-dark {
+  background: rgba(242, 240, 233, 0.08);
+}
+@keyframes pp-whole-lake-breathe {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* Revealed once on entry */
+.pp-whole-lake .wl-reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pp-whole-lake .wl-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- 1 · Intro ---- */
+.pp-whole-lake .wl-intro {
+  padding: 120px 0 112px;
+}
+.pp-whole-lake .wl-intro-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.pp-whole-lake .wl-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #e2ebec;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.3;
+}
+.pp-whole-lake .wl-title {
+  display: block;
+  margin-top: 36px;
+  font-weight: inherit;
+}
+.pp-whole-lake .wl-h1 {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(64px, 11vw, 156px);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+}
+.pp-whole-lake .wl-h1-end {
+  text-align: right;
+}
+.pp-whole-lake .wl-trackrow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 28px 0 22px;
+}
+.pp-whole-lake .wl-big-time {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-track {
+  position: relative;
+  flex: 1;
+  height: 18px;
+}
+.pp-whole-lake .wl-track-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 8px;
+  height: 2px;
+  background: var(--wl-lake);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.4s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.pp-whole-lake .wl-track.is-on .wl-track-line {
+  transform: scaleX(1);
+}
+.pp-whole-lake .wl-track-run {
+  position: absolute;
+  inset: 0;
+  animation: pp-whole-lake-run 10s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+  animation-play-state: paused;
+}
+.pp-whole-lake .wl-track.is-on .wl-track-run {
+  animation-play-state: running;
+}
+.pp-whole-lake .wl-track-dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--wl-page);
+  border: 3px solid var(--wl-lake);
+}
+@keyframes pp-whole-lake-run {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(100% - 18px));
+  }
+}
+.pp-whole-lake .wl-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  margin-top: 88px;
+  border-top: 1px solid rgba(74, 144, 164, 0.28);
+  padding-top: 32px;
+}
+.pp-whole-lake .wl-stat-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(52px, 5vw, 72px);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-stat-unit {
+  font-size: 0.42em;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.pp-whole-lake .wl-stat p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+.pp-whole-lake .wl-lead {
+  font-size: clamp(19px, 1.8vw, 22px);
+  line-height: 1.55;
+  max-width: 760px;
+  margin-top: 56px;
+}
+
+/* ---- 2 · The pinned scene ---- */
+.pp-whole-lake .wl-scene-wrap {
+  background: var(--wl-lake);
+  color: var(--wl-chalk);
+  padding: 88px 0 72px;
+}
+.pp-whole-lake .wl-scene {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 440px;
+  gap: 56px;
+}
+.pp-whole-lake .wl-panel {
+  position: sticky;
+  top: 40px;
+  align-self: start;
+}
+.pp-whole-lake .wl-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-bottom: 10px;
+  font-family: var(--font-display);
+}
+.pp-whole-lake .wl-panel-title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.2;
+}
+.pp-whole-lake .wl-panel-date {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--wl-ice);
+}
+.pp-whole-lake .wl-mapbox {
+  position: relative;
+  width: min(100%, calc((100vh - 150px) * var(--wl-ratio, 1.38)));
+}
+.pp-whole-lake .wl-map {
+  position: relative;
+  width: 100%;
+}
+.pp-whole-lake .wl-map-skel {
+  background: rgba(242, 240, 233, 0.05);
+  border-radius: 14px;
+}
+.pp-whole-lake .wl-map-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+.pp-whole-lake .wl-pin {
+  transition: opacity 0.25s ease;
+}
+.pp-whole-lake .wl-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pp-whole-lake-ring 2.6s ease-out infinite;
+  animation-play-state: paused;
+}
+.pp-whole-lake .wl-scene-wrap.is-live .wl-ring {
+  animation-play-state: running;
+}
+@keyframes pp-whole-lake-ring {
+  from {
+    transform: scale(0.8);
+    opacity: 0.85;
+  }
+  to {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+.pp-whole-lake .wl-plabel {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+  pointer-events: none;
+  line-height: 1.15;
+  font-family: var(--font-display);
+  text-shadow:
+    0 0 4px #16384a,
+    0 0 2px #16384a,
+    0 0 1px #16384a;
+  opacity: 0.25;
+  transition: opacity 0.3s ease;
+}
+.pp-whole-lake .wl-plabel.is-lit {
+  opacity: 1;
+}
+.pp-whole-lake .wl-plabel-l {
+  transform: translate(calc(-100% - 12px), -50%);
+  text-align: right;
+  align-items: flex-end;
+}
+.pp-whole-lake .wl-plabel-r {
+  transform: translate(12px, -50%);
+}
+.pp-whole-lake .wl-plabel-t {
+  transform: translate(-50%, calc(-100% - 12px));
+  align-items: center;
+}
+.pp-whole-lake .wl-plabel-b {
+  transform: translate(-50%, 12px);
+  align-items: center;
+}
+.pp-whole-lake .wl-plabel-name {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--wl-mist);
+}
+.pp-whole-lake .wl-plabel-time {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--wl-chalk);
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-plabel.is-here .wl-plabel-name {
+  color: var(--wl-chalk);
+}
+
+.pp-whole-lake .wl-ctrl {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(60%, 440px);
+  background: var(--wl-card);
+  border: 1px solid rgba(242, 240, 233, 0.2);
+  border-radius: 14px;
+  padding: 14px 18px;
+  box-shadow: 0 8px 24px rgba(8, 24, 33, 0.35);
+}
+.pp-whole-lake .wl-ctrl-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.pp-whole-lake .wl-btn {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: rgba(242, 240, 233, 0.08);
+  border: 1px solid rgba(242, 240, 233, 0.22);
+  color: var(--wl-chalk);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 0;
+}
+.pp-whole-lake .wl-btn:hover {
+  background: rgba(242, 240, 233, 0.16);
+}
+.pp-whole-lake .wl-clock {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 1;
+  min-width: 92px;
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-range {
+  flex: 1;
+  display: block;
+  min-width: 0;
+}
+.pp-whole-lake .wl-range input {
+  width: 100%;
+  accent-color: var(--wl-ice);
+  cursor: pointer;
+  touch-action: pan-y;
+  margin: 0;
+}
+.pp-whole-lake .wl-ctrl-where {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 20px;
+  margin-top: 10px;
+  font-size: 17px;
+  line-height: 1.4;
+}
+.pp-whole-lake .wl-coord {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--wl-ice);
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-ctrl-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--wl-ice);
+}
+.pp-whole-lake .wl-legend-boats {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.pp-whole-lake .wl-legend-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--wl-sky);
+  border: 2px solid var(--wl-ice);
+}
+
+.pp-whole-lake .wl-cards {
+  list-style: none;
+  margin: 0;
+  padding: calc(50vh - 190px) 0 calc(50vh - 190px);
+}
+.pp-whole-lake .wl-card {
+  --wl-away: 1;
+  min-height: 300px;
+  margin-bottom: 96px;
+  background: var(--wl-card);
+  border: 1px solid rgba(242, 240, 233, 0.14);
+  border-radius: 16px;
+  padding: 30px 30px 24px;
+  opacity: calc(1 - var(--wl-away) * 0.55);
+  transition:
+    opacity 0.2s linear,
+    border-color 0.3s ease;
+}
+.pp-whole-lake .wl-card.is-current {
+  border-color: rgba(242, 240, 233, 0.4);
+}
+.pp-whole-lake .wl-card:last-child {
+  margin-bottom: 0;
+}
+.pp-whole-lake .wl-card-skel {
+  background: rgba(242, 240, 233, 0.05);
+  border-color: transparent;
+  opacity: 1;
+}
+.pp-whole-lake .wl-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--wl-ice);
+}
+.pp-whole-lake .wl-card-time {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 14px;
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-card-hhmm {
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 1;
+}
+.pp-whole-lake .wl-card-note {
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--wl-ice);
+}
+.pp-whole-lake .wl-card-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 1.1;
+  margin: 8px 0 14px;
+}
+.pp-whole-lake .wl-card-name a {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+  text-decoration-color: rgba(242, 240, 233, 0.25);
+  transition: text-decoration-color 0.3s ease;
+}
+.pp-whole-lake .wl-card-name a:hover {
+  text-decoration-color: currentColor;
+}
+.pp-whole-lake .wl-card-fact {
+  font-size: 18px;
+  line-height: 1.55;
+}
+.pp-whole-lake .wl-card-more {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--wl-mist);
+  margin-top: 10px;
+}
+.pp-whole-lake .wl-card-src {
+  font-size: 13px;
+  color: var(--wl-ice);
+  margin-top: 8px;
+}
+.pp-whole-lake .wl-bars {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr) 34px;
+  gap: 6px 10px;
+  align-items: center;
+  font-size: 13px;
+  color: var(--wl-mist);
+}
+.pp-whole-lake .wl-bar {
+  height: 6px;
+  background: rgba(242, 240, 233, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.pp-whole-lake .wl-bar > span {
+  display: block;
+  height: 6px;
+  background: var(--wl-chalk);
+  border-radius: 3px;
+}
+.pp-whole-lake .wl-bar-winter > span {
+  background: var(--wl-sky);
+}
+.pp-whole-lake .wl-bar-n {
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-align: right;
+}
+.pp-whole-lake .wl-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(242, 240, 233, 0.16);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: var(--wl-mist);
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-card-foot > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---- 3 · Arrival and the steamers ---- */
+.pp-whole-lake .wl-arrival {
+  background: var(--wl-chalk);
+  padding: 120px 0 40px;
+}
+.pp-whole-lake .wl-arrival-grid {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: end;
+}
+.pp-whole-lake .wl-arrival .wl-h2 {
+  margin-top: 18px;
+}
+.pp-whole-lake .wl-today {
+  margin-top: 16px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--wl-teal);
+}
+.pp-whole-lake .wl-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 15px 24px;
+  background: var(--wl-gold);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 17px;
+  transition: background 0.2s ease;
+}
+.pp-whole-lake .wl-gold:hover {
+  background: #b4863a;
+}
+.pp-whole-lake .wl-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 18px;
+  font-size: 16px;
+}
+.pp-whole-lake .wl-links a,
+.pp-whole-lake .wl-lakes-head a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pp-whole-lake .wl-steamers {
+  background: var(--wl-chalk);
+  padding: 72px 0 112px;
+}
+.pp-whole-lake .wl-steamers-head {
+  align-items: end;
+}
+.pp-whole-lake .wl-steamer-list {
+  display: none;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 28px;
+}
+.pp-whole-lake .wl-timeline-inner {
+  position: relative;
+  height: 190px;
+  margin: 40px 80px 0;
+}
+.pp-whole-lake .wl-timeline-line {
+  position: absolute;
+  left: -40px;
+  right: -40px;
+  top: 94px;
+  height: 2px;
+  background: var(--wl-lake);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.4s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.pp-whole-lake .wl-timeline.is-in .wl-timeline-line {
+  transform: scaleX(1);
+}
+.pp-whole-lake .wl-decade {
+  position: absolute;
+  top: 104px;
+  transform: translateX(-50%);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--wl-teal);
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-steamer {
+  position: absolute;
+  top: 22px;
+  width: 160px;
+  margin-left: -80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pp-whole-lake .wl-steamer.is-low {
+  top: 122px;
+  transform: translateY(-16px);
+}
+.pp-whole-lake .wl-timeline.is-in .wl-steamer {
+  opacity: 1;
+  transform: none;
+}
+.pp-whole-lake .wl-steamer-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1.1;
+}
+.pp-whole-lake .wl-steamer-year {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--wl-teal);
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-steamer-dot {
+  position: absolute;
+  top: 87px;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 50%;
+  background: var(--wl-chalk);
+  border: 3px solid var(--wl-lake);
+}
+
+/* ---- 4 · One lake of twelve ---- */
+.pp-whole-lake .wl-lakes {
+  background: var(--wl-lake);
+  color: var(--wl-chalk);
+  padding: 120px 0 136px;
+}
+.pp-whole-lake .wl-lakes-head {
+  margin: 36px 0 64px;
+}
+.pp-whole-lake .wl-muted-dark {
+  color: var(--wl-mist);
+}
+.pp-whole-lake .wl-lake-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 64px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+.pp-whole-lake .wl-lake {
+  position: relative;
+}
+.pp-whole-lake .wl-lake:nth-child(even) {
+  top: 64px;
+}
+.pp-whole-lake .wl-lake-link {
+  display: block;
+  position: relative;
+  color: var(--wl-chalk);
+  text-decoration: none;
+  border-radius: 14px;
+}
+.pp-whole-lake .wl-lake-photo {
+  position: relative;
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: var(--wl-card);
+  clip-path: inset(16% 9% 0 9% round 14px);
+  transition: clip-path 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pp-whole-lake .wl-lake.is-in .wl-lake-photo {
+  clip-path: inset(0 0 0 0 round 14px);
+}
+.pp-whole-lake .wl-lake-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.pp-whole-lake .wl-lake-link:hover .wl-lake-photo img {
+  transform: scale(1.045);
+}
+.pp-whole-lake .wl-lake-here {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--wl-chalk);
+  color: var(--wl-lake);
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+}
+.pp-whole-lake .wl-lake-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 16px 18px;
+  background: rgba(14, 38, 51, 0.74);
+  border-radius: 0 0 14px 14px;
+}
+.pp-whole-lake .wl-lake-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.1;
+}
+.pp-whole-lake .wl-lake-stat {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--wl-mist);
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.pp-whole-lake .wl-lake-fact {
+  font-size: 15px;
+  line-height: 1.45;
+  margin-top: 8px;
+}
+
+/* ---- 5 · Apps ---- */
+.pp-whole-lake .wl-apps {
+  padding: 104px 0;
+}
+.pp-whole-lake .wl-apps-grid {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+}
+.pp-whole-lake .wl-apps .wl-body-l {
+  margin-top: 18px;
+}
+.pp-whole-lake .wl-badges {
+  justify-self: start;
+}
+
+/* ---- Tablet and phone: the map becomes a strip on top, the cards scroll under it ---- */
+@media (max-width: 1023px) {
+  .pp-whole-lake .wl-scene-wrap {
+    padding: 56px 0 24px;
+  }
+  .pp-whole-lake .wl-scene {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .pp-whole-lake .wl-panel {
+    top: 0;
+    z-index: 3;
+    background: var(--wl-lake);
+    margin: 0 -40px;
+    padding: 10px 40px 12px;
+    box-shadow: 0 10px 18px -12px rgba(4, 16, 22, 0.8);
+  }
+  .pp-whole-lake .wl-panel-head {
+    margin-bottom: 6px;
+  }
+  .pp-whole-lake .wl-panel-title {
+    font-size: 18px;
+  }
+  .pp-whole-lake .wl-panel-date {
+    font-size: 13px;
+  }
+  .pp-whole-lake .wl-mapbox {
+    width: 100%;
+  }
+  .pp-whole-lake .wl-map {
+    width: min(100%, calc(34vh * var(--wl-ratio, 1.38)));
+    margin: 0 auto;
+  }
+  .pp-whole-lake .wl-plabel {
+    display: none;
+  }
+  /* The strip names only the pier the boat is at or heading for. */
+  .pp-whole-lake .wl-plabel.is-here {
+    display: flex;
+  }
+  .pp-whole-lake .wl-plabel-l {
+    transform: translate(calc(-100% - 8px), -50%);
+  }
+  .pp-whole-lake .wl-plabel-r {
+    transform: translate(8px, -50%);
+  }
+  .pp-whole-lake .wl-plabel-t {
+    transform: translate(-50%, calc(-100% - 8px));
+  }
+  .pp-whole-lake .wl-plabel-b {
+    transform: translate(-50%, 8px);
+  }
+  .pp-whole-lake .wl-plabel-name {
+    font-size: 12px;
+  }
+  .pp-whole-lake .wl-plabel-time {
+    font-size: 13px;
+  }
+  .pp-whole-lake .wl-ctrl {
+    position: static;
+    width: auto;
+    margin-top: 8px;
+    padding: 8px 12px;
+    box-shadow: none;
+  }
+  .pp-whole-lake .wl-ctrl-row {
+    gap: 12px;
+  }
+  .pp-whole-lake .wl-btn {
+    width: 40px;
+    height: 40px;
+  }
+  .pp-whole-lake .wl-clock {
+    font-size: 26px;
+    min-width: 72px;
+  }
+  .pp-whole-lake .wl-ctrl-where {
+    margin-top: 6px;
+    font-size: 15px;
+  }
+  .pp-whole-lake .wl-coord,
+  .pp-whole-lake .wl-ctrl-legend {
+    display: none;
+  }
+  .pp-whole-lake .wl-cards {
+    padding: 32px 0 38vh;
+    max-width: 640px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .pp-whole-lake .wl-card {
+    min-height: 0;
+    margin-bottom: 32px;
+  }
+  .pp-whole-lake .wl-lake-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pp-whole-lake .wl-lake:nth-child(even) {
+    top: 0;
+  }
+  .pp-whole-lake .wl-lake:nth-child(3n + 2) {
+    top: 48px;
+  }
+}
+
+@media (max-width: 720px) {
+  .pp-whole-lake .wl-wrap,
+  .pp-whole-lake .wl-wide {
+    padding: 0 20px;
+  }
+  .pp-whole-lake .wl-two,
+  .pp-whole-lake .wl-arrival-grid,
+  .pp-whole-lake .wl-apps-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pp-whole-lake .wl-intro {
+    padding: 72px 0 72px;
+  }
+  .pp-whole-lake .wl-title {
+    margin-top: 28px;
+  }
+  .pp-whole-lake .wl-trackrow {
+    gap: 14px;
+    margin: 18px 0 14px;
+  }
+  .pp-whole-lake .wl-big-time {
+    font-size: 22px;
+  }
+  .pp-whole-lake .wl-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    margin-top: 56px;
+  }
+  .pp-whole-lake .wl-stat p {
+    font-size: 17px;
+    margin-top: 8px;
+  }
+  .pp-whole-lake .wl-lead {
+    margin-top: 40px;
+  }
+  .pp-whole-lake .wl-panel {
+    margin: 0 -20px;
+    padding: 8px 20px 10px;
+  }
+  .pp-whole-lake .wl-panel-date {
+    display: none;
+  }
+  .pp-whole-lake .wl-card {
+    padding: 20px 20px 18px;
+    margin-bottom: 24px;
+  }
+  .pp-whole-lake .wl-card-hhmm {
+    font-size: 46px;
+  }
+  .pp-whole-lake .wl-card-name {
+    font-size: 28px;
+    margin: 6px 0 10px;
+  }
+  .pp-whole-lake .wl-card-fact {
+    font-size: 17px;
+  }
+  .pp-whole-lake .wl-bars {
+    grid-template-columns: 96px minmax(0, 1fr) 30px;
+    font-size: 12px;
+  }
+  .pp-whole-lake .wl-card-foot {
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+  .pp-whole-lake .wl-arrival {
+    padding: 80px 0 24px;
+  }
+  .pp-whole-lake .wl-steamers {
+    padding: 56px 0 80px;
+  }
+  .pp-whole-lake .wl-steamer-list {
+    display: block;
+  }
+  .pp-whole-lake .wl-timeline {
+    display: none;
+  }
+  .pp-whole-lake .wl-lakes {
+    padding: 80px 0 96px;
+  }
+  .pp-whole-lake .wl-lakes-head {
+    margin: 24px 0 40px;
+  }
+  .pp-whole-lake .wl-lake-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+    padding-bottom: 40px;
+  }
+  .pp-whole-lake .wl-lake:nth-child(3n + 2) {
+    top: 0;
+  }
+  .pp-whole-lake .wl-lake:nth-child(even) {
+    top: 40px;
+  }
+  /* On a phone the words sit under the photo, so a long fact never covers it. */
+  .pp-whole-lake .wl-lake-text {
+    position: static;
+    background: none;
+    padding: 10px 2px 0;
+  }
+  .pp-whole-lake .wl-lake-name {
+    font-size: 19px;
+  }
+  .pp-whole-lake .wl-lake-fact {
+    font-size: 14px;
+    margin-top: 4px;
+    color: var(--wl-mist);
+  }
+  .pp-whole-lake .wl-lake-photo {
+    aspect-ratio: 4 / 4.4;
+  }
+  .pp-whole-lake .wl-apps {
+    padding: 72px 0 88px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-whole-lake .wl-reveal,
+  .pp-whole-lake .wl-steamer,
+  .pp-whole-lake .wl-steamer.is-low {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .pp-whole-lake .wl-track-line,
+  .pp-whole-lake .wl-timeline-line {
+    transform: none;
+    transition: none;
+  }
+  .pp-whole-lake .wl-track-run,
+  .pp-whole-lake .wl-ring,
+  .pp-whole-lake .wl-skel {
+    animation: none;
+  }
+  .pp-whole-lake .wl-lake-photo {
+    clip-path: inset(0 0 0 0 round 14px);
+    transition: none;
+  }
+  .pp-whole-lake .wl-card,
+  .pp-whole-lake .wl-pin,
+  .pp-whole-lake .wl-plabel,
+  .pp-whole-lake .wl-lake-photo img {
+    transition: none;
+  }
+}

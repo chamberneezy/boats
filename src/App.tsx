@@ -13,6 +13,7 @@ import { AccountPage } from './pages/AccountPage';
 import { HelpPage } from './pages/HelpPage';
 import { ComingSoonPage } from './pages/ComingSoonPage';
 import { HomePage } from './pages/HomePage';
+import { HomeProposalIndex, HomeProposalPage, PREVIEW_HOME_PATH } from './pages/HomeProposalPage';
 import { SchedulesPage } from './pages/SchedulesPage';
 import { LakesPage } from './pages/LakesPage';
 import { LakeGuidePage } from './pages/LakeGuidePage';
@@ -98,6 +99,8 @@ function App() {
           <Route key={`${lang}-help`} path={pagePathIn('help', lang)} element={<HelpPage key={lang} />} />,
           <Route key={`${lang}-about`} path={pagePathIn('about', lang)} element={<AboutPage key={lang} />} />,
         ])}
+        <Route path={PREVIEW_HOME_PATH} element={<HomeProposalIndex />} />
+        <Route path={`${PREVIEW_HOME_PATH}/:id`} element={<HomeProposalPage />} />
         <Route path={ACCOUNT_PATH} element={<AccountPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>

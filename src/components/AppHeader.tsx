@@ -22,7 +22,7 @@ const SEARCH_PATTERNS = PATTERNS((lang) => lakePageRouteIn('search', lang));
 const matchesAny = (patterns: string[], pathname: string) => patterns.some((pattern) => matchPath(pattern, pathname));
 
 function sectionOf(pathname: string): Section {
-  if (isHomePath(pathname)) return 'home';
+  if (isHomePath(pathname) || pathname.startsWith('/preview/home')) return 'home';
   if (matchesAny(SCHEDULES_PATTERNS, pathname)) return 'schedules';
   if (pathname.startsWith('/lakes') || matchesAny(LAKES_PATTERNS, pathname)) return 'lakes';
   if (pathname.startsWith(ACCOUNT_PATH)) return 'account';
@@ -130,7 +130,7 @@ function SiteBar({ section }: { section: Section }) {
 // when it moves up, so it never lies on what is being read. Desktop has no bar on Home.
 export function HomeBar() {
   const { pathname } = useLocation();
-  const isHome = isHomePath(pathname);
+  const isHome = isHomePath(pathname) || pathname.startsWith('/preview/home/');
   const [shown, setShown] = useState(false);
 
   useEffect(() => {

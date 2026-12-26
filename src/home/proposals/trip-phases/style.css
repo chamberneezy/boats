@@ -1,0 +1,1159 @@
+/* H · Your trip, phase by phase. Every rule sits under .pp-trip-phases. */
+.pp-trip-phases {
+  --dl: #16384a;
+  --sky: #4a90a4;
+  --muted: #3d6f80;
+  --chalk: #f2f0e9;
+  --page: #edf3f4;
+  --gold: #c99a4b;
+  color: var(--dl);
+  font-family: var(--font-body);
+  background: var(--page);
+  overflow-x: clip;
+}
+.pp-trip-phases :is(h2, h3, p) {
+  margin: 0;
+}
+.pp-trip-phases .pp-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.pp-trip-phases :is(a, button):focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 2px;
+}
+
+/* ---- shared type ---- */
+.pp-trip-phases .pp-eyebrow-lg {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.pp-trip-phases .pp-disp {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(52px, 9.4vw, 136px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  max-width: 1100px;
+}
+.pp-trip-phases .pp-disp-2 {
+  font-size: clamp(48px, 7.8vw, 112px);
+}
+.pp-trip-phases .pp-disp-3 {
+  font-size: clamp(46px, 7.2vw, 104px);
+}
+.pp-trip-phases .pp-rv {
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pp-trip-phases .pp-rv:not(.is-in) {
+  opacity: 0;
+  transform: translateY(48px);
+}
+.pp-trip-phases .pp-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--gold);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  padding: 15px 24px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.2;
+  transition: background-color 0.2s;
+}
+.pp-trip-phases .pp-gold:hover {
+  background: #b4863a;
+}
+.pp-trip-phases .pp-textlink {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--dl);
+  text-decoration: underline;
+  text-decoration-color: rgba(74, 144, 164, 0.5);
+  text-underline-offset: 4px;
+}
+.pp-trip-phases .pp-skel {
+  background: rgba(141, 154, 156, 0.22);
+  border-radius: 10px;
+  animation: pp-trip-phases-shimmer 1.4s ease-in-out infinite;
+}
+@keyframes pp-trip-phases-shimmer {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* ---- 1. intro ---- */
+.pp-trip-phases .pp-intro {
+  padding: 136px 0 72px;
+}
+.pp-trip-phases .pp-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 64px;
+  align-items: end;
+  margin-top: 48px;
+}
+.pp-trip-phases .pp-lead {
+  font-size: 21px;
+  line-height: 1.6;
+  max-width: 640px;
+}
+.pp-trip-phases .pp-intro-cta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.pp-trip-phases .pp-stats {
+  font-size: 15px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- 2. the band ---- */
+.pp-trip-phases .pp-band {
+  --fg: var(--dl);
+  --fg-muted: var(--muted);
+  color: var(--fg);
+  transition:
+    background-color 1.1s ease,
+    color 1.1s ease;
+  position: relative;
+}
+.pp-trip-phases .pp-band.is-dark {
+  --fg: var(--chalk);
+  --fg-muted: rgba(242, 240, 233, 0.8);
+}
+.pp-trip-phases .pp-band-in {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 4.2fr) minmax(0, 7.8fr);
+  gap: 32px;
+}
+.pp-trip-phases .pp-steps {
+  padding: 12vh 0 18vh;
+}
+.pp-trip-phases .pp-step {
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0.3;
+  transition: opacity 0.6s ease;
+}
+.pp-trip-phases .pp-step.is-on {
+  opacity: 1;
+}
+.pp-trip-phases .pp-readout {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  color: var(--fg-muted);
+  transition: color 1.1s;
+}
+.pp-trip-phases .pp-step-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(44px, 5.2vw, 76px);
+  line-height: 1;
+  letter-spacing: -0.015em;
+  margin-top: 18px;
+}
+.pp-trip-phases .pp-step-sub {
+  font-size: 19px;
+  line-height: 1.6;
+  margin-top: 18px;
+  color: var(--fg-muted);
+  max-width: 520px;
+}
+.pp-trip-phases .pp-steplink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-color: rgba(74, 144, 164, 0.6);
+  text-underline-offset: 4px;
+  align-self: flex-start;
+}
+.pp-trip-phases .pp-inline-notes {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+  max-width: 360px;
+}
+
+.pp-trip-phases .pp-stage-col {
+  position: relative;
+}
+.pp-trip-phases .pp-stage {
+  position: sticky;
+  top: max(16px, calc(50vh - 380px));
+  padding: 24px 0;
+}
+.pp-trip-phases .pp-stage-phone {
+  position: relative;
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+}
+.pp-trip-phases .pp-caption {
+  text-align: center;
+  font-size: 13.5px;
+  line-height: 1.5;
+  margin-top: 16px;
+  color: var(--fg-muted);
+  transition: color 1.1s;
+}
+
+/* the phase bar */
+.pp-trip-phases .pp-bar {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid rgba(74, 144, 164, 0.28);
+  box-shadow: 0 8px 24px rgba(15, 39, 51, 0.12);
+  transition:
+    background-color 1.1s,
+    border-color 1.1s;
+}
+.pp-trip-phases .pp-bar.is-dark {
+  background: rgba(15, 39, 51, 0.55);
+  border-color: rgba(242, 240, 233, 0.18);
+}
+.pp-trip-phases .pp-pb {
+  flex: 1 1 0;
+  min-width: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 12px 12px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.2;
+  border-radius: 10px;
+  color: var(--fg-muted);
+}
+.pp-trip-phases .pp-pb.is-on {
+  color: var(--fg);
+}
+.pp-trip-phases .pp-pb:hover {
+  background: rgba(74, 144, 164, 0.12);
+}
+.pp-trip-phases .pp-trk {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  margin-top: 10px;
+  overflow: hidden;
+  background: rgba(74, 144, 164, 0.22);
+}
+.pp-trip-phases .pp-bar.is-dark .pp-trk {
+  background: rgba(242, 240, 233, 0.18);
+}
+.pp-trip-phases .pp-trk span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--fg);
+}
+.pp-trip-phases .pp-ib {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgba(74, 144, 164, 0.35);
+  background: none;
+  cursor: pointer;
+  color: var(--fg);
+}
+
+/* floating notifications */
+.pp-trip-phases .pp-nc {
+  width: 100%;
+}
+.pp-trip-phases .pp-nc-in {
+  background: #fff;
+  color: var(--dl);
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow:
+    0 1px 2px rgba(15, 39, 51, 0.08),
+    0 12px 28px rgba(15, 39, 51, 0.16);
+  transition:
+    opacity 0.8s ease,
+    filter 0.8s ease,
+    transform 0.8s ease;
+}
+.pp-trip-phases .pp-float {
+  position: absolute;
+  width: 250px;
+  z-index: 3;
+  animation: pp-trip-phases-drift 7s ease-in-out infinite;
+}
+.pp-trip-phases .pp-float.is-l {
+  left: 0;
+}
+.pp-trip-phases .pp-float.is-r {
+  right: 0;
+}
+.pp-trip-phases .pp-float:not(.is-on) {
+  z-index: 1;
+}
+.pp-trip-phases .pp-float:not(.is-on) .pp-nc-in {
+  opacity: 0.26;
+  filter: blur(1.5px);
+  transform: scale(0.94);
+}
+.pp-trip-phases .pp-nc-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pp-trip-phases .pp-nc-head img {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  object-fit: contain;
+}
+.pp-trip-phases .pp-nc-app,
+.pp-trip-phases .pp-nc-time {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-nc-app {
+  flex: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.pp-trip-phases .pp-nc-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-nc-body {
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- the phone ---- */
+.pp-trip-phases .pp-phone-box {
+  position: relative;
+  z-index: 2;
+  flex: none;
+}
+.pp-trip-phases .pp-phone {
+  width: 300px;
+  height: 620px;
+  border-radius: 48px;
+  background: #0f2733;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow:
+    0 2px 4px rgba(15, 39, 51, 0.12),
+    0 30px 60px rgba(15, 39, 51, 0.28);
+}
+.pp-trip-phases .pp-phone-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 38px;
+  overflow: hidden;
+  background: var(--page);
+  color: var(--dl);
+  transition:
+    background-color 0.8s,
+    color 0.8s;
+  text-align: left;
+}
+.pp-trip-phases .pp-phone-screen.is-dark {
+  background: var(--dl);
+  color: var(--chalk);
+}
+.pp-trip-phases .pp-phone-notch {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: 90px;
+  height: 26px;
+  margin-left: -45px;
+  border-radius: 14px;
+  background: #0f2733;
+}
+.pp-trip-phases .pp-phone-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 26px 0;
+  height: 28px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-scr {
+  padding: 18px 14px 0;
+}
+.pp-trip-phases .pp-scr-tight {
+  padding: 16px 12px 0;
+}
+.pp-trip-phases .pp-scr-in {
+  animation: pp-trip-phases-in 0.55s ease both;
+}
+.pp-trip-phases .pp-eyebrow {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.pp-trip-phases .pp-phone-screen.is-dark .pp-eyebrow {
+  color: rgba(242, 240, 233, 0.78);
+}
+.pp-trip-phases .pp-route {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-top: 4px;
+}
+.pp-trip-phases .pp-small {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+  margin: 2px 0 12px;
+}
+.pp-trip-phases .pp-on-dark {
+  color: rgba(242, 240, 233, 0.78);
+  margin-bottom: 10px;
+}
+.pp-trip-phases .pp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border: 1.5px solid transparent;
+  box-shadow: 0 1px 2px rgba(22, 56, 74, 0.06);
+}
+.pp-trip-phases .pp-row.is-chosen {
+  border-color: var(--sky);
+}
+.pp-trip-phases .pp-row-time {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-row-meta {
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.pp-trip-phases .pp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  background: #3f8f5c;
+  flex: none;
+}
+.pp-trip-phases .pp-dot-lg {
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+}
+.pp-trip-phases .pp-blink {
+  animation: pp-trip-phases-blink 2s ease-in-out infinite;
+}
+.pp-trip-phases .pp-big-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+.pp-trip-phases .pp-big {
+  font-family: var(--font-display);
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-pier-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+.pp-trip-phases .pp-pier {
+  font-family: var(--font-display);
+  background: var(--dl);
+  color: var(--chalk);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.pp-trip-phases .pp-ring {
+  animation: pp-trip-phases-ring 2.2s ease-out infinite;
+}
+.pp-trip-phases .pp-leaves {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(22, 56, 74, 0.06);
+}
+.pp-trip-phases .pp-stops {
+  margin-top: 20px;
+  padding: 10px 16px;
+}
+.pp-trip-phases .pp-stop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 0;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.pp-trip-phases .pp-stop-ring {
+  width: 9px;
+  height: 9px;
+  border-radius: 5px;
+  border: 2px solid var(--sky);
+  background: #fff;
+  flex: none;
+}
+.pp-trip-phases .pp-stop-time {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-note-small {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--muted);
+  margin-top: 10px;
+}
+.pp-trip-phases .pp-map {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+.pp-trip-phases .pp-map-water {
+  position: absolute;
+  background: #d9e8ec;
+}
+.pp-trip-phases .pp-map-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.pp-trip-phases .pp-map-label {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 30px;
+  fill: var(--dl);
+  paint-order: stroke;
+  stroke: rgba(255, 255, 255, 0.85);
+  stroke-width: 5px;
+}
+.pp-trip-phases .pp-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pp-trip-phases-pulse 2.2s ease-out infinite;
+}
+.pp-trip-phases .pp-next {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-progress {
+  height: 4px;
+  border-radius: 2px;
+  background: #e2ebec;
+  margin: 12px 0 10px;
+  overflow: hidden;
+}
+.pp-trip-phases .pp-progress div {
+  height: 100%;
+  background: var(--sky);
+}
+.pp-trip-phases .pp-onboard-stop {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.3;
+  padding: 3px 0;
+  transition: opacity 0.4s;
+}
+.pp-trip-phases .pp-gone {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 7px 4px;
+  border-bottom: 1px solid rgba(242, 240, 233, 0.14);
+  opacity: 0.5;
+  font-size: 14px;
+  line-height: 1.3;
+}
+.pp-trip-phases .pp-taxi {
+  margin-top: 14px;
+  background: #1d4459;
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+.pp-trip-phases .pp-taxi-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.pp-trip-phases .pp-taxi-row {
+  padding-top: 8px;
+  margin-top: 8px;
+  border-top: 1px solid rgba(242, 240, 233, 0.14);
+}
+.pp-trip-phases .pp-taxi-name {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.pp-trip-phases .pp-taxi-hours {
+  font-size: 12px;
+  line-height: 1.35;
+  color: rgba(242, 240, 233, 0.78);
+}
+.pp-trip-phases .pp-tomorrow {
+  margin-top: 12px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: rgba(242, 240, 233, 0.85);
+}
+
+/* ---- phones: the swipeable cards ---- */
+.pp-trip-phases .pp-band-phone {
+  padding: 56px 0 40px;
+}
+.pp-trip-phases .pp-band-phone .pp-bar {
+  gap: 2px;
+  padding: 4px;
+}
+.pp-trip-phases .pp-band-phone .pp-pb {
+  font-size: 12.5px;
+  padding: 8px 6px 10px;
+}
+.pp-trip-phases .pp-band-phone .pp-ib {
+  width: 40px;
+  height: 40px;
+}
+.pp-trip-phases .pp-cards {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 20px;
+  padding: 28px 20px 8px;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.pp-trip-phases .pp-cards::-webkit-scrollbar {
+  display: none;
+}
+.pp-trip-phases .pp-card-slide {
+  flex: 0 0 calc(100% - 28px);
+  max-width: 520px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  opacity: 0.45;
+  transition: opacity 0.5s;
+}
+.pp-trip-phases .pp-card-slide.is-on {
+  opacity: 1;
+}
+.pp-trip-phases .pp-card-slide .pp-phone-box {
+  align-self: center;
+}
+.pp-trip-phases .pp-card-slide .pp-step-title {
+  font-size: 40px;
+  margin-top: 12px;
+}
+.pp-trip-phases .pp-card-slide .pp-step-sub {
+  font-size: 17px;
+  margin-top: 12px;
+}
+.pp-trip-phases .pp-card-slide .pp-readout {
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+}
+
+/* ---- 3. scenarios ---- */
+.pp-trip-phases .pp-scen {
+  background: var(--chalk);
+  padding: 136px 0 128px;
+}
+.pp-trip-phases .pp-scen-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 64px;
+  margin-top: 64px;
+  align-items: start;
+}
+.pp-trip-phases .pp-photo {
+  position: sticky;
+  top: 40px;
+  aspect-ratio: 4 / 5;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e2ebec;
+}
+.pp-trip-phases .pp-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.1s ease;
+}
+.pp-trip-phases .pp-photo img.is-on {
+  opacity: 1;
+}
+.pp-trip-phases .pp-kb {
+  animation: pp-trip-phases-kb 18s ease-in-out infinite alternate;
+}
+.pp-trip-phases .pp-photo-cap {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  background: rgba(22, 56, 74, 0.78);
+  color: var(--chalk);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.pp-trip-phases .pp-photo-lake {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.pp-trip-phases .pp-photo-date {
+  font-size: 14px;
+  color: rgba(242, 240, 233, 0.85);
+}
+.pp-trip-phases .pp-tabs {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  border-bottom: 1px solid rgba(74, 144, 164, 0.28);
+}
+.pp-trip-phases .pp-tab {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  padding: 0 0 14px;
+  color: var(--dl);
+  border-radius: 10px 10px 0 0;
+}
+.pp-trip-phases .pp-tab-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--muted);
+}
+.pp-trip-phases .pp-tab.is-on .pp-tab-title {
+  font-weight: 600;
+  color: var(--dl);
+}
+.pp-trip-phases .pp-tab-place {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 4px 0 12px;
+  line-height: 1.35;
+}
+.pp-trip-phases .pp-tab-trk {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: #e2ebec;
+  margin-top: auto;
+  overflow: hidden;
+}
+.pp-trip-phases .pp-tab-trk span {
+  display: block;
+  height: 100%;
+  background: var(--dl);
+}
+.pp-trip-phases .pp-ib-light {
+  align-self: center;
+  margin-bottom: 14px;
+  color: var(--dl);
+}
+.pp-trip-phases .pp-scen-title {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.05;
+  font-weight: 600;
+  margin: 40px 0 6px;
+}
+.pp-trip-phases .pp-scen-label {
+  font-size: 15px;
+  color: var(--muted);
+}
+.pp-trip-phases .pp-ribbon {
+  position: relative;
+  height: 58px;
+  margin-top: 36px;
+}
+.pp-trip-phases .pp-ribbon-base {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 26px;
+  height: 6px;
+  border-radius: 3px;
+  background: #e2ebec;
+}
+.pp-trip-phases .pp-seg {
+  position: absolute;
+  top: 19px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--dl);
+  transition:
+    left 0.9s cubic-bezier(0.4, 0, 0.2, 1),
+    width 0.9s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.6s;
+}
+.pp-trip-phases .pp-head {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--sky);
+}
+.pp-trip-phases .pp-head span {
+  position: absolute;
+  top: -22px;
+  left: -20px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-hours {
+  position: relative;
+  height: 20px;
+}
+.pp-trip-phases .pp-hours span {
+  position: absolute;
+  margin-left: -16px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-hours span:first-child {
+  margin-left: 0;
+}
+.pp-trip-phases .pp-legs {
+  margin-top: 28px;
+}
+.pp-trip-phases .pp-wait {
+  font-size: 14.5px;
+  color: var(--muted);
+  padding: 8px 0 8px 16px;
+  border-left: 2px dotted rgba(74, 144, 164, 0.6);
+  margin-left: 34px;
+}
+.pp-trip-phases .pp-leg {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) 96px;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 0;
+  border-top: 1px solid rgba(74, 144, 164, 0.28);
+}
+.pp-trip-phases .pp-leg-t {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.pp-trip-phases .pp-leg-arr {
+  text-align: right;
+  color: var(--sky);
+}
+.pp-trip-phases .pp-leg-route {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.pp-trip-phases .pp-leg-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.pp-trip-phases .pp-fact {
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 28px 0 32px;
+}
+.pp-trip-phases .pp-scen-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+/* ---- 4. apps ---- */
+.pp-trip-phases .pp-apps {
+  background: var(--dl);
+  color: var(--chalk);
+  padding: 136px 0;
+}
+.pp-trip-phases .pp-apps-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 64px;
+  align-items: end;
+}
+.pp-trip-phases .pp-apps-text {
+  font-size: 19px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+  color: rgba(242, 240, 233, 0.85);
+}
+.pp-trip-phases .pp-apps-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 28px;
+}
+.pp-trip-phases .pp-apps-links a {
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--chalk);
+  text-decoration: underline;
+  text-decoration-color: rgba(242, 240, 233, 0.4);
+  text-underline-offset: 4px;
+}
+
+/* ---- motion ---- */
+@keyframes pp-trip-phases-drift {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -7px;
+  }
+}
+@keyframes pp-trip-phases-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes pp-trip-phases-kb {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+@keyframes pp-trip-phases-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(74, 144, 164, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(74, 144, 164, 0);
+  }
+}
+@keyframes pp-trip-phases-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes pp-trip-phases-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+/* Off screen, every loop rests. */
+.pp-trip-phases .is-off :is(.pp-float, .pp-blink, .pp-ring, .pp-pulse, .pp-kb, .pp-skel) {
+  animation-play-state: paused;
+}
+
+/* ---- tablet and phone ---- */
+@media (max-width: 959px) {
+  .pp-trip-phases .pp-intro-grid,
+  .pp-trip-phases .pp-scen-grid,
+  .pp-trip-phases .pp-apps-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+  .pp-trip-phases .pp-photo {
+    position: relative;
+    top: auto;
+    aspect-ratio: 4 / 3;
+  }
+}
+@media (max-width: 720px) {
+  .pp-trip-phases .pp-wrap {
+    padding: 0 20px;
+  }
+  .pp-trip-phases .pp-intro {
+    padding: 80px 0 48px;
+  }
+  .pp-trip-phases .pp-intro-grid {
+    margin-top: 28px;
+  }
+  .pp-trip-phases .pp-lead {
+    font-size: 18px;
+  }
+  .pp-trip-phases .pp-scen,
+  .pp-trip-phases .pp-apps {
+    padding: 80px 0 88px;
+  }
+  .pp-trip-phases .pp-scen-grid {
+    margin-top: 36px;
+  }
+  .pp-trip-phases .pp-tabs {
+    gap: 8px;
+  }
+  .pp-trip-phases .pp-tab-title {
+    font-size: 14px;
+  }
+  .pp-trip-phases .pp-tab-place {
+    font-size: 10px;
+    letter-spacing: 0.06em;
+  }
+  .pp-trip-phases .pp-ib-light {
+    width: 40px;
+    height: 40px;
+  }
+  .pp-trip-phases .pp-leg {
+    grid-template-columns: 64px minmax(0, 1fr) 64px;
+    gap: 10px;
+  }
+  .pp-trip-phases .pp-leg-t {
+    font-size: 24px;
+  }
+  .pp-trip-phases .pp-leg-route {
+    font-size: 16px;
+  }
+  .pp-trip-phases .pp-leg-meta {
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .pp-trip-phases .pp-wait {
+    margin-left: 24px;
+  }
+  .pp-trip-phases .pp-hours span:nth-child(even) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-trip-phases :is(.pp-float, .pp-blink, .pp-ring, .pp-pulse, .pp-kb, .pp-scr-in, .pp-skel) {
+    animation: none;
+  }
+  .pp-trip-phases :is(.pp-rv, .pp-nc-in, .pp-seg, .pp-band, .pp-step, .pp-card-slide, .pp-photo img) {
+    transition: none;
+  }
+  .pp-trip-phases .pp-rv:not(.is-in) {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,809 @@
+/* Proposal G, "Only by boat". Every rule under .pp-only-by-boat. */
+.pp-only-by-boat {
+  --deep: #16384a;
+  --deep2: #1d4459;
+  --sky: #4a90a4;
+  --ice: #a9cfda;
+  --stone: #8d9a9c;
+  --page: #edf3f4;
+  --chalk: #f2f0e9;
+  --gold: #c99a4b;
+  --ink2: #3d6f80;
+  font-family: var(--font-body);
+  color: var(--deep);
+  background: var(--deep);
+  overflow-x: clip;
+}
+.pp-only-by-boat .obb-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.pp-only-by-boat .obb-eb {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  line-height: 1.35;
+  margin: 0;
+}
+.pp-only-by-boat .obb-eb--sky {
+  color: var(--ice);
+}
+.pp-only-by-boat .obb-block {
+  display: block;
+}
+.pp-only-by-boat .obb-num,
+.pp-only-by-boat .obb-tab {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.015em;
+}
+.pp-only-by-boat .obb-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.pp-only-by-boat a:focus-visible,
+.pp-only-by-boat button:focus-visible,
+.pp-only-by-boat input:focus-visible {
+  outline: 2px solid var(--ice);
+  outline-offset: 3px;
+}
+.pp-only-by-boat .obb-tag {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  z-index: 3;
+  max-width: calc(100% - 28px);
+  background: rgba(22, 56, 74, 0.86);
+  color: var(--chalk);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.3;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+/* ---- 1. pinned sentence over passing photos ---------------------------------------------------- */
+.pp-only-by-boat .obb-pin {
+  position: relative;
+  height: 2100px;
+  background: var(--deep);
+  color: var(--chalk);
+  overflow: clip;
+  --p: 0;
+}
+.pp-only-by-boat .obb-pf {
+  position: absolute;
+  margin: 0;
+  transform: translate3d(0, var(--drift, 0px), 0);
+  will-change: transform;
+}
+.pp-only-by-boat .obb-pf img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+  filter: brightness(0.6);
+}
+.pp-only-by-boat .obb-pf figcaption {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  margin-top: 8px;
+  line-height: 1.3;
+  color: var(--ice);
+}
+.pp-only-by-boat .p1 { left: 4%; top: 11.4%; width: 300px; height: 400px; }
+.pp-only-by-boat .p2 { right: 5%; top: 24.8%; width: 340px; height: 440px; }
+.pp-only-by-boat .p3 { left: 23%; top: 41.9%; width: 250px; height: 330px; }
+.pp-only-by-boat .p4 { right: 25%; top: 53.3%; width: 280px; height: 360px; }
+.pp-only-by-boat .p5 { left: 5%; top: 64.8%; width: 330px; height: 420px; }
+.pp-only-by-boat .p6 { right: 6%; top: 74.3%; width: 290px; height: 380px; }
+.pp-only-by-boat .p7 { left: 41%; top: 81.9%; width: 240px; height: 310px; }
+.pp-only-by-boat .obb-pin-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: none;
+}
+.pp-only-by-boat .obb-pin-copy {
+  max-width: 1120px;
+  padding: 0 40px;
+  text-align: center;
+  text-shadow: 0 2px 24px rgba(8, 24, 32, 0.75);
+}
+.pp-only-by-boat .obb-pin-h {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(44px, 7.4vw, 118px);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  margin: 22px 0 30px;
+}
+.pp-only-by-boat .obb-pin-h span {
+  color: var(--ice);
+}
+.pp-only-by-boat .obb-pin-l2,
+.pp-only-by-boat .obb-pin-l3 {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.pp-only-by-boat .obb-pin-l2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(20px, 2.3vw, 32px);
+  line-height: 1.3;
+  margin: 0 0 12px;
+  opacity: clamp(0, calc((var(--p) - 0.22) * 10), 1);
+  transform: translateY(calc((1 - clamp(0, calc((var(--p) - 0.22) * 10), 1)) * 26px));
+}
+.pp-only-by-boat .obb-pin-l3 {
+  font-size: clamp(17px, 1.6vw, 22px);
+  line-height: 1.5;
+  margin: 0;
+  color: #dce7ea;
+  opacity: clamp(0, calc((var(--p) - 0.4) * 10), 1);
+  transform: translateY(calc((1 - clamp(0, calc((var(--p) - 0.4) * 10), 1)) * 26px));
+}
+.pp-only-by-boat .obb-pin.is-settled .obb-pin-l2,
+.pp-only-by-boat .obb-pin.is-settled .obb-pin-l3 {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- 2. the clock bar and the stacked cards ---------------------------------------------------- */
+.pp-only-by-boat .obb-places {
+  position: relative;
+  background: var(--deep);
+  padding: 0 0 110px;
+}
+.pp-only-by-boat .obb-clock {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(22, 56, 74, 0.97);
+  border-bottom: 1px solid rgba(242, 240, 233, 0.18);
+  color: var(--chalk);
+}
+.pp-only-by-boat .obb-ctl {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.pp-only-by-boat .obb-clock-day {
+  min-width: 0;
+}
+.pp-only-by-boat .obb-clock-date {
+  margin: 2px 0 0;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.pp-only-by-boat .obb-clock-short {
+  display: none;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--ice);
+  white-space: nowrap;
+}
+.pp-only-by-boat .obb-clock-time {
+  font-size: 40px;
+  line-height: 1;
+  min-width: 104px;
+}
+.pp-only-by-boat .obb-seg {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 14px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(242, 240, 233, 0.3);
+  background: transparent;
+  color: var(--chalk);
+  cursor: pointer;
+  flex: none;
+}
+.pp-only-by-boat .obb-seg[aria-pressed='true'] {
+  background: var(--chalk);
+  color: var(--deep);
+}
+.pp-only-by-boat .obb-ib {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border-radius: 10px;
+  border: 1px solid rgba(242, 240, 233, 0.3);
+  background: transparent;
+  color: var(--chalk);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.pp-only-by-boat .obb-seg:hover,
+.pp-only-by-boat .obb-ib:hover {
+  border-color: rgba(242, 240, 233, 0.6);
+}
+.pp-only-by-boat .obb-rng {
+  flex: 1;
+  min-width: 120px;
+  accent-color: var(--ice);
+  height: 32px;
+}
+
+.pp-only-by-boat .obb-stack {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 40px 0;
+}
+.pp-only-by-boat .obb-card {
+  --c: 0;
+  --base: 96px;
+  position: sticky;
+  top: var(--base);
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  min-height: min(720px, calc(100vh - var(--base) - 20px));
+  min-height: min(720px, calc(100svh - var(--base) - 20px));
+  border-radius: 16px;
+  margin: 0 0 44px;
+  box-shadow: 0 -14px 44px rgba(8, 24, 32, 0.38);
+  overflow: hidden;
+  transform-origin: 50% 0;
+  transform: scale(calc(1 - var(--c) * 0.05));
+}
+.pp-only-by-boat .obb-card:last-child {
+  margin-bottom: 0;
+}
+.pp-only-by-boat .obb-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #0b1e28;
+  opacity: calc(var(--c) * 0.5);
+  pointer-events: none;
+  z-index: 5;
+}
+.pp-only-by-boat .obb-card--chalk { background: var(--chalk); color: var(--deep); }
+.pp-only-by-boat .obb-card--white { background: #fff; color: var(--deep); }
+.pp-only-by-boat .obb-card--page { background: var(--page); color: var(--deep); }
+.pp-only-by-boat .obb-card--deep { background: var(--deep2); color: var(--chalk); outline: 1px solid rgba(242, 240, 233, 0.18); outline-offset: -1px; }
+.pp-only-by-boat .obb-card .obb-eb--card { color: var(--ink2); }
+.pp-only-by-boat .obb-card--deep .obb-eb--card { color: var(--ice); }
+.pp-only-by-boat .obb-card.is-flip .obb-ph { order: 2; }
+
+.pp-only-by-boat .obb-ph {
+  position: relative;
+  margin: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--deep);
+  min-height: 320px;
+}
+.pp-only-by-boat .obb-card--deep .obb-ph { background: #11303f; }
+.pp-only-by-boat .obb-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: pp-only-by-boat-kb 26s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.pp-only-by-boat .is-on .obb-photo { animation-play-state: running; }
+@keyframes pp-only-by-boat-kb {
+  to { transform: scale(1.07); }
+}
+
+/* the lake maps */
+.pp-only-by-boat .obb-map-wrap {
+  position: absolute;
+  inset: 52px 20px 64px;
+  container-type: size;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pp-only-by-boat .obb-map {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.pp-only-by-boat .obb-map-view {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.pp-only-by-boat .obb-map--panel .obb-map-view {
+  width: min(100cqw, calc(100cqh * var(--r)));
+  overflow: visible;
+}
+.pp-only-by-boat .obb-map-frame {
+  position: absolute;
+}
+.pp-only-by-boat .obb-map-water {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #3c7a90;
+}
+.pp-only-by-boat .obb-boat {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  margin: -3.5px 0 0 -3.5px;
+  border-radius: 50%;
+  background: var(--ice);
+  box-shadow: 0 0 0 2px rgba(22, 56, 74, 0.6);
+  transition: left 1.9s linear, top 1.9s linear;
+}
+.pp-only-by-boat .obb-boat.is-heading {
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  background: var(--chalk);
+}
+.pp-only-by-boat .obb-map--panel .obb-boat { width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; }
+.pp-only-by-boat .obb-map--panel .obb-boat.is-heading { width: 15px; height: 15px; margin: -7.5px 0 0 -7.5px; }
+.pp-only-by-boat .obb-pier {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 2px var(--chalk);
+  z-index: 2;
+}
+.pp-only-by-boat .obb-pier-ring {
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid var(--chalk);
+  animation: pp-only-by-boat-pulse 2.2s ease-out infinite;
+  animation-play-state: paused;
+}
+.pp-only-by-boat .is-on .obb-pier-ring { animation-play-state: running; }
+@keyframes pp-only-by-boat-pulse {
+  from { transform: scale(0.8); opacity: 1; }
+  to { transform: scale(3); opacity: 0; }
+}
+.pp-only-by-boat .obb-pier-name {
+  position: absolute;
+  z-index: 2;
+  transform: translate(12px, -50%);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.1;
+  color: var(--chalk);
+  white-space: nowrap;
+  text-shadow: 0 1px 8px rgba(8, 24, 32, 0.9);
+}
+.pp-only-by-boat .obb-pier-name--start {
+  transform: translate(calc(-100% - 12px), -50%);
+}
+.pp-only-by-boat .obb-map--panel .obb-pier-name { font-size: 20px; }
+.pp-only-by-boat .obb-map-line,
+.pp-only-by-boat .obb-inset-line {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--chalk);
+}
+.pp-only-by-boat .obb-map-line {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 16px;
+  font-size: 14px;
+}
+.pp-only-by-boat .obb-inset {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  z-index: 3;
+  width: 300px;
+  background: #16384a;
+  box-shadow: 0 8px 28px rgba(8, 24, 32, 0.35);
+  border-radius: 12px;
+  padding: 10px 12px 10px;
+}
+.pp-only-by-boat .obb-inset .obb-inset-line { margin-top: 6px; }
+.pp-only-by-boat .obb-inset-pier { font-family: var(--font-display); font-weight: 500; }
+.pp-only-by-boat .obb-inset-skel {
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  background: rgba(242, 240, 233, 0.08);
+}
+
+/* text column */
+.pp-only-by-boat .obb-tx {
+  padding: 44px 44px 38px 28px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.pp-only-by-boat .is-flip .obb-tx {
+  padding: 44px 28px 38px 44px;
+}
+.pp-only-by-boat .obb-eb-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.pp-only-by-boat .obb-h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(44px, 5.2vw, 72px);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  margin: 14px 0 18px;
+  overflow-wrap: break-word;
+}
+.pp-only-by-boat .obb-fact {
+  font-size: 19px;
+  line-height: 1.55;
+  margin: 0 0 10px;
+  max-width: 560px;
+}
+.pp-only-by-boat .obb-src {
+  font-size: 13px;
+  margin: 0;
+  color: var(--ink2);
+}
+.pp-only-by-boat .obb-card--deep .obb-src { color: var(--ice); }
+.pp-only-by-boat .obb-stat {
+  margin: 16px 0 0;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 16px;
+}
+.pp-only-by-boat .obb-stat .obb-num {
+  font-size: 34px;
+  line-height: 1;
+}
+.pp-only-by-boat .obb-next {
+  margin-top: auto;
+  padding-top: 26px;
+  min-height: 170px;
+}
+.pp-only-by-boat .obb-next-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px 20px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+.pp-only-by-boat .obb-big {
+  font-size: clamp(64px, 7vw, 104px);
+  line-height: 0.92;
+}
+.pp-only-by-boat .obb-next-line {
+  font-size: 18px;
+  line-height: 1.4;
+  max-width: 300px;
+  padding-bottom: 8px;
+}
+.pp-only-by-boat .obb-then {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink2);
+}
+.pp-only-by-boat .obb-card--deep .obb-then { color: var(--ice); }
+.pp-only-by-boat .obb-skel span,
+.pp-only-by-boat .obb-skel-line {
+  display: block;
+  border-radius: 8px;
+  background: currentColor;
+  opacity: 0.08;
+}
+.pp-only-by-boat .obb-skel span:nth-child(1) { width: 40%; height: 16px; }
+.pp-only-by-boat .obb-skel span:nth-child(2) { width: 62%; height: 84px; margin-top: 10px; }
+.pp-only-by-boat .obb-skel span:nth-child(3) { width: 70%; height: 16px; margin-top: 12px; }
+.pp-only-by-boat .obb-skel-line { width: 60%; height: 14px; margin-top: 4px; }
+.pp-only-by-boat .obb-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px 24px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.pp-only-by-boat .obb-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--gold);
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.25;
+  padding: 14px 22px;
+  border-radius: 12px;
+  transition: background 0.2s;
+}
+.pp-only-by-boat .obb-gold:hover { background: #b4863a; }
+.pp-only-by-boat .obb-tl {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 16px;
+  color: inherit;
+  text-underline-offset: 5px;
+}
+
+/* ---- 3. borders -------------------------------------------------------------------------------- */
+.pp-only-by-boat .obb-borders {
+  background: var(--chalk);
+  padding: 140px 0 130px;
+}
+.pp-only-by-boat .obb-borders .obb-eb--card { color: var(--ink2); }
+.pp-only-by-boat .obb-bh {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(48px, 8.6vw, 132px);
+  line-height: 0.94;
+  letter-spacing: -0.03em;
+  margin: 18px 0 26px;
+}
+.pp-only-by-boat .obb-bh-p {
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 640px;
+  margin: 0 0 56px;
+}
+.pp-only-by-boat .obb-bh,
+.pp-only-by-boat .obb-bh-p {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.pp-only-by-boat .obb-bh-p { transition-delay: 0.15s; }
+.pp-only-by-boat .is-seen .obb-bh,
+.pp-only-by-boat .is-seen .obb-bh-p {
+  opacity: 1;
+  transform: none;
+}
+.pp-only-by-boat .obb-brows { border-bottom: 1px solid rgba(74, 144, 164, 0.28); }
+.pp-only-by-boat .obb-brow {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) 270px 24px;
+  gap: 28px;
+  align-items: center;
+  padding: 30px 14px;
+  border-top: 1px solid rgba(74, 144, 164, 0.28);
+  text-decoration: none;
+  color: var(--deep);
+  transition: background 0.3s;
+}
+.pp-only-by-boat .obb-brow:hover,
+.pp-only-by-boat .obb-brow:focus-visible { background: #fff; }
+.pp-only-by-boat .obb-brow:hover .obb-arr { transform: translateX(6px); }
+.pp-only-by-boat .obb-arr { transition: transform 0.3s; }
+.pp-only-by-boat .obb-brow-c { font-size: 15px; }
+.pp-only-by-boat .obb-brow-route {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(26px, 2.8vw, 40px);
+  line-height: 1.1;
+}
+.pp-only-by-boat .obb-brow-note {
+  display: block;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink2);
+  margin-top: 4px;
+}
+.pp-only-by-boat .obb-brow-next {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  margin-top: 8px;
+  min-height: 20px;
+}
+.pp-only-by-boat .obb-brow-line {
+  width: 100%;
+  max-width: 270px;
+  height: 34px;
+  color: var(--deep);
+}
+.pp-only-by-boat .obb-brow-line text {
+  font-family: var(--font-display);
+  fill: var(--ink2);
+}
+.pp-only-by-boat .obb-bd {
+  animation: pp-only-by-boat-cross 7s linear infinite;
+  animation-play-state: paused;
+}
+.pp-only-by-boat .is-on .obb-bd { animation-play-state: running; }
+@keyframes pp-only-by-boat-cross {
+  from { transform: translateX(0); }
+  to { transform: translateX(262px); }
+}
+.pp-only-by-boat .obb-src--b { margin-top: 18px; }
+
+/* ---- 4. apps ----------------------------------------------------------------------------------- */
+.pp-only-by-boat .obb-apps {
+  background: var(--deep);
+  color: var(--chalk);
+  padding: 120px 0;
+}
+.pp-only-by-boat .obb-two {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.pp-only-by-boat .obb-logo { display: block; border-radius: 12px; }
+.pp-only-by-boat .obb-apps-h {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(36px, 4.6vw, 64px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 26px 0 18px;
+}
+.pp-only-by-boat .obb-apps-p {
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 0 0 30px;
+  max-width: 520px;
+}
+.pp-only-by-boat .obb-apps-ph {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.pp-only-by-boat .obb-apps-ph img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---- tablet ------------------------------------------------------------------------------------ */
+@media (max-width: 1100px) {
+  .pp-only-by-boat .obb-brow { grid-template-columns: 160px minmax(0, 1fr) 24px; }
+  .pp-only-by-boat .obb-brow-line { display: none; }
+  .pp-only-by-boat .obb-inset { width: 250px; }
+  .pp-only-by-boat .obb-tx { padding: 34px 32px 30px 20px; }
+  .pp-only-by-boat .is-flip .obb-tx { padding: 34px 20px 30px 32px; }
+}
+
+/* ---- phones ------------------------------------------------------------------------------------ */
+@media (max-width: 719px) {
+  .pp-only-by-boat .obb-wrap { padding: 0 20px; }
+  .pp-only-by-boat .obb-pin { height: 1600px; }
+  .pp-only-by-boat .obb-pf { width: 44%; height: 190px; }
+  .pp-only-by-boat .obb-pf img { filter: brightness(0.45); }
+  .pp-only-by-boat .obb-pf figcaption { font-size: 12px; }
+  .pp-only-by-boat .p3,
+  .pp-only-by-boat .p5,
+  .pp-only-by-boat .p7 { display: none; }
+  .pp-only-by-boat .p1 { left: 4%; right: auto; top: 6%; }
+  .pp-only-by-boat .p2 { right: 4%; left: auto; top: 28%; }
+  .pp-only-by-boat .p4 { left: 4%; right: auto; top: 52%; }
+  .pp-only-by-boat .p6 { right: 4%; left: auto; top: 76%; }
+  .pp-only-by-boat .obb-pin-copy { padding: 0 20px; }
+  .pp-only-by-boat .obb-pin-h { margin: 16px 0 22px; }
+
+  .pp-only-by-boat .obb-ctl { padding: 8px 14px; gap: 10px; }
+  .pp-only-by-boat .obb-clock-day .obb-eb { display: none; }
+  .pp-only-by-boat .obb-clock-date { display: none; }
+  .pp-only-by-boat .obb-clock-short {
+  display: none;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--ice);
+  white-space: nowrap;
+}
+.pp-only-by-boat .obb-clock-time { font-size: 26px; min-width: 0; }
+  .pp-only-by-boat .obb-seg { padding: 8px 11px; }
+  .pp-only-by-boat .obb-ib { width: 38px; height: 38px; }
+  .pp-only-by-boat .obb-rng { min-width: 0; }
+  .pp-only-by-boat .obb-clock-short { display: block; }
+
+  .pp-only-by-boat .obb-stack { padding: 14px 10px 0; }
+  .pp-only-by-boat .obb-card {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - var(--base) - 76px);
+    min-height: calc(100svh - var(--base) - 76px);
+    margin-bottom: 28px;
+    border-radius: 14px;
+    transform: scale(calc(1 - var(--c) * 0.04));
+  }
+  .pp-only-by-boat .obb-card.is-flip .obb-ph { order: 0; }
+  .pp-only-by-boat .obb-ph {
+    margin: 10px 10px 0;
+    min-height: 0;
+    height: clamp(160px, 25svh, 230px);
+    flex: none;
+  }
+  .pp-only-by-boat .obb-map-wrap { inset: 44px 12px 40px; }
+  .pp-only-by-boat .obb-map-line { font-size: 12px; bottom: 10px; left: 12px; right: 12px; }
+  .pp-only-by-boat .obb-map--panel .obb-pier-name { font-size: 16px; }
+  .pp-only-by-boat .obb-tag { left: 10px; top: 10px; font-size: 12px; max-width: calc(100% - 20px); }
+  .pp-only-by-boat .obb-inset { left: auto; right: 10px; bottom: 10px; width: 36%; padding: 5px; }
+  .pp-only-by-boat .obb-inset-line { display: none; }
+  .pp-only-by-boat .obb-tx,
+  .pp-only-by-boat .is-flip .obb-tx { padding: 14px 18px 18px; flex: 1; }
+  .pp-only-by-boat .obb-eb { font-size: 12.5px; }
+  .pp-only-by-boat .obb-h3 { font-size: clamp(30px, 8.6vw, 38px); margin: 6px 0 8px; }
+  .pp-only-by-boat .obb-fact { font-size: 15px; line-height: 1.45; margin-bottom: 4px; }
+  .pp-only-by-boat .obb-src { font-size: 12px; }
+  .pp-only-by-boat .obb-stat { margin-top: 8px; font-size: 14px; }
+  .pp-only-by-boat .obb-stat .obb-num { font-size: 22px; }
+  .pp-only-by-boat .obb-next { padding-top: 14px; min-height: 112px; }
+  .pp-only-by-boat .obb-next-row { gap: 2px 14px; }
+  .pp-only-by-boat .obb-big { font-size: 50px; }
+  .pp-only-by-boat .obb-inset .obb-pier-name { font-size: 13px; }
+  .pp-only-by-boat .obb-next-line { font-size: 15px; padding-bottom: 4px; max-width: none; }
+  .pp-only-by-boat .obb-then { font-size: 13.5px; margin-top: 6px; }
+  .pp-only-by-boat .obb-skel span:nth-child(2) { height: 50px; }
+  .pp-only-by-boat .obb-actions { margin-top: 14px; gap: 10px 18px; }
+  .pp-only-by-boat .obb-gold { font-size: 16px; padding: 12px 18px; }
+  .pp-only-by-boat .obb-tl { font-size: 15px; }
+
+  .pp-only-by-boat .obb-borders { padding: 90px 0 84px; }
+  .pp-only-by-boat .obb-bh-p { font-size: 17px; margin-bottom: 36px; }
+  .pp-only-by-boat .obb-brow { grid-template-columns: minmax(0, 1fr) 22px; gap: 10px 14px; padding: 22px 6px; }
+  .pp-only-by-boat .obb-brow > span:first-child { grid-column: 1 / -1; }
+  .pp-only-by-boat .obb-brow-route { font-size: 26px; }
+  .pp-only-by-boat .obb-brow-note { font-size: 15px; }
+
+  .pp-only-by-boat .obb-apps { padding: 84px 0 110px; }
+  .pp-only-by-boat .obb-two { grid-template-columns: 1fr; gap: 36px; }
+  .pp-only-by-boat .obb-apps-p { font-size: 17px; }
+}
+
+/* very short screens: let the cards flow, nothing sticks */
+@media (max-height: 560px) {
+  .pp-only-by-boat .obb-card { position: relative; top: auto !important; min-height: 0; transform: none; }
+  .pp-only-by-boat .obb-card::after { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-only-by-boat .obb-photo,
+  .pp-only-by-boat .obb-pier-ring,
+  .pp-only-by-boat .obb-bd { animation: none; }
+  .pp-only-by-boat .obb-boat,
+  .pp-only-by-boat .obb-bh,
+  .pp-only-by-boat .obb-bh-p,
+  .pp-only-by-boat .obb-pin-l2,
+  .pp-only-by-boat .obb-pin-l3 { transition: none; }
+  .pp-only-by-boat .obb-card { transform: none; }
+  .pp-only-by-boat .obb-pf { transform: none; }
+}

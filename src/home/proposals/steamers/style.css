@@ -1,0 +1,446 @@
+/* Proposal C, "The steamers". Every rule is scoped under .pp-steamers. */
+
+.pp-steamers {
+  font-family: var(--font-body);
+  color: #16384a;
+  background: #edf3f4;
+  overflow-x: clip;
+}
+.pp-steamers .pp-steamers-k {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.pp-steamers .pp-steamers-ey {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.pp-steamers .pp-steamers-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.pp-steamers .pp-steamers-sec {
+  padding: 130px 0 120px;
+}
+.pp-steamers .pp-steamers-huge {
+  font-size: 300px;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+}
+.pp-steamers .pp-steamers-giant {
+  font-size: clamp(54px, 11.6vw, 168px);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+.pp-steamers .pp-steamers-h2 {
+  font-size: 44px;
+  line-height: 1.12;
+}
+.pp-steamers h3.pp-steamers-h2 {
+  font-size: 56px;
+  line-height: 1.05;
+}
+.pp-steamers .pp-steamers-lead {
+  font-size: 40px;
+  line-height: 1.15;
+}
+
+/* Count-up numbers: the final value keeps the width, the live one sits on top. */
+.pp-steamers .pp-steamers-num {
+  display: inline-grid;
+}
+.pp-steamers .pp-steamers-num > span {
+  grid-area: 1 / 1;
+}
+.pp-steamers .pp-steamers-num-ghost {
+  visibility: hidden;
+}
+
+/* Marquee of the steamers' names */
+.pp-steamers .pp-steamers-marq {
+  display: flex;
+  width: max-content;
+  animation: pp-steamers-marq 70s linear infinite;
+}
+.pp-steamers .pp-steamers-marq.is-paused {
+  animation-play-state: paused;
+}
+.pp-steamers .pp-steamers-marq span {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 120px;
+  line-height: 1;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1.5px #16384a;
+  padding-right: 48px;
+}
+@keyframes pp-steamers-marq {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Reveal on scroll (IntersectionObserver adds .is-in) */
+.pp-steamers .pp-steamers-rise {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pp-steamers .pp-steamers-slide {
+  opacity: 0;
+  transform: translateX(-10%);
+  transition: opacity 0.9s ease, transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pp-steamers .pp-steamers-rise.is-in,
+.pp-steamers .pp-steamers-slide.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Underlined words in the engine text */
+.pp-steamers .pp-steamers-u {
+  border-bottom: 2px solid #f2f0e9;
+}
+.pp-steamers .pp-steamers-u-soft {
+  border-bottom-color: rgba(242, 240, 233, 0.5);
+}
+.pp-steamers .pp-steamers-u-sky {
+  color: #a9cfda;
+  border-bottom-color: #a9cfda;
+}
+
+/* Dark panels */
+.pp-steamers .pp-steamers-panel {
+  background: #1d4459;
+  border-radius: 16px;
+  border: 1px solid rgba(242, 240, 233, 0.18);
+  overflow: hidden;
+}
+
+/* Engine telegraph */
+.pp-steamers .pp-steamers-dial {
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+.pp-steamers .pp-steamers-dial:active {
+  cursor: grabbing;
+}
+.pp-steamers .pp-steamers-needle {
+  transform-box: view-box;
+  transform-origin: 150px 150px;
+  transition: transform 0.3s ease;
+}
+.pp-steamers .pp-steamers-tel {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 16px;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(242, 240, 233, 0.28);
+  background: transparent;
+  color: #f2f0e9;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.pp-steamers .pp-steamers-tel:hover {
+  background: rgba(242, 240, 233, 0.08);
+}
+.pp-steamers .pp-steamers-tel[aria-pressed='true'] {
+  background: #f2f0e9;
+  color: #16384a;
+  border-color: #f2f0e9;
+}
+.pp-steamers .pp-steamers-range {
+  width: 100%;
+  accent-color: #f2f0e9;
+  height: 28px;
+  cursor: pointer;
+}
+
+/* Buttons and links */
+.pp-steamers .pp-steamers-ghost {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 9px 14px;
+  min-height: 42px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.pp-steamers .pp-steamers-ghost-dark {
+  background: transparent;
+  color: #f2f0e9;
+  border: 1px solid rgba(242, 240, 233, 0.35);
+}
+.pp-steamers .pp-steamers-ghost-dark:hover {
+  background: rgba(242, 240, 233, 0.08);
+}
+.pp-steamers .pp-steamers-ghost-light {
+  background: #fff;
+  color: #16384a;
+  border: 1px solid rgba(74, 144, 164, 0.35);
+}
+.pp-steamers .pp-steamers-ghost-light:hover {
+  background: #e2ebec;
+}
+.pp-steamers .pp-steamers-gold {
+  background: #c99a4b;
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 18px;
+  padding: 15px 24px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.2s;
+}
+.pp-steamers .pp-steamers-gold:hover {
+  background: #b4863a;
+}
+.pp-steamers .pp-steamers-link,
+.pp-steamers .pp-steamers-link-dark {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+.pp-steamers .pp-steamers-link {
+  color: #16384a;
+}
+.pp-steamers .pp-steamers-link-dark {
+  color: #a9cfda;
+}
+.pp-steamers .pp-steamers-link:hover {
+  color: #4a90a4;
+}
+.pp-steamers .pp-steamers-link-dark:hover {
+  color: #f2f0e9;
+}
+.pp-steamers :is(a, button, input):focus-visible,
+.pp-steamers .pp-steamers-tile:focus-visible {
+  outline: 3px solid #a9cfda;
+  outline-offset: 3px;
+}
+.pp-steamers .bg-chalk :is(a, button):focus-visible,
+.pp-steamers .bg-surface-page :is(a, button):focus-visible {
+  outline-color: #4a90a4;
+}
+
+/* Loading */
+.pp-steamers .pp-steamers-skel {
+  background: rgba(242, 240, 233, 0.08);
+  border-radius: 10px;
+  animation: pp-steamers-pulse 1.6s ease-in-out infinite;
+}
+@keyframes pp-steamers-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* Time line of the fleet */
+.pp-steamers .pp-steamers-ship {
+  transform: translateX(-50%);
+  transition: left 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.pp-steamers .pp-steamers-mk {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 4px;
+  border: 2px solid #4a90a4;
+  background: #fff;
+  cursor: pointer;
+  padding: 0;
+  box-sizing: border-box;
+  transition: background 0.3s, transform 0.3s, border-color 0.3s;
+}
+.pp-steamers .pp-steamers-mk::before {
+  /* a larger, invisible tap area */
+  content: '';
+  position: absolute;
+  inset: -8px -4px;
+}
+.pp-steamers .pp-steamers-mk:hover {
+  transform: scale(1.25);
+}
+.pp-steamers .pp-steamers-mk[aria-pressed='true'] {
+  background: #16384a;
+  border-color: #16384a;
+}
+
+/* Fleet cards, stacked in one grid cell */
+.pp-steamers .pp-steamers-cards {
+  touch-action: pan-y;
+}
+.pp-steamers .pp-steamers-card {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(22, 56, 74, 0.12);
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s;
+}
+.pp-steamers .pp-steamers-card.is-before,
+.pp-steamers .pp-steamers-card.is-after {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.pp-steamers .pp-steamers-card.is-before {
+  transform: translateX(-40px);
+}
+.pp-steamers .pp-steamers-card.is-after {
+  transform: translateX(40px);
+}
+.pp-steamers .pp-steamers-ph {
+  min-height: 520px;
+  background: #e2ebec;
+}
+.pp-steamers .pp-steamers-ph img {
+  user-select: none;
+}
+.pp-steamers .pp-steamers-chip {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 500;
+  background: #e2ebec;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+.pp-steamers .pp-steamers-chip-line {
+  background: transparent;
+  border: 1px solid rgba(74, 144, 164, 0.5);
+  color: #3d6f80;
+  padding: 4px 10px;
+}
+
+/* Lake tiles */
+.pp-steamers .pp-steamers-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.pp-steamers .pp-steamers-tile {
+  display: block;
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #f2f0e9;
+  aspect-ratio: 3 / 4;
+  background: #1d4459;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.pp-steamers .pp-steamers-tiles.is-in .pp-steamers-tile {
+  opacity: 1;
+  transform: none;
+}
+.pp-steamers .pp-steamers-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.pp-steamers .pp-steamers-tile:hover img {
+  transform: scale(1.05);
+}
+.pp-steamers .pp-steamers-tile-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 18px;
+  background: rgba(22, 56, 74, 0.84);
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  .pp-steamers .pp-steamers-tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pp-steamers .pp-steamers-huge {
+    font-size: 220px;
+  }
+}
+
+/* Phone */
+@media (max-width: 719px) {
+  .pp-steamers .pp-steamers-wrap {
+    padding: 0 20px;
+  }
+  .pp-steamers .pp-steamers-sec {
+    padding: 84px 0 80px;
+  }
+  .pp-steamers .pp-steamers-huge {
+    font-size: 150px;
+  }
+  .pp-steamers .pp-steamers-h2,
+  .pp-steamers h3.pp-steamers-h2 {
+    font-size: 32px;
+  }
+  .pp-steamers .pp-steamers-lead {
+    font-size: 27px;
+  }
+  .pp-steamers .pp-steamers-marq span {
+    font-size: 64px;
+  }
+  .pp-steamers .pp-steamers-axis {
+    display: none;
+  }
+  .pp-steamers .pp-steamers-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pp-steamers .pp-steamers-ph {
+    min-height: 230px;
+  }
+  .pp-steamers .pp-steamers-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .pp-steamers .pp-steamers-tile-text {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-steamers .pp-steamers-marq,
+  .pp-steamers .pp-steamers-skel {
+    animation: none;
+  }
+  .pp-steamers .pp-steamers-rise,
+  .pp-steamers .pp-steamers-slide,
+  .pp-steamers .pp-steamers-tile {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .pp-steamers .pp-steamers-card,
+  .pp-steamers .pp-steamers-ship,
+  .pp-steamers .pp-steamers-needle {
+    transition: none;
+  }
+}
