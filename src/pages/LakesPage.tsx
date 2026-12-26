@@ -5,7 +5,8 @@
 // card opens the guide, never the search: the guide has the ways into the search.
 import { Link } from 'react-router';
 import { guideForLake } from '../guides/guides';
-import { FALLBACK_LANG, lakeNameIn, stringsFor, type Lang } from '../i18n/i18n';
+import { FALLBACK_LANG, lakeNameIn, pagePathIn, stringsFor, toArrow, uiLangOf, type Lang } from '../i18n/i18n';
+import { PLANNER_TEXT } from '../i18n/plannerText';
 import { lakePhoto, lakePhotoLarge } from '../home/data';
 import { LAKES } from '../lakes';
 import { useDocumentTitle } from '../useDocumentTitle';
@@ -68,6 +69,10 @@ export function LakesPage({ lang = 'en' }: { lang?: Lang }) {
           <p className="m-0 mt-4 max-w-[640px] font-body text-[15px] leading-[22px] text-chalk/80 md:text-[18px] md:leading-[28px]">
             {t.lakesIntro}
           </p>
+          {/* Every lake's popular trips side by side (the planner page). */}
+          <Link to={pagePathIn('planner', uiLangOf(lang))} className="mt-4 inline-block font-display text-[15px] font-medium text-chalk underline underline-offset-4 md:text-[17px]">
+            {PLANNER_TEXT[uiLangOf(lang)].heading} {toArrow(lang)}
+          </Link>
           <dl className="m-0 mt-8 flex gap-8 md:gap-10">
             {[
               ['12', t.statLakes],

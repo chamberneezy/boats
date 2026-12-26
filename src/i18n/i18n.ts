@@ -175,6 +175,8 @@ const BASE_PAGE_WORDS = {
   // A pier's page and a route's page (src/places.ts): /pier/weggis, /de/schiff/luzern-nach-weggis.
   pier: { en: 'pier', de: 'steg', fr: 'debarcadere', it: 'approdo' },
   boat: { en: 'boat', de: 'schiff', fr: 'bateau', it: 'battello' },
+  // The planner page (src/pages/PlannerPage.tsx, 2026-12-26).
+  planner: { en: 'boat-trips-switzerland', de: 'schifffahrten-schweiz', fr: 'excursions-bateau-suisse', it: 'gite-in-battello-svizzera' },
 } satisfies Record<string, Record<Exclude<UiLang, NewLang>, string>>;
 export type PageKind = keyof typeof BASE_PAGE_WORDS;
 /** The new languages (2026-12-24) use the English words after their prefix: /ja/search, /ar/help. */

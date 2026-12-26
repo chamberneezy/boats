@@ -10,6 +10,7 @@ import { CruiseTeaser } from '../components/CruiseTeaser';
 import { LakeMapPanel } from '../components/LakeMapPanel';
 import { LakeNotices } from '../components/LakeNotices';
 import { LakeWaterTaxis } from '../components/WaterTaxis';
+import { LangFlag } from '../components/LangFlag';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { guideBySlug, guideVersions } from '../guides/guides';
 import { LANG_NAMES, LOCALES, lakeNameIn, lakesPathIn, stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
@@ -98,6 +99,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
                 <span key={version.lang}>
                   {i > 0 && ' · '}
                   <Link to={version.path} hrefLang={version.lang} lang={version.lang} className="text-alpine-sky">
+                    <LangFlag lang={version.lang} />
                     {LANG_NAMES[version.lang]}
                   </Link>
                 </span>

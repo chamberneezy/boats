@@ -153,6 +153,8 @@ export const OPERATOR_CRUISE_LAKES: Record<string, { name: string; lakes: string
   // SGV's pages name Lucerne's deployed cruises (see nameDeployedCruises) rather than add their own.
   sgv: { name: 'SGV', lakes: ['lake-lucerne'] },
   vlines: { name: 'Vorarlberg Lines', lakes: ['lake-constance'] },
+  sbs: { name: 'SBS', lakes: ['lake-constance'] },
+  bls: { name: 'BLS', lakes: ['lake-thun', 'lake-brienz'] },
 };
 export const OPERATOR_CRUISES_FILE = 'src/data/scraped/operator-cruises.json';
 // Reviewed English names for cruises an operator only names in German or French, keyed by the
@@ -203,6 +205,8 @@ export interface OperatorCruise {
   description?: Partial<Record<Lang, string>>;
   price?: { amount: number; currency: 'CHF' | 'EUR' };
   departures: OperatorDeparture[];
+  // An operator on two lakes whose piers don't overlap (BLS: lake-thun, lake-brienz) names the lake.
+  lake?: string;
   // SGV only: an open-ended "every <weekday>" page, which names matching deployments but adds no dates.
   weekday?: number;
   template?: OperatorDeparture;
@@ -268,6 +272,7 @@ export function operatorCruises(
     if (!lakes.includes(lakeId) || !operator) continue;
     sources.push(operator.source);
     for (const cruise of operator.cruises) {
+      if (cruise.lake && cruise.lake !== lakeId) continue;
       const en = englishTitle(cruise, titles);
       if (!en) untranslated.add(Object.values(cruise.title)[0] ?? cruise.id);
       const enDescription = englishDescription(cruise, descriptions);

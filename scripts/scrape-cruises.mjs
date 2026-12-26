@@ -13,6 +13,8 @@
 //   vlines  Vorarlberg Lines (Lake Constance, from Bregenz)              vorarlberg-lines.at
 //   sgv     SGV (Lake Lucerne): names, prices and pages for the cruises found in its deployments
 //                                                                         webshop.lakelucerne.ch
+//   sbs     Schweizerische Bodensee-Schifffahrt (Lake Constance, Swiss shore)  bodensee-schiffe.ch
+//   bls     BLS Schifffahrt (Lake Thun, Lake Brienz; each cruise names its lake)  bls-schiff.ch
 //
 // Output (machine-owned, never hand-edit): src/data/scraped/operator-cruises.json
 //   { operators: { <id>: { source, fetchedAt, cruises: [{ id, url, title: { <lang>: text },
@@ -400,7 +402,496 @@ async function readSgv() {
   return { source: `${SGV_SHOP}/en/`, cruises };
 }
 
-const READERS = { bsg: readBsg, lnm: readLnm, sgz: readSgz, vlines: readVlines, sgv: readSgv };
+// --- SBS ------------------------------------------------------------------------------------------
+// sbsag.ch redirects to bodensee-schiffe.ch (WordPress; robots.txt only disallows /wp-admin/). The
+// "Erlebnisfahrten" index lists every experience as a server-rendered link
+// (/erlebnisfahrten/<slug>/, the same ten as the site map's travel-sitemap.xml). Each experience
+// page has, under its "Ablauf" toggle, one or more plain HTML tables: a header row (Datum,
+// Einstieg | Liegen im Hafen | Hafen, Abfahrt, Ankunft) and one row per date. The pier is written in
+// one of four places, tried in this order: a "Hafen" column (one line per pier: Filati's knitting
+// boat boards in Romanshorn 13.00 and Arbon 13.30), "ab Romanshorn" under the date, the time itself
+// ("19.30 Uhr Rorschach", Latinoboat), the line above the table ("MS ST.GALLEN ab Romanshorn:",
+// the New Year's Eve boats) - and only when none does, the page's "Tickets direkt buchen" block if it
+// names exactly one pier ("ab Romanshorn", Fajita and Burger boats). Boats return to their boarding
+// pier unless the arrival names another. "Bereits ausgebucht" under a date marks it sold out.
+// A page whose programme rides a regular "Kursschiff" (Erlebnisrundfahrt Ostschweiz: lunch on the
+// 11.25 scheduled boat from Rorschach, then a train) is a meal package on a timetable sailing, not
+// a special cruise, and is skipped. Pages without such a table give nothing (never guessed).
+// The site's event calendar (Travelmanager plugin, /eventkalender/) lists the same sailings with
+// departure time only (no arrival), so it isn't read; checked equal to the pages on 2026-12-26.
+// German only (the site has no other language).
+const SBS = 'https://www.bodensee-schiffe.ch';
+// "Fr, 6. November 2026", "Sa, 26. Sept. 2026", "So, 09. Mai 2027", "31. Dezember 2026".
+const sbsDate = (s) => {
+  const m = /(\d{1,2})\.\s*([A-Za-zÄÖÜäöü]+)\.?\s+(\d{4})/.exec(s);
+  if (!m) return null;
+  const month = GERMAN_MONTHS.findIndex((name) => name.startsWith(m[2].toLowerCase().slice(0, 3)));
+  return month < 0 ? null : ddmmyyyy(m[1], String(month + 1), m[3]);
+};
+// "ab Romanshorn" (a pier: capitalised; "ab 19.00 Uhr" is boarding time, not a pier).
+const PIER_AFTER_AB = /\bab ([A-ZÄÖÜ][\p{L}-]+)/u;
+// A cell's lines: <br>, and the editor's "</p> <p>" inside a cell.
+const lines = (cell) => cell.split(/<br\s*\/?>|<\/?p(?:\s[^>]*)?>/).map(text).filter(Boolean);
+// "19.30 Uhr", "ca. 02.15 Uhr", "19.30 Uhr Rorschach" -> { time, pier? }
+const timeOf = (line) => {
+  const m = /(\d{1,2})[.:](\d{2})\s*Uhr\s*([A-ZÄÖÜ][\p{L}-]+)?/u.exec(line);
+  return m ? { time: hhmm(m[1], m[2]), pier: m[3] ?? null } : null;
+};
+// "MS ST.GALLEN", "MS St. Gallen", "MS SÄNTIS" -> one key.
+const boatKey = (s) => (s ? s.toLowerCase().replace(/[^\p{L}]/gu, '') : null);
+
+async function readSbs() {
+  const listUrl = `${SBS}/erlebnisfahrten/`;
+  const index = await fetchText(listUrl);
+  const slugs = [...new Set([...index.matchAll(/href="(?:https:\/\/www\.bodensee-schiffe\.ch)?\/erlebnisfahrten\/([a-z0-9-]+)\/"/g)].map((m) => m[1]))].filter((s) => s !== 'feed');
+  const cruises = [];
+  for (const slug of slugs) {
+    const url = `${SBS}/erlebnisfahrten/${slug}/`;
+    const html = await fetchText(url).catch((error) => {
+      if (error.status === 404) return null;
+      throw error;
+    });
+    if (html === null) continue;
+    const title = text(/<h1[^>]*>(.*?)<\/h1>/s.exec(html)?.[1] ?? '');
+    const start = html.indexOf('>Ablauf<');
+    if (!title || start < 0) continue;
+    const ends = ['>Gastronomie<', 'Tickets direkt buchen', 'Kundenstimmen'].map((s) => html.indexOf(s, start)).filter((i) => i > 0);
+    const ablauf = html.slice(start, Math.min(...ends, html.length));
+    // A programme on a regular timetable boat ("Abfahrt mit dem Kursschiff ab Rorschach") is a package
+    // sold on a public sailing, not a special cruise (owner, 2026-10-07).
+    if (/Kursschiff/i.test(text(ablauf))) continue;
+
+    // "Tickets direkt buchen": [boat] "ab <pier>" then the shop link, per boarding option.
+    const bookingAt = html.indexOf('Tickets direkt buchen');
+    const bookingHtml = bookingAt < 0 ? '' : html.slice(bookingAt, html.indexOf('Kundenstimmen', bookingAt) > 0 ? html.indexOf('Kundenstimmen', bookingAt) : bookingAt + 20_000);
+    const bookings = [];
+    let boat = null;
+    let pier = null;
+    for (const [, href, chunk] of bookingHtml.matchAll(/<a\s[^>]*href="([^"]+)"[^>]*>|<[^>]*>|([^<]+)/g)) {
+      if (href !== undefined) {
+        if (/^https:\/\/ticket\.sbsag\.ch\//.test(decode(href)) && pier) bookings.push({ boat: boatKey(boat), pier, url: decode(href) });
+        continue;
+      }
+      if (chunk === undefined) continue;
+      const t = text(chunk);
+      if (/^MS\s/.test(t)) boat = t;
+      const ab = PIER_AFTER_AB.exec(t);
+      if (ab) pier = ab[1];
+    }
+    const bookingPiers = [...new Set(bookings.map((b) => b.pier))];
+    const bookingFor = (boatName, from) => {
+      const matches = bookings.filter((b) => b.pier === from && (!boatName || !b.boat || b.boat === boatKey(boatName)));
+      return matches.length === 1 ? matches[0].url : undefined;
+    };
+
+    // The adult fare per boat ("MS ST. GALLEN ab Romanshorn: … CHF 199.- Erwachsene"), else the page's.
+    const preiseAt = html.indexOf('>Preise<');
+    const preise = preiseAt < 0 ? '' : text(html.slice(preiseAt, start));
+    const adult = (s) => amount(/CHF\s*(\d+(?:[.,]\d{2})?)(?:(?!CHF).)*?Erwachsene/s.exec(s)?.[1] ?? '');
+    const boatPrices = new Map();
+    const heads = [...preise.matchAll(/(MS [^:]*?) ab [\p{L}-]+:/gu)];
+    heads.forEach((m, i) => boatPrices.set(boatKey(m[1]), adult(preise.slice(m.index, heads[i + 1]?.index ?? preise.length))));
+    const pagePrice = adult(preise) ?? amount(/<\/h1>.*?CHF\s*([\d.,]+)/s.exec(html)?.[1] ?? '');
+
+    // The page's own introduction: its first real paragraph (the short bold lines above it,
+    // "Winterabend. Fondue. See.", are headings; a bold lead sentence counts).
+    const introHtml = html.slice(html.indexOf('</h1>'), html.indexOf('Fahrtinformationen'));
+    const description = [...introHtml.matchAll(/<p(?:\s[^>]*)?>(.*?)<\/p>/gs)]
+      .map(([, p]) => text(p))
+      .find((p) => p.length >= 40);
+
+    // Departures, grouped by boat when the tables are headed by one (the New Year's Eve boats).
+    const groups = new Map();
+    let previousEnd = 0;
+    for (const table of ablauf.matchAll(/<table[^>]*>(.*?)<\/table>/gs)) {
+      const heading = text(ablauf.slice(previousEnd, table.index));
+      previousEnd = table.index + table[0].length;
+      const headBoat = /(MS [^:]*?) ab [\p{L}-]+:/u.exec(heading)?.[1] ?? null;
+      const headPier = /\bab ([A-ZÄÖÜ][\p{L}-]+):/u.exec(heading)?.[1] ?? null;
+      const rows = [...table[1].matchAll(/<tr[^>]*>(.*?)<\/tr>/gs)].map(([, row]) => [...row.matchAll(/<td[^>]*>(.*?)<\/td>/gs)].map(([, cell]) => cell));
+      if (rows.length < 2) continue;
+      const header = rows[0].map((c) => text(c).toLowerCase());
+      const col = (re) => header.findIndex((h) => re.test(h));
+      const [cDate, cPier, cDep, cArr] = [col(/^dat(um|en)$/), col(/^hafen$/), col(/^abfahrt/), col(/^ankunft/)];
+      if (cDate < 0 || cDep < 0 || cArr < 0) continue;
+      for (const row of rows.slice(1)) {
+        const date = sbsDate(text(row[cDate] ?? ''));
+        if (!date) continue;
+        const soldOut = /ausgebucht/i.test(text(row.join(' ')));
+        const deps = lines(row[cDep] ?? '').map(timeOf).filter(Boolean);
+        const arrs = lines(row[cArr] ?? '').map(timeOf).filter(Boolean);
+        if (!deps.length || deps.length !== arrs.length) continue;
+        const columnPiers = cPier < 0 ? [] : lines(row[cPier] ?? '');
+        const cellPier = row.map((c) => PIER_AFTER_AB.exec(text(c))?.[1]).find(Boolean);
+        deps.forEach((dep, i) => {
+          const from =
+            (columnPiers.length === deps.length ? columnPiers[i] : columnPiers.length === 1 ? columnPiers[0] : null) ??
+            dep.pier ??
+            cellPier ??
+            headPier ??
+            (bookingPiers.length === 1 ? bookingPiers[0] : null);
+          if (!from) return; // no pier on the page: leave it out
+          const to = arrs[i].pier ?? from;
+          const booking = bookingFor(headBoat, from);
+          const key = boatKey(headBoat) ?? '';
+          if (!groups.has(key)) groups.set(key, { boat: headBoat, departures: [] });
+          groups.get(key).departures.push({ date, from, depart: dep.time, to, arrive: arrs[i].time, ...(soldOut ? { soldOut: true } : {}), ...(booking ? { booking } : {}) });
+        });
+      }
+    }
+    const split = groups.size > 1;
+    for (const [key, { boat: boatName, departures }] of groups) {
+      if (!departures.length) continue;
+      const price = (split ? boatPrices.get(key) : null) ?? (split ? null : pagePrice);
+      const suffix = split && boatName ? `:${boatName.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}` : '';
+      departures.sort((a, b) => (a.date + a.depart).localeCompare(b.date + b.depart));
+      cruises.push({ id: `sbs:${slug}${suffix}`, url, title: { de: title }, ...(description ? { description: { de: description } } : {}), ...(price ? { price: { amount: price, currency: 'CHF' } } : {}), departures });
+    }
+  }
+  return { source: listUrl, cruises };
+}
+
+// --- BLS ----------------------------------------------------------------------------------------
+// BLS Schifffahrt AG (Lake Thun, Lake Brienz): special cruises from the operator's own site,
+// www.bls-schiff.ch (a Drupal site, separate from bls.ch; robots.txt allows /de/, /en/, /fr/ pages).
+//
+// Source: the site map (https://www.bls-schiff.ch/sitemap.xml) lists every "Schiffserlebnis" page,
+// /de/schiffserlebnisse/<slug>, with its English and French versions as hreflang alternates. (The
+// listing page /de/schiffserlebnisse hides offers that are out of season, so the site map is used.)
+// Each page is one offer node, `<div class="node node--type-offer node--view-mode-full lake-thun">`
+// (the class is lake-thun or lake-brienz: the same ids as ours). Its "Fahrplan" box is a real table:
+//   <caption>Jeden Samstag vom 14. November bis 19. Dezember 2026 und vom 16. Januar bis 27. Februar 2027</caption>
+//   <tr><td>Türöffnung</td><td>18.55 Uhr</td></tr>
+//   <tr><td>Thun ab</td><td>19.10 Uhr</td></tr>
+//   <tr><td>Thun an</td><td>21.20 Uhr</td></tr>
+// A few pages give their dates under "Verfügbarkeit" instead (field-offer-dates-text, "Freitag,
+// 29. Januar 2027<br>..."); sold-out days are <time datetime> items in field-offer-soldouts, and a
+// fully booked offer says so in field-offer-soldout-text ("... ist ausgebucht").
+//
+// Left out (owner's rule: separate sailings only):
+//  - a schedule box whose note says the offer rides a regular timetable boat ("Halt an allen
+//    Stationen gemäss Fahrplan (Kurs 125/126)", "Kurse 109/110"): breakfast, afternoon tea, the
+//    Sunday brunch, business lunch, games and knitting days are meals sold on scheduled boats;
+//  - "Daten Sommer 2027 folgen" and other boxes without a date: no date is ever invented;
+//  - pages with no pier/time table (combined tickets, shipyard tours, lakeside walks, the moored
+//    restaurant ships' talks and play afternoons).
+// Pier names are the page's own (they are the timetable's short names: "Thun", "Interlaken Ost");
+// a row label that is not a known pier ("Türöffnung ab", "Nachtessen ab") is not a stop.
+//
+// Each cruise carries `lake` (lake-thun / lake-brienz) from the page, because BLS runs two lakes
+// whose piers don't overlap: pipeline/cruises.ts must only add a cruise to its own lake.
+// One request at a time, counted (at most BLS_MAX_REQUESTS a run); a refusal (403/406/429: a bot
+// check or a block) is never retried or worked around.
+const BLS_MAX_REQUESTS = 60;
+let requests = 0;
+async function blsFetch(url) {
+  let lastError;
+  for (let attempt = 1; attempt <= RETRIES; attempt++) {
+    try {
+      requests++;
+      const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(30_000) });
+      if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status} for ${url}`), { status: res.status });
+      const body = await res.text();
+      await sleep(REQUEST_DELAY_MS);
+      return body;
+    } catch (error) {
+      lastError = error;
+      if ([403, 404, 406, 429].includes(error.status)) break;
+      await sleep(1000 * attempt);
+    }
+  }
+  throw lastError;
+}
+const BLS = 'https://www.bls-schiff.ch';
+// Every pier of our Lake Thun and Lake Brienz lists, as BLS writes them (the timetable's short names).
+const BLS_PIERS = new Set([
+  'Thun', 'Hünibach', 'Hilterfingen', 'Oberhofen am Thunersee', 'Gunten', 'Merligen', 'Beatenbucht', 'Beatushöhlen-Sundlauenen',
+  'Neuhaus (Unterseen)', 'Interlaken West', 'Leissigen', 'Faulensee', 'Spiez', 'Einigen', 'Gwatt Deltapark',
+  'Interlaken Ost', 'Bönigen', 'Ringgenberg', 'Niederried', 'Oberried am Brienzersee', 'Brienz', 'Giessbach', 'Iseltwald',
+]);
+// Pages that are never a sailing of their own (combined tickets, shipyard tours, walks, talks on a
+// moored ship): not even fetched, to keep the run small.
+const NOT_A_SAILING = /^kombiticket-|werftfuehrung|uferweg|reisevortraege|fruehlings-aktion|spiel-nachmittage/;
+
+// JavaScript's getUTCDay numbering.
+const GERMAN_WEEKDAYS = { sonntag: 0, montag: 1, dienstag: 2, mittwoch: 3, donnerstag: 4, freitag: 5, samstag: 6 };
+const WD = '(Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)';
+
+/**
+ * The dates a German date line names. Handles, as BLS writes them:
+ *   "Donnerstag, 31. Dezember 2026", "Sonntag, 1. und 8. November 2026", "Freitag, 16. + 23. Oktober 2026",
+ *   "Mittwoch, 7. Oktober + Samstag, 17. Oktober 2026", "Sonntag, 25. April + 15. August 2027",
+ *   "Jeden Samstag vom 14. November bis 19. Dezember 2026 und vom 16. Januar bis 27. Februar 2027",
+ *   "Jeden Dienstag, Mittwoch & Donnerstag vom 13. Oktober bis 3. Dezember 2026",
+ *   "Dienstag bis Samstag vom 9. Mai bis 19. September 2026", "28. März bis 14. November 2026" (daily),
+ *   "Donnerstag, 29. Oktober bis Samstag, 31. Oktober 2026" (daily).
+ * A line without a full date ("Daten Sommer 2027 folgen", "Ganzjährig") gives none.
+ * `singlesOnly`: ranges are ignored (for the free-text "Verfügbarkeit" box, where a range may be a
+ * season rather than sailing days).
+ */
+function germanDates(expr, { singlesOnly = false } = {}) {
+  let s = decode(expr).replace(/\s+/g, ' ');
+  let weekdays = null;
+  const span = new RegExp(`${WD} bis ${WD} vom`, 'i').exec(s);
+  const every = new RegExp(`(?:Jeden|jeweils am) ${WD}((?:\\s*(?:,|&|und)\\s*${WD})*)`, 'i').exec(s);
+  if (span) {
+    const [a, b] = [GERMAN_WEEKDAYS[span[1].toLowerCase()], GERMAN_WEEKDAYS[span[2].toLowerCase()]];
+    weekdays = new Set();
+    for (let d = a; ; d = (d + 1) % 7) {
+      weekdays.add(d);
+      if (d === b) break;
+    }
+    s = s.replace(span[0], 'vom');
+  } else if (every) {
+    weekdays = new Set([...every[0].matchAll(new RegExp(WD, 'gi'))].map((m) => GERMAN_WEEKDAYS[m[1].toLowerCase()]));
+    s = s.replace(every[0], ' ');
+  }
+  // Weekday names in front of a date are labels only ("Samstag, 17. Oktober").
+  s = s.replace(new RegExp(`${WD},?\\s*`, 'gi'), '');
+  const tokens = [...s.matchAll(/(?<![\d.])(\d{1,2})\.(?:\s*(\p{L}+))?(?:\s+(\d{4}))?/gu)].map((m) => {
+    const month = m[2] && GERMAN_MONTHS.indexOf(m[2].toLowerCase());
+    return { index: m.index, end: m.index + m[0].length, day: Number(m[1]), month: month >= 0 ? month : null, year: m[3] ? Number(m[3]) : null };
+  });
+  // "1. und 8. November 2026": a date without month or year takes the next date's.
+  for (let i = tokens.length - 2; i >= 0; i--) {
+    tokens[i].month ??= tokens[i + 1].month;
+    tokens[i].year ??= tokens[i + 1].year;
+  }
+  const valid = tokens.filter((t) => t.month !== null && t.year !== null);
+  const dateOf = (t) => new Date(Date.UTC(t.year, t.month, t.day));
+  const dates = new Set();
+  for (let i = 0; i < valid.length; i++) {
+    const t = valid[i];
+    const next = valid[i + 1];
+    if (next && /^\s*bis\s*$/.test(s.slice(t.end, next.index))) {
+      i++;
+      if (singlesOnly) continue;
+      const end = dateOf(next);
+      let start = dateOf(t);
+      // "vom 16. Januar bis 27. Februar 2027" took 2027 for both; "15. November bis 21. März 2027" can't.
+      if (start > end) start = new Date(Date.UTC(t.year - 1, t.month, t.day));
+      for (let d = new Date(start); d <= end; d.setUTCDate(d.getUTCDate() + 1)) if (!weekdays || weekdays.has(d.getUTCDay())) dates.add(isoOf(d));
+    } else {
+      dates.add(isoOf(dateOf(t)));
+    }
+  }
+  return [...dates].sort();
+}
+
+/** "Thun ab" / "Interlaken Ost an" / "Thun ab (Bahnhof & Werft)" / "Abfahrt Thun | Abendessen" -> { pier, kind }. */
+function stopLabel(label) {
+  const l = label.replace(/\s+/g, ' ').trim();
+  let m = /^(.+?),?\s+(ab|an)\b\s*(?:\(.*\))?\s*\*?$/.exec(l);
+  if (m) return { pier: m[1].replace(/\s*\(.*?\)\s*$/, '').trim(), kind: m[2] };
+  m = /^(Abfahrt|Ankunft)\s+([^|]+?)\s*(?:\||$)/.exec(l);
+  if (m) return { pier: m[2].trim(), kind: m[1] === 'Abfahrt' ? 'ab' : 'an' };
+  return null;
+}
+const clockIn = (cell) => [...cell.matchAll(/(\d{1,2})[.:](\d{2})\s*(?:Uhr|h)?/g)].map((m) => hhmm(m[1], m[2]));
+
+/**
+ * The sailings of one schedule table, each a list of { pier, kind, time }. Layouts BLS uses:
+ *  - one pier per row, one time column ("Thun ab | 19.10 Uhr"), or several ("Thun ab | 10.30 Uhr | 14.30 Uhr",
+ *    "Interlaken Ost ab | 11.07 Uhr / 14.07 Uhr"): one sailing per column;
+ *  - the piers in the header row ("Rundfahrt | Spiez ab | Spiez an"), one sailing per row;
+ *  - two stops in one row ("Interlaken Ost ab | Brienz an" with "09.07 Uhr | 10.20 Uhr").
+ */
+function sailingsOf(rows, unknown) {
+  const known = (label) => {
+    const stop = stopLabel(label);
+    if (stop && !BLS_PIERS.has(stop.pier)) {
+      if (!/^(Türöffnung|Nachtessen|Schiff|Station|Zuganschluss|Apéro|Einlass|Boarding)/i.test(stop.pier)) unknown.add(stop.pier);
+      return null;
+    }
+    return stop;
+  };
+  // Piers in the header row.
+  const header = rows[0]?.slice(1).map(known) ?? [];
+  if (header.length >= 2 && header.every(Boolean)) {
+    return rows.slice(1).map((row) => row.slice(1).flatMap((cell, i) => clockIn(cell).slice(0, 1).map((time) => ({ ...header[i], time }))));
+  }
+  const columns = [];
+  let base = 0; // an "oder" row starts other sailings
+  for (const row of rows) {
+    if (/^oder$/i.test(row[0]?.trim() ?? '')) {
+      base = columns.length;
+      continue;
+    }
+    // "X ab | Y an" = "t1 | t2": both stops belong to the same sailing. ("Abfahrt Thun | Abendessen"
+    // = "18.30 Uhr" is one stop with a note.)
+    const labels = row[0].split('|').map((s) => s.trim());
+    const pairedTimes = row.slice(1).join(' ').split('|').map(clockIn);
+    if (labels.length > 1 && pairedTimes.length === labels.length && pairedTimes.every((t) => t.length === 1)) {
+      const stops = labels.map(known);
+      if (stops.every(Boolean)) (columns[base] ??= []).push(...stops.map((s, i) => ({ ...s, time: pairedTimes[i][0] })));
+      continue;
+    }
+    const stops = [known(labels[0])];
+    if (!stops[0]) continue;
+    const times = row.slice(1).flatMap(clockIn);
+    times.forEach((time, i) => (columns[base + i] ??= []).push({ ...stops[0], time }));
+  }
+  return columns.filter(Boolean);
+}
+
+/** A sailing's stops: the first departure, the last arrival, and a pier the boat stops at once ("Spiez an 11.30", "Spiez ab 11.45" -> Spiez 11.45). */
+function routeOf(sailing) {
+  if (sailing.length < 2 || sailing[0].kind !== 'ab' || sailing[sailing.length - 1].kind !== 'an') return null;
+  const stops = [];
+  for (const s of sailing) {
+    const prev = stops[stops.length - 1];
+    if (prev && prev.pier === s.pier && prev.kind === 'an' && s.kind === 'ab') {
+      prev.time = s.time;
+      prev.kind = 'ab';
+    } else stops.push({ ...s });
+  }
+  return stops.length >= 2 ? stops.map(({ pier, time }) => ({ pier, time })) : null;
+}
+
+/** The page's title and introduction (the lead paragraph under the heading). */
+function headOf(html) {
+  const head = /<h1[^>]*>(.*?)<\/h1>\s*(?:<p class="text-18px[^"]*">(.*?)<\/p>)?/s.exec(html);
+  return { title: text(head?.[1] ?? ''), lead: text(head?.[2] ?? '') };
+}
+
+/** One "Schiffserlebnis" page -> a cruise (without other languages), or null with the reason. */
+function parseOffer(html, url) {
+  const start = html.indexOf('node--view-mode-full');
+  if (start < 0) return { skip: 'no offer node' };
+  const lake = /node--type-offer node--view-mode-full (lake-[a-z]+)/.exec(html)?.[1] ?? null;
+  // Only the offer itself: the "Das könnte Sie auch interessieren" teasers below it are other offers.
+  const end = html.indexOf('field--name-field-offer-related', start);
+  const node = html.slice(start, end < 0 ? undefined : end);
+  const { title, lead } = headOf(html);
+  if (!title) return { skip: 'no title' };
+
+  // Dates under "Verfügbarkeit" (only explicit days), for a schedule whose table has none.
+  const availability = /field--name-field-offer-dates-text field__item">(.*?)<\/div>/s.exec(node)?.[1] ?? '';
+  const listedDates = germanDates(text(availability.replace(/<br\s*\/?>|<\/p>/g, ' / ')), { singlesOnly: true });
+
+  const unknown = new Set();
+  const skipped = [];
+  const departures = [];
+  // The info boxes: each is a "paragraphs-items--pg-table" block with a heading, a table and a note.
+  for (const block of node.split(/<div class="paragraphs-items paragraphs-items--/).slice(1)) {
+    if (!block.startsWith('pg-table')) continue;
+    const heading = text(/<h2[^>]*>(.*?)<\/h2>/s.exec(block)?.[1] ?? '');
+    const caption = text(/<caption[^>]*>(.*?)<\/caption>/s.exec(block)?.[1] ?? '');
+    const rows = [...block.matchAll(/<tr[^>]*>(.*?)<\/tr>/gs)].map((m) => [...m[1].matchAll(/<t[dh][^>]*>(.*?)<\/t[dh]>/gs)].map((c) => text(c[1])));
+    const note = text(block.replace(/<table.*?<\/table>/gs, '').replace(/<h2.*?<\/h2>/gs, ''));
+    const routes = sailingsOf(rows, unknown).map(routeOf).filter(Boolean);
+    if (!routes.length) continue; // a price list, or no boat timetable
+    // A meal or programme on a regular timetable boat, not a sailing of its own.
+    if (/gemäss Fahrplan|\bKurse?\s*\d/i.test(`${heading} ${note}`)) {
+      skipped.push(`${heading || 'Fahrplan'}: on a regular timetable boat`);
+      continue;
+    }
+    const dates = germanDates(`${heading.replace(/^Fahrplan\b/, '')} ${caption}`);
+    const days = dates.length ? dates : listedDates;
+    if (!days.length) {
+      skipped.push(`${heading || 'Fahrplan'}: no date ("${caption}")`);
+      continue;
+    }
+    for (const date of days) for (const stops of routes) departures.push({ date, stops });
+  }
+
+  // Sold out: listed days, or the whole offer ("Das Silvester-Schiff ... ist ausgebucht";
+  // "Das Weihnachtsschiff 2026 ist ausgebucht" covers 2026 only). "Vorverkauf startet ..." is not sold out.
+  const soldOutDays = new Set([...(/field--name-field-offer-soldouts">(.*?)<\/div>\s*<\/div>\s*<\/div>/s.exec(node)?.[1] ?? '').matchAll(/datetime="(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]));
+  const soldOutText = text(/field--name-field-offer-soldout-text field__item">(.*?)<\/div>/s.exec(node)?.[1] ?? '');
+  const soldOutYear = /(\d{4}) (?:ist|sind) ausgebucht/.exec(soldOutText)?.[1];
+  const allSoldOut = /ausgebucht/i.test(soldOutText);
+  const isSoldOut = (date) => soldOutDays.has(date) || (allSoldOut && (!soldOutYear || date.startsWith(soldOutYear)));
+
+  // The adult fare of the package: "Erwachsene", else "pro Person", else the first full price
+  // that isn't a "from" price ("ab CHF 32.00", the ticket alone) or the trip without the meal.
+  const priceRows = [];
+  for (const block of node.split(/<div class="paragraphs-items paragraphs-items--/).slice(1)) {
+    if (!/^pg-table/.test(block) || !/<h2[^>]*>\s*(?:Preis|Exklusiver Preisvorteil)/.test(block)) continue;
+    for (const m of block.matchAll(/<tr[^>]*>(.*?)<\/tr>/gs)) {
+      const cells = [...m[1].matchAll(/<t[dh][^>]*>(.*?)<\/t[dh]>/gs)].map((c) => text(c[1]));
+      if (cells.length >= 2 && /^CHF\s*\d/.test(cells[1])) priceRows.push(cells);
+    }
+  }
+  const fare =
+    priceRows.find(([l]) => /^Erwachsene/i.test(l)) ??
+    priceRows.find(([l]) => /pro Person/i.test(l)) ??
+    priceRows.find(([l]) => !/ohne|Kinder|Halbtax|Seepass|GA\b|Pauschal/i.test(l));
+  const price = fare ? amount(fare[1].replace(/^CHF\s*/, '')) : null;
+
+  // The page's own "Jetzt kaufen" link, when it opens this offer in the shop (not the shop's front page).
+  const booking = /href="(https:\/\/shop\.bls-schiff\.ch\/de\/activity\/[a-z0-9-]+)"[^>]*>\s*Jetzt kaufen/.exec(node)?.[1];
+
+  return {
+    lake,
+    title,
+    lead,
+    price,
+    unknown: [...unknown],
+    skipped,
+    departures: departures.map(({ date, stops }) => ({
+      date,
+      from: stops[0].pier,
+      depart: stops[0].time,
+      to: stops[stops.length - 1].pier,
+      arrive: stops[stops.length - 1].time,
+      ...(stops.length > 2 ? { stops } : {}),
+      ...(booking ? { booking } : {}),
+      ...(isSoldOut(date) ? { soldOut: true } : {}),
+    })),
+  };
+}
+
+async function readBls({ log = () => {} } = {}) {
+  requests = 0;
+  const today = todayZurich();
+  const sitemap = await blsFetch(`${BLS}/sitemap.xml`);
+  const pages = [...sitemap.matchAll(/<url><loc>(https:\/\/www\.bls-schiff\.ch\/de\/schiffserlebnisse\/([a-z0-9-]+))<\/loc>(.*?)<\/url>/gs)].map(([, url, slug, rest]) => ({
+    url,
+    slug,
+    en: /hreflang="en" href="([^"]+)"/.exec(rest)?.[1],
+    fr: /hreflang="fr" href="([^"]+)"/.exec(rest)?.[1],
+  }));
+  if (!pages.length) throw new Error('no Schiffserlebnis page in the site map');
+  const cruises = [];
+  for (const page of pages) {
+    if (NOT_A_SAILING.test(page.slug)) continue;
+    const html = await blsFetch(page.url).catch((error) => {
+      if (error.status === 404) return null; // listed but taken down
+      throw error;
+    });
+    if (html === null) continue;
+    const offer = parseOffer(html, page.url);
+    for (const s of offer.skipped ?? []) log(`${page.slug}: skipped ${s}`);
+    if (offer.unknown?.length) log(`${page.slug}: pier not known: ${offer.unknown.join(', ')}`);
+    if (!offer.departures?.length) continue;
+    const upcoming = offer.departures.some((d) => d.date >= today);
+    const title = { de: offer.title };
+    const description = offer.lead ? { de: offer.lead } : {};
+    // The operator's own English and French title and introduction, only for cruises still to come.
+    for (const lang of ['en', 'fr']) {
+      if (!upcoming || !page[lang] || requests >= BLS_MAX_REQUESTS) continue;
+      const other = await blsFetch(page[lang]).catch(() => null);
+      if (!other) continue;
+      const head = headOf(other);
+      if (head.title) title[lang] = head.title;
+      if (head.lead) description[lang] = head.lead;
+    }
+    cruises.push({
+      id: `bls:${page.slug}`,
+      url: page.url,
+      lake: offer.lake,
+      title,
+      ...(Object.keys(description).length ? { description } : {}),
+      ...(offer.price ? { price: { amount: offer.price, currency: 'CHF' } } : {}),
+      departures: offer.departures,
+    });
+  }
+  log(`${requests} requests`);
+  return { source: `${BLS}/de/schiffserlebnisse`, cruises };
+}
+
+const READERS = { bsg: readBsg, lnm: readLnm, sgz: readSgz, vlines: readVlines, sgv: readSgv, sbs: readSbs, bls: readBls };
 
 // --- Main -----------------------------------------------------------------------------------------
 async function main() {

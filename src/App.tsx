@@ -8,6 +8,7 @@ import { AboutPage } from './pages/AboutPage';
 import { LegalPage } from './pages/LegalPage';
 import { PierPage } from './pages/PierPage';
 import { RoutePage } from './pages/RoutePage';
+import { PlannerPage } from './pages/PlannerPage';
 import { AccountPage } from './pages/AccountPage';
 import { HelpPage } from './pages/HelpPage';
 import { ComingSoonPage } from './pages/ComingSoonPage';
@@ -88,6 +89,7 @@ function App() {
           <Route key={`${lang}-privacy`} path={pagePathIn('privacy', lang)} element={<LegalPage key={`${lang}-privacy`} page="privacy" />} />,
           <Route key={`${lang}-pier`} path={`${pagePathIn('pier', lang)}/:slug`} element={<PierPage key={lang} />} />,
           <Route key={`${lang}-boat`} path={`${pagePathIn('boat', lang)}/:slug`} element={<RoutePage key={lang} />} />,
+          <Route key={`${lang}-planner`} path={pagePathIn('planner', lang)} element={<PlannerPage key={lang} />} />,
         ])}
         {UI_LANGS.filter((lang) => lang !== 'en').flatMap((lang) => [
           <Route key={`${lang}-search`} path={lakePageRouteIn('search', lang)} element={<SearchPage key={lang} />} />,

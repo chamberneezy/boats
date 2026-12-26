@@ -6,8 +6,10 @@ import { DEFAULT_LAKE_ID } from '../lakes';
 import { searchPath } from '../routes';
 import { LANG_NAMES, lakesPathIn, pagePathIn, uiLangOf } from '../i18n/i18n';
 import { pageInEveryLang } from '../i18n/alternates';
+import { PLANNER_TEXT } from '../i18n/plannerText';
 import { useUi } from '../i18n/useUi';
 import { HOME_IS_COMING_SOON, homePathFor, pageLang } from '../siteHome';
+import { LangFlag } from './LangFlag';
 import { SiteSearch } from './SiteSearch';
 import { StoreBadges } from './StoreBadges';
 
@@ -93,6 +95,9 @@ export function MenuPanel() {
           <Link to={lakesPathIn(lang)} onClick={close} className={`${row} text-deep-lake`}>
             {t.navLakes}
           </Link>
+          <Link to={pagePathIn('planner', ui)} onClick={close} className={`${row} text-deep-lake`}>
+            {PLANNER_TEXT[ui].navPlanner}
+          </Link>
           <Link to={pagePathIn('schedules', ui)} onClick={close} className={`${row} text-deep-lake`}>
             {t.navTimetables}
           </Link>
@@ -116,6 +121,7 @@ export function MenuPanel() {
               aria-current={version.lang === uiLangOf(lang) ? 'true' : undefined}
               className={version.lang === uiLangOf(lang) ? 'font-medium text-deep-lake no-underline' : 'text-alpine-sky no-underline hover:underline'}
             >
+              <LangFlag lang={version.lang} />
               {LANG_NAMES[version.lang]}
             </Link>
           ))}

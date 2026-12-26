@@ -16298,6 +16298,836 @@
      ]
     }
    ]
+  },
+  "sbs": {
+   "source": "https://www.bodensee-schiffe.ch/erlebnisfahrten/",
+   "fetchedAt": "2026-12-26T09:03:33.424Z",
+   "cruises": [
+    {
+     "id": "sbs:burger",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/burger/",
+     "title": {
+      "de": "Schützengartens Burgerschiff"
+     },
+     "description": {
+      "de": "Geniessen Sie während einer Abendrundfahrt diverse leckere Burger à discrétion: Spass und Genuss mit der Familie oder Freunden."
+     },
+     "price": {
+      "amount": 80,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-06",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=4"
+      },
+      {
+       "date": "2027-06-10",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=4"
+      },
+      {
+       "date": "2027-07-02",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=4"
+      },
+      {
+       "date": "2027-08-06",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=4"
+      },
+      {
+       "date": "2027-09-02",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=4"
+      }
+     ]
+    },
+    {
+     "id": "sbs:fajita-schiff",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/fajita-schiff/",
+     "title": {
+      "de": "Fajitaschiff"
+     },
+     "description": {
+      "de": "Geniessen Sie während einer Abendrundfahrt leckere Fajitas: Spass und Genuss mit der Familie oder Freunden."
+     },
+     "price": {
+      "amount": 80,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-28",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=60"
+      },
+      {
+       "date": "2027-06-11",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=60"
+      },
+      {
+       "date": "2027-07-16",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=60"
+      },
+      {
+       "date": "2027-08-13",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=60"
+      },
+      {
+       "date": "2027-09-18",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "22:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=60"
+      }
+     ]
+    },
+    {
+     "id": "sbs:filatis-grosses-strickschiff",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/filatis-grosses-strickschiff/",
+     "title": {
+      "de": "Filatis grosses Strickschiff"
+     },
+     "description": {
+      "de": "Packen Sie Strick- oder Häkelnadel und Wollknäuel ein und geniessen Sie gemütliche Stunden unter Gleichgesinnten auf unserem Flaggschiff, der MS St. Gallen."
+     },
+     "price": {
+      "amount": 64,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-08",
+       "from": "Romanshorn",
+       "depart": "13:00",
+       "to": "Romanshorn",
+       "arrive": "17:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=14&hafen_id=1"
+      },
+      {
+       "date": "2027-05-08",
+       "from": "Arbon",
+       "depart": "13:30",
+       "to": "Arbon",
+       "arrive": "17:40",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=14&hafen_id=13"
+      },
+      {
+       "date": "2027-09-25",
+       "from": "Romanshorn",
+       "depart": "13:00",
+       "to": "Romanshorn",
+       "arrive": "17:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=14&hafen_id=1"
+      },
+      {
+       "date": "2027-09-25",
+       "from": "Arbon",
+       "depart": "13:30",
+       "to": "Arbon",
+       "arrive": "17:40",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=14&hafen_id=13"
+      },
+      {
+       "date": "2027-12-11",
+       "from": "Romanshorn",
+       "depart": "13:00",
+       "to": "Romanshorn",
+       "arrive": "17:00",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=14&hafen_id=1"
+      },
+      {
+       "date": "2027-12-11",
+       "from": "Arbon",
+       "depart": "13:30",
+       "to": "Arbon",
+       "arrive": "17:40",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=14&hafen_id=13"
+      }
+     ]
+    },
+    {
+     "id": "sbs:fondue-raclette",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/fondue-raclette/",
+     "title": {
+      "de": "Fondue-/Raclette-Schiff"
+     },
+     "description": {
+      "de": "Ab dem 6. November heisst es wieder: Leinen los für gemütliche Winterabende auf dem Wasser! Geniessen Sie Fondue oder Raclette an Bord, während das Schiff ruhig über den See gleitet."
+     },
+     "price": {
+      "amount": 89,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-01-16",
+       "from": "Romanshorn",
+       "depart": "19:15",
+       "to": "Romanshorn",
+       "arrive": "22:30",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=31&hafen_id=1"
+      },
+      {
+       "date": "2027-01-29",
+       "from": "Romanshorn",
+       "depart": "19:15",
+       "to": "Romanshorn",
+       "arrive": "22:30",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=31&hafen_id=1"
+      },
+      {
+       "date": "2027-02-06",
+       "from": "Romanshorn",
+       "depart": "19:15",
+       "to": "Romanshorn",
+       "arrive": "22:30",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=31&hafen_id=1"
+      },
+      {
+       "date": "2027-02-19",
+       "from": "Romanshorn",
+       "depart": "19:15",
+       "to": "Romanshorn",
+       "arrive": "22:30",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=31&hafen_id=1"
+      }
+     ]
+    },
+    {
+     "id": "sbs:latinoboat",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/latinoboat/",
+     "title": {
+      "de": "Latinoboat"
+     },
+     "description": {
+      "de": "Wir bieten Ihnen ein Feuerwerk an guter Stimmung sowie Köstlichkeiten aus unserer Bordküche. Anschliessend steuern wir in Richtung Sonnenuntergang, während Sie einen Cocktail auf dem Freideck geniessen. Dies alles zu \"Musica Latina\" und mit diversen Showeinlagen."
+     },
+     "price": {
+      "amount": 45,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-07-10",
+       "from": "Rorschach",
+       "depart": "19:30",
+       "to": "Rorschach",
+       "arrive": "23:20"
+      },
+      {
+       "date": "2027-07-10",
+       "from": "Lindau",
+       "depart": "20:30",
+       "to": "Lindau",
+       "arrive": "00:30"
+      }
+     ]
+    },
+    {
+     "id": "sbs:muttertagsbrunch",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/muttertagsbrunch/",
+     "title": {
+      "de": "Muttertagsbrunch"
+     },
+     "description": {
+      "de": "Überraschen Sie Ihre Mama am Muttertag mit einer Schifffahrt und einem herzhaften Brunch."
+     },
+     "price": {
+      "amount": 94,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-05-09",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=25"
+      }
+     ]
+    },
+    {
+     "id": "sbs:osterbrunch",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/osterbrunch/",
+     "title": {
+      "de": "Osterbrunch"
+     },
+     "description": {
+      "de": "Geniessen Sie die Osterfeiertage auf besondere Art – in fröhlicher Gesellschaft und mit bester Aussicht auf den Bodensee und die umliegende Landschaft."
+     },
+     "price": {
+      "amount": 94,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-03-28",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=23"
+      },
+      {
+       "date": "2027-03-29",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=23"
+      }
+     ]
+    },
+    {
+     "id": "sbs:silvester-schiff:ms-rhynegg",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/silvester-schiff/",
+     "title": {
+      "de": "Silvesterschiffe"
+     },
+     "description": {
+      "de": "Feiern Sie den Jahreswechsel auf dem Wasser oder direkt am See und wählen Sie Ihr ganz persönliches Silvestererlebnis!"
+     },
+     "price": {
+      "amount": 159,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2026-12-31",
+       "from": "Rorschach",
+       "depart": "19:40",
+       "to": "Rorschach",
+       "arrive": "02:15",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=38&hafen"
+      }
+     ]
+    },
+    {
+     "id": "sbs:silvester-schiff:ms-santis",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/silvester-schiff/",
+     "title": {
+      "de": "Silvesterschiffe"
+     },
+     "description": {
+      "de": "Feiern Sie den Jahreswechsel auf dem Wasser oder direkt am See und wählen Sie Ihr ganz persönliches Silvestererlebnis!"
+     },
+     "price": {
+      "amount": 183,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2026-12-31",
+       "from": "Rorschach",
+       "depart": "19:30",
+       "to": "Rorschach",
+       "arrive": "02:15",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=40&hafen"
+      }
+     ]
+    },
+    {
+     "id": "sbs:silvester-schiff:ms-st-gallen",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/silvester-schiff/",
+     "title": {
+      "de": "Silvesterschiffe"
+     },
+     "description": {
+      "de": "Feiern Sie den Jahreswechsel auf dem Wasser oder direkt am See und wählen Sie Ihr ganz persönliches Silvestererlebnis!"
+     },
+     "price": {
+      "amount": 199,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2026-12-31",
+       "from": "Romanshorn",
+       "depart": "19:30",
+       "to": "Romanshorn",
+       "arrive": "02:15",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=39&hafen"
+      }
+     ]
+    },
+    {
+     "id": "sbs:sonntagsbrunch",
+     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/sonntagsbrunch/",
+     "title": {
+      "de": "Sonntagsbrunch"
+     },
+     "description": {
+      "de": "Gemeinsam mit seinen Liebsten Zeit in einer entspannten Atmosphäre verbringen und dabei ein reichhaltiges Brunch-Buffet geniessen. Wäre das in Kombination mit einer schönen Schifffahrt nicht auch für Sie das perfekte Sonntagserlebnis?"
+     },
+     "price": {
+      "amount": 89,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-01-10",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=24&hafen_id=1"
+      },
+      {
+       "date": "2027-01-24",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=24&hafen_id=1"
+      },
+      {
+       "date": "2027-02-07",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=24&hafen_id=1"
+      },
+      {
+       "date": "2027-02-21",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=24&hafen_id=1"
+      },
+      {
+       "date": "2027-03-07",
+       "from": "Romanshorn",
+       "depart": "10:10",
+       "to": "Romanshorn",
+       "arrive": "13:10",
+       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=24&hafen_id=1"
+      }
+     ]
+    }
+   ]
+  },
+  "bls": {
+   "source": "https://www.bls-schiff.ch/de/schiffserlebnisse",
+   "fetchedAt": "2026-12-26T09:04:30.281Z",
+   "cruises": [
+    {
+     "id": "bls:1-august-auf-dem-brienzersee",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/1-august-auf-dem-brienzersee",
+     "lake": "lake-brienz",
+     "title": {
+      "de": "1. August auf dem Brienzersee",
+      "en": "1 August on Lake Brienz",
+      "fr": "Fête nationale suisse sur le lac de Brienz"
+     },
+     "description": {
+      "de": "Verbringen Sie den Nationalfeiertag bei einer Abendrundfahrt auf dem Brienzersee – geniessen Sie ein leckeres Menü aus der Bordküche und die besondere Sicht auf die Feuerwerke entlang des Sees und der Berge.",
+      "en": "Spend Swiss National Day on Lake Brienz – enjoy a delicious dinner from the galley and the wonderful views of the fireworks along the lake and mountains.",
+      "fr": "Célébrez la fête nationale sur le lac de Brienz : dégustez un délicieux menu concocté par la cuisine de bord et profitez d’une vue splendide sur le feu d’artifice le long du lac et des montagnes."
+     },
+     "price": {
+      "amount": 119,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-01",
+       "from": "Interlaken Ost",
+       "depart": "20:10",
+       "to": "Interlaken Ost",
+       "arrive": "22:50"
+      }
+     ]
+    },
+    {
+     "id": "bls:dinnerkrimi-schiff",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/dinnerkrimi-schiff",
+     "lake": "lake-thun",
+     "title": {
+      "de": "DinnerKrimi-Schiff"
+     },
+     "description": {
+      "de": "Für den Gaumen ein lukullisches Mahl, für das Gemüt ein witziger Kriminalfall: DinnerKrimi ist die spassige Kombination von Erlebnisgastronomie und interaktivem Theater. Geniessen Sie kulinarische Höhepunkte und helfen Sie mit, einen spannenden, rasanten und witzigen Krimi aufzuklären. Eine Rundfahrt auf dem Thunersee rundet das einmalige Erlebnis ab."
+     },
+     "price": {
+      "amount": 182,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-01-29",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-02-12",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-03-05",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-04-30",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-05-21",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-09-10",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-09-24",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      },
+      {
+       "date": "2027-10-08",
+       "from": "Thun",
+       "depart": "19:30",
+       "to": "Thun",
+       "arrive": "22:00"
+      }
+     ]
+    },
+    {
+     "id": "bls:flottenparade-auf-dem-thunersee",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/flottenparade-auf-dem-thunersee",
+     "lake": "lake-thun",
+     "title": {
+      "de": "Flottenparade auf dem Thunersee",
+      "en": "Parade of the fleet on Lake Thun",
+      "fr": "Parade de la flotte sur le lac de Thoune"
+     },
+     "description": {
+      "de": "Verbringen Sie den 1. August auf dem Schiff mitten auf dem Thunersee und geniessen Sie den besonderen Abend mit einem leckeren Menü aus der Bordküche. Das Highlight: Die einzigartige Rundumsicht auf die Feuerwerke entlang des Ufers und der Berge.",
+      "en": "A cruise on 1 August – enjoy this special evening on Swiss National Day with a delicious dinner from the galley and the wonderful views of the fireworks along the lake and mountains.",
+      "fr": "Passez le 1er août sur le bateau au milieu du lac de Thoune et profitez de cette soirée spéciale avec un délicieux menu de la cuisine de bord. Le clou du spectacle : la vue panoramique unique sur les feux d'artifice le long de la rive et des montagnes."
+     },
+     "price": {
+      "amount": 119,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-08-01",
+       "from": "Thun",
+       "depart": "20:20",
+       "to": "Thun",
+       "arrive": "22:50"
+      }
+     ]
+    },
+    {
+     "id": "bls:fondue-chinoise-schiff-thunersee",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/fondue-chinoise-schiff-thunersee",
+     "lake": "lake-thun",
+     "title": {
+      "de": "Fondue-Chinoise-Schiff Thunersee",
+      "en": "Fondue Chinoise Cruise Lake Thun",
+      "fr": "Croisière Fondue chinoise lac de Thoune"
+     },
+     "description": {
+      "de": "Geniessen Sie ein Fondue Chinoise bei einer gemütlichen Abendrundfahrt auf dem Thunersee. Am Buffet finden Sie ein reichhaltiges Fleisch- und Beilagenangebot.",
+      "en": "Enjoy a fondue chinoise on a gentle evening cruise on Lake Thun. At the buffet you will find a wide range of meat and side dishes.",
+      "fr": "Dégustez une fondue chinoise lors d'une agréable croisière nocturne sur le lac de Thoune. Au buffet, vous trouverez un vaste choix de viandes et d'accompagnements."
+     },
+     "price": {
+      "amount": 98,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-01-15",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee"
+      },
+      {
+       "date": "2027-01-22",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee"
+      },
+      {
+       "date": "2027-01-29",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee",
+       "soldOut": true
+      },
+      {
+       "date": "2027-02-05",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee"
+      },
+      {
+       "date": "2027-02-12",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee",
+       "soldOut": true
+      },
+      {
+       "date": "2027-02-19",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee"
+      },
+      {
+       "date": "2027-02-26",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondue-chinoise-schiff-thunersee"
+      }
+     ]
+    },
+    {
+     "id": "bls:fondueschiff-thunersee",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/fondueschiff-thunersee",
+     "lake": "lake-thun",
+     "title": {
+      "de": "Fondueschiff Thunersee",
+      "en": "Cheese Fondue Cruise Lake Thun",
+      "fr": "Croisière Fondue lac de Thoune"
+     },
+     "description": {
+      "de": "Käse-Genuss auf dem Schiff: An einem Winterabend hat eine Schifffahrt ihren ganz besonderen Reiz. Beobachten Sie die vorbeiziehenden Lichter am Seeufer und geniessen Sie dazu ein gemütliches Fondue.",
+      "en": "A boat trip on a winter evening has its own special attraction: watch the lights on the lakeside glide past as you enjoy a fondue in a cosy setting.",
+      "fr": "Les plaisirs du fromage... sur un bateau: Abandonnez-vous au charme tout particulier de la navigation en hiver: vous voyez défiler devant vous des lumières au bord du lac. Le tout, en vous délectant d’une bonne fondue."
+     },
+     "price": {
+      "amount": 75,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-01-16",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      },
+      {
+       "date": "2027-01-23",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      },
+      {
+       "date": "2027-01-30",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      },
+      {
+       "date": "2027-02-06",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      },
+      {
+       "date": "2027-02-13",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      },
+      {
+       "date": "2027-02-20",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      },
+      {
+       "date": "2027-02-27",
+       "from": "Thun",
+       "depart": "19:10",
+       "to": "Thun",
+       "arrive": "21:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/fondueschiff-thunersee"
+      }
+     ]
+    },
+    {
+     "id": "bls:klassik-familienbrunch-thunersee",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/klassik-familienbrunch-thunersee",
+     "lake": "lake-thun",
+     "title": {
+      "de": "Klassik Familienbrunch Thunersee",
+      "en": "Classic Family Brunch Lake Thun",
+      "fr": "Brunch musical au lac de Thoune"
+     },
+     "description": {
+      "de": "Gemeinsam mit den Klassikfestivals Bachwochen Thun und Schlosskonzerte Spiez laden wir Sie zu einem besonderen Brunch auf dem Thunersee ein. Vital Julian Frey und Samuel Justitz begeistern mit Klassik und Filmmusik, während Zauberkünstler Cyrill Zumbrunn bei Gross und Klein für Staunen sorgt. Musik, Magie und unvergessliche Momente für die ganze Familie!",
+      "en": "In collaboration with the classical music festivals Bachwochen Thun and Schlosskonzerte Spiez, we invite you to enjoy a special brunch on Lake Thun. Vital Julian Frey and Samuel Justitz will delight you with classical and film music, while magician Cyrill Zumbrunn brings wonder and amazement to guests of all ages. Music, magic and unforgettable moments for the whole family!",
+      "fr": "En collaboration avec les festivals de musique classique Bachwochen Thun et Schlosskonzerte Spiez, nous vous invitons à un brunch exceptionnel sur le lac de Thoune. Vital Julian Frey et Samuel Justitz vous séduiront avec un programme de musique classique et de musique de film, tandis que le magicien Cyrill Zumbrunn émerveillera petits et grands. Musique, magie et moments inoubliables pour toute la famille !"
+     },
+     "price": {
+      "amount": 79,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2027-04-25",
+       "from": "Thun",
+       "depart": "10:00",
+       "to": "Thun",
+       "arrive": "12:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/klassik-familienbrunch-thunersee"
+      },
+      {
+       "date": "2027-08-15",
+       "from": "Thun",
+       "depart": "10:00",
+       "to": "Thun",
+       "arrive": "12:20",
+       "booking": "https://shop.bls-schiff.ch/de/activity/klassik-familienbrunch-thunersee"
+      }
+     ]
+    },
+    {
+     "id": "bls:silvester-konzertschiff-auf-dem-thunersee-mit-chuelee",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/silvester-konzertschiff-auf-dem-thunersee-mit-chuelee",
+     "lake": "lake-thun",
+     "title": {
+      "de": "Silvester-Konzertschiff auf dem Thunersee mit «ChueLee»",
+      "en": "New Year’s Eve Concert Cruise with «ChueLee»",
+      "fr": "Croisière concert de la Saint-Sylvestre sur le lac de Thoune avec «ChueLee»"
+     },
+     "description": {
+      "de": "Voller Schwung und guter Laune ins neue Jahr. Grosse Silvesterparty auf dem MS «Berner Oberland» mit der bekannten Stimmungs- und Partyband «ChueLee».",
+      "en": "Go into the New Year full of zest and in good spirits: Big New Year party on the MS «Berner Oberland» with the well-known atmospheric party band «ChueLee».",
+      "fr": "Fêtez la nouvelle année dans la joie et la bonne humeur: Grande fête de la Saint-Sylvestre sur le MS «Berner Oberland avec le groupe «ChueLee», connu pour sa musique entraînante et festive."
+     },
+     "price": {
+      "amount": 165,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2026-12-31",
+       "from": "Thun",
+       "depart": "21:30",
+       "to": "Thun",
+       "arrive": "01:00",
+       "soldOut": true
+      }
+     ]
+    },
+    {
+     "id": "bls:silvester-schiff-auf-dem-thunersee-mit-chronicles-sunshine",
+     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/silvester-schiff-auf-dem-thunersee-mit-chronicles-sunshine",
+     "lake": "lake-thun",
+     "title": {
+      "de": "Silvester-Schiff auf dem Thunersee mit «Chronicles of Sunshine»",
+      "en": "New Year’s Eve Cruise with «Chronicles of Sunshine»",
+      "fr": "Croisière de la Saint Sylvestre avec «Chronicles of Sunshine»"
+     },
+     "description": {
+      "de": "Lassen Sie das alte Jahr mit einer festlichen Abendrundfahrt auf dem Thunersee ausklingen. An Bord des MS «Schilthorn» sind Sie zu einem köstlichen Silvester-Menü mit Live-Musik von «Chronicles of Sunshine» eingeladen. Lauschen Sie der Musik des Duos, begleitet mit Gitarre und Perkussion und rutschen Sie mit bester Unterhaltung ins neue Jahr.",
+      "en": "Let the old year fade away with a festive evening round trip on Lake Thun. You are invited to a mouth-watering meal on board the motor vessel «Schilthorn» with superb live entertainment by singer-songwriter «Chronicles of Sunshine». Listen to the duo's music, accompanied by guitar and percussion, and slide into the New Year with the best entertainment.",
+      "fr": "Terminez l’année par une soirée festive sur le lac de Thoune. À bord du bateau à moteur «Schilthorn», vous êtes invités à déguster un délicieux menu de réveillon accompagné d'une animation en direct par l'auteur-compositeur-interprète «Chronicles of Sunshine». Écoutez la musique du duo, accompagnée à la guitare et aux percussions, et glissez vers la nouvelle année en vous divertissant au mieux."
+     },
+     "price": {
+      "amount": 165,
+      "currency": "CHF"
+     },
+     "departures": [
+      {
+       "date": "2026-12-31",
+       "from": "Thun",
+       "depart": "20:10",
+       "to": "Thun",
+       "arrive": "00:45",
+       "soldOut": true
+      }
+     ]
+    }
+   ]
   }
  }
 }

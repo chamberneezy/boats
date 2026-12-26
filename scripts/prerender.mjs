@@ -134,6 +134,8 @@ const pages = [
   ...UI_LANGS.flatMap((lang) => [
     { key: 'legal', lang, path: pagePathIn('legal', lang), priority: '0.2', lastmod: lastCommitDate('src/pages/legalContent.ts') },
     { key: 'privacy', lang, path: pagePathIn('privacy', lang), priority: '0.2', lastmod: lastCommitDate('src/pages/legalContent.ts') },
+    // The planner (2026-12-26): every guide's popular trips side by side.
+    { key: 'planner', lang, path: pagePathIn('planner', lang), image: '/og-image.jpg', priority: '0.8' },
     ...allPierPlaces().map((place) => ({
       key: `pier:${place.id}`,
       lakeId: place.lakeIds[0],

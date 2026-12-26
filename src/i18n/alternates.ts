@@ -20,7 +20,7 @@ import {
   type UiLang,
 } from './i18n';
 
-const SIMPLE_PAGES = ['schedules', 'help', 'about', 'legal', 'privacy'] as const;
+const SIMPLE_PAGES = ['schedules', 'help', 'about', 'legal', 'privacy', 'planner'] as const;
 
 export function pathInLang(pathname: string, search: string, target: UiLang): string {
   const from = pageLang(pathname);

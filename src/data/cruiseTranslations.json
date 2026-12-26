@@ -1424,6 +1424,111 @@
       "ja": "Hess-Rusch-Hegnerの音楽クルーズ",
       "zh": "音乐游船：Hess-Rusch-Hegner",
       "hi": "Hess-Rusch-Hegner के साथ संगीत क्रूज़"
+    },
+    "Schützengarten burger boat": {
+      "fr": "Bateau burger Schützengarten",
+      "it": "Battello burger Schützengarten",
+      "ar": "قارب البرغر من Schützengarten",
+      "ja": "Schützengartenのバーガー船",
+      "zh": "Schützengarten 汉堡船",
+      "hi": "Schützengarten बर्गर नाव"
+    },
+    "Fajita boat": {
+      "fr": "Bateau fajitas",
+      "it": "Battello fajitas",
+      "ar": "قارب الفاهيتا",
+      "ja": "ファヒータ船",
+      "zh": "法士达船",
+      "hi": "फ़ाहिता नाव"
+    },
+    "Filati's big knitting boat": {
+      "fr": "Grand bateau tricot de Filati",
+      "it": "Il grande battello della maglia di Filati",
+      "ar": "قارب الحياكة الكبير من Filati",
+      "ja": "Filatiの大編み物船",
+      "zh": "Filati 大型编织船",
+      "hi": "Filati की बड़ी बुनाई नाव"
+    },
+    "Fondue and raclette boat": {
+      "fr": "Bateau fondue et raclette",
+      "it": "Battello fondue e raclette",
+      "ar": "قارب الفوندو والراكليت",
+      "ja": "フォンデュとラクレットの船",
+      "zh": "奶酪火锅与拉克莱特船",
+      "hi": "फ़ोंड्यू और रैक्लेट नाव"
+    },
+    "Latino boat": {
+      "fr": "Bateau latino",
+      "it": "Battello latino",
+      "ar": "القارب اللاتيني",
+      "ja": "ラテンボート",
+      "zh": "拉丁风情船",
+      "hi": "लैटिनो नाव"
+    },
+    "New Year's Eve boats": {
+      "fr": "Bateaux de la Saint-Sylvestre",
+      "it": "Battelli di San Silvestro",
+      "ar": "قوارب ليلة رأس السنة",
+      "ja": "大晦日の船",
+      "zh": "跨年夜游船",
+      "hi": "नए साल की पूर्व संध्या की नावें"
+    },
+    "DinnerKrimi boat": {
+      "fr": "Bateau DinnerKrimi",
+      "it": "Battello DinnerKrimi",
+      "ar": "قارب DinnerKrimi",
+      "ja": "DinnerKrimi船",
+      "zh": "DinnerKrimi 船",
+      "hi": "DinnerKrimi नाव"
+    },
+    "1 August on Lake Brienz": {
+      "it": "1° agosto sul lago di Brienz",
+      "ar": "1 أغسطس على بحيرة برينز",
+      "ja": "ブリエンツ湖の8月1日",
+      "zh": "布里恩茨湖上的8月1日",
+      "hi": "ब्रिएंज़ झील पर 1 अगस्त"
+    },
+    "Parade of the fleet on Lake Thun": {
+      "it": "Parata della flotta sul lago di Thun",
+      "ar": "استعراض الأسطول على بحيرة تون",
+      "ja": "トゥーン湖の船団パレード",
+      "zh": "图恩湖船队巡游",
+      "hi": "थून झील पर बेड़े की परेड"
+    },
+    "Fondue Chinoise Cruise Lake Thun": {
+      "it": "Crociera fondue chinoise sul lago di Thun",
+      "ar": "رحلة الفوندو شينواز على بحيرة تون",
+      "ja": "トゥーン湖のフォンデュ・シノワーズ・クルーズ",
+      "zh": "图恩湖涮肉火锅游船",
+      "hi": "थून झील पर फ़ोंड्यू शिनवाज़ क्रूज़"
+    },
+    "Cheese Fondue Cruise Lake Thun": {
+      "it": "Crociera fondue al formaggio sul lago di Thun",
+      "ar": "رحلة فوندو الجبن على بحيرة تون",
+      "ja": "トゥーン湖のチーズフォンデュ・クルーズ",
+      "zh": "图恩湖奶酪火锅游船",
+      "hi": "थून झील पर चीज़ फ़ोंड्यू क्रूज़"
+    },
+    "Classic Family Brunch Lake Thun": {
+      "it": "Brunch in famiglia con musica classica sul lago di Thun",
+      "ar": "برانش عائلي مع الموسيقى الكلاسيكية على بحيرة تون",
+      "ja": "トゥーン湖のクラシック音楽ファミリーブランチ",
+      "zh": "图恩湖古典音乐家庭早午餐",
+      "hi": "थून झील पर शास्त्रीय संगीत के साथ फ़ैमिली ब्रंच"
+    },
+    "New Year’s Eve Concert Cruise with «ChueLee»": {
+      "it": "Crociera concerto di San Silvestro con «ChueLee»",
+      "ar": "رحلة حفل موسيقي ليلة رأس السنة مع «ChueLee»",
+      "ja": "«ChueLee»と過ごす大晦日コンサートクルーズ",
+      "zh": "«ChueLee» 跨年夜音乐会游船",
+      "hi": "«ChueLee» के साथ नए साल की पूर्व संध्या का कॉन्सर्ट क्रूज़"
+    },
+    "New Year’s Eve Cruise with «Chronicles of Sunshine»": {
+      "it": "Crociera di San Silvestro con «Chronicles of Sunshine»",
+      "ar": "رحلة ليلة رأس السنة مع «Chronicles of Sunshine»",
+      "ja": "«Chronicles of Sunshine»と過ごす大晦日クルーズ",
+      "zh": "«Chronicles of Sunshine» 跨年夜游船",
+      "hi": "«Chronicles of Sunshine» के साथ नए साल की पूर्व संध्या का क्रूज़"
     }
   },
   "descriptions": {
@@ -2722,6 +2827,135 @@
       "ja": "Sonnenkönigin号の船上で、特別なオクトーバーフェストが待っています。豪華な大広間では、吹奏楽団「BÖ- MIX」とバイエルンのパーティーバンド「LAUSBUBA」の陽気なメロディーが忘れられない雰囲気をつくります。MO Cateringのチームが、Fohrenburgerのビールとおいしいオクトーバーフェスト料理でおもてなしします。ディアンドルやレーダーホーゼンを身に着けて、湖畔で最も待ち望まれた秋の祭りにご参加ください。地域を代表する2つのバンドが民族音楽を生演奏します。",
       "zh": "Sonnenkönigin 号上等待您的是独一无二的十月啤酒节体验。在华丽的宴会厅里，铜管乐队“BÖ- MIX”和巴伐利亚派对乐队“LAUSBUBA”的欢快旋律将营造难忘的氛围。MO Catering 团队将为您奉上 Fohrenburger 啤酒和美味的十月啤酒节美食。穿上您的 Dirndl 或皮短裤，来湖畔参加最受期待的秋季庆典。两支本地区顶级乐队将现场演奏民间音乐。",
       "hi": "Sonnenkönigin पर एक अनोखा Oktoberfest अनुभव आपका इंतज़ार कर रहा है। शानदार बॉलरूम में ब्रास बैंड “BÖ- MIX” और बवेरियन पार्टी बैंड “LAUSBUBA” की जोशीली धुनें यादगार माहौल बनाएँगी। MO Catering की टीम आपको Fohrenburger बियर और लज़ीज़ Oktoberfest व्यंजन परोसेगी। तो अपना डिर्न्डल या लेडरहोज़न पहनें और झील किनारे शरद के सबसे प्रतीक्षित उत्सव में हमारे साथ शामिल हों। लाइव कार्यक्रम में इलाक़े के दो शीर्ष बैंड लोक संगीत बजाएँगे।"
+    },
+    "Enjoy a selection of tasty burgers, all you can eat, on an evening round trip: fun and good food with family or friends.": {
+      "fr": "Savourez divers burgers délicieux à discrétion lors d’une croisière du soir : plaisir et gourmandise en famille ou entre amis.",
+      "it": "Goditi diversi gustosi hamburger a volontà durante un giro serale: divertimento e buon cibo con la famiglia o gli amici.",
+      "ar": "استمتع بتشكيلة من البرغر الشهي بلا حدود خلال رحلة دائرية مسائية: متعة وطعام طيب مع العائلة أو الأصدقاء.",
+      "ja": "夜の周遊クルーズで、おいしいバーガーの数々を食べ放題で楽しめます。家族や友人と楽しく味わうひとときです。",
+      "zh": "在傍晚环湖游中畅享多款美味汉堡，不限量供应：与家人或朋友共享欢乐与美味。",
+      "hi": "शाम की राउंड ट्रिप के दौरान जितने चाहें उतने स्वादिष्ट बर्गर का आनंद लें: परिवार या दोस्तों के साथ मस्ती और बढ़िया खाना।"
+    },
+    "Enjoy tasty fajitas on an evening round trip: fun and good food with family or friends.": {
+      "fr": "Savourez de délicieuses fajitas lors d’une croisière du soir : plaisir et gourmandise en famille ou entre amis.",
+      "it": "Goditi gustose fajitas durante un giro serale: divertimento e buon cibo con la famiglia o gli amici.",
+      "ar": "استمتع بالفاهيتا الشهية خلال رحلة دائرية مسائية: متعة وطعام طيب مع العائلة أو الأصدقاء.",
+      "ja": "夜の周遊クルーズで、おいしいファヒータを楽しめます。家族や友人と楽しく味わうひとときです。",
+      "zh": "在傍晚环湖游中享用美味的法士达：与家人或朋友共享欢乐与美味。",
+      "hi": "शाम की राउंड ट्रिप के दौरान स्वादिष्ट फ़ाहिता का आनंद लें: परिवार या दोस्तों के साथ मस्ती और बढ़िया खाना।"
+    },
+    "Pack your knitting or crochet needles and balls of wool, and enjoy relaxed hours among like-minded people on our flagship, the MS St. Gallen.": {
+      "fr": "Emportez vos aiguilles à tricoter ou votre crochet et vos pelotes de laine, et profitez d’heures paisibles entre passionnés à bord de notre navire amiral, le MS St. Gallen.",
+      "it": "Porta con te ferri da maglia o uncinetto e gomitoli di lana e goditi ore piacevoli in compagnia di appassionati come te sulla nostra nave ammiraglia, la MS St. Gallen.",
+      "ar": "احمل إبر الحياكة أو الكروشيه وكرات الصوف، واستمتع بساعات هادئة بين أشخاص يشاركونك الاهتمام على متن سفينتنا الرئيسية MS St. Gallen.",
+      "ja": "編み針やかぎ針と毛糸玉を持って、旗艦MS St. Gallenで同じ趣味の仲間とくつろいだ時間を過ごしましょう。",
+      "zh": "带上棒针或钩针和毛线球，在我们的旗舰 MS St. Gallen 号上与志同道合的人共度惬意时光。",
+      "hi": "अपनी बुनाई या क्रोशिया की सलाइयाँ और ऊन के गोले साथ लाएँ और हमारे प्रमुख जहाज़ MS St. Gallen पर समान रुचि वाले लोगों के साथ आराम भरे घंटों का आनंद लें।"
+    },
+    "From 6 November it is once again time to cast off for cosy winter evenings on the water. Enjoy fondue or raclette on board while the boat glides calmly across the lake.": {
+      "fr": "Dès le 6 novembre, on largue à nouveau les amarres pour de douces soirées d’hiver sur l’eau. Savourez une fondue ou une raclette à bord pendant que le bateau glisse paisiblement sur le lac.",
+      "it": "Dal 6 novembre si torna a mollare gli ormeggi per piacevoli serate invernali sull'acqua. Goditi una fondue o una raclette a bordo mentre il battello scivola tranquillo sul lago.",
+      "ar": "اعتبارًا من 6 نوفمبر نُبحر من جديد في أمسيات شتوية دافئة على الماء. استمتع بالفوندو أو الراكليت على متن القارب بينما ينساب بهدوء على البحيرة.",
+      "ja": "11月6日から、再び水上で過ごす心地よい冬の夜が始まります。船が静かに湖面を進むあいだ、船上でフォンデュやラクレットをお楽しみください。",
+      "zh": "自11月6日起，我们再次启航，在水上共度温馨的冬夜。船只在湖面上平稳滑行，您可在船上享用奶酪火锅或拉克莱特。",
+      "hi": "6 नवंबर से फिर एक बार पानी पर आरामदेह सर्दियों की शामों के लिए रवाना होने का समय है। नाव पर फ़ोंड्यू या रैक्लेट का आनंद लें, जबकि वह शांति से झील पर सरकती है।"
+    },
+    "We offer you a burst of good spirits and delicacies from our galley. Then we head towards the sunset while you enjoy a cocktail on the open deck. All this to «Musica Latina», with various show acts.": {
+      "fr": "Nous vous offrons un feu d’artifice de bonne humeur et des délices de notre cuisine de bord. Nous mettons ensuite le cap vers le coucher du soleil pendant que vous savourez un cocktail sur le pont découvert. Le tout sur des airs de «Musica Latina» et avec divers numéros de spectacle.",
+      "it": "Ti offriamo un'esplosione di buon umore e prelibatezze dalla nostra cucina di bordo. Poi facciamo rotta verso il tramonto mentre gusti un cocktail sul ponte aperto. Il tutto al ritmo di «Musica Latina» e con diversi numeri di spettacolo.",
+      "ar": "نقدّم لك أجواء مفعمة بالبهجة وأطايب من مطبخ القارب. ثم نتجه نحو الغروب بينما تستمتع بكوكتيل على السطح المكشوف. كل ذلك على أنغام «Musica Latina» ومع عروض متنوعة.",
+      "ja": "あふれるほどの楽しい雰囲気と、船内キッチンのごちそうをご用意しています。その後、オープンデッキでカクテルを味わうあいだに、船は夕日に向かって進みます。すべては«Musica Latina»の調べとさまざまなショーとともに。",
+      "zh": "我们为您带来热烈欢快的氛围和船上厨房的美味佳肴。随后，我们驶向夕阳，您可在露天甲板上品尝鸡尾酒。这一切都伴随着«Musica Latina»的旋律和多种表演。",
+      "hi": "हम आपके लिए ज़बरदस्त जोश भरा माहौल और अपनी जहाज़ की रसोई के लज़ीज़ व्यंजन लाते हैं। इसके बाद हम सूर्यास्त की ओर बढ़ते हैं, जबकि आप खुले डेक पर कॉकटेल का आनंद लेते हैं। यह सब «Musica Latina» की धुनों और कई तरह के शो के साथ।"
+    },
+    "Surprise your mum on Mother's Day with a boat trip and a hearty brunch.": {
+      "fr": "Surprenez votre maman le jour de la fête des mères avec une sortie en bateau et un brunch copieux.",
+      "it": "Sorprendi la tua mamma per la festa della mamma con una gita in battello e un ricco brunch.",
+      "ar": "فاجئ والدتك في عيد الأم برحلة بالقارب وبرانش شهي.",
+      "ja": "母の日に、船の旅とボリュームたっぷりのブランチでお母さんを驚かせましょう。",
+      "zh": "母亲节时，用一次乘船之旅和一顿丰盛的早午餐给妈妈一个惊喜。",
+      "hi": "मदर्स डे पर अपनी माँ को नाव की सैर और भरपूर ब्रंच से सरप्राइज़ दें।"
+    },
+    "Enjoy the Easter holidays in a special way – in cheerful company and with the best view of Lake Constance and the surrounding countryside.": {
+      "fr": "Profitez des fêtes de Pâques de façon particulière, en joyeuse compagnie et avec une vue imprenable sur le lac de Constance et le paysage environnant.",
+      "it": "Goditi le feste di Pasqua in modo speciale, in allegra compagnia e con la migliore vista sul lago di Costanza e sul paesaggio circostante.",
+      "ar": "استمتع بعطلة عيد الفصح بطريقة مميزة، في صحبة مبهجة ومع أجمل إطلالة على بحيرة كونستانس والطبيعة المحيطة بها.",
+      "ja": "楽しい仲間と一緒に、ボーデン湖と周囲の景色を存分に眺めながら、特別なイースター休暇をお過ごしください。",
+      "zh": "以特别的方式度过复活节假期：与欢乐的同伴相聚，尽览博登湖及周边风光。",
+      "hi": "ईस्टर की छुट्टियों का ख़ास अंदाज़ में आनंद लें – खुशमिज़ाज साथियों के बीच और कॉन्स्टेंस झील व आसपास के नज़ारों के सबसे अच्छे दृश्य के साथ।"
+    },
+    "Celebrate the turn of the year on the water or right by the lake, and choose your own New Year's Eve experience.": {
+      "fr": "Fêtez le passage à la nouvelle année sur l’eau ou au bord du lac, et choisissez votre Saint-Sylvestre selon vos envies.",
+      "it": "Festeggia l'arrivo del nuovo anno sull'acqua o in riva al lago e scegli il tuo San Silvestro su misura.",
+      "ar": "احتفل بقدوم العام الجديد على الماء أو على ضفاف البحيرة مباشرة، واختر تجربتك الخاصة لليلة رأس السنة.",
+      "ja": "湖上で、または湖のすぐそばで年越しを祝いましょう。あなただけの大晦日の過ごし方をお選びいただけます。",
+      "zh": "在水上或湖畔庆祝新旧交替，选择属于您自己的跨年体验。",
+      "hi": "नए साल का स्वागत पानी पर या सीधे झील के किनारे करें और नए साल की पूर्व संध्या का अपना ख़ास अनुभव चुनें।"
+    },
+    "Spend time with your loved ones in a relaxed atmosphere and enjoy a generous brunch buffet. Combined with a lovely boat trip, wouldn't that be the perfect Sunday for you too?": {
+      "fr": "Passez du temps avec vos proches dans une ambiance détendue et savourez un généreux buffet brunch. Associé à une belle sortie en bateau, ne serait-ce pas pour vous aussi le dimanche idéal ?",
+      "it": "Trascorri del tempo con i tuoi cari in un'atmosfera rilassata e goditi un ricco brunch a buffet. Abbinato a una bella gita in battello, non sarebbe anche per te la domenica perfetta?",
+      "ar": "اقضِ وقتًا مع أحبائك في أجواء هادئة واستمتع ببوفيه برانش غني. ومع رحلة جميلة بالقارب، أليس هذا يوم الأحد المثالي لك أيضًا؟",
+      "ja": "大切な人たちとくつろいだ雰囲気の中で過ごし、豊富なブランチビュッフェをお楽しみください。すてきな船の旅と組み合わせれば、あなたにとっても理想の日曜日になるのではないでしょうか。",
+      "zh": "与挚爱之人在轻松的氛围中共度时光，享用丰盛的自助早午餐。再加上一段美好的乘船之旅，这难道不也是您心目中完美的星期日吗？",
+      "hi": "अपने प्रियजनों के साथ आरामदेह माहौल में समय बिताएँ और भरपूर ब्रंच बुफ़े का आनंद लें। एक सुंदर नाव यात्रा के साथ, क्या यह आपके लिए भी रविवार का सबसे अच्छा अनुभव नहीं होगा?"
+    },
+    "A sumptuous meal for the palate and a witty crime case for the mind: DinnerKrimi is a fun combination of dining experience and interactive theatre. Enjoy culinary highlights and help solve an exciting, fast-paced and funny crime story. A round trip on Lake Thun completes this unique experience.": {
+      "fr": "Un repas somptueux pour le palais et une enquête pleine d’humour pour l’esprit : DinnerKrimi est l’alliance ludique de la gastronomie et du théâtre interactif. Savourez des moments culinaires forts et aidez à résoudre une affaire criminelle palpitante, trépidante et drôle. Une croisière sur le lac de Thoune complète cette expérience unique.",
+      "it": "Un pasto sontuoso per il palato e un caso criminale spiritoso per lo spirito: DinnerKrimi è la divertente combinazione di esperienza gastronomica e teatro interattivo. Goditi momenti culinari d'eccezione e aiuta a risolvere un giallo avvincente, incalzante e divertente. Un giro sul lago di Thun completa questa esperienza unica.",
+      "ar": "وليمة فاخرة للذوق وقضية جريمة طريفة للمزاج: DinnerKrimi مزيج ممتع بين تجربة الطعام والمسرح التفاعلي. استمتع بأطباق مميزة وساعد في حل لغز جريمة مشوّق وسريع الإيقاع وطريف. وتكتمل هذه التجربة الفريدة برحلة دائرية على بحيرة تون.",
+      "ja": "舌には豪華な料理を、心にはユーモアあふれる事件を。DinnerKrimiは、体験型の食事とインタラクティブな演劇を組み合わせた楽しい催しです。料理の数々を味わいながら、スリルとスピード感とユーモアに満ちた事件の解決に協力してください。トゥーン湖の周遊クルーズが、この特別な体験を締めくくります。",
+      "zh": "为味蕾献上丰盛大餐，为心情带来风趣的犯罪悬案：DinnerKrimi 是体验式餐饮与互动戏剧的趣味结合。享用美食佳肴，并协助破解一桩扣人心弦、节奏紧凑又妙趣横生的案件。图恩湖环湖游为这次独特的体验画上圆满句号。",
+      "hi": "ज़ायके के लिए शानदार दावत और मन के लिए एक मज़ेदार अपराध का मामला: DinnerKrimi अनुभवात्मक भोजन और इंटरैक्टिव थिएटर का मज़ेदार मेल है। लज़ीज़ व्यंजनों का आनंद लें और एक रोमांचक, तेज़ रफ़्तार और मज़ेदार अपराध कथा को सुलझाने में मदद करें। थून झील पर एक राउंड ट्रिप इस अनोखे अनुभव को पूरा करती है।"
+    },
+    "Spend Swiss National Day on Lake Brienz – enjoy a delicious dinner from the galley and the wonderful views of the fireworks along the lake and mountains.": {
+      "it": "Trascorri la festa nazionale svizzera sul lago di Brienz: gusta una deliziosa cena preparata dalla cucina di bordo e la splendida vista sui fuochi d'artificio lungo il lago e le montagne.",
+      "ar": "اقضِ يوم سويسرا الوطني على بحيرة برينز: استمتع بعشاء شهي من مطبخ القارب وبإطلالة رائعة على الألعاب النارية على امتداد البحيرة والجبال.",
+      "ja": "ブリエンツ湖でスイス建国記念日を過ごしましょう。船内キッチンのおいしいディナーと、湖畔や山々に上がる花火のすばらしい眺めをお楽しみください。",
+      "zh": "在布里恩茨湖上度过瑞士国庆日：享用船上厨房烹制的美味晚餐，欣赏湖畔和群山间绚丽的烟花。",
+      "hi": "ब्रिएंज़ झील पर स्विस राष्ट्रीय दिवस बिताएँ – जहाज़ की रसोई से स्वादिष्ट डिनर और झील व पहाड़ों के किनारे होने वाली आतिशबाज़ी के शानदार नज़ारों का आनंद लें।"
+    },
+    "A cruise on 1 August – enjoy this special evening on Swiss National Day with a delicious dinner from the galley and the wonderful views of the fireworks along the lake and mountains.": {
+      "it": "Una crociera il 1° agosto: goditi questa serata speciale della festa nazionale svizzera con una deliziosa cena preparata dalla cucina di bordo e la splendida vista sui fuochi d'artificio lungo il lago e le montagne.",
+      "ar": "رحلة في 1 أغسطس: استمتع بهذه الأمسية المميزة في يوم سويسرا الوطني مع عشاء شهي من مطبخ القارب وإطلالة رائعة على الألعاب النارية على امتداد البحيرة والجبال.",
+      "ja": "8月1日のクルーズ。スイス建国記念日の特別な夜を、船内キッチンのおいしいディナーと、湖畔や山々に上がる花火のすばらしい眺めとともにお楽しみください。",
+      "zh": "8月1日游船：在瑞士国庆日这个特别的夜晚，享用船上厨房烹制的美味晚餐，欣赏湖畔和群山间绚丽的烟花。",
+      "hi": "1 अगस्त का क्रूज़ – स्विस राष्ट्रीय दिवस की इस ख़ास शाम का आनंद जहाज़ की रसोई के स्वादिष्ट डिनर और झील व पहाड़ों के किनारे होने वाली आतिशबाज़ी के शानदार नज़ारों के साथ लें।"
+    },
+    "Enjoy a fondue chinoise on a gentle evening cruise on Lake Thun. At the buffet you will find a wide range of meat and side dishes.": {
+      "it": "Goditi una fondue chinoise durante una piacevole crociera serale sul lago di Thun. Al buffet trovi un'ampia scelta di carni e contorni.",
+      "ar": "استمتع بالفوندو شينواز خلال رحلة مسائية هادئة على بحيرة تون. ستجد في البوفيه تشكيلة واسعة من اللحوم والأطباق الجانبية.",
+      "ja": "トゥーン湖のゆったりとした夜のクルーズで、フォンデュ・シノワーズをお楽しみください。ビュッフェには肉とつけ合わせが豊富にそろっています。",
+      "zh": "在图恩湖悠闲的傍晚游船上享用涮肉火锅。自助餐台提供丰富的肉类和配菜。",
+      "hi": "थून झील पर शाम के सुकून भरे क्रूज़ में फ़ोंड्यू शिनवाज़ का आनंद लें। बुफ़े में आपको मांस और साइड डिश की भरपूर किस्में मिलेंगी।"
+    },
+    "A boat trip on a winter evening has its own special attraction: watch the lights on the lakeside glide past as you enjoy a fondue in a cosy setting.": {
+      "it": "Una gita in battello in una sera d'inverno ha un fascino tutto suo: guarda scorrere le luci lungo la riva del lago mentre gusti una fondue in un ambiente accogliente.",
+      "ar": "لرحلة القارب في أمسية شتوية سحرها الخاص: شاهد أضواء ضفاف البحيرة تنساب أمامك وأنت تستمتع بالفوندو في أجواء دافئة.",
+      "ja": "冬の夜の船旅には特別な魅力があります。くつろいだ雰囲気でフォンデュを味わいながら、湖畔の灯りが流れていくのを眺めましょう。",
+      "zh": "冬夜乘船别有一番魅力：在温馨的氛围中享用奶酪火锅，看湖岸灯火从身旁缓缓掠过。",
+      "hi": "सर्दियों की शाम में नाव की सैर का अपना ही ख़ास आकर्षण है: आरामदेह माहौल में फ़ोंड्यू का आनंद लेते हुए झील किनारे की रोशनियों को गुज़रते देखें।"
+    },
+    "In collaboration with the classical music festivals Bachwochen Thun and Schlosskonzerte Spiez, we invite you to enjoy a special brunch on Lake Thun. Vital Julian Frey and Samuel Justitz will delight you with classical and film music, while magician Cyrill Zumbrunn brings wonder and amazement to guests of all ages. Music, magic and unforgettable moments for the whole family!": {
+      "it": "In collaborazione con i festival di musica classica Bachwochen Thun e Schlosskonzerte Spiez, ti invitiamo a un brunch speciale sul lago di Thun. Vital Julian Frey e Samuel Justitz ti conquisteranno con musica classica e da film, mentre il mago Cyrill Zumbrunn stupirà grandi e piccini. Musica, magia e momenti indimenticabili per tutta la famiglia.",
+      "ar": "بالتعاون مع مهرجاني الموسيقى الكلاسيكية Bachwochen Thun وSchlosskonzerte Spiez، ندعوك إلى برانش مميز على بحيرة تون. يمتعك Vital Julian Frey وSamuel Justitz بالموسيقى الكلاسيكية وموسيقى الأفلام، بينما يدهش الساحر Cyrill Zumbrunn الضيوف من جميع الأعمار. موسيقى وسحر ولحظات لا تُنسى للعائلة كلها.",
+      "ja": "クラシック音楽祭Bachwochen ThunおよびSchlosskonzerte Spiezとともに、トゥーン湖での特別なブランチにご招待します。Vital Julian FreyとSamuel Justitzがクラシックと映画音楽で楽しませ、マジシャンのCyrill Zumbrunnが大人から子どもまで驚かせます。家族みんなで楽しむ音楽とマジック、忘れられないひとときです。",
+      "zh": "我们与古典音乐节 Bachwochen Thun 和 Schlosskonzerte Spiez 合作，邀请您在图恩湖上享用一顿特别的早午餐。Vital Julian Frey 和 Samuel Justitz 将以古典音乐和电影音乐带来精彩演出，魔术师 Cyrill Zumbrunn 则让大人和孩子都惊叹不已。音乐、魔术和难忘时光，适合全家共享。",
+      "hi": "शास्त्रीय संगीत समारोहों Bachwochen Thun और Schlosskonzerte Spiez के सहयोग से हम आपको थून झील पर एक ख़ास ब्रंच के लिए आमंत्रित करते हैं। Vital Julian Frey और Samuel Justitz शास्त्रीय और फ़िल्मी संगीत से आपका मन मोह लेंगे, जबकि जादूगर Cyrill Zumbrunn हर उम्र के मेहमानों को हैरान कर देंगे। पूरे परिवार के लिए संगीत, जादू और यादगार पल।"
+    },
+    "Go into the New Year full of zest and in good spirits: Big New Year party on the MS «Berner Oberland» with the well-known atmospheric party band «ChueLee».": {
+      "it": "Entra nel nuovo anno pieno di slancio e di buon umore: grande festa di San Silvestro sulla MS «Berner Oberland» con la nota party band «ChueLee».",
+      "ar": "ادخل العام الجديد بحماس ومزاج رائع: حفلة كبيرة لليلة رأس السنة على متن MS «Berner Oberland» مع فرقة الحفلات المعروفة «ChueLee».",
+      "ja": "元気いっぱい、上機嫌で新年へ。MS«Berner Oberland»で、人気のパーティーバンド«ChueLee»とともに盛大な大晦日パーティーを。",
+      "zh": "满怀活力与好心情迈入新年：在 MS«Berner Oberland»号上举行盛大的跨年派对，由知名派对乐队«ChueLee»倾情演出。",
+      "hi": "पूरे जोश और अच्छे मूड के साथ नए साल में कदम रखें: MS «Berner Oberland» पर मशहूर पार्टी बैंड «ChueLee» के साथ नए साल की बड़ी पार्टी।"
+    },
+    "Let the old year fade away with a festive evening round trip on Lake Thun. You are invited to a mouth-watering meal on board the motor vessel «Schilthorn» with superb live entertainment by singer-songwriter «Chronicles of Sunshine». Listen to the duo's music, accompanied by guitar and percussion, and slide into the New Year with the best entertainment.": {
+      "it": "Saluta l'anno vecchio con un festoso giro serale sul lago di Thun. A bordo della motonave «Schilthorn» ti aspetta un delizioso menu di San Silvestro con l'eccellente musica dal vivo dei cantautori «Chronicles of Sunshine». Ascolta la musica del duo, accompagnata da chitarra e percussioni, e scivola nel nuovo anno con il miglior intrattenimento.",
+      "ar": "ودّع العام القديم برحلة دائرية مسائية احتفالية على بحيرة تون. أنت مدعو إلى وجبة شهية على متن السفينة «Schilthorn» مع عرض موسيقي حي رائع من «Chronicles of Sunshine». استمع إلى موسيقى الثنائي بمرافقة الغيتار والإيقاع، وادخل العام الجديد مع أفضل أجواء الترفيه.",
+      "ja": "トゥーン湖を巡る華やかな夜のクルーズで、過ぎゆく年を見送りましょう。機船«Schilthorn»の船上では、シンガーソングライター«Chronicles of Sunshine»の見事なライブとともに、おいしい料理をご用意しています。ギターとパーカッションによるデュオの音楽に耳を傾け、最高のエンターテインメントとともに新年を迎えましょう。",
+      "zh": "乘坐图恩湖节日傍晚环湖游船，送别旧岁。在机动船«Schilthorn»号上，您将享用令人垂涎的美食，并欣赏创作歌手«Chronicles of Sunshine»的精彩现场演出。聆听这对二人组以吉他和打击乐伴奏的音乐，在最佳娱乐中迈入新年。",
+      "hi": "थून झील पर एक उत्सव भरी शाम की राउंड ट्रिप के साथ पुराने साल को विदा करें। मोटर जहाज़ «Schilthorn» पर आपको गायक-गीतकार «Chronicles of Sunshine» के शानदार लाइव मनोरंजन के साथ लज़ीज़ भोजन के लिए आमंत्रित किया जाता है। गिटार और पर्कशन के साथ इस जोड़ी का संगीत सुनें और बेहतरीन मनोरंजन के साथ नए साल में प्रवेश करें।"
     }
   }
 }
