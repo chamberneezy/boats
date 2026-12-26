@@ -72,16 +72,6 @@ const WORDS = {
     zh: (names, many) => (many ? `以下码头暂停停靠：${names}。` : `${names} 暂停停靠。`),
     hi: (names, many) => (many ? `इन घाटों पर नावें नहीं रुकतीं: ${names}।` : `${names} पर नावें नहीं रुकतीं।`),
   },
-  closedLine: {
-    en: (many) => `Lacus shows the boats without ${many ? 'these stops' : 'this stop'}.`,
-    de: (many) => `Lacus zeigt die Schiffe ohne ${many ? 'diese Halte' : 'diesen Halt'}.`,
-    fr: (many) => `Lacus affiche les bateaux sans ${many ? 'ces arrêts' : 'cet arrêt'}.`,
-    it: (many) => `Lacus mostra i battelli senza ${many ? 'queste fermate' : 'questa fermata'}.`,
-    ar: (many) => `يعرض Lacus القوارب دون ${many ? 'هذه المراسي' : 'هذا المرسى'}.`,
-    ja: (many) => `Lacusは${many ? 'これらの船着き場' : 'この船着き場'}に寄港しない船を表示しています。`,
-    zh: (many) => `Lacus 显示的船班不停靠${many ? '这些码头' : '该码头'}。`,
-    hi: (many) => `Lacus ${many ? 'इन ठहरावों' : 'इस ठहराव'} के बिना नावें दिखाता है।`,
-  },
   // Our own words for the feed's "Interrupted service between A and B" summary.
   interrupted: {
     ar: (a, b) => `توقفت الخدمة بين ${a} و${b}`,
@@ -90,15 +80,17 @@ const WORDS = {
     hi: (a, b) => `${a} और ${b} के बीच सेवा बंद है`,
   },
   tripsTitle: { en: 'Some trips do not run', de: 'Einzelne Fahrten fallen aus', fr: 'Certains trajets supprimés', it: 'Alcune corse soppresse', ar: 'بعض الرحلات لا تعمل', ja: '一部の便は運休します', zh: '部分班次停航', hi: 'कुछ यात्राएँ नहीं चलेंगी' },
+  // Only when the operator's message gives no text of its own (owner, 2026-12-26: notices speak about
+  // the boats, never about what Lacus shows).
   tripsLine: {
-    en: 'Lacus no longer shows these trips.',
-    de: 'Lacus zeigt diese Fahrten nicht mehr an.',
-    fr: 'Lacus n’affiche plus ces trajets.',
-    it: 'Lacus non mostra più queste corse.',
-    ar: 'لم يعد Lacus يعرض هذه الرحلات.',
-    ja: 'Lacusではこれらの便を表示していません。',
-    zh: 'Lacus 不再显示这些班次。',
-    hi: 'Lacus अब ये यात्राएँ नहीं दिखाता।',
+    en: 'These trips do not run.',
+    de: 'Diese Fahrten fallen aus.',
+    fr: 'Ces trajets sont supprimés.',
+    it: 'Queste corse sono soppresse.',
+    ar: 'هذه الرحلات لا تعمل.',
+    ja: 'これらの便は運休します。',
+    zh: '这些班次停航。',
+    hi: 'ये यात्राएँ नहीं चलेंगी।',
   },
 };
 
@@ -218,7 +210,7 @@ export function autoChanges(messages, { piers, agencyLakes, settings, now, offic
       for (const lake of new Set([...groups.values()].map((group) => group.lake))) {
         out.notices.push(notice(message.id, lake, days[0], days.at(-1), today, source, (lang) => ({
           title: WORDS.tripsTitle[lang],
-          details: [...official(lang), WORDS.tripsLine[lang]],
+          details: official(lang).length ? official(lang) : [WORDS.tripsLine[lang]],
         })));
       }
       out.applied.push(
@@ -245,7 +237,6 @@ export function autoChanges(messages, { piers, agencyLakes, settings, now, offic
         details: [
           WORDS.closedList[lang](joinNames(names, lang), names.length > 1),
           ...(consequence ? [sentence(consequence)] : []),
-          WORDS.closedLine[lang](names.length > 1),
         ],
       };
     };

@@ -101,7 +101,7 @@ test('the operator sentence reaches every language: the feed, the reviewed table
   assert.equal(n.i18n.ja.details[1], '水位低下のため。');
   assert.equal(n.i18n.hi.details[1], 'जल-स्तर कम होने के कारण।');
   assert.deepEqual(out.untranslated, []);
-  for (const lang of DATA_LANGS) assert.ok(n.i18n[lang]?.title && n.i18n[lang].details.length === 3, lang);
+  for (const lang of DATA_LANGS) assert.ok(n.i18n[lang]?.title && n.i18n[lang].details.length === 2, lang);
   // Not in the table: English for the four, and named for the alert email.
   const bare = autoChanges([closure('a', '8014587', 'Konstanz')], { piers, agencyLakes, settings: on, now, officialTexts: { texts: {} } });
   assert.equal(bare.notices[0].i18n.hi.details[1], 'Due to low water levels, not served until further notice.');

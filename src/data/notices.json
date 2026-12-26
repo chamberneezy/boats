@@ -92,9 +92,9 @@
       "until": "2026-12-31",
       "title": "Reduced timetable until 31 December",
       "details": [
-        "Until 31 December 2026, ZSG runs a reduced winter timetable on Lake Zurich. Lacus already shows it.",
+        "Until 31 December 2026, ZSG runs a reduced winter timetable on Lake Zurich.",
         "The short lake cruise runs only between Bürkliplatz and Kilchberg, every hour from 10:30 to 16:30 except at 13:30.",
-        "The long lake cruise is a round trip of about 1¾ hours from Bürkliplatz, turning at Horgen or Meilen.",
+        "The long lake cruise is a round trip from Bürkliplatz, turning at Horgen or Meilen.",
         "From 1 January 2027, all boats run to the regular winter timetable."
       ],
       "source": {
@@ -106,63 +106,63 @@
         "de": {
           "title": "Reduzierter Fahrplan bis 31. Dezember",
           "details": [
-            "Bis 31. Dezember 2026 fährt die ZSG auf dem Zürichsee nach einem reduzierten Winterfahrplan. Lacus zeigt ihn bereits an.",
+            "Bis 31. Dezember 2026 fährt die ZSG auf dem Zürichsee nach einem reduzierten Winterfahrplan.",
             "Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg, stündlich von 10.30 bis 16.30 Uhr, ausser um 13.30 Uhr.",
-            "Die Grosse Seerundfahrt ist eine Rundfahrt von etwa 1¾ Stunden ab Bürkliplatz, mit Wende in Horgen oder Meilen.",
+            "Die Grosse Seerundfahrt ist eine Rundfahrt ab Bürkliplatz, mit Wende in Horgen oder Meilen.",
             "Ab 1. Januar 2027 fahren alle Schiffe nach dem regulären Winterfahrplan."
           ]
         },
         "fr": {
           "title": "Horaire réduit jusqu’au 31 décembre",
           "details": [
-            "Jusqu’au 31 décembre 2026, la ZSG applique un horaire d’hiver réduit sur le lac de Zurich. Lacus affiche déjà cet horaire.",
+            "Jusqu’au 31 décembre 2026, la ZSG applique un horaire d’hiver réduit sur le lac de Zurich.",
             "Le petit tour du lac circule seulement entre Bürkliplatz et Kilchberg, toutes les heures de 10 h 30 à 16 h 30, sauf à 13 h 30.",
-            "Le grand tour du lac est une boucle d’environ 1 h 45 au départ de Bürkliplatz, avec demi-tour à Horgen ou à Meilen.",
+            "Le grand tour du lac est une boucle au départ de Bürkliplatz, avec demi-tour à Horgen ou à Meilen.",
             "Dès le 1er janvier 2027, tous les bateaux circulent selon l’horaire d’hiver normal."
           ]
         },
         "it": {
           "title": "Orario ridotto fino al 31 dicembre",
           "details": [
-            "Fino al 31 dicembre 2026 la ZSG applica sul lago di Zurigo un orario invernale ridotto. Lacus mostra già questo orario.",
+            "Fino al 31 dicembre 2026 la ZSG applica sul lago di Zurigo un orario invernale ridotto.",
             "La crociera breve sul lago circola solo tra Bürkliplatz e Kilchberg, ogni ora dalle 10:30 alle 16:30, tranne alle 13:30.",
-            "La crociera lunga sul lago è un giro di circa 1¾ ore con partenza da Bürkliplatz e inversione a Horgen o Meilen.",
+            "La crociera lunga sul lago è un giro con partenza da Bürkliplatz e inversione a Horgen o Meilen.",
             "Dal 1° gennaio 2027 tutti i battelli circolano secondo il normale orario invernale."
           ]
         },
         "ar": {
           "title": "جدول مواعيد مخفّض حتى 31 ديسمبر",
           "details": [
-            "حتى 31 ديسمبر 2026، تُسيّر ZSG جدول مواعيد شتويًا مخفّضًا في بحيرة زيورخ. ويعرض Lacus هذا الجدول بالفعل.",
+            "حتى 31 ديسمبر 2026، تُسيّر ZSG جدول مواعيد شتويًا مخفّضًا في بحيرة زيورخ.",
             "لا تسير الرحلة القصيرة على البحيرة إلا بين Bürkliplatz وKilchberg، كل ساعة من 10:30 إلى 16:30، باستثناء الساعة 13:30.",
-            "أما الرحلة الطويلة على البحيرة فهي رحلة دائرية مدتها نحو ساعة و45 دقيقة من Bürkliplatz، تستدير عند Horgen أو Meilen.",
+            "أما الرحلة الطويلة على البحيرة فهي رحلة دائرية من Bürkliplatz، تستدير عند Horgen أو Meilen.",
             "اعتبارًا من 1 يناير 2027، تسير جميع القوارب وفق جدول المواعيد الشتوي المعتاد."
           ]
         },
         "ja": {
           "title": "12月31日まで縮小ダイヤ",
           "details": [
-            "2026年12月31日まで、ZSGはチューリッヒ湖で縮小した冬ダイヤにより運航します。Lacusではすでにこのダイヤを表示しています。",
+            "2026年12月31日まで、ZSGはチューリッヒ湖で縮小した冬ダイヤにより運航します。",
             "湖の短距離周遊クルーズはBürkliplatzとKilchbergの間のみで、10:30から16:30まで毎時運航します（13:30を除く）。",
-            "長距離周遊クルーズはBürkliplatz発着の約1時間45分の周遊で、HorgenまたはMeilenで折り返します。",
+            "長距離周遊クルーズはBürkliplatz発着の周遊で、HorgenまたはMeilenで折り返します。",
             "2027年1月1日からは、すべての船が通常の冬ダイヤで運航します。"
           ]
         },
         "zh": {
           "title": "12月31日前实行缩减时刻表",
           "details": [
-            "2026年12月31日前，ZSG 在苏黎世湖实行缩减的冬季时刻表。Lacus 已显示这一时刻表。",
+            "2026年12月31日前，ZSG 在苏黎世湖实行缩减的冬季时刻表。",
             "短途环湖游只在 Bürkliplatz 和 Kilchberg 之间运行，10:30 至 16:30 每小时一班，13:30 除外。",
-            "长途环湖游是从 Bürkliplatz 出发的环线，约 1 小时 45 分钟，在 Horgen 或 Meilen 折返。",
+            "长途环湖游是从 Bürkliplatz 出发的环线，在 Horgen 或 Meilen 折返。",
             "自2027年1月1日起，所有船只按正常冬季时刻表运行。"
           ]
         },
         "hi": {
           "title": "31 दिसंबर तक घटी हुई समय-सारणी",
           "details": [
-            "31 दिसंबर 2026 तक ZSG ज़्यूरिख़ झील पर घटी हुई शीतकालीन समय-सारणी चला रही है। Lacus यही समय-सारणी पहले से दिखा रहा है।",
+            "31 दिसंबर 2026 तक ZSG ज़्यूरिख़ झील पर घटी हुई शीतकालीन समय-सारणी चला रही है।",
             "छोटा झील क्रूज़ सिर्फ़ Bürkliplatz और Kilchberg के बीच चलता है, 10:30 से 16:30 तक हर घंटे, 13:30 को छोड़कर।",
-            "लंबा झील क्रूज़ Bürkliplatz से लगभग 1¾ घंटे की गोल यात्रा है, जो Horgen या Meilen पर मुड़कर लौटती है।",
+            "लंबा झील क्रूज़ Bürkliplatz से एक गोल यात्रा है, जो Horgen या Meilen पर मुड़कर लौटती है।",
             "1 जनवरी 2027 से सभी नावें सामान्य शीतकालीन समय-सारणी के अनुसार चलती हैं।"
           ]
         }
@@ -385,7 +385,7 @@
       "title": "Mouettes: weekend timetable",
       "details": [
         "From 24 December 2026 to 3 January 2027, the Mouettes genevoises run their weekend timetable every day, on all four lines (M1 to M4).",
-        "The boats run from about 10:00 to 18:00, with no early-morning or evening boats. Lacus already shows this timetable."
+        "The boats run from about 10:00 to 18:00, with no early-morning or evening boats."
       ],
       "source": {
         "name": "Mouettes genevoises",
@@ -397,49 +397,49 @@
           "title": "Mouettes: Wochenendfahrplan",
           "details": [
             "Vom 24. Dezember 2026 bis 3. Januar 2027 fahren die Mouettes genevoises täglich nach dem Wochenendfahrplan, auf allen vier Linien (M1 bis M4).",
-            "Die Schiffe fahren etwa von 10.00 bis 18.00 Uhr, ohne Fahrten am frühen Morgen und am Abend. Lacus zeigt diesen Fahrplan bereits an."
+            "Die Schiffe fahren etwa von 10.00 bis 18.00 Uhr, ohne Fahrten am frühen Morgen und am Abend."
           ]
         },
         "fr": {
           "title": "Mouettes : horaire du week-end",
           "details": [
             "Du 24 décembre 2026 au 3 janvier 2027, les Mouettes genevoises circulent tous les jours selon l’horaire du week-end, sur les quatre lignes (M1 à M4).",
-            "Les bateaux circulent d’environ 10 h 00 à 18 h 00, sans départs tôt le matin ni le soir. Lacus affiche déjà cet horaire."
+            "Les bateaux circulent d’environ 10 h 00 à 18 h 00, sans départs tôt le matin ni le soir."
           ]
         },
         "it": {
           "title": "Mouettes: orario del fine settimana",
           "details": [
             "Dal 24 dicembre 2026 al 3 gennaio 2027 le Mouettes genevoises circolano ogni giorno secondo l'orario del fine settimana, su tutte e quattro le linee (da M1 a M4).",
-            "I battelli circolano all'incirca dalle 10:00 alle 18:00, senza corse al mattino presto né la sera. Lacus mostra già questo orario."
+            "I battelli circolano all'incirca dalle 10:00 alle 18:00, senza corse al mattino presto né la sera."
           ]
         },
         "ar": {
           "title": "Mouettes: جدول نهاية الأسبوع",
           "details": [
             "من 24 ديسمبر 2026 إلى 3 يناير 2027، تُسيّر Mouettes genevoises جدول مواعيد نهاية الأسبوع كل يوم، على خطوطها الأربعة كلها (من M1 إلى M4).",
-            "تسير القوارب من الساعة 10:00 تقريبًا إلى 18:00، من دون قوارب في الصباح الباكر أو في المساء. ويعرض Lacus هذا الجدول بالفعل."
+            "تسير القوارب من الساعة 10:00 تقريبًا إلى 18:00، من دون قوارب في الصباح الباكر أو في المساء."
           ]
         },
         "ja": {
           "title": "Mouettes：週末ダイヤで運航",
           "details": [
             "2026年12月24日から2027年1月3日まで、Mouettes genevoisesは全4路線（M1〜M4）で毎日週末の時刻表により運航します。",
-            "船はおよそ10:00から18:00まで運航し、早朝便と夜の便はありません。Lacusではすでにこの時刻表を表示しています。"
+            "船はおよそ10:00から18:00まで運航し、早朝便と夜の便はありません。"
           ]
         },
         "zh": {
           "title": "Mouettes：周末时刻表",
           "details": [
             "2026年12月24日至2027年1月3日，Mouettes genevoises 每天在全部四条线路（M1 至 M4）上执行周末时刻表。",
-            "船约从10:00运行到18:00，没有清晨和晚间的船。Lacus 已显示这一时刻表。"
+            "船约从10:00运行到18:00，没有清晨和晚间的船。"
           ]
         },
         "hi": {
           "title": "Mouettes: सप्ताहांत की समय-सारणी",
           "details": [
             "24 दिसंबर 2026 से 3 जनवरी 2027 तक Mouettes genevoises हर दिन, चारों लाइनों (M1 से M4) पर, अपनी सप्ताहांत वाली समय-सारणी चला रही है।",
-            "नावें लगभग 10:00 से 18:00 बजे तक चलती हैं, सुबह जल्दी या शाम को कोई नाव नहीं है। Lacus यही समय-सारणी पहले से दिखा रहा है।"
+            "नावें लगभग 10:00 से 18:00 बजे तक चलती हैं, सुबह जल्दी या शाम को कोई नाव नहीं है।"
           ]
         }
       }
@@ -451,7 +451,7 @@
       "until": null,
       "title": "Romanshorn ferry: passenger boats only",
       "details": [
-        "Because the ferry between Friedrichshafen and Romanshorn has a technical fault, BSB runs the hourly crossing with the passenger boats MS Lindau and MS Säntis until further notice. The times stay as Lacus shows them.",
+        "Because the ferry between Friedrichshafen and Romanshorn has a technical fault, BSB runs the hourly crossing with the passenger boats MS Lindau and MS Säntis until further notice. The times stay the same.",
         "No cars can be taken on these boats; bicycles can. In Friedrichshafen the boats leave from berth 2 in the harbour. BSB asks passengers to check the boat and berth at the harbour before departure."
       ],
       "source": {
@@ -463,49 +463,49 @@
         "de": {
           "title": "Fähre Romanshorn: nur Personenschiffe",
           "details": [
-            "Wegen eines technischen Defekts der Fähre zwischen Friedrichshafen und Romanshorn fahren die BSB die stündliche Überfahrt bis auf Weiteres mit den Personenschiffen MS Lindau und MS Säntis. Die Zeiten bleiben so, wie Lacus sie anzeigt.",
+            "Wegen eines technischen Defekts der Fähre zwischen Friedrichshafen und Romanshorn fahren die BSB die stündliche Überfahrt bis auf Weiteres mit den Personenschiffen MS Lindau und MS Säntis. Die Zeiten bleiben gleich.",
             "Autos können auf diesen Schiffen nicht mitgenommen werden, Velos schon. In Friedrichshafen fahren die Schiffe im Hafen an Platz 2 ab. Die BSB bitten, sich vor der Abfahrt im Hafen über Schiff und Platz zu informieren."
           ]
         },
         "fr": {
           "title": "Bac de Romanshorn : bateaux passagers",
           "details": [
-            "En raison d’une panne technique du bac entre Friedrichshafen et Romanshorn, la BSB assure jusqu’à nouvel avis la traversée horaire avec les bateaux à passagers MS Lindau et MS Säntis. Les horaires restent ceux qu’affiche Lacus.",
+            "En raison d’une panne technique du bac entre Friedrichshafen et Romanshorn, la BSB assure jusqu’à nouvel avis la traversée horaire avec les bateaux à passagers MS Lindau et MS Säntis. Les horaires restent les mêmes.",
             "Les voitures ne peuvent pas être embarquées sur ces bateaux, les vélos oui. À Friedrichshafen, les bateaux partent de la place 2 du port. La BSB demande aux passagers de se renseigner au port sur le bateau et la place avant le départ."
           ]
         },
         "it": {
           "title": "Traghetto Romanshorn: solo battelli",
           "details": [
-            "A causa di un guasto tecnico del traghetto tra Friedrichshafen e Romanshorn, la BSB effettua fino a nuovo avviso la traversata oraria con i battelli passeggeri MS Lindau e MS Säntis. Gli orari restano quelli indicati da Lacus.",
+            "A causa di un guasto tecnico del traghetto tra Friedrichshafen e Romanshorn, la BSB effettua fino a nuovo avviso la traversata oraria con i battelli passeggeri MS Lindau e MS Säntis. Gli orari restano invariati.",
             "Su questi battelli non si possono trasportare automobili, le biciclette sì. A Friedrichshafen i battelli partono dal posto 2 del porto. La BSB chiede ai passeggeri di informarsi al porto su battello e posto prima della partenza."
           ]
         },
         "ar": {
           "title": "عبّارة Romanshorn: قوارب ركاب فقط",
           "details": [
-            "بسبب عطل تقني في العبّارة بين Friedrichshafen وRomanshorn، تُسيّر BSB الرحلة كل ساعة بقاربي الركاب MS Lindau وMS Säntis حتى إشعار آخر. وتبقى المواعيد كما يعرضها Lacus.",
+            "بسبب عطل تقني في العبّارة بين Friedrichshafen وRomanshorn، تُسيّر BSB الرحلة كل ساعة بقاربي الركاب MS Lindau وMS Säntis حتى إشعار آخر. وتبقى المواعيد دون تغيير.",
             "لا يمكن نقل السيارات على هذين القاربين، أما الدراجات فيمكن نقلها. وفي فريدريشسهافن تغادر القوارب من الرصيف 2 في الميناء. وتطلب BSB من الركاب التحقق من القارب والرصيف في الميناء قبل المغادرة."
           ]
         },
         "ja": {
           "title": "Romanshornフェリー：旅客船のみ",
           "details": [
-            "フリードリヒスハーフェンとロマンスホルンを結ぶフェリーに技術的な故障が発生したため、BSBは当面のあいだ、毎時の便を旅客船MS LindauとMS Säntisで運航します。時刻はLacusの表示どおりです。",
+            "フリードリヒスハーフェンとロマンスホルンを結ぶフェリーに技術的な故障が発生したため、BSBは当面のあいだ、毎時の便を旅客船MS LindauとMS Säntisで運航します。時刻は変わりません。",
             "これらの船には車は載せられませんが、自転車は載せられます。フリードリヒスハーフェンでは、船は港の2番乗り場から出発します。BSBは、出発前に港で船と乗り場を確認するよう乗客にお願いしています。"
           ]
         },
         "zh": {
           "title": "Romanshorn 渡轮：仅客船运营",
           "details": [
-            "由于 Friedrichshafen 与 Romanshorn 之间的渡轮出现技术故障，BSB 在另行通知前改用客船 MS Lindau 和 MS Säntis 执行每小时一班的班次。时刻不变，与 Lacus 显示的相同。",
+            "由于 Friedrichshafen 与 Romanshorn 之间的渡轮出现技术故障，BSB 在另行通知前改用客船 MS Lindau 和 MS Säntis 执行每小时一班的班次。时刻不变。",
             "这些船不能载运汽车，但可以携带自行车。在 Friedrichshafen，船从港口的2号泊位出发。BSB 请乘客在开船前于港口确认船只和泊位。"
           ]
         },
         "hi": {
           "title": "Romanshorn फ़ेरी: सिर्फ़ यात्री नावें",
           "details": [
-            "Friedrichshafen और Romanshorn के बीच की फ़ेरी में तकनीकी ख़राबी है, इसलिए BSB अगली सूचना तक हर घंटे की यह यात्रा यात्री नावों MS Lindau और MS Säntis से चला रही है। समय वही रहते हैं जो Lacus दिखाता है।",
+            "Friedrichshafen और Romanshorn के बीच की फ़ेरी में तकनीकी ख़राबी है, इसलिए BSB अगली सूचना तक हर घंटे की यह यात्रा यात्री नावों MS Lindau और MS Säntis से चला रही है। समय वही रहते हैं।",
             "इन नावों पर कारें नहीं ले जाई जा सकतीं; साइकिलें ले जाई जा सकती हैं। Friedrichshafen में नावें बंदरगाह के घाट 2 से रवाना होती हैं। BSB यात्रियों से कहती है कि रवाना होने से पहले बंदरगाह पर नाव और घाट ज़रूर जाँच लें।"
           ]
         }
