@@ -124,29 +124,12 @@ committed `public/data` stays as a harmless safety net until you drop it.
 - Adding a lake: add it to `pipeline/lakes.ts` (and its photo/pier names in the app) — the next
   scheduled run publishes it, no other wiring needed.
 
-## Daily page refresh (lacusapp.ch, 2026-12-18)
+## Pier and route pages on lacusapp.ch
 
-`.github/workflows/refresh-pages.yml` re-renders the timetable pages (piers, popular trips, Timetables,
-guides) every morning from the commit the live site was built from (`/build.json`) and publishes them
-over the live site with `deploy/site/refresh.py`. It signs in as its own service account, which may
-publish to Firebase Hosting and nothing else, and only from runs on `main`:
-
-```sh
-PROJECT=lacus-app-509713
-PROJECT_NUMBER=$(gcloud projects describe $PROJECT --format='value(projectNumber)')
-SA=lacus-site-refresh@$PROJECT.iam.gserviceaccount.com
-gcloud iam service-accounts create lacus-site-refresh --project=$PROJECT \
-  --display-name="lacusapp.ch daily page refresh (GitHub Actions)"
-gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$SA --role=roles/firebasehosting.admin
-gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$SA --role=roles/serviceusage.serviceUsageConsumer
-gcloud iam service-accounts add-iam-policy-binding $SA --project=$PROJECT --role=roles/iam.workloadIdentityUser \
-  --member="principal://iam.googleapis.com/projects/$PROJECT_NUMBER/locations/global/workloadIdentityPools/github/subject/repo:chamberneezy@81742479/boats@1309921651:ref:refs/heads/main"
-# GitHub uses immutable subjects for this repo (owner@id/repo@id: gh api repos/chamberneezy/boats/actions/oidc/customization/sub),
-# so the plain repo:owner/name form never matches.
-```
-
-A site deployed from uncommitted changes (`"dirty": true` in `/build.json`) is not refreshed; the
-workflow says so in a warning. Test without publishing: `python3 deploy/site/refresh.py <list.json> --dry-run`.
+The pier, route, Timetables and guide pages read today's boats in the visitor's browser, so they need
+no refresh. Their pre-rendered copy (what search engines read) is taken on the day of the deploy and
+says which date it shows. The daily GitHub refresh of that copy was removed on 2026-12-26 (owner: not
+needed); lacusapp.ch changes only when it is deployed from this machine.
 
 ## Scheduled jobs on Cloud Run (2026-12-21)
 

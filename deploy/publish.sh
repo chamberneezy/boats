@@ -62,30 +62,27 @@ for lake in ${LAKES}; do
 
   echo "== Publishing ${lake} to ${DATA_BUCKET}/${lake} =="
   # Upload changed files only (rsync skips identical ones). No --delete-unmatched: content-hashed
-  # files are immutable, and keeping the previous one lets in-flight downloads finish. Both the
-  # timetable and vessels files (when built) land in the same output dir, so one rsync covers both.
-  if ! gcloud storage rsync --recursive "${OUT}/${lake}" "${DATA_BUCKET}/${lake}"; then
+  # files are immutable, and keeping the previous one lets in-flight downloads finish. The hashed
+  # data files (timetable, vessels, cruises) get their cache policy as they are uploaded: they never
+  # change in place. The small manifests are copied after them with a short one, so a new manifest
+  # never points at a file that isn't there yet.
+  # (Until 2026-12-26 a wildcard `objects update` re-stamped every hashed file ever published, about
+  # 1,300, on every run: some 6,000 billed metadata writes a day, nearly all of the project's bill.)
+  if ! gcloud storage rsync --recursive --exclude='(^|.*/)[a-z-]*manifest\.json$' \
+      --cache-control="public, max-age=31536000, immutable" "${OUT}/${lake}" "${DATA_BUCKET}/${lake}"; then
     echo "!! ${lake} failed to publish." >&2
     FAILED="${FAILED} ${lake}"
     continue
   fi
-
-  # Cache policy: the tiny manifests are re-checked often; the hashed data files never change in
-  # place. Best-effort (|| true) so a transient metadata hiccup, or a lake with no vessels file
-  # yet, does not fail an otherwise-good publish.
-  gcloud storage objects update "${DATA_BUCKET}/${lake}/timetable.*.json" \
-    --cache-control="public, max-age=31536000, immutable" || true
-  gcloud storage objects update "${DATA_BUCKET}/${lake}/manifest.json" \
-    --cache-control="public, max-age=300, must-revalidate" || true
-  gcloud storage objects update "${DATA_BUCKET}/${lake}/vessels.*.json" \
-    --cache-control="public, max-age=31536000, immutable" || true
-  gcloud storage objects update "${DATA_BUCKET}/${lake}/vessels-manifest.json" \
-    --cache-control="public, max-age=300, must-revalidate" || true
-  if [ -f "${OUT}/${lake}/cruises-manifest.json" ]; then
-    gcloud storage objects update "${DATA_BUCKET}/${lake}/cruises.*.json" \
-      --cache-control="public, max-age=31536000, immutable" || true
-    gcloud storage objects update "${DATA_BUCKET}/${lake}/cruises-manifest.json" \
-      --cache-control="public, max-age=300, must-revalidate" || true
+  manifests=()
+  for m in manifest.json vessels-manifest.json cruises-manifest.json; do
+    [ -f "${OUT}/${lake}/${m}" ] && manifests+=("${OUT}/${lake}/${m}")
+  done
+  if ! gcloud storage cp --cache-control="public, max-age=300, must-revalidate" \
+      "${manifests[@]}" "${DATA_BUCKET}/${lake}/"; then
+    echo "!! ${lake} manifests failed to publish." >&2
+    FAILED="${FAILED} ${lake}"
+    continue
   fi
 done
 

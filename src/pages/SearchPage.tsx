@@ -145,8 +145,8 @@ export function SearchPage() {
 
   if (!lake) return <Navigate to="/" replace />;
 
-  function handleSearch() {
-    const next: SearchQuery = { from: origin.id, to: destination.id, date, time };
+  function handleSearch(pair?: { origin: PierOption; destination: PierOption }) {
+    const next: SearchQuery = { from: (pair?.origin ?? origin).id, to: (pair?.destination ?? destination).id, date, time };
     if (queryKey(next) === currentKey) {
       // Same search as the one in the URL: treat it as a refresh.
       resultsMemory.delete(queryKey(next));

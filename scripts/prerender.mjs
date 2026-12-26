@@ -436,7 +436,7 @@ try {
   // All pages are captured from the plain app first, then written, so no capture sees another's file.
   // Several at once (PRERENDER_TABS, default 6): about 2,000 pages since the pier and route pages.
   // PRERENDER_ONLY=pier:,route:,... re-renders only the pages whose key starts with one of these
-  // (the daily refresh of the timetable pages, deploy/site/refresh.py); everything else is left as is.
+  // (for a quick check of a few pages); everything else is left as is.
   const only = (process.env.PRERENDER_ONLY ?? '').split(',').filter(Boolean);
   const queue = pages.filter((page) => !page.skipRender && (!only.length || only.some((prefix) => page.key.startsWith(prefix))));
   // Twelve at once on this machine (12 cores: a full build 18 min -> about 10), six on GitHub's 4-core

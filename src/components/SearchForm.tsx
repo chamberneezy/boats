@@ -21,7 +21,9 @@ interface SearchFormProps {
   onDestinationChange: (pier: PierOption) => void;
   onDateChange: (date: string) => void;
   onTimeChange: (time: string) => void;
-  onSearch: () => void;
+  // A pair given: search it at once (the rider has just completed it, so the props may not hold it
+  // yet). None: search what the form shows.
+  onSearch: (pair?: { origin: PierOption; destination: PierOption }) => void;
   isLoading: boolean;
   // After a search the form folds into a one-line summary that re-opens on tap.
   collapsed: boolean;
@@ -242,17 +244,23 @@ export function SearchForm({
     onOriginChange(destination);
     onDestinationChange(origin);
     closePicker();
+    // A full pair reversed is a new trip: show it at once, as the folded summary's swap does.
+    if (origin.id && destination.id) onSearch({ origin: destination, destination: origin });
   }
 
   function pick(field: Field, pier: PierOption) {
     (field === 'origin' ? onOriginChange : onDestinationChange)(pier);
     closePicker();
+    const pair = field === 'origin' ? { origin: pier, destination } : { origin, destination: pier };
     if (field === 'origin' && !destination.id) {
       // Origin settled: carry straight on to the destination and open its suggestions.
       destinationInputRef.current?.focus();
     } else {
       (field === 'origin' ? originInputRef : destinationInputRef).current?.blur();
     }
+    // Both piers chosen: the trips show at once, no Search tap needed (owner, 2026-12-25). The
+    // button stays for a new date or time.
+    if (pair.origin.id && pair.destination.id && pair.origin.id !== pair.destination.id) onSearch(pair);
   }
 
   // Typing an exact, unambiguous name ("Weggis") picks it without needing a tap. A name that
@@ -412,7 +420,7 @@ export function SearchForm({
       </div>
 
       <div className="mt-6">
-        <Button onClick={onSearch} disabled={!canSearch}>
+        <Button onClick={() => onSearch()} disabled={!canSearch}>
           {isLoading ? t.searching : t.navSearch}
         </Button>
       </div>
