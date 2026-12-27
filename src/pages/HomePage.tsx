@@ -1,16 +1,13 @@
-// Home (design handoff "design-web/README-Web-Home.md"): the 3D hero of Lake Lucerne, a demo of
-// each of the three features, and the directory of the twelve lakes. Every link leads into the
-// search.
-import { useMemo, useRef } from 'react';
-import { CruisesDemo } from '../home/CruisesDemo';
-import { CRUISE_LAKES, useCruiseSets } from '../home/cruises';
+// Home (owner, 2026-12-27: design I, "Twelve lakes", replaces the three feature demos and the lake
+// directory): the 3D hero of Lake Lucerne, then the twelve lakes, then the guide to boats on Swiss
+// lakes with its questions (for riders planning ahead and for search engines), then the footer.
+// Every link leads into the search or a lake's guide.
+import { useRef } from 'react';
 import { HomeFooter } from '../home/HomeFooter';
 import { HomeHero } from '../home/HomeHero';
-import { LakeDirectory } from '../home/LakeDirectory';
 import { HomeGuide } from '../home/HomeGuide';
 import { useHomeText } from '../home/homeText';
-import { MapDemo } from '../home/MapDemo';
-import { SearchDemo } from '../home/SearchDemo';
+import TwelveLakes from '../home/twelve';
 import '../home/home.css';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
@@ -19,20 +16,12 @@ export function HomePage() {
   const { lang, h } = useHomeText();
   useDocumentTitle(h.docTitle);
   useMetaDescription(lang === 'en' ? null : h.description);
-  const cruiseSets = useCruiseSets();
 
-  // Until the cruises have loaded, the lakes the teaser covers carry the tag; then the lakes that
-  // really have an upcoming cruise.
-  const cruiseLakeIds = useMemo(
-    () => new Set(cruiseSets.length ? cruiseSets.map((set) => set.lakeId) : CRUISE_LAKES.map((lake) => lake.id)),
-    [cruiseSets],
-  );
-
-  // The hero's "Explore Lacus" buttons scroll on to what Lacus does, the first section under it.
-  const features = useRef<HTMLDivElement>(null);
+  // The hero's "Explore Lacus" buttons scroll on to the twelve lakes, the first section under it.
+  const lakes = useRef<HTMLDivElement>(null);
   const explore = () => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    features.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    lakes.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
   };
 
   return (
@@ -40,22 +29,11 @@ export function HomePage() {
       <HomeHero onExplore={explore} />
 
       <main>
-        <div ref={features} className="hm-dark">
-          <div className="hm-wrap">
-            <div className="hm-intro">
-              <span className="hm-eyebrow">{h.featuresEyebrow}</span>
-              <h2 className="hm-intro-title">{h.featuresTitle}</h2>
-            </div>
-            <SearchDemo />
-            <div className="hm-rule" />
-            <MapDemo />
-            <div className="hm-rule" />
-            <CruisesDemo sets={cruiseSets} />
-          </div>
+        <div ref={lakes}>
+          <TwelveLakes />
         </div>
 
         <div className="hm-wrap">
-          <LakeDirectory cruiseLakeIds={cruiseLakeIds} />
           <HomeGuide />
 
           <HomeFooter />

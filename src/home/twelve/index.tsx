@@ -1,19 +1,23 @@
-// Proposal I, "Twelve characters" (design canvas round 2, R09): "Twelve lakes. Lake Thun." rolls
-// through all twelve with the photo changing behind it, then a chapter per lake with its photo, its
-// true shape, the boats on it right now and its real numbers from its own published package (loaded
-// only when the chapter comes near), then the whole in numbers, the named boats and the apps.
+// Home under the hero (owner, 2026-12-27: design I, "Twelve lakes", from the design canvas round 2):
+// "Twelve lakes." with each lake's name rolling under it and its photo beside, then a chapter per
+// lake with its photo, its true shape, the boats on it right now and its real numbers from its own
+// published package (loaded only when the chapter comes near), then the whole in numbers, the named
+// boats and the apps. Every word in ./text, one file per language; the lake shapes carry the map
+// credit behind an ⓘ.
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router';
-import { StoreBadges } from '../../../components/StoreBadges';
-import { VESSELS } from '../../../data/vessels';
-import { guidePathIn } from '../../../i18n/i18n';
-import { getPiers } from '../../../piers';
-import { searchHref } from '../../data';
-import { dayOf, pickDate, todayInSwitzerland, LAKE_LIST, lakePhoto } from '../kit';
+import { StoreBadges } from '../../components/StoreBadges';
+import { VESSELS } from '../../data/vessels';
+import { guideForLake } from '../../guides/guides';
+import { guidePathIn, pagePathIn, uiLangOf, type Lang } from '../../i18n/i18n';
+import { getPiers } from '../../piers';
+import { searchHref } from '../data';
+import { dayOf, pickDate, todayInSwitzerland, LAKE_LIST, lakePhoto } from '../proposals/kit';
 import { useInView, useLazyLake, usePageVisible, useReducedMotion } from './hooks';
 import { LakeShapeNow } from './LakeShape';
 import { LucerneDay } from './LucerneDay';
 import { pad2, shortDate, twelveLakes, type TwelveLake } from './lakes';
+import { useTwelve } from './useTwelve';
 import './style.css';
 
 const Arrow = ({ size = 18 }: { size?: number }) => (
@@ -23,7 +27,8 @@ const Arrow = ({ size = 18 }: { size?: number }) => (
 );
 
 export default function TwelveLakes() {
-  const lakes = useMemo(twelveLakes, []);
+  const { lang } = useTwelve();
+  const lakes = useMemo(() => twelveLakes(lang), [lang]);
   const reduce = useReducedMotion();
   const pageVisible = usePageVisible();
   const root = useRef<HTMLDivElement>(null);
@@ -66,6 +71,7 @@ export default function TwelveLakes() {
 // ---- 1. "Twelve lakes. Lake …" ----------------------------------------------------------------
 
 function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: boolean; pageVisible: boolean }) {
+  const { ui, x } = useTwelve();
   const [ref, inView] = useInView<HTMLElement>('0px');
   const [cur, setCur] = useState(0);
   const [prev, setPrev] = useState(lakes.length - 1);
@@ -85,6 +91,10 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
   }, [running, lakes.length]);
 
   const lake = lakes[cur];
+  // The rolling line is as wide as its column allows: its type shrinks to fit the longest name in
+  // the page's language ("Lac des Quatre-Cantons.", "Vierwaldstättersee."), counted in rough
+  // widths of a letter (a Chinese or Japanese character about twice a Latin one).
+  const rollWidth = useMemo(() => Math.max(...lakes.map((l) => [...`${l.name}.`].reduce((w, ch) => w + (/[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 1 : 0.6), 0))), [lakes]);
   // Only the photos around the current one are in the page, so twelve photos don't load at once.
   const near = new Set([prev, cur, (cur + 1) % lakes.length, (cur + 2) % lakes.length]);
 
@@ -93,14 +103,14 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
       <div className="tl-wrap">
         <div className="tl-intro-grid">
           <div className="tl-intro-text">
-            <div className="tl-eb">Every public boat on twelve Swiss lakes</div>
+            <div className="tl-eb">{x.introEyebrow}</div>
             <h2 id="tl-intro-title" className="tl-head">
-              <span className="tl-sr">Twelve lakes, each with its own character.</span>
+              <span className="tl-sr">{x.introSr}</span>
               <span className="tl-head-line" aria-hidden="true">
-                Twelve lakes.
+                {x.introLine}
               </span>
               <span className="tl-head-roll" aria-hidden="true">
-                <span className="tl-roller">
+                <span className="tl-roller" style={{ '--roll-w': rollWidth.toFixed(2) } as CSSProperties}>
                   {lakes.map((l, i) => (
                     <span key={l.id} className={`tl-word${i === cur ? ' is-cur' : i === prev ? ' is-prev' : ''}`}>
                       {l.name}.
@@ -116,16 +126,14 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
               <span className="tl-tag">{lake.name}</span>
             </div>
 
-            <p className="tl-lede">
-              Each one its own place, with its own boats. One search for all of them.
-            </p>
+            <p className="tl-lede">{x.lede}</p>
             <div className="tl-cta-row">
-              <a className="tl-cta" href={searchHref(lake.id)}>
-                Search trips on {lake.name}
+              <a className="tl-cta" href={searchHref(lake.id, null, null, ui)}>
+                {x.searchOn(lake.inSentence)}
                 <Arrow />
               </a>
               {!reduce && (
-                <button type="button" className="tl-icon-btn" aria-label={paused ? 'Play the lake names' : 'Pause the lake names'} onClick={() => setPaused((p) => !p)}>
+                <button type="button" className="tl-icon-btn" aria-label={paused ? x.playNames : x.pauseNames} onClick={() => setPaused((p) => !p)}>
                   {paused ? (
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
                       <path d="M7 5l12 7-12 7z" />
@@ -157,6 +165,7 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
 // ---- 2. The chapter bar and the twelve chapters ------------------------------------------------------
 
 function Chapters({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: boolean; pageVisible: boolean }) {
+  const { x } = useTwelve();
   const [act, setAct] = useState(0);
   const wrap = useRef<HTMLDivElement>(null);
   const chips = useRef<HTMLDivElement>(null);
@@ -222,15 +231,15 @@ function Chapters({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce:
   let light = 0;
   return (
     <div ref={wrap} className="tl-chapters">
-      <nav className={`tl-bar${underHomeBar ? ' is-under' : ''}`} aria-label="The twelve lakes">
+      <nav className={`tl-bar${underHomeBar ? ' is-under' : ''}`} aria-label={x.barLabel}>
         <div className="tl-bar-in">
-          <span className="tl-bar-count">
+          <span className="tl-bar-count" dir="ltr">
             {pad2(act + 1)} / {lakes.length}
           </span>
           <div ref={chips} className="tl-chips">
             {lakes.map((l, i) => (
               <a key={l.id} className="tl-chip" href={`#tl-${l.id}`} aria-current={i === act ? 'true' : undefined} onClick={(e) => go(e, l.id)}>
-                {l.short}
+                {l.chip}
               </a>
             ))}
           </div>
@@ -259,6 +268,7 @@ interface ChapterProps {
 }
 
 function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: ChapterProps) {
+  const { lang, ui, x, locale } = useTwelve();
   const [nearRef, near] = useInView<HTMLElement>('900px 0px', true);
   const [viewRef, inView] = useInView<HTMLDivElement>('0px');
   const { index, shape, state } = useLazyLake(lake.id, near);
@@ -275,29 +285,32 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
   }, [index, lake.id]);
 
   const piers = getPiers(lake.id).length;
-  const shared = lake.character.shared;
   const head = (
     <div className="tl-eb tl-ch-eb">
-      {pad2(idx + 1)} / {count} · {lake.character.where}
+      <bdi dir="ltr">
+        {pad2(idx + 1)} / {count}
+      </bdi>{' '}
+      · {x.where[lake.id]}
     </div>
   );
+  const mood = x.mood[lake.id];
 
   const statBlock = (
     <div className="tl-stats">
       <div className="tl-stat">
         <b>{piers}</b>
-        <span>{shared ? `piers, with ${shared}` : 'piers'}</span>
+        <span>{lake.shared ? x.piersWith(lake.shared) : x.piers}</span>
       </div>
       {!failed && (
         <div className="tl-stat">
           <b>{stats ? stats.today : <span className="tl-skel tl-skel--num" aria-hidden="true" />}</b>
-          <span>{stats && !stats.todayIsToday ? `trips on ${shortDate(stats.todayDate)}` : 'trips today'}</span>
+          <span>{stats && !stats.todayIsToday ? x.tripsOn(shortDate(stats.todayDate, locale)) : x.tripsToday}</span>
         </div>
       )}
       {!failed && (
         <div className="tl-stat">
           <b>{stats ? stats.summer : <span className="tl-skel tl-skel--num" aria-hidden="true" />}</b>
-          <span>{stats ? `on Wed ${shortDate(stats.summerDate)}` : 'on a summer day'}</span>
+          <span>{stats ? x.onSummerWednesday(shortDate(stats.summerDate, locale)) : x.onSummerDay}</span>
         </div>
       )}
     </div>
@@ -307,15 +320,15 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
     <>
       {lake.fact && (
         <p className="tl-fact">
-          <span className="tl-eb tl-eb--sm">Fact · </span>
+          <span className="tl-eb tl-eb--sm">{x.factLabel} · </span>
           {lake.fact}
         </p>
       )}
       {(lake.areaKm2 || lake.maxDepthM) && (
         <p className="tl-dims">
-          {lake.areaKm2 ? `${lake.areaKm2.toLocaleString('en-GB')} km²` : ''}
+          {lake.areaKm2 ? x.areaKm2(lake.areaKm2.toLocaleString(locale)) : ''}
           {lake.areaKm2 && lake.maxDepthM ? ' · ' : ''}
-          {lake.maxDepthM ? `${lake.maxDepthM} m at its deepest` : ''}
+          {lake.maxDepthM ? x.deepest(lake.maxDepthM.toLocaleString(locale)) : ''}
         </p>
       )}
     </>
@@ -323,12 +336,12 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
 
   const links = (
     <div className="tl-links">
-      <a className="tl-ghost" href={searchHref(lake.id)}>
-        Search trips on {lake.name}
+      <a className="tl-ghost" href={searchHref(lake.id, null, null, ui)}>
+        {x.searchOn(lake.inSentence)}
         <Arrow size={16} />
       </a>
-      <Link className="tl-textlink" to={guidePathIn(lake.id, 'en')}>
-        The {lake.name} guide
+      <Link className="tl-textlink" to={guidePathIn(lake.id, guideLang(lake.id, lang))}>
+        {x.guideLink(lake.inSentence)}
       </Link>
     </div>
   );
@@ -336,7 +349,7 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
   const shapeCard = (tone: 'light' | 'dark', maxHeight: number) => (
     <LakeShapeNow
       lakeId={lake.id}
-      lakeName={lake.name}
+      lakeName={lake.inSentence}
       index={index}
       shape={shape}
       failed={failed}
@@ -354,19 +367,21 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
         <div className="tl-ch-shade" aria-hidden="true" />
         <div ref={viewRef} className="tl-wrap tl-ch-dark-in">
           {head}
-          <div className="tl-lake-word tl-rv" data-rv="">
-            Lake
-          </div>
-          <h3 className="tl-name tl-rv" data-rv="">
-            {lake.short}
+          {lake.word && (
+            <div className="tl-lake-word tl-rv" data-rv="">
+              {lake.word}
+            </div>
+          )}
+          <h3 className={`tl-name${lake.word ? '' : ' tl-name--full'} tl-rv`} data-rv="">
+            {lake.title}
           </h3>
           <div className="tl-dark-grid">
             <div className="tl-dark-left tl-rv tl-rv--late" data-rv="">
-              <div className="tl-local">{lake.local}</div>
+              {lake.local && <div className="tl-local">{lake.local}</div>}
               <div className="tl-dark-shape">{shapeCard('dark', 260)}</div>
             </div>
             <div className="tl-card tl-rv tl-rv--late" data-rv="">
-              <p className="tl-mood tl-mood--sm">{lake.character.mood}</p>
+              <p className="tl-mood tl-mood--sm">{mood}</p>
               {factLine}
               {statBlock}
               {links}
@@ -388,15 +403,19 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
       <div ref={viewRef} className="tl-wrap">
         {head}
         <div className="tl-title-row">
-          <span className="tl-lake-word tl-rv" data-rv="">
-            Lake
-          </span>
-          <h3 className="tl-name tl-rv" data-rv="">
-            {lake.short}
+          {lake.word && (
+            <span className="tl-lake-word tl-rv" data-rv="">
+              {lake.word}
+            </span>
+          )}
+          <h3 className={`tl-name${lake.word ? '' : ' tl-name--full'} tl-rv`} data-rv="">
+            {lake.title}
           </h3>
-          <span className="tl-local tl-local--light tl-rv tl-rv--late" data-rv="">
-            {lake.local}
-          </span>
+          {lake.local && (
+            <span className="tl-local tl-local--light tl-rv tl-rv--late" data-rv="">
+              {lake.local}
+            </span>
+          )}
         </div>
         <div className={`tl-g2${variant % 2 ? ' is-flip' : ''}`}>
           <div className="tl-media">
@@ -406,7 +425,7 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
             {!isLucerne && <div className="tl-shape-inset">{shapeCard('light', 230)}</div>}
           </div>
           <div className="tl-copy tl-rv tl-rv--late" data-rv="">
-            <p className="tl-mood">{lake.character.mood}</p>
+            <p className="tl-mood">{mood}</p>
             {factLine}
             {statBlock}
             {links}
@@ -418,7 +437,15 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
   );
 }
 
-// ---- 3. Lacus in numbers -------------------------------------------------------------------------
+/** The guide in the page's language when it has one (Swiss German: Lucerne only), else Standard
+ *  German for Swiss German pages, else English. */
+function guideLang(lakeId: string, lang: Lang): Lang {
+  if (guideForLake(lakeId, lang)) return lang;
+  const ui = uiLangOf(lang);
+  return guideForLake(lakeId, ui) ? ui : 'en';
+}
+
+// ---- 3. The twelve lakes in numbers -------------------------------------------------------------------------
 
 const DRIFT: { lake: string; evening?: boolean; top: string; left: string; w: number; h: number; r: string; d: string; p: string }[] = [
   { lake: 'lake-geneva', evening: true, top: '-10px', left: '70%', w: 230, h: 160, r: '5deg', d: '9s', p: '60px' },
@@ -449,22 +476,23 @@ function useCountUp(to: number, run: boolean, reduce: boolean) {
 }
 
 function Numbers({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolean }) {
+  const { ui, x } = useTwelve();
   const [ref, seen] = useInView<HTMLElement>('0px 0px -20% 0px', true);
   const [liveRef, inView] = useInView<HTMLDivElement>('0px');
   const vessels = Object.values(VESSELS);
   const pierCount = useMemo(() => new Set(LAKE_LIST.flatMap((l) => getPiers(l.id).map((p) => p.id))).size, []);
   const rows = [
-    { to: LAKE_LIST.length, label: 'lakes', ml: '0%' },
-    { to: pierCount, label: 'piers', ml: '30%' },
-    { to: vessels.length, label: 'named boats', ml: '6%' },
-    { to: vessels.filter((v) => v.type === 'steam').length, label: 'steamers among them', ml: '36%' },
+    { to: LAKE_LIST.length, label: x.numLakes, ml: '0%' },
+    { to: pierCount, label: x.numPiers, ml: '30%' },
+    { to: vessels.length, label: x.numBoats, ml: '6%' },
+    { to: vessels.filter((v) => v.type === 'steam').length, label: x.numSteamers, ml: '36%' },
   ];
   return (
     <section ref={ref} className="tl-numbers" aria-labelledby="tl-numbers-title">
       <div className="tl-wrap">
-        <div className="tl-eb">Lacus in numbers</div>
+        <div className="tl-eb">{x.numbersEyebrow}</div>
         <h2 id="tl-numbers-title" className="tl-h2">
-          All twelve, in <span className="tl-pill tl-pill--h2">one search</span>
+          {x.numbersTitle[0]} <span className="tl-pill tl-pill--h2">{x.numbersTitle[1]}</span>
         </h2>
         <div ref={liveRef} className={`tl-num-field${inView && pageVisible && !reduce ? ' is-live' : ''}`}>
           {DRIFT.map((p) => (
@@ -476,9 +504,9 @@ function Numbers({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolea
             <CountRow key={n.label} to={n.to} label={n.label} ml={n.ml} run={seen} reduce={reduce} />
           ))}
         </div>
-        <p className="tl-num-note">Timetables refreshed at 06:00, 12:00 and 18:00 Swiss time. Disruption messages checked every hour.</p>
-        <Link className="tl-ghost" to="/boat-trips-switzerland">
-          Plan a day on the water
+        <p className="tl-num-note">{x.numbersNote}</p>
+        <Link className="tl-ghost" to={pagePathIn('planner', ui)}>
+          {x.planLink}
           <Arrow size={16} />
         </Link>
       </div>
@@ -506,16 +534,18 @@ function CountRow({ to, label, ml, run, reduce }: { to: number; label: string; m
 // ---- 4. The named boats --------------------------------------------------------------------------
 
 function Fleet({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolean }) {
+  const { x } = useTwelve();
   const [ref, inView] = useInView<HTMLElement>('0px');
   const vessels = Object.values(VESSELS);
   const steamers = vessels.filter((v) => v.type === 'steam').length;
   const list = reduce ? vessels : [...vessels, ...vessels];
   return (
-    <section ref={ref} className="tl-fleet" aria-label="The named boats">
+    <section ref={ref} className="tl-fleet" aria-label={x.fleetLabel}>
       <div className="tl-wrap tl-fleet-head">
-        <div className="tl-eb">{vessels.length} named boats in the Lacus catalog</div>
+        <div className="tl-eb">{x.fleetEyebrow(vessels.length)}</div>
         <div className="tl-fleet-key">
-          <span className="tl-fleet-steam">Alpine Sky</span>: the {steamers} steamers among them
+          <span className="tl-fleet-steam">{x.fleetKey(steamers)[0]}</span>
+          {x.fleetKey(steamers)[1]}
         </div>
       </div>
       <div className={`tl-mq-wrap${reduce ? ' is-static' : ''}`}>
@@ -531,7 +561,7 @@ function Fleet({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolean 
         </div>
       </div>
       <div className="tl-wrap">
-        <p className="tl-fleet-note">Boat names appear on a trip where the operator publishes them.</p>
+        <p className="tl-fleet-note">{x.fleetNote}</p>
       </div>
     </section>
   );
@@ -540,15 +570,16 @@ function Fleet({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolean 
 // ---- 5. The apps ---------------------------------------------------------------------------------
 
 function Apps() {
+  const { x } = useTwelve();
   return (
     <section className="tl-apps" aria-labelledby="tl-apps-title">
       <div className="tl-wrap tl-apps-grid">
         <div>
-          <div className="tl-eb tl-eb--chalk">The Lacus app</div>
+          <div className="tl-eb tl-eb--chalk">{x.appsEyebrow}</div>
           <h2 id="tl-apps-title" className="tl-apps-title">
-            Every lake in your pocket.
+            {x.appsTitle}
           </h2>
-          <p className="tl-apps-text">Pick piers on the 3D map and browse the special cruises, in the app for iPhone and Android. Free.</p>
+          <p className="tl-apps-text">{x.appsText}</p>
           <StoreBadges tone="dark" className="tl-apps-badges" />
         </div>
       </div>

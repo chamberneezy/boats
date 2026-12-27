@@ -1506,3 +1506,26 @@
     height: clamp(360px, 38vw, 520px);
   }
 }
+
+/* ---- Home in every language (2026-12-27): outside English the whole lake name is the chapter
+   title ("Vierwaldstättersee", "lac des Quatre-Cantons"), so it is set smaller and may wrap at
+   word breaks; a long single word still breaks rather than run off the screen. ---- */
+.pp-twelve-lakes .tl-name.tl-name--full {
+  font-size: clamp(40px, 7.2vw, 112px);
+  line-height: 1;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+@media (max-width: 760px) {
+  .pp-twelve-lakes .tl-name.tl-name--full {
+    font-size: clamp(32px, 9.5vw, 56px);
+  }
+}
+/* The rolling lake name fits its column in every language (--roll-w: the longest name's rough
+   width in ems, set by the page). */
+.pp-twelve-lakes .tl-head-roll {
+  container-type: inline-size;
+}
+.pp-twelve-lakes .tl-roller {
+  font-size: min(1em, calc(100cqi / var(--roll-w, 10)));
+}

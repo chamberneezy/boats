@@ -1,8 +1,10 @@
 // Lake Lucerne, one real day: every trip of a summer or a winter Wednesday from the published
 // timetable, played on the lake's true shape. A clock runs through the day; the slider takes over.
 import { useEffect, useMemo, useState } from 'react';
-import type { SearchIndex } from '../../../timetable/search';
-import { dayOf, hhmm, pickDate, positionAt, project, type LakeShape } from '../kit';
+import type { SearchIndex } from '../../timetable/search';
+import { OsmCredit } from './LakeShape';
+import { useTwelve } from './useTwelve';
+import { dayOf, hhmm, pickDate, positionAt, project, type LakeShape } from '../proposals/kit';
 import { cropTo, inCrop, waterStyle } from './crop';
 import { useInView } from './hooks';
 import { longDate, shortDate } from './lakes';
@@ -30,6 +32,7 @@ interface Props {
 }
 
 export function LucerneDay({ index, shape, failed, reduce, pageVisible }: Props) {
+  const { x, locale } = useTwelve();
   const [ref, inView] = useInView<HTMLDivElement>('0px');
   const [season, setSeason] = useState<Season>('summer');
   const [t, setT] = useState(13 * 60 + 10);
@@ -90,10 +93,9 @@ export function LucerneDay({ index, shape, failed, reduce, pageVisible }: Props)
 
   let outLine = '';
   if (day) {
-    if (day.trips.length === 0) outLine = 'No trips on this day.';
-    else if (boats.length === 0)
-      outLine = firstDep !== null && time < firstDep ? `No boat out yet. The first leaves at ${hhmm(firstDep)}.` : 'No boat on the water at this minute.';
-    else outLine = `${moving} ${moving === 1 ? 'boat' : 'boats'} on the water${docked ? `, ${docked} at a pier` : ''}.`;
+    if (day.trips.length === 0) outLine = x.noTripsThisDay;
+    else if (boats.length === 0) outLine = firstDep !== null && time < firstDep ? x.noBoatYet(hhmm(firstDep)) : x.noBoatThisMinute;
+    else outLine = x.onTheWater(moving, docked);
   }
 
   const ratio = crop ? crop.w / crop.h : 1310 / 1127;
@@ -105,9 +107,8 @@ export function LucerneDay({ index, shape, failed, reduce, pageVisible }: Props)
         <div
           className={`tl-day-frame${loading ? ' is-loading' : ''}${running ? ' is-moving' : ''}`}
           style={{ aspectRatio: String(ratio) }}
-          role="img"
-          aria-label={day ? `Lake Lucerne at ${hhmm(time)} on ${longDate(day.date)}: ${boats.length} boats shown` : 'Lake Lucerne, loading the timetable'}
         >
+          <span className="tl-sr" role="img" aria-label={day ? x.dayLabel(hhmm(time), longDate(day.date, locale), boats.length) : x.dayLoading} />
           {shape && crop && <div className="tl-shape-water" style={waterStyle(shape, crop)} />}
           {[...pts.entries()].map(([id, p]) => (
             <span key={id} className="tl-pier tl-pier--big" style={{ left: `${p.x * 100}%`, top: `${p.y * 100}%` }} />
@@ -122,33 +123,34 @@ export function LucerneDay({ index, shape, failed, reduce, pageVisible }: Props)
           {boats.map((b) => (
             <span key={b.key} className={`tl-boat tl-boat--big is-${b.kind}${b.docked ? ' is-docked' : ''}`} style={{ left: `${b.x * 100}%`, top: `${b.y * 100}%` }} />
           ))}
+          <OsmCredit tone="light" />
         </div>
       </div>
       <div className="tl-day-side">
         <div className="tl-eb">
           <span className="tl-live is-on" aria-hidden="true" />
-          The real timetable
+          {x.dayEyebrow}
         </div>
         <div>
-          <div className="tl-day-title">{day ? longDate(day.date) : <span className="tl-skel tl-skel--title" />}</div>
+          <div className="tl-day-title">{day ? longDate(day.date, locale) : <span className="tl-skel tl-skel--title" />}</div>
           <div className="tl-day-sub">
-            {day ? `${season === 'summer' ? 'Summer' : 'Winter'} timetable · ${day.trips.length} trips` : <span className="tl-skel tl-skel--line" />}
+            {day ? x.seasonTimetable(season === 'summer', day.trips.length) : <span className="tl-skel tl-skel--line" />}
           </div>
         </div>
         <div className="tl-clock" aria-live="off">
           {hhmm(time)}
         </div>
         <p className="tl-day-out">{outLine || <span className="tl-skel tl-skel--line" />}</p>
-        <div className="tl-seasons" role="group" aria-label="Timetable season">
+        <div className="tl-seasons" role="group" aria-label={x.seasonGroup}>
           {(['summer', 'winter'] as Season[]).map((s) => (
             <button key={s} type="button" aria-pressed={season === s} className="tl-season" onClick={() => setSeason(s)} disabled={!dates}>
-              {s === 'summer' ? 'Summer' : 'Winter'}
-              {dates ? ` · ${shortDate(dates[s])}` : ''}
+              {s === 'summer' ? x.summer : x.winter}
+              {dates ? ` · ${shortDate(dates[s], locale)}` : ''}
             </button>
           ))}
         </div>
         <label className="tl-range">
-          <span>Time of day</span>
+          <span>{x.timeOfDay}</span>
           <input
             type="range"
             min={span[0]}
@@ -164,17 +166,17 @@ export function LucerneDay({ index, shape, failed, reduce, pageVisible }: Props)
         </label>
         <div className="tl-day-row">
           {!reduce && (
-            <button type="button" className="tl-ghost tl-ghost--sm" onClick={() => setPlaying((p) => !p)} aria-label={playing ? 'Pause the clock' : 'Play the day on the map'}>
-              {playing ? 'Pause' : 'Play the day'}
+            <button type="button" className="tl-ghost tl-ghost--sm" onClick={() => setPlaying((p) => !p)} aria-label={playing ? x.pauseClock : x.playDayLabel}>
+              {playing ? x.pause : x.playDay}
             </button>
           )}
           <span className="tl-legend">
-            <span className="tl-key is-boat" /> boat
-            <span className="tl-key is-steamer" /> paddle steamer
-            <span className="tl-key is-ferry" /> car ferry
+            <span className="tl-key is-boat" /> {x.keyBoat}
+            <span className="tl-key is-steamer" /> {x.keySteamer}
+            <span className="tl-key is-ferry" /> {x.keyFerry}
           </span>
         </div>
-        <p className="tl-note">Boats are drawn on a straight line between piers. Times come from the published timetable.</p>
+        <p className="tl-note">{x.dayNote}</p>
       </div>
     </div>
   );

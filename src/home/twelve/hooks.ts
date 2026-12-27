@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { getTimetable } from '../../../timetable/client';
-import type { SearchIndex } from '../../../timetable/search';
-import { loadLakeShape, type LakeShape } from '../kit';
+import { getTimetable } from '../../timetable/client';
+import type { SearchIndex } from '../../timetable/search';
+import { loadLakeShape, type LakeShape } from '../proposals/kit';
 
 /** Whether the element is within `rootMargin` of the viewport. `once` keeps it true after the first time. */
 export function useInView<T extends Element>(rootMargin = '0px', once = false) {

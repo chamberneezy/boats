@@ -1,10 +1,13 @@
 // A lake's true shape (OpenStreetMap water mask) with its piers and the boats on the water right now,
 // from today's published timetable. Boats are placed on a straight line between two piers.
 import { useEffect, useMemo, useState } from 'react';
-import { getPiers } from '../../../piers';
-import type { SearchIndex } from '../../../timetable/search';
-import { zurichNow } from '../../../timetable/zurich';
-import { dayOf, hhmm, pickDate, positionAt, project, todayInSwitzerland, type LakeShape } from '../kit';
+import { getPiers } from '../../piers';
+import type { SearchIndex } from '../../timetable/search';
+import { zurichNow } from '../../timetable/zurich';
+import { MapCredit } from '../../components/MapCredit';
+import { useUi } from '../../i18n/useUi';
+import { useTwelve } from './useTwelve';
+import { dayOf, hhmm, pickDate, positionAt, project, todayInSwitzerland, type LakeShape } from '../proposals/kit';
 import { cropTo, inCrop, waterStyle } from './crop';
 
 export interface ShapeProps {
@@ -22,6 +25,7 @@ export interface ShapeProps {
 const nowMinute = () => zurichNow().secondsOfDay / 60;
 
 export function LakeShapeNow({ lakeId, lakeName, index, shape, failed, active, reduce, tone, maxHeight }: ShapeProps) {
+  const { x } = useTwelve();
   const [minute, setMinute] = useState(nowMinute);
   useEffect(() => {
     if (!active) return;
@@ -71,11 +75,10 @@ export function LakeShapeNow({ lakeId, lakeName, index, shape, failed, active, r
 
   let caption = '';
   if (placed?.hasDay) {
-    if (placed.trips.length === 0) caption = `No boats on ${lakeName} today.`;
-    else if (boats.length > 0)
-      caption = `${moving} ${moving === 1 ? 'boat' : 'boats'} on the water at ${hhmm(minute)}${boats.length > moving ? `, ${boats.length - moving} at a pier` : ''}.`;
-    else if (next) caption = `No boat out at ${hhmm(minute)}. The next leaves ${next.pier} at ${hhmm(next.at)}.`;
-    else caption = `No boat out at ${hhmm(minute)}. The day’s last boat has gone.`;
+    if (placed.trips.length === 0) caption = x.noBoatsToday(lakeName);
+    else if (boats.length > 0) caption = x.boatsOut(moving, boats.length - moving, hhmm(minute));
+    else if (next) caption = x.noBoatOutNext(hhmm(minute), next.pier, hhmm(next.at));
+    else caption = x.noBoatOutLast(hhmm(minute));
   }
 
   const crop = placed?.crop;
@@ -85,9 +88,8 @@ export function LakeShapeNow({ lakeId, lakeName, index, shape, failed, active, r
       <div
         className={`tl-shape-frame${crop ? '' : ' is-loading'}${reduce ? '' : ' is-moving'}`}
         style={{ aspectRatio: String(ratio), maxWidth: `calc(${maxHeight}px * ${ratio.toFixed(4)})` }}
-        role="img"
-        aria-label={`The shape of ${lakeName}, with its piers${boats.length ? ` and the ${boats.length} boats out now` : ''}`}
       >
+        <span className="tl-sr" role="img" aria-label={x.shapeLabel(lakeName, boats.length)} />
         {shape && crop && <div className="tl-shape-water" style={waterStyle(shape, crop)} />}
         {placed &&
           [...placed.at.entries()].map(([id, p]) => <span key={id} className="tl-pier" style={{ left: `${p.x * 100}%`, top: `${p.y * 100}%` }} />)}
@@ -98,6 +100,7 @@ export function LakeShapeNow({ lakeId, lakeName, index, shape, failed, active, r
             style={{ left: `${b.x * 100}%`, top: `${b.y * 100}%` }}
           />
         ))}
+        <OsmCredit tone={tone} />
       </div>
       <figcaption className="tl-shape-cap">
         {caption ? (
@@ -110,5 +113,19 @@ export function LakeShapeNow({ lakeId, lakeName, index, shape, failed, active, r
         )}
       </figcaption>
     </figure>
+  );
+}
+
+/** The lake outlines are OpenStreetMap's: the credit sits on the shape behind an ⓘ. */
+export function OsmCredit({ tone }: { tone: 'light' | 'dark' }) {
+  const { t } = useUi();
+  return (
+    <MapCredit side="right" tone={tone}>
+      {t.osmCredit[0]}
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
+        OpenStreetMap
+      </a>
+      {t.osmCredit[1]}
+    </MapCredit>
   );
 }

@@ -1,6 +1,6 @@
 // Cropping a lake's frame to its piers, for the shape cards and the Lake Lucerne day map.
 import type { CSSProperties } from 'react';
-import { lakeMaskStyle, type LakeShape } from '../kit';
+import { lakeMaskStyle, type LakeShape } from '../proposals/kit';
 
 export interface Crop {
   x: number;
