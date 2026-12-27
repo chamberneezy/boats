@@ -3,7 +3,7 @@ description: Battelli sul lago dei Quattro Cantoni: destinazioni, durate, freque
 ---
 # Lago dei Quattro Cantoni: battelli e orari
 
-Questa guida presenta i battelli sul lago dei Quattro Cantoni e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago dei Quattro Cantoni, in tedesco Vierwaldstättersee, è un lago con diversi lunghi bracci nella Svizzera centrale, e i suoi battelli di linea collegano Lucerna con i villaggi sulla riva, con le ferrovie di montagna e con il prato del Rütli. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
+Questa guida presenta i battelli sul lago dei Quattro Cantoni e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago dei Quattro Cantoni, in tedesco Vierwaldstättersee, è un lago con diversi lunghi bracci nella Svizzera centrale, e i suoi battelli di linea collegano Lucerna con i villaggi sulla riva, con le ferrovie di montagna e con il prato del Rütli. Tutti gli approdi e tutti i battelli del lago sono riuniti in un'unica ricerca, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -76,7 +76,7 @@ Lo Stadt Luzern è la nave ammiraglia della SGV. La maggior parte dei battelli a
 
 I battelli a vapore fanno anche corse di linea, non solo crociere speciali. A settembre e ottobre 2026 la SGV ha impiegato ogni giorno almeno un battello a vapore a ruote in corse di linea. Nel piano d'impiego dei battelli pubblicato dalla SGV per il periodo dal 19 ottobre al 21 dicembre 2026, l'orario invernale, tutte le corse di linea sono effettuate da motonavi, e l'Unterwalden effettua crociere speciali alcuni venerdì e sabati.
 
-Tra le 14 motonavi ci sono la Diamant, la Bürgenstock, la Saphir, l'Europa, la Gotthard e la piccola Rütli elettrica. Tutti i battelli della SGV tranne la Rütli sono interamente accessibili in sedia a rotelle e hanno una toilette accessibile. Sulla Diamant un ascensore porta alla prima classe sul ponte superiore. Lacus mostra per ogni corsa il nome del battello, quando la SGV lo pubblica.
+Tra le 14 motonavi ci sono la Diamant, la Bürgenstock, la Saphir, l'Europa, la Gotthard e la piccola Rütli elettrica. Tutti i battelli della SGV tranne la Rütli sono interamente accessibili in sedia a rotelle e hanno una toilette accessibile. Sulla Diamant un ascensore porta alla prima classe sul ponte superiore. Ogni corsa riporta il nome del battello, quando la SGV lo pubblica.
 
 ## Biglietti e abbonamenti
 
@@ -101,7 +101,7 @@ Un biglietto di percorso ti permette di scendere e risalire lungo il tragitto. P
 
 ## Crociere speciali
 
-Oltre all'orario, la SGV propone crociere speciali, per esempio con brunch, fondue o la sera di San Silvestro. Esempi recenti sono il Fondue and Raclette Steamboat, il Brunch Steamer e la New Year's Eve Gala Cruise. Lacus elenca queste crociere speciali, con date, battelli e orari, nell'app.
+Oltre all'orario, la SGV propone crociere speciali, per esempio con brunch, fondue o la sera di San Silvestro. Esempi recenti sono il Fondue and Raclette Steamboat, il Brunch Steamer e la New Year's Eve Gala Cruise. Queste crociere speciali, con date, battelli e orari, sono nell'app.
 
 ![Una fondue al formaggio, come viene servita sui battelli della fondue](photo:theme-fondue)
 
@@ -127,7 +127,7 @@ Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla SGV, la società di navigazione, nel suo negozio online; Lacus collega ogni corsa a quel negozio, con la corsa già inserita.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla SGV, la società di navigazione, nel suo negozio online; ogni corsa rimanda a quel negozio, con la corsa già inserita.
 
 **Devo prenotare in anticipo una corsa in battello sul lago dei Quattro Cantoni?**
 No. Per i ponti all'aperto non serve una prenotazione e lì non si possono riservare posti. Puoi comprare il biglietto a bordo senza supplemento. I tavoli nei ristoranti di bordo si possono prenotare.
@@ -155,4 +155,4 @@ Sì, se c'è posto. Un biglietto per la bicicletta costa CHF 10 solo andata o CH
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

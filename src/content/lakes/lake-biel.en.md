@@ -1,6 +1,6 @@
 # Lake Biel boat trips and timetable
 
-This guide covers Lake Biel boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Biel, the Bielersee or Lac de Bienne, lies on the language border between German- and French-speaking Switzerland, with vineyards along its northern shore and St. Peter's Island. Its boats also go along the Aare to Solothurn and through the canals to Neuchâtel and Murten. Lacus puts every pier and every boat on the lake into one search, from the official timetable.
+This guide covers Lake Biel boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Biel, the Bielersee or Lac de Bienne, lies on the language border between German- and French-speaking Switzerland, with vineyards along its northern shore and St. Peter's Island. Its boats also go along the Aare to Solothurn and through the canals to Neuchâtel and Murten. Every pier and every boat on the lake is in one search, from the official timetable.
 
 ## How the boats work
 
@@ -29,7 +29,7 @@ The boats run all year, but in winter only on Sundays. For 2026–27 the periods
 
 Between 7 December 2026 and 27 February 2027 there are no regular boats. At Solothurn, Murten and Biel/Bienne every trip ends, and all passengers leave the boat, even if they go on with another BSG boat.
 
-The Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), which runs the boats on Lake Neuchâtel and Lake Murten, also has one boat a day each way between Neuchâtel and Biel/Bienne in its season. In Lacus it is in the Lake Neuchâtel search.
+The Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), which runs the boats on Lake Neuchâtel and Lake Murten, also has one boat a day each way between Neuchâtel and Biel/Bienne in its season. That boat is in the Lake Neuchâtel search.
 
 ## Popular trips
 
@@ -74,7 +74,7 @@ BSG has nine boats, from the classic Stadt Biel to a solar catamaran:
 | Rousseau | 2012 | 300 |
 | Engelberg | 2018 | 60 |
 
-The Petersinsel is the largest timetable boat in the Three-Lakes region. The MobiCat is a solar-powered electric catamaran, the largest in Switzerland, and won the Swiss Solar Prize in 2019. The Stadt Biel, with its cow-hide pattern, is the only boat in the fleet with an old classic steering wheel. Lacus does not show boat names for Lake Biel yet.
+The Petersinsel is the largest timetable boat in the Three-Lakes region. The MobiCat is a solar-powered electric catamaran, the largest in Switzerland, and won the Swiss Solar Prize in 2019. The Stadt Biel, with its cow-hide pattern, is the only boat in the fleet with an old classic steering wheel. Boat names are not shown for Lake Biel yet.
 
 ## Tickets and passes
 
@@ -94,7 +94,7 @@ The 3 Lakes+ season pass is valid on all timetable boats of BSG and LNM on the A
 
 ## Special cruises
 
-Besides the timetable, BSG runs special cruises all through the year, many from Biel/Bienne and some on the Aare from Solothurn. Recent examples include the Full moon fondue boat, the Raclette boat on Lake Biel and the New Year's Eve gala cruise. Lacus lists these special cruises, with their dates and prices, in the app.
+Besides the timetable, BSG runs special cruises all through the year, many from Biel/Bienne and some on the Aare from Solothurn. Recent examples include the Full moon fondue boat, the Raclette boat on Lake Biel and the New Year's Eve gala cruise. These special cruises, with their dates and prices, are in the app.
 
 ![A cheese fondue, as served on the fondue boats](photo:theme-fondue)
 
@@ -113,14 +113,14 @@ Besides the timetable, BSG runs special cruises all through the year, many from 
 
 ## Lake Biel in Lacus
 
-Search trips between any two of BSG's piers, on Lake Biel, on the Aare and on to Neuchâtel and Murten/Morat, on this website or in the Lacus app, for any date in the timetable. Each result opens BSG's timetable page when you want to buy a ticket. Lacus shows the name of the boat for a trip when the operator publishes it; for Lake Biel it does not yet.
+Search trips between any two of BSG's piers, on Lake Biel, on the Aare and on to Neuchâtel and Murten/Morat, on this website or in the Lacus app, for any date in the timetable. Each result opens BSG's timetable page when you want to buy a ticket. A trip shows the name of its boat where the operator publishes it; for Lake Biel, boat names are not shown yet.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake and see BSG's special cruises with their dates and prices.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from BSG, the boat operator; Lacus links each trip to BSG's timetable page on its website.
+No. Tickets are not sold here, and neither is anything else. You buy your ticket from BSG, the boat operator; each trip links to BSG's timetable page on its website.
 
 **Do the boats on Lake Biel run in winter?**
 Only on Sundays. From 26 October to 6 December 2026 and from 28 February to 9 April 2027, two boats each Sunday go from Biel/Bienne to Erlach and two come back, calling at St. Petersinsel Nord. There are no regular boats from 7 December 2026 to 27 February 2027.
@@ -145,4 +145,4 @@ Yes, if there are few enough passengers and enough space. Bikes cannot be reserv
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

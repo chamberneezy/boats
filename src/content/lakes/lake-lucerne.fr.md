@@ -3,7 +3,7 @@ description: Bateaux sur le lac des Quatre-Cantons : destinations, durée des t
 ---
 # Lac des Quatre-Cantons : bateaux et horaires
 
-Ce guide présente les bateaux du lac des Quatre-Cantons et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac des Quatre-Cantons, Vierwaldstättersee en allemand, est un lac à plusieurs longs bras en Suisse centrale, et ses bateaux réguliers relient Lucerne aux villages riverains, aux chemins de fer de montagne et à la prairie du Grütli. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac des Quatre-Cantons et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac des Quatre-Cantons, Vierwaldstättersee en allemand, est un lac à plusieurs longs bras en Suisse centrale, et ses bateaux réguliers relient Lucerne aux villages riverains, aux chemins de fer de montagne et à la prairie du Grütli. Tous les débarcadères et tous les bateaux du lac sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
@@ -76,7 +76,7 @@ Le Stadt Luzern est le navire amiral de la SGV. La plupart des vapeurs ne circul
 
 Les vapeurs assurent des trajets réguliers de l’horaire, pas seulement des croisières spéciales. En septembre et en octobre 2026, la SGV a engagé chaque jour au moins un vapeur à roues sur des trajets réguliers. Dans le plan d’engagement des bateaux publié par la SGV pour la période du 19 octobre au 21 décembre 2026, soit l’horaire d’hiver, des bateaux à moteur assurent tous les trajets réguliers, et l’Unterwalden effectue des croisières spéciales certains vendredis et samedis.
 
-Parmi les 14 bateaux à moteur figurent le Diamant, le Bürgenstock, le Saphir, l’Europa, le Gotthard et le petit Rütli électrique. Tous les bateaux de la SGV sauf le Rütli sont entièrement accessibles en fauteuil roulant et disposent de toilettes accessibles. Sur le Diamant, un ascenseur monte en première classe, sur le pont supérieur. Lacus indique le nom du bateau de chaque trajet lorsque la SGV le publie.
+Parmi les 14 bateaux à moteur figurent le Diamant, le Bürgenstock, le Saphir, l’Europa, le Gotthard et le petit Rütli électrique. Tous les bateaux de la SGV sauf le Rütli sont entièrement accessibles en fauteuil roulant et disposent de toilettes accessibles. Sur le Diamant, un ascenseur monte en première classe, sur le pont supérieur. Chaque trajet indique le nom de son bateau lorsque la SGV le publie.
 
 ## Billets et abonnements
 
@@ -101,7 +101,7 @@ Un billet de parcours permet de descendre et de remonter à bord en route. Par e
 
 ## Croisières spéciales
 
-En plus de l’horaire, la SGV propose des croisières spéciales, par exemple avec brunch, avec fondue ou pour la soirée de la Saint-Sylvestre. Parmi les exemples récents figurent le vapeur fondue et raclette, le vapeur brunch et la croisière de gala de la Saint-Sylvestre. Lacus présente ces croisières spéciales, avec leurs dates, leurs bateaux et leurs horaires, dans l’application.
+En plus de l’horaire, la SGV propose des croisières spéciales, par exemple avec brunch, avec fondue ou pour la soirée de la Saint-Sylvestre. Parmi les exemples récents figurent le vapeur fondue et raclette, le vapeur brunch et la croisière de gala de la Saint-Sylvestre. Ces croisières spéciales, avec leurs dates, leurs bateaux et leurs horaires, se trouvent dans l’application.
 
 ![Une fondue au fromage, telle qu’on la sert sur les bateaux fondue](photo:theme-fondue)
 
@@ -127,7 +127,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de la SGV, la compagnie de navigation, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
+Non. On ne vend ici ni billets ni rien d’autre. Vous achetez votre billet auprès de la SGV, la compagnie de navigation, dans sa boutique en ligne ; chaque trajet renvoie à cette boutique, avec le trajet déjà saisi.
 
 **Faut-il réserver à l’avance un trajet en bateau sur le lac des Quatre-Cantons ?**
 Non. Il n’est pas nécessaire de réserver pour les ponts ouverts, et on ne peut pas y réserver de places. Vous pouvez acheter votre billet à bord sans supplément. Les tables des restaurants de bord peuvent être réservées.
@@ -155,4 +155,4 @@ Oui, s’il y a de la place. Un billet pour vélo coûte CHF 10 l’aller simple
 
 ---
 
-Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans Lacus avant de partir.
+Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données sur lesquelles repose chaque recherche ici. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans la recherche avant de partir.

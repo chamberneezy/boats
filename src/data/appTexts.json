@@ -1,6 +1,88 @@
 {
   "schemaVersion": 1,
-  "note": "Corrections to the apps' own on-screen texts, published so a translation is fixed without an app release (contract AppTextsPackage in src/timetable/types.ts). Key: iOS = the Localizable.xcstrings key, Android = the strings.xml name. `english` must be the app's bundled English for that key exactly, or the app ignores the correction; `texts` holds only the languages that change (en, de, fr, it, gsw), with the same placeholders. Fold corrections into the apps' string files at their next release and remove them here.",
-  "ios": {},
-  "android": {}
+  "note": "Corrections to the apps' own on-screen texts, published so a translation is fixed without an app release (contract AppTextsPackage in src/timetable/types.ts). Key: iOS = the Localizable.xcstrings key, Android = the strings.xml name. `english` must be the app's bundled English for that key exactly, or the app ignores the correction; `texts` holds only the languages that change (en, de, fr, it, gsw, ar, ja, zh, hi), with the same placeholders. Fold corrections into the apps' string files at their next release and remove them here.",
+  "ios": {
+    "Choose where you leave from and where you're going. Only piers with a boat between them are offered. Save a trip and Lacus reminds you 15 minutes before it leaves.": {
+      "english": "Choose where you leave from and where you're going. Only piers with a boat between them are offered. Save a trip and Lacus reminds you 15 minutes before it leaves.",
+      "texts": {
+        "en": "Choose where you leave from and where you're going. Only piers with a boat between them are offered. Save a trip to get a reminder 15 minutes before it leaves.",
+        "de": "Wählen Sie, wo Sie abfahren und wohin Sie fahren. Angeboten werden nur Stege, zwischen denen ein Schiff fährt. Speichern Sie eine Fahrt, um 15 Minuten vor der Abfahrt erinnert zu werden.",
+        "fr": "Choisissez d’où vous partez et où vous allez. Seuls les débarcadères reliés par un bateau sont proposés. Enregistrez un trajet pour recevoir un rappel 15 minutes avant le départ.",
+        "it": "Scegli da dove parti e dove vai. Vengono proposti solo gli approdi collegati da un battello. Salva una corsa per ricevere un promemoria 15 minuti prima della partenza.",
+        "gsw": "Wähl, vo wo du abfahrsch und wohi du wotsch. Es chömed nur Stege, wo es Schiff zwüsche ne fahrt. Speicher e Fahrt, de wirsch 15 Minute vor de Abfahrt dra erinneret.",
+        "ar": "اختر من أين تغادر وإلى أين تذهب. لا تُعرض إلا المراسي التي يعمل بينها قارب. احفظ رحلة لتصلك رسالة تذكير قبل 15 دقيقة من مغادرتها.",
+        "ja": "出発地と到着地を選びます。船で結ばれている船着き場だけが表示されます。便を保存すると、出発の15分前にお知らせが届きます。",
+        "zh": "选择出发码头和到达码头。只会列出彼此之间有船的码头。保存行程后，开船前15分钟会收到提醒。",
+        "hi": "चुनें कि आप कहाँ से रवाना होंगे और कहाँ जा रहे हैं। केवल वही घाट दिखाए जाते हैं जिनके बीच कोई नाव चलती है। यात्रा सहेजें, और रवाना होने से 15 मिनट पहले आपको याद दिलाया जाएगा।"
+      },
+      "note": "Owner 2026-12-26: texts speak about the boats and the trip, never about what Lacus does",
+      "updated": "2026-12-27"
+    },
+    "Lacus stores the ticket with this trip. It does not check or change the ticket.": {
+      "english": "Lacus stores the ticket with this trip. It does not check or change the ticket.",
+      "texts": {
+        "en": "The ticket is stored with this trip. It is not checked or changed.",
+        "de": "Das Billett wird bei dieser Fahrt gespeichert. Es wird weder geprüft noch verändert.",
+        "fr": "Le billet est enregistré avec ce trajet. Il n’est ni vérifié ni modifié.",
+        "it": "Il biglietto viene salvato con questa corsa. Non viene controllato né modificato.",
+        "gsw": "S Billett wird bi dere Fahrt gspeicheret. Es wird ned prüeft und nüüt dra gänderet.",
+        "ar": "تُحفظ التذكرة مع هذه الرحلة، ولا يجري التحقق منها ولا تغييرها.",
+        "ja": "乗船券はこの便と一緒に保存されます。乗船券の確認や変更は行われません。",
+        "zh": "船票会与此行程一起保存，不会被检查或更改。",
+        "hi": "टिकट इस यात्रा के साथ सहेजा जाता है। उसकी जाँच नहीं होती और उसे बदला भी नहीं जाता।"
+      },
+      "note": "Owner 2026-12-26: texts speak about the boats and the trip, never about what Lacus does",
+      "updated": "2026-12-27"
+    },
+    "Lacus changes language the next time it opens.": {
+      "english": "Lacus changes language the next time it opens.",
+      "texts": {
+        "en": "The new language applies the next time the app opens.",
+        "de": "Die neue Sprache gilt ab dem nächsten Öffnen der App.",
+        "fr": "La nouvelle langue s’appliquera à la prochaine ouverture de l’app.",
+        "it": "La nuova lingua vale dalla prossima apertura dell’app.",
+        "gsw": "Di neu Sprooch gilt ab em nächschte Mol, wo d App ufgoht.",
+        "ar": "تُطبَّق اللغة الجديدة في المرة القادمة التي يُفتح فيها التطبيق.",
+        "ja": "新しい言語は、次回アプリを開いたときに反映されます。",
+        "zh": "新语言将在下次打开应用时生效。",
+        "hi": "नई भाषा अगली बार ऐप खुलने पर लागू होगी।"
+      },
+      "note": "Owner 2026-12-26: texts speak about the boats and the trip, never about what Lacus does",
+      "updated": "2026-12-27"
+    }
+  },
+  "android": {
+    "tour_search": {
+      "english": "Choose where you leave from and where you’re going. Only piers with a boat between them are offered. Save a trip and Lacus reminds you 15 minutes before it leaves.",
+      "texts": {
+        "en": "Choose where you leave from and where you’re going. Only piers with a boat between them are offered. Save a trip to get a reminder 15 minutes before it leaves.",
+        "de": "Wählen Sie, wo Sie abfahren und wohin Sie fahren. Angeboten werden nur Stege, zwischen denen ein Schiff fährt. Speichern Sie eine Fahrt, um 15 Minuten vor der Abfahrt erinnert zu werden.",
+        "fr": "Choisissez d’où vous partez et où vous allez. Seuls les débarcadères reliés par un bateau sont proposés. Enregistrez un trajet pour recevoir un rappel 15 minutes avant le départ.",
+        "it": "Scegli da dove parti e dove vai. Vengono proposti solo gli approdi collegati da un battello. Salva una corsa per ricevere un promemoria 15 minuti prima della partenza.",
+        "gsw": "Wähl, vo wo du abfahrsch und wohi du wotsch. Es chömed nur Stege, wo es Schiff zwüsche ne fahrt. Speicher e Fahrt, de wirsch 15 Minute vor de Abfahrt dra erinneret.",
+        "ar": "اختر من أين تغادر وإلى أين تذهب. لا تُعرض إلا المراسي التي يعمل بينها قارب. احفظ رحلة لتصلك رسالة تذكير قبل 15 دقيقة من مغادرتها.",
+        "ja": "出発地と到着地を選びます。船で結ばれている船着き場だけが表示されます。便を保存すると、出発の15分前にお知らせが届きます。",
+        "zh": "选择出发码头和到达码头。只会列出彼此之间有船的码头。保存行程后，开船前15分钟会收到提醒。",
+        "hi": "चुनें कि आप कहाँ से रवाना होंगे और कहाँ जा रहे हैं। केवल वही घाट दिखाए जाते हैं जिनके बीच कोई नाव चलती है। यात्रा सहेजें, और रवाना होने से 15 मिनट पहले आपको याद दिलाया जाएगा।"
+      },
+      "note": "Owner 2026-12-26: texts speak about the boats and the trip, never about what Lacus does",
+      "updated": "2026-12-27"
+    },
+    "ticket_stored_note": {
+      "english": "Lacus stores the ticket with this trip. It does not check or change the ticket.",
+      "texts": {
+        "en": "The ticket is stored with this trip. It is not checked or changed.",
+        "de": "Das Billett wird bei dieser Fahrt gespeichert. Es wird weder geprüft noch verändert.",
+        "fr": "Le billet est enregistré avec ce trajet. Il n’est ni vérifié ni modifié.",
+        "it": "Il biglietto viene salvato con questa corsa. Non viene controllato né modificato.",
+        "gsw": "S Billett wird bi dere Fahrt gspeicheret. Es wird ned prüeft und nüüt dra gänderet.",
+        "ar": "تُحفظ التذكرة مع هذه الرحلة، ولا يجري التحقق منها ولا تغييرها.",
+        "ja": "乗船券はこの便と一緒に保存されます。乗船券の確認や変更は行われません。",
+        "zh": "船票会与此行程一起保存，不会被检查或更改。",
+        "hi": "टिकट इस यात्रा के साथ सहेजा जाता है। उसकी जाँच नहीं होती और उसे बदला भी नहीं जाता।"
+      },
+      "note": "Owner 2026-12-26: texts speak about the boats and the trip, never about what Lacus does",
+      "updated": "2026-12-27"
+    }
+  }
 }

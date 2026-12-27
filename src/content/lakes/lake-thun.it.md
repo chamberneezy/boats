@@ -3,7 +3,7 @@ description: Battelli sul lago di Thun da Thun a Spiez e Interlaken West: durate
 ---
 # Lago di Thun: battelli e orari
 
-Questa guida presenta i battelli sul lago di Thun e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Thun, in tedesco Thunersee, si trova nell'Oberland bernese tra la città di Thun e Interlaken, e i suoi battelli di linea collegano le due località, con fermate lungo il percorso a Spiez, Oberhofen, alle grotte di San Beato e in altri villaggi sulla riva. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
+Questa guida presenta i battelli sul lago di Thun e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Thun, in tedesco Thunersee, si trova nell'Oberland bernese tra la città di Thun e Interlaken, e i suoi battelli di linea collegano le due località, con fermate lungo il percorso a Spiez, Oberhofen, alle grotte di San Beato e in altri villaggi sulla riva. Tutti gli approdi e tutti i battelli del lago sono riuniti in un'unica ricerca, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -98,14 +98,14 @@ Puoi comprare i biglietti a bordo, dalla primavera all'autunno alle biglietterie
 
 ## Il lago di Thun in Lacus
 
-Cerca le corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Lacus mostra il nome del battello di una corsa dove la società di navigazione lo pubblica; per il lago di Thun i nomi dei battelli non sono ancora mostrati. Ogni risultato rimanda alla pagina dei biglietti della BLS, se vuoi comprare un biglietto.
+Cerca le corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni corsa mostra il nome del suo battello dove la società di navigazione lo pubblica; per il lago di Thun i nomi dei battelli non sono ancora mostrati. Ogni risultato rimanda alla pagina dei biglietti della BLS, se vuoi comprare un biglietto.
 
 Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla BLS, la società di navigazione, online nel suo negozio; Lacus collega ogni corsa alla pagina dei biglietti della BLS.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla BLS, la società di navigazione, online nel suo negozio; ogni corsa rimanda alla pagina dei biglietti della BLS.
 
 **I battelli sul lago di Thun circolano anche in inverno?**
 Sì. Sul lago di Thun i battelli circolano tutto l'anno. Nell'orario invernale, dal 15 novembre 2026 al 21 marzo 2027, c'è un battello al giorno per direzione tra Thun e Interlaken West, e la domenica circola un battello del brunch da Thun a Spiez e ritorno. Dal 13 febbraio al 21 marzo 2027 ci sono anche brevi giri da Thun a Spiez dal venerdì alla domenica. Dal 1º gennaio al 21 marzo 2027 le biciclette non sono trasportate.
@@ -127,4 +127,4 @@ Sì. I cani sotto i 30 cm al garrese viaggiano gratis in un cesto o in una borsa
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

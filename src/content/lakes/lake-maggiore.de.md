@@ -3,11 +3,11 @@ description: Schifffahrt auf dem Lago Maggiore am Schweizer Ufer: Locarno, Ascon
 ---
 # Lago Maggiore: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Lago Maggiore und ihren Fahrplan: wohin die Schiffe am Schweizer Ende des Sees fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und wie die Billette funktionieren. Der Lago Maggiore ist ein langer See, den sich die Schweiz und Italien teilen; nur sein Nordende ist schweizerisch. Lacus umfasst die Schiffe dieses Schweizer Endes, rund um Locarno, Ascona und die Brissago-Inseln, dazu den italienischen Ort Cannobio, den dieselben Schiffe anfahren. Das grössere italienische Netz weiter südlich, mit Stresa und den Borromäischen Inseln, ist nicht in Lacus.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Lago Maggiore und ihren Fahrplan: wohin die Schiffe am Schweizer Ende des Sees fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und wie die Billette funktionieren. Der Lago Maggiore ist ein langer See, den sich die Schweiz und Italien teilen; nur sein Nordende ist schweizerisch. Der Fahrplan hier umfasst die Schiffe dieses Schweizer Endes, rund um Locarno, Ascona und die Brissago-Inseln, dazu den italienischen Ort Cannobio, den dieselben Schiffe anfahren. Das grössere italienische Netz weiter südlich, mit Stresa und den Borromäischen Inseln, ist nicht enthalten.
 
 ## So funktioniert die Schifffahrt
 
-Die Schiffe, die Lacus am Schweizer Ende des Lago Maggiore zeigt, fährt die Società Navigazione del Lago di Lugano (SNL), die Schifffahrtsgesellschaft des Luganersees. Die Fahrpläne dieser Schiffe veröffentlicht sie auf ihrer Website Lake Locarno. Sie betreibt zwei Angebote:
+Die Schiffe am Schweizer Ende des Lago Maggiore, die der Fahrplan hier enthält, fährt die Società Navigazione del Lago di Lugano (SNL), die Schifffahrtsgesellschaft des Luganersees. Die Fahrpläne dieser Schiffe veröffentlicht sie auf ihrer Website Lake Locarno. Sie betreibt zwei Angebote:
 
 - **Linie 351, Locarno–Magadino:** eine kurze Linie quer über das obere Ende des Sees. Sie fährt das ganze Jahr, vom frühen Morgen bis zum frühen Abend, und gehört zum Tarifverbund Arcobaleno (Comunità tariffale Arcobaleno). Im Sommerfahrplan halten manche Schiffe auch in Tenero.
 - **Die touristische Linie:** Schiffe von Locarno nach Ascona, zu den Brissago-Inseln und nach Brissago, auf manchen Fahrten mit Halten in San Nazzaro, Vira, Gerra und Porto Ronco. 2026 fährt sie vom 18. März bis 8. November jeden Tag.
@@ -24,7 +24,7 @@ Die touristische Linie hat am Ende der Saison eigene, kürzere Fahrpläne: einen
 
 Dienstags und sonntags vom 29. März bis 8. November 2026 fahren einige Schiffe von Brissago über die Grenze weiter nach Cannobio in Italien.
 
-Das italienische Unternehmen Navigazione Laghi fährt die Schiffe auf dem italienischen Teil des Sees, und einige seiner Schiffe kommen auch herauf nach Brissago, Ascona und Locarno. Diese Schiffe sind nicht in Lacus.
+Das italienische Unternehmen Navigazione Laghi fährt die Schiffe auf dem italienischen Teil des Sees, und einige seiner Schiffe kommen auch herauf nach Brissago, Ascona und Locarno. Diese Schiffe sind im Fahrplan hier nicht enthalten.
 
 ## Beliebte Fahrten
 
@@ -54,7 +54,7 @@ Im Sommer fährt das erste touristische Schiff von Locarno zu den Brissago-Insel
 
 ## Die Schiffe
 
-Die SNL fährt die Schiffe auf dem Luganersee und am Schweizer Ende des Lago Maggiore. Ihre Flottenseite führt insgesamt 13 Schiffe auf, von der kleinen elektrischen Vedetta von 1908 bis zur San Gottardo von 2001, sagt aber nicht, welche davon auf dem Lago Maggiore fahren. Lacus zeigt den Namen des Schiffs einer Fahrt nur, wo das Schifffahrtsunternehmen ihn veröffentlicht, und für den Lago Maggiore zeigt es keinen.
+Die SNL fährt die Schiffe auf dem Luganersee und am Schweizer Ende des Lago Maggiore. Ihre Flottenseite führt insgesamt 13 Schiffe auf, von der kleinen elektrischen Vedetta von 1908 bis zur San Gottardo von 2001, sagt aber nicht, welche davon auf dem Lago Maggiore fahren. Eine Fahrt zeigt den Namen ihres Schiffs nur, wo das Schifffahrtsunternehmen ihn veröffentlicht; für den Lago Maggiore gibt es keine Schiffsnamen.
 
 ## Billette und Pässe
 
@@ -79,17 +79,17 @@ Die touristische Linie und die Schiffe nach Cannobio fahren über die Grenze nac
 
 ## Der Lago Maggiore in Lacus
 
-Lacus umfasst die Schiffe der SNL am Schweizer Ende des Sees, von Magadino und Locarno bis Brissago und zu den Brissago-Inseln und weiter nach Cannobio in Italien. Suchen Sie Fahrten zwischen zwei beliebigen dieser Stege, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplan- und Billettseite der SNL, wenn Sie ein Billett kaufen möchten.
+Die Suche umfasst die Schiffe der SNL am Schweizer Ende des Sees, von Magadino und Locarno bis Brissago und zu den Brissago-Inseln und weiter nach Cannobio in Italien. Suchen Sie Fahrten zwischen zwei beliebigen dieser Stege, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplan- und Billettseite der SNL, wenn Sie ein Billett kaufen möchten.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie online bei der SNL, dem Schifffahrtsunternehmen; Lacus verlinkt jede Fahrt mit der Fahrplan- und Billettseite der SNL.
+Nein. Hier werden keine Billette verkauft. Ihr Billett kaufen Sie online bei der SNL, dem Schifffahrtsunternehmen; jede Fahrt ist mit der Fahrplan- und Billettseite der SNL verlinkt.
 
-**Zeigt Lacus die Schiffe nach Stresa und zu den Borromäischen Inseln?**
-Nein. Lacus umfasst nur die Schiffe der SNL am Schweizer Ende des Sees, dazu Cannobio. Die Schiffe auf dem italienischen Teil des Sees, nach Stresa und zu den Borromäischen Inseln, fährt Navigazione Laghi, und sie sind nicht in Lacus.
+**Sind die Schiffe nach Stresa und zu den Borromäischen Inseln im Fahrplan hier enthalten?**
+Nein. Der Fahrplan hier umfasst nur die Schiffe der SNL am Schweizer Ende des Sees, dazu Cannobio. Die Schiffe auf dem italienischen Teil des Sees, nach Stresa und zu den Borromäischen Inseln, fährt Navigazione Laghi, und sie sind nicht enthalten.
 
 **Wie komme ich mit dem Schiff auf die Brissago-Inseln?**
 Nehmen Sie die touristische Linie ab Locarno, Ascona oder Brissago. Ab Ascona dauert die Fahrt etwa 15 Minuten, an einem Wochentag im Sommer mit 8 direkten Schiffen. Ab Locarno dauert sie 45 bis 65 Minuten, mit 5 direkten Schiffen. Die Schiffe fahren vom 18. März bis 8. November 2026, und so lange ist auch der Garten geöffnet.
@@ -108,4 +108,4 @@ Nicht auf der Linie 351 zwischen Locarno und Tenero, wo keine Velos befördert w
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen jede Suche hier beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum hier, bevor Sie reisen.

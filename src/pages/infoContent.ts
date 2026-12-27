@@ -81,7 +81,7 @@ const HELP_EN: HelpContent = {
       questions: [
         {
           q: 'How do I find a boat trip?',
-          a: 'Open Search trips and choose the lake, then the pier you leave from and the pier you want to reach. Lacus shows the next trips from the date and time you set, with their departure and arrival times. Open a trip to see it in full.',
+          a: 'Open Search trips and choose the lake, then the pier you leave from and the pier you want to reach. The next trips from the date and time you set are listed, with their departure and arrival times. Open a trip to see it in full.',
         },
         {
           q: 'Which lakes does Lacus cover?',
@@ -89,11 +89,11 @@ const HELP_EN: HelpContent = {
         },
         {
           q: 'Why are some piers missing from the list?',
-          a: 'Lacus only offers the piers a boat goes to from your starting pier, on the date and at the time you chose. If a pier is missing, no boat goes there from your pier then: try another day or time. Many piers are only served in summer.',
+          a: 'The list only has the piers a boat goes to from your starting pier, on the date and at the time you chose. If a pier is missing, no boat goes there from your pier then: try another day or time. Many piers are only served in summer.',
         },
         {
           q: 'Can a trip include a change of boat?',
-          a: 'Yes. When no boat goes straight there, Lacus finds trips with up to two changes, with a wait of up to two hours between boats, up to seven days ahead. Lacus plans boat trips only: trains, buses and mountain railways are not part of a trip.',
+          a: 'Yes. When no boat goes straight there, the results include trips with up to two changes, with a wait of up to two hours between boats, up to seven days ahead. Trips are by boat only: trains, buses and mountain railways are not part of a trip.',
         },
         {
           q: 'I am at a pier and don’t know where the boats go. What do I do?',
@@ -114,15 +114,15 @@ const HELP_EN: HelpContent = {
       questions: [
         {
           q: 'Where do the timetables come from?',
-          a: 'From the official timetable of Swiss public transport, published by the Open Data Platform Mobility Switzerland (opentransportdata.swiss). Lacus checks it every day, so a new season or a new pier appears once the operator has published it.',
+          a: 'From the official timetable of Swiss public transport, published by the Open Data Platform Mobility Switzerland (opentransportdata.swiss). It is checked every day, so a new season or a new pier appears once the operator has published it.',
         },
         {
           q: 'Do the boats run all year?',
-          a: 'On many lakes they do, with far fewer boats in winter; on others the regular boats stop between late autumn and spring, and some piers are served in summer only. Lacus shows the boats that run on the date you choose, and each lake’s guide describes its seasons.',
+          a: 'On many lakes they do, with far fewer boats in winter; on others the regular boats stop between late autumn and spring, and some piers are served in summer only. Only the boats that run on the date you choose are listed, and each lake’s guide describes its seasons.',
         },
         {
           q: 'Why is a trip from the printed timetable not shown?',
-          a: 'When an operator withdraws trips, for example because the lake’s water is too low, Lacus leaves them out on the days they do not run. A notice on the lake’s search and guide says what has changed, with a link to the operator’s announcement.',
+          a: 'When an operator withdraws trips, for example because the lake’s water is too low, they are left out on the days they do not run. A notice on the lake’s search and guide says what has changed, with a link to the operator’s announcement.',
         },
         {
           q: 'What does the coloured dot next to a trip mean?',
@@ -130,7 +130,7 @@ const HELP_EN: HelpContent = {
         },
         {
           q: 'Which boat runs my trip?',
-          a: 'On Lake Lucerne, Lake Zurich and Lake Geneva, where the operators publish which boat runs each trip on each day, Lacus shows the boat’s name, whether it is a motor vessel or a paddle steamer, and what is on board. Where that is not published, Lacus shows no boat rather than guess one.',
+          a: 'On Lake Lucerne, Lake Zurich and Lake Geneva, where the operators publish which boat runs each trip on each day, each trip shows the boat’s name, whether it is a motor vessel or a paddle steamer, and what is on board. Where that is not published, no boat is named: none is ever guessed.',
         },
       ],
     },
@@ -139,7 +139,7 @@ const HELP_EN: HelpContent = {
       questions: [
         {
           q: 'Can I buy tickets in Lacus?',
-          a: 'No. Lacus doesn’t sell tickets or anything else. Each trip has a Buy ticket button that opens the operator’s own shop: on some lakes straight at that trip, on others at the operator’s ticket page.',
+          a: 'No. Tickets are not sold here, and nothing else is either. Each trip has a Buy ticket button that opens the operator’s own shop: on some lakes straight at that trip, on others at the operator’s ticket page.',
         },
         {
           q: 'Are Swiss travel passes valid on the boats?',
@@ -152,15 +152,15 @@ const HELP_EN: HelpContent = {
       questions: [
         {
           q: 'Where are the special cruises?',
-          a: 'Fondue, brunch, full-moon and fireworks cruises, with the operators’ own names, dates and prices, are in the Lacus app for iPhone and Android. The website shows the next few on the lake’s search and guide, where the lake has any.',
+          a: 'Fondue, brunch, full-moon and fireworks cruises, with the operators’ own names, dates and prices, are in the Lacus app for iPhone and Android. On this website, the next few are on the lake’s search and guide, where the lake has any.',
         },
         {
           q: 'Can I get a boat when no regular boat runs?',
-          a: 'On some lakes you can book a water taxi, also late in the evening or out of season. Lacus lists them on the lake’s guide and in the search, with the area they serve and, where the operator publishes them, their hours, prices and phone number. A water taxi has no timetable: call or book the operator.',
+          a: 'On some lakes you can book a water taxi, also late in the evening or out of season. They are listed on the lake’s guide and in the search, with the area they serve and, where the operator publishes them, their hours, prices and phone number. A water taxi has no timetable: call or book the operator.',
         },
         {
           q: 'Is Lacus free? Do I need an account?',
-          a: 'Lacus is free, on this website and in the apps for iPhone and Android, which are coming soon. There is nothing to buy and no account is needed. The apps also let you pick your piers on a 3D map of the lake.',
+          a: 'This website and the apps for iPhone and Android, which are coming soon, are free. There is nothing to buy and no account is needed. The apps also let you pick your piers on a 3D map of the lake.',
         },
       ],
     },
@@ -181,7 +181,7 @@ const HELP_DE: HelpContent = {
       questions: [
         {
           q: 'Wie finde ich eine Schifffahrt?',
-          a: 'Öffnen Sie «Fahrten suchen» und wählen Sie den See, dann den Steg, an dem Sie abfahren, und den Steg, den Sie erreichen möchten. Lacus zeigt die nächsten Fahrten ab dem gewählten Datum und der gewählten Zeit, mit Abfahrts- und Ankunftszeiten. Öffnen Sie eine Fahrt, um sie vollständig zu sehen.',
+          a: 'Öffnen Sie «Fahrten suchen» und wählen Sie den See, dann den Steg, an dem Sie abfahren, und den Steg, den Sie erreichen möchten. Sie sehen die nächsten Fahrten ab dem gewählten Datum und der gewählten Zeit, mit Abfahrts- und Ankunftszeiten. Öffnen Sie eine Fahrt, um sie vollständig zu sehen.',
         },
         {
           q: 'Welche Seen deckt Lacus ab?',
@@ -189,11 +189,11 @@ const HELP_DE: HelpContent = {
         },
         {
           q: 'Warum fehlen in der Liste einige Stege?',
-          a: 'Lacus bietet nur die Stege an, die ein Schiff von Ihrem Abfahrtssteg aus anfährt, am gewählten Datum und zur gewählten Zeit. Fehlt ein Steg, fährt zu dieser Zeit kein Schiff von Ihrem Steg dorthin: Versuchen Sie einen anderen Tag oder eine andere Zeit. Viele Stege werden nur im Sommer bedient.',
+          a: 'Die Liste enthält nur die Stege, die ein Schiff von Ihrem Abfahrtssteg aus anfährt, am gewählten Datum und zur gewählten Zeit. Fehlt ein Steg, fährt zu dieser Zeit kein Schiff von Ihrem Steg dorthin: Versuchen Sie einen anderen Tag oder eine andere Zeit. Viele Stege werden nur im Sommer bedient.',
         },
         {
           q: 'Gibt es auch Fahrten mit Umsteigen?',
-          a: 'Ja. Wenn kein Schiff direkt dorthin fährt, findet Lacus Fahrten mit bis zu zwei Umstiegen und höchstens zwei Stunden Wartezeit zwischen den Schiffen, bis zu sieben Tage im Voraus. Lacus plant nur Schifffahrten: Züge, Busse und Bergbahnen gehören nicht zu einer Fahrt.',
+          a: 'Ja. Wenn kein Schiff direkt dorthin fährt, enthalten die Ergebnisse Fahrten mit bis zu zwei Umstiegen und höchstens zwei Stunden Wartezeit zwischen den Schiffen, bis zu sieben Tage im Voraus. Die Fahrten sind reine Schifffahrten: Züge, Busse und Bergbahnen gehören nicht zu einer Fahrt.',
         },
         {
           q: 'Ich stehe an einem Steg und weiss nicht, wohin die Schiffe fahren. Was tun?',
@@ -214,15 +214,15 @@ const HELP_DE: HelpContent = {
       questions: [
         {
           q: 'Woher stammen die Fahrpläne?',
-          a: 'Aus dem offiziellen Fahrplan des öffentlichen Verkehrs der Schweiz, veröffentlicht von der Open-Data-Plattform Mobilität Schweiz (opentransportdata.swiss). Lacus prüft ihn jeden Tag; eine neue Saison oder ein neuer Steg erscheint also, sobald der Anbieter sie veröffentlicht hat.',
+          a: 'Aus dem offiziellen Fahrplan des öffentlichen Verkehrs der Schweiz, veröffentlicht von der Open-Data-Plattform Mobilität Schweiz (opentransportdata.swiss). Er wird jeden Tag geprüft; eine neue Saison oder ein neuer Steg erscheint also, sobald der Anbieter sie veröffentlicht hat.',
         },
         {
           q: 'Fahren die Schiffe das ganze Jahr?',
-          a: 'Auf vielen Seen ja, im Winter aber mit deutlich weniger Fahrten; auf anderen ruhen die Kursschiffe zwischen Spätherbst und Frühling, und manche Stege werden nur im Sommer bedient. Lacus zeigt die Schiffe, die am gewählten Datum fahren, und der Reiseführer jedes Sees beschreibt seine Saisons.',
+          a: 'Auf vielen Seen ja, im Winter aber mit deutlich weniger Fahrten; auf anderen ruhen die Kursschiffe zwischen Spätherbst und Frühling, und manche Stege werden nur im Sommer bedient. Aufgeführt sind nur die Schiffe, die am gewählten Datum fahren, und der Reiseführer jedes Sees beschreibt seine Saisons.',
         },
         {
           q: 'Warum fehlt eine Fahrt aus dem gedruckten Fahrplan?',
-          a: 'Wenn ein Anbieter Fahrten streicht, zum Beispiel weil der Wasserstand des Sees zu tief ist, lässt Lacus sie an den Tagen weg, an denen sie nicht fahren. Ein Hinweis in der Suche und im Reiseführer des Sees sagt, was sich geändert hat, mit einem Link zur Mitteilung des Anbieters.',
+          a: 'Wenn ein Anbieter Fahrten streicht, zum Beispiel weil der Wasserstand des Sees zu tief ist, fehlen sie an den Tagen, an denen sie nicht fahren. Ein Hinweis in der Suche und im Reiseführer des Sees sagt, was sich geändert hat, mit einem Link zur Mitteilung des Anbieters.',
         },
         {
           q: 'Was bedeutet der farbige Punkt neben einer Fahrt?',
@@ -230,7 +230,7 @@ const HELP_DE: HelpContent = {
         },
         {
           q: 'Mit welchem Schiff fahre ich?',
-          a: 'Auf dem Vierwaldstättersee, dem Zürichsee und dem Genfersee veröffentlichen die Anbieter, welches Schiff an welchem Tag welche Fahrt übernimmt. Dort zeigt Lacus den Namen des Schiffs, ob es ein Motorschiff oder ein Raddampfer ist und was es an Bord bietet. Wo das nicht veröffentlicht wird, zeigt Lacus lieber kein Schiff, als eines zu raten.',
+          a: 'Auf dem Vierwaldstättersee, dem Zürichsee und dem Genfersee veröffentlichen die Anbieter, welches Schiff an welchem Tag welche Fahrt übernimmt. Dort nennt jede Fahrt den Namen des Schiffs, ob es ein Motorschiff oder ein Raddampfer ist und was es an Bord bietet. Wo das nicht veröffentlicht wird, ist kein Schiff genannt: Es wird nie eines geraten.',
         },
       ],
     },
@@ -239,7 +239,7 @@ const HELP_DE: HelpContent = {
       questions: [
         {
           q: 'Kann ich in Lacus Billette kaufen?',
-          a: 'Nein. Lacus verkauft weder Billette noch sonst etwas. Jede Fahrt hat die Schaltfläche «Billett kaufen», die den Shop des Anbieters öffnet: auf manchen Seen direkt bei dieser Fahrt, auf anderen auf der Billettseite des Anbieters.',
+          a: 'Nein. Hier werden weder Billette noch sonst etwas verkauft. Jede Fahrt hat die Schaltfläche «Billett kaufen», die den Shop des Anbieters öffnet: auf manchen Seen direkt bei dieser Fahrt, auf anderen auf der Billettseite des Anbieters.',
         },
         {
           q: 'Gelten GA, Halbtax und Swiss Travel Pass auf den Schiffen?',
@@ -252,15 +252,15 @@ const HELP_DE: HelpContent = {
       questions: [
         {
           q: 'Wo finde ich die Sonderfahrten?',
-          a: 'Fondue-, Brunch-, Vollmond- und Feuerwerksfahrten mit den Namen, Daten und Preisen der Anbieter finden Sie in der Lacus-App für iPhone und Android. Die Website zeigt die nächsten davon in der Suche und im Reiseführer des Sees, sofern der See welche hat.',
+          a: 'Fondue-, Brunch-, Vollmond- und Feuerwerksfahrten mit den Namen, Daten und Preisen der Anbieter finden Sie in der Lacus-App für iPhone und Android. Auf dieser Website stehen die nächsten davon in der Suche und im Reiseführer des Sees, sofern der See welche hat.',
         },
         {
           q: 'Komme ich aufs Wasser, wenn kein Kursschiff fährt?',
-          a: 'Auf einigen Seen können Sie ein Wassertaxi buchen, auch spätabends oder ausserhalb der Saison. Lacus zeigt sie im Reiseführer des Sees und in der Suche, mit dem Gebiet, das sie bedienen, und, sofern der Anbieter sie veröffentlicht, mit Zeiten, Preisen und Telefonnummer. Ein Wassertaxi hat keinen Fahrplan: Rufen Sie den Anbieter an oder buchen Sie bei ihm.',
+          a: 'Auf einigen Seen können Sie ein Wassertaxi buchen, auch spätabends oder ausserhalb der Saison. Sie stehen im Reiseführer des Sees und in der Suche, mit dem Gebiet, das sie bedienen, und, sofern der Anbieter sie veröffentlicht, mit Zeiten, Preisen und Telefonnummer. Ein Wassertaxi hat keinen Fahrplan: Rufen Sie den Anbieter an oder buchen Sie bei ihm.',
         },
         {
           q: 'Ist Lacus kostenlos? Brauche ich ein Konto?',
-          a: 'Lacus ist kostenlos, auf dieser Website und in den Apps für iPhone und Android, die bald erscheinen. Es gibt nichts zu kaufen, und ein Konto ist nicht nötig. In den Apps wählen Sie Ihre Stege zudem auf einer 3D-Karte des Sees.',
+          a: 'Diese Website und die Apps für iPhone und Android, die bald erscheinen, sind kostenlos. Es gibt nichts zu kaufen, und ein Konto ist nicht nötig. In den Apps wählen Sie Ihre Stege zudem auf einer 3D-Karte des Sees.',
         },
       ],
     },
@@ -281,7 +281,7 @@ const HELP_FR: HelpContent = frenchSpaces({
       questions: [
         {
           q: 'Comment trouver un trajet en bateau ?',
-          a: 'Ouvrez « Rechercher des trajets » et choisissez le lac, puis le débarcadère de départ et celui que vous voulez rejoindre. Lacus affiche les prochains trajets à partir de la date et de l’heure choisies, avec les heures de départ et d’arrivée. Ouvrez un trajet pour le voir en entier.',
+          a: 'Ouvrez « Rechercher des trajets » et choisissez le lac, puis le débarcadère de départ et celui que vous voulez rejoindre. Vous voyez les prochains trajets à partir de la date et de l’heure choisies, avec les heures de départ et d’arrivée. Ouvrez un trajet pour le voir en entier.',
         },
         {
           q: 'Quels lacs Lacus couvre-t-il ?',
@@ -289,11 +289,11 @@ const HELP_FR: HelpContent = frenchSpaces({
         },
         {
           q: 'Pourquoi certains débarcadères ne figurent-ils pas dans la liste ?',
-          a: 'Lacus ne propose que les débarcadères qu’un bateau dessert depuis votre débarcadère de départ, à la date et à l’heure choisies. Si un débarcadère manque, aucun bateau n’y va depuis le vôtre à ce moment-là : essayez un autre jour ou une autre heure. Beaucoup de débarcadères ne sont desservis qu’en été.',
+          a: 'La liste ne contient que les débarcadères qu’un bateau dessert depuis votre débarcadère de départ, à la date et à l’heure choisies. Si un débarcadère manque, aucun bateau n’y va depuis le vôtre à ce moment-là : essayez un autre jour ou une autre heure. Beaucoup de débarcadères ne sont desservis qu’en été.',
         },
         {
           q: 'Un trajet peut-il comporter un changement de bateau ?',
-          a: 'Oui. Quand aucun bateau n’y va directement, Lacus trouve des trajets avec jusqu’à deux changements et une attente de deux heures au plus entre deux bateaux, jusqu’à sept jours à l’avance. Lacus ne planifie que des trajets en bateau : les trains, les bus et les remontées mécaniques n’en font pas partie.',
+          a: 'Oui. Quand aucun bateau n’y va directement, les résultats comprennent des trajets avec jusqu’à deux changements et une attente de deux heures au plus entre deux bateaux, jusqu’à sept jours à l’avance. Les trajets se font uniquement en bateau : les trains, les bus et les remontées mécaniques n’en font pas partie.',
         },
         {
           q: 'Je suis à un débarcadère et je ne sais pas où vont les bateaux. Que faire ?',
@@ -314,15 +314,15 @@ const HELP_FR: HelpContent = frenchSpaces({
       questions: [
         {
           q: 'D’où viennent les horaires ?',
-          a: 'De l’horaire officiel des transports publics suisses, publié par la Plateforme open data Mobilité Suisse (opentransportdata.swiss). Lacus le vérifie chaque jour : une nouvelle saison ou un nouveau débarcadère apparaît dès que l’opérateur l’a publié.',
+          a: 'De l’horaire officiel des transports publics suisses, publié par la Plateforme open data Mobilité Suisse (opentransportdata.swiss). Il est vérifié chaque jour : une nouvelle saison ou un nouveau débarcadère apparaît dès que l’opérateur l’a publié.',
         },
         {
           q: 'Les bateaux circulent-ils toute l’année ?',
-          a: 'Sur beaucoup de lacs, oui, avec bien moins de bateaux en hiver ; sur d’autres, les bateaux réguliers s’arrêtent de la fin de l’automne au printemps, et certains débarcadères ne sont desservis qu’en été. Lacus affiche les bateaux qui circulent à la date choisie, et le guide de chaque lac décrit ses saisons.',
+          a: 'Sur beaucoup de lacs, oui, avec bien moins de bateaux en hiver ; sur d’autres, les bateaux réguliers s’arrêtent de la fin de l’automne au printemps, et certains débarcadères ne sont desservis qu’en été. Seuls les bateaux qui circulent à la date choisie figurent dans la liste, et le guide de chaque lac décrit ses saisons.',
         },
         {
           q: 'Pourquoi un trajet de l’horaire imprimé n’apparaît-il pas ?',
-          a: 'Quand un opérateur supprime des trajets, par exemple parce que le niveau du lac est trop bas, Lacus les retire les jours où ils ne circulent pas. Un avis, dans la recherche et dans le guide du lac, indique ce qui a changé, avec un lien vers l’annonce de l’opérateur.',
+          a: 'Quand un opérateur supprime des trajets, par exemple parce que le niveau du lac est trop bas, ils n’apparaissent pas les jours où ils ne circulent pas. Un avis, dans la recherche et dans le guide du lac, indique ce qui a changé, avec un lien vers l’annonce de l’opérateur.',
         },
         {
           q: 'Que signifie le point de couleur à côté d’un trajet ?',
@@ -330,7 +330,7 @@ const HELP_FR: HelpContent = frenchSpaces({
         },
         {
           q: 'Quel bateau assure mon trajet ?',
-          a: 'Sur le lac des Quatre-Cantons, le lac de Zurich et le lac Léman, où les opérateurs publient quel bateau assure chaque trajet chaque jour, Lacus affiche le nom du bateau, s’il s’agit d’un bateau à moteur ou d’un bateau à vapeur à roues, et ce qu’il offre à bord. Là où ce n’est pas publié, Lacus n’indique aucun bateau plutôt que d’en deviner un.',
+          a: 'Sur le lac des Quatre-Cantons, le lac de Zurich et le lac Léman, où les opérateurs publient quel bateau assure chaque trajet chaque jour, chaque trajet indique le nom du bateau, s’il s’agit d’un bateau à moteur ou d’un bateau à vapeur à roues, et ce qu’il offre à bord. Là où ce n’est pas publié, aucun bateau n’est indiqué : aucun n’est jamais deviné.',
         },
       ],
     },
@@ -339,7 +339,7 @@ const HELP_FR: HelpContent = frenchSpaces({
       questions: [
         {
           q: 'Puis-je acheter des billets dans Lacus ?',
-          a: 'Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Chaque trajet a un bouton « Acheter un billet » qui ouvre la boutique de l’opérateur : sur certains lacs directement sur ce trajet, sur d’autres sur sa page de billets.',
+          a: 'Non. Rien n’est vendu ici, ni billets ni quoi que ce soit d’autre. Chaque trajet a un bouton « Acheter un billet » qui ouvre la boutique de l’opérateur : sur certains lacs directement sur ce trajet, sur d’autres sur sa page de billets.',
         },
         {
           q: 'L’AG, le demi-tarif et le Swiss Travel Pass sont-ils valables sur les bateaux ?',
@@ -352,15 +352,15 @@ const HELP_FR: HelpContent = frenchSpaces({
       questions: [
         {
           q: 'Où sont les croisières spéciales ?',
-          a: 'Les croisières fondue, brunch, pleine lune et feux d’artifice, avec les noms, dates et prix des opérateurs, sont dans l’app Lacus pour iPhone et Android. Le site affiche les prochaines dans la recherche et dans le guide du lac, lorsque le lac en propose.',
+          a: 'Les croisières fondue, brunch, pleine lune et feux d’artifice, avec les noms, dates et prix des opérateurs, sont dans l’app Lacus pour iPhone et Android. Sur ce site, les prochaines figurent dans la recherche et dans le guide du lac, lorsque le lac en propose.',
         },
         {
           q: 'Puis-je prendre un bateau quand aucun bateau régulier ne circule ?',
-          a: 'Sur certains lacs, vous pouvez réserver un taxi-bateau, même tard le soir ou hors saison. Lacus les indique dans le guide du lac et dans la recherche, avec la zone desservie et, lorsque l’opérateur les publie, leurs horaires, leurs prix et leur numéro de téléphone. Un taxi-bateau n’a pas d’horaire : appelez ou réservez auprès de l’opérateur.',
+          a: 'Sur certains lacs, vous pouvez réserver un taxi-bateau, même tard le soir ou hors saison. Ils figurent dans le guide du lac et dans la recherche, avec la zone desservie et, lorsque l’opérateur les publie, leurs horaires, leurs prix et leur numéro de téléphone. Un taxi-bateau n’a pas d’horaire : appelez ou réservez auprès de l’opérateur.',
         },
         {
           q: 'Lacus est-il gratuit ? Faut-il un compte ?',
-          a: 'Lacus est gratuit, sur ce site et dans les apps pour iPhone et Android, bientôt disponibles. Il n’y a rien à acheter et aucun compte n’est nécessaire. Les apps permettent aussi de choisir vos débarcadères sur une carte 3D du lac.',
+          a: 'Ce site et les apps pour iPhone et Android, bientôt disponibles, sont gratuits. Il n’y a rien à acheter et aucun compte n’est nécessaire. Les apps permettent aussi de choisir vos débarcadères sur une carte 3D du lac.',
         },
       ],
     },
@@ -381,7 +381,7 @@ const HELP_IT: HelpContent = {
       questions: [
         {
           q: 'Come trovo una corsa in battello?',
-          a: 'Apri «Cerca corse» e scegli il lago, poi l’approdo da cui parti e quello che vuoi raggiungere. Lacus mostra le prossime corse a partire dalla data e dall’ora che hai scelto, con gli orari di partenza e di arrivo. Apri una corsa per vederla per intero.',
+          a: 'Apri «Cerca corse» e scegli il lago, poi l’approdo da cui parti e quello che vuoi raggiungere. Vedi le prossime corse a partire dalla data e dall’ora che hai scelto, con gli orari di partenza e di arrivo. Apri una corsa per vederla per intero.',
         },
         {
           q: 'Quali laghi copre Lacus?',
@@ -389,11 +389,11 @@ const HELP_IT: HelpContent = {
         },
         {
           q: 'Perché alcuni approdi non compaiono nell’elenco?',
-          a: 'Lacus propone solo gli approdi che un battello raggiunge dal tuo approdo di partenza, nella data e all’ora che hai scelto. Se un approdo manca, a quell’ora nessun battello ci va dal tuo: prova un altro giorno o un’altra ora. Molti approdi sono serviti solo d’estate.',
+          a: 'L’elenco contiene solo gli approdi che un battello raggiunge dal tuo approdo di partenza, nella data e all’ora che hai scelto. Se un approdo manca, a quell’ora nessun battello ci va dal tuo: prova un altro giorno o un’altra ora. Molti approdi sono serviti solo d’estate.',
         },
         {
           q: 'Una corsa può includere un cambio di battello?',
-          a: 'Sì. Quando nessun battello ci va direttamente, Lacus trova corse con al massimo due cambi e un’attesa di al massimo due ore tra un battello e l’altro, fino a sette giorni in anticipo. Lacus pianifica solo corse in battello: treni, autobus e impianti di risalita non fanno parte di una corsa.',
+          a: 'Sì. Quando nessun battello ci va direttamente, i risultati comprendono corse con al massimo due cambi e un’attesa di al massimo due ore tra un battello e l’altro, fino a sette giorni in anticipo. Le corse sono solo in battello: treni, autobus e impianti di risalita non fanno parte di una corsa.',
         },
         {
           q: 'Sono a un approdo e non so dove vanno i battelli. Cosa faccio?',
@@ -414,15 +414,15 @@ const HELP_IT: HelpContent = {
       questions: [
         {
           q: 'Da dove vengono gli orari?',
-          a: 'Dall’orario ufficiale dei trasporti pubblici svizzeri, pubblicato dalla Piattaforma open data Mobilità Svizzera (opentransportdata.swiss). Lacus lo controlla ogni giorno, quindi una nuova stagione o un nuovo approdo compare appena l’operatore lo pubblica.',
+          a: 'Dall’orario ufficiale dei trasporti pubblici svizzeri, pubblicato dalla Piattaforma open data Mobilità Svizzera (opentransportdata.swiss). Viene controllato ogni giorno, quindi una nuova stagione o un nuovo approdo compare appena l’operatore lo pubblica.',
         },
         {
           q: 'I battelli navigano tutto l’anno?',
-          a: 'Su molti laghi sì, con molti meno battelli d’inverno; su altri i battelli di linea si fermano tra il tardo autunno e la primavera, e alcuni approdi sono serviti solo d’estate. Lacus mostra i battelli che navigano nella data che scegli, e la guida di ogni lago ne descrive le stagioni.',
+          a: 'Su molti laghi sì, con molti meno battelli d’inverno; su altri i battelli di linea si fermano tra il tardo autunno e la primavera, e alcuni approdi sono serviti solo d’estate. Sono elencati solo i battelli che navigano nella data che scegli, e la guida di ogni lago ne descrive le stagioni.',
         },
         {
           q: 'Perché una corsa dell’orario stampato non compare?',
-          a: 'Quando un operatore sopprime delle corse, per esempio perché il livello del lago è troppo basso, Lacus le toglie nei giorni in cui non si effettuano. Un avviso nella ricerca e nella guida del lago spiega cosa è cambiato, con un link all’annuncio dell’operatore.',
+          a: 'Quando un operatore sopprime delle corse, per esempio perché il livello del lago è troppo basso, non compaiono nei giorni in cui non si effettuano. Un avviso nella ricerca e nella guida del lago spiega cosa è cambiato, con un link all’annuncio dell’operatore.',
         },
         {
           q: 'Cosa significa il punto colorato accanto a una corsa?',
@@ -430,7 +430,7 @@ const HELP_IT: HelpContent = {
         },
         {
           q: 'Quale battello effettua la mia corsa?',
-          a: 'Sul lago dei Quattro Cantoni, sul lago di Zurigo e sul lago Lemano, dove gli operatori pubblicano quale battello effettua ogni corsa ogni giorno, Lacus mostra il nome del battello, se è una motonave o un piroscafo a ruote e cosa offre a bordo. Dove non è pubblicato, Lacus non indica nessun battello invece di tirare a indovinare.',
+          a: 'Sul lago dei Quattro Cantoni, sul lago di Zurigo e sul lago Lemano, dove gli operatori pubblicano quale battello effettua ogni corsa ogni giorno, ogni corsa indica il nome del battello, se è una motonave o un piroscafo a ruote e cosa offre a bordo. Dove non è pubblicato, non è indicato nessun battello: non se ne tira mai a indovinare uno.',
         },
       ],
     },
@@ -439,7 +439,7 @@ const HELP_IT: HelpContent = {
       questions: [
         {
           q: 'Posso comprare i biglietti in Lacus?',
-          a: 'No. Lacus non vende biglietti né altro. Ogni corsa ha il pulsante «Acquista il biglietto», che apre il negozio online dell’operatore: su alcuni laghi direttamente su quella corsa, su altri sulla pagina dei biglietti dell’operatore.',
+          a: 'No. Qui non si vendono biglietti né altro. Ogni corsa ha il pulsante «Acquista il biglietto», che apre il negozio online dell’operatore: su alcuni laghi direttamente su quella corsa, su altri sulla pagina dei biglietti dell’operatore.',
         },
         {
           q: 'AG, metà-prezzo e Swiss Travel Pass valgono sui battelli?',
@@ -452,15 +452,15 @@ const HELP_IT: HelpContent = {
       questions: [
         {
           q: 'Dove sono le crociere speciali?',
-          a: 'Le crociere con fondue, brunch, luna piena e fuochi d’artificio, con i nomi, le date e i prezzi degli operatori, sono nell’app Lacus per iPhone e Android. Il sito mostra le prossime nella ricerca e nella guida del lago, se il lago ne ha.',
+          a: 'Le crociere con fondue, brunch, luna piena e fuochi d’artificio, con i nomi, le date e i prezzi degli operatori, sono nell’app Lacus per iPhone e Android. Su questo sito le prossime compaiono nella ricerca e nella guida del lago, se il lago ne ha.',
         },
         {
           q: 'Posso avere un battello quando non naviga nessun battello di linea?',
-          a: 'Su alcuni laghi puoi prenotare un taxi d’acqua, anche a tarda sera o fuori stagione. Lacus li elenca sulla guida del lago e nella ricerca, con la zona che servono e, dove l’operatore li pubblica, orari, prezzi e numero di telefono. Un taxi d’acqua non ha orario: chiama o prenota presso l’operatore.',
+          a: 'Su alcuni laghi puoi prenotare un taxi d’acqua, anche a tarda sera o fuori stagione. Sono elencati sulla guida del lago e nella ricerca, con la zona che servono e, dove l’operatore li pubblica, orari, prezzi e numero di telefono. Un taxi d’acqua non ha orario: chiama o prenota presso l’operatore.',
         },
         {
           q: 'Lacus è gratis? Serve un account?',
-          a: 'Lacus è gratis, su questo sito e nelle app per iPhone e Android, in arrivo a breve. Non c’è niente da comprare e non serve nessun account. Le app ti permettono anche di scegliere gli approdi su una mappa 3D del lago.',
+          a: 'Questo sito e le app per iPhone e Android, in arrivo a breve, sono gratis. Non c’è niente da comprare e non serve nessun account. Le app ti permettono anche di scegliere gli approdi su una mappa 3D del lago.',
         },
       ],
     },
@@ -490,18 +490,18 @@ const ABOUT_EN: AboutContent = {
     'What Lacus is, where its boat timetables, boat names, cruises and notices come from, and what it is not: no boat company and no ticket shop.',
   whatTitle: 'What Lacus is',
   what: [
-    `Lacus brings together the boat timetables of twelve Swiss lakes: ${lakeList('en')}. That is about 240 piers and every public boat on them, from the paddle steamers to the harbour shuttles and car ferries. Pick two piers and a date, and Lacus finds the trips between them, direct or with changes between boats.`,
+    `The boat timetables of twelve Swiss lakes, together in one place: ${lakeList('en')}. That is about 240 piers and every public boat on them, from the paddle steamers to the harbour shuttles and car ferries. Pick two piers and a date to see the trips between them, direct or with changes between boats.`,
     'This website has the trip search, the departures from each lake’s main pier and a {guides|guide to each lake}, in English, German, French, Italian, Arabic, Japanese, Chinese and Hindi. The Lacus apps for iPhone and Android, coming soon, are free and need no account; they add a 3D map of each lake to pick piers on and the special cruises of every lake.',
   ],
   dataTitle: 'Where the data comes from',
   data: [
     {
       label: 'Timetables',
-      text: 'the official timetable of Swiss public transport, published by the Open Data Platform Mobility Switzerland ({otd|opentransportdata.swiss}). Lacus checks it every day, so a new season or a new pier appears once the operator has published it. All times are Swiss time.',
+      text: 'the official timetable of Swiss public transport, published by the Open Data Platform Mobility Switzerland ({otd|opentransportdata.swiss}). It is checked every day, so a new season or a new pier appears once the operator has published it. All times are Swiss time.',
     },
     {
       label: 'Boat names',
-      text: 'on Lake Lucerne, Lake Zurich and Lake Geneva, the operators publish which boat runs each trip on each day (SGV, ZSG and CGN). Elsewhere Lacus names no boat rather than guess one.',
+      text: 'on Lake Lucerne, Lake Zurich and Lake Geneva, the operators publish which boat runs each trip on each day (SGV, ZSG and CGN). Elsewhere no boat is named: none is ever guessed.',
     },
     {
       label: 'Special cruises',
@@ -521,7 +521,7 @@ const ABOUT_EN: AboutContent = {
     },
   ],
   notTitle: 'What Lacus is not',
-  not: 'Lacus is not a boat company and sells nothing. Tickets are bought from the operator that runs the boats on each lake; every trip links to the operator’s own shop. When the weather or the water level changes the timetable at short notice, the operator’s own page is the one to trust. More in {help|Help}.',
+  not: 'This is not a boat company’s website, and nothing is sold here. Tickets are bought from the operator that runs the boats on each lake; every trip links to the operator’s own shop. When the weather or the water level changes the timetable at short notice, the operator’s own page is the one to trust. More in {help|Help}.',
   creditsTitle: 'Photo credits',
   creditsIntro: 'The photos are from Wikimedia Commons contributors, under the licences named; resized and cropped.',
   cruisesLabel: 'Cruises',
@@ -537,18 +537,18 @@ const ABOUT_DE: AboutContent = {
     'Was Lacus ist, woher seine Schiffsfahrpläne, Schiffsnamen, Sonderfahrten und Hinweise stammen und was es nicht ist: keine Schifffahrtsgesellschaft und kein Billettshop.',
   whatTitle: 'Was Lacus ist',
   what: [
-    `Lacus vereint die Schiffsfahrpläne von zwölf Schweizer Seen: ${lakeList('de')}. Das sind rund 240 Anlegestellen und alle öffentlichen Schiffe, die dort verkehren, von den Raddampfern bis zu den Hafenshuttles und Autofähren. Wählen Sie zwei Stege und ein Datum, und Lacus findet die Fahrten dazwischen, direkt oder mit Umsteigen.`,
+    `Die Schiffsfahrpläne von zwölf Schweizer Seen an einem Ort: ${lakeList('de')}. Das sind rund 240 Anlegestellen und alle öffentlichen Schiffe, die dort verkehren, von den Raddampfern bis zu den Hafenshuttles und Autofähren. Wählen Sie zwei Stege und ein Datum, und Sie sehen die Fahrten dazwischen, direkt oder mit Umsteigen.`,
     'Diese Website bietet die Fahrtensuche, die Abfahrten ab dem Hauptsteg jedes Sees und einen {guides|Reiseführer zu jedem See}, auf Englisch, Deutsch, Französisch, Italienisch, Arabisch, Japanisch, Chinesisch und Hindi. Die Lacus-Apps für iPhone und Android erscheinen bald, sind kostenlos und brauchen kein Konto; sie bieten zusätzlich eine 3D-Karte jedes Sees, auf der Sie Stege wählen, und die Sonderfahrten aller Seen.',
   ],
   dataTitle: 'Woher die Daten stammen',
   data: [
     {
       label: 'Fahrpläne',
-      text: 'der offizielle Fahrplan des öffentlichen Verkehrs der Schweiz, veröffentlicht von der Open-Data-Plattform Mobilität Schweiz ({otd|opentransportdata.swiss}). Lacus prüft ihn jeden Tag; eine neue Saison oder ein neuer Steg erscheint, sobald der Anbieter sie veröffentlicht hat. Alle Zeiten sind Schweizer Zeit.',
+      text: 'der offizielle Fahrplan des öffentlichen Verkehrs der Schweiz, veröffentlicht von der Open-Data-Plattform Mobilität Schweiz ({otd|opentransportdata.swiss}). Er wird jeden Tag geprüft; eine neue Saison oder ein neuer Steg erscheint, sobald der Anbieter sie veröffentlicht hat. Alle Zeiten sind Schweizer Zeit.',
     },
     {
       label: 'Schiffsnamen',
-      text: 'Auf dem Vierwaldstättersee, dem Zürichsee und dem Genfersee veröffentlichen die Anbieter (SGV, ZSG und CGN), welches Schiff an welchem Tag welche Fahrt übernimmt. Anderswo nennt Lacus lieber kein Schiff, als eines zu raten.',
+      text: 'Auf dem Vierwaldstättersee, dem Zürichsee und dem Genfersee veröffentlichen die Anbieter (SGV, ZSG und CGN), welches Schiff an welchem Tag welche Fahrt übernimmt. Anderswo ist kein Schiff genannt: Es wird nie eines geraten.',
     },
     {
       label: 'Sonderfahrten',
@@ -568,7 +568,7 @@ const ABOUT_DE: AboutContent = {
     },
   ],
   notTitle: 'Was Lacus nicht ist',
-  not: 'Lacus ist keine Schifffahrtsgesellschaft und verkauft nichts. Billette kaufen Sie beim Anbieter, der die Schiffe auf dem jeweiligen See betreibt; jede Fahrt verlinkt auf seinen eigenen Shop. Wenn Wetter oder Wasserstand den Fahrplan kurzfristig ändern, gilt die Seite des Anbieters. Mehr dazu in der {help|Hilfe}.',
+  not: 'Dies ist nicht die Website einer Schifffahrtsgesellschaft, und hier wird nichts verkauft. Billette kaufen Sie beim Anbieter, der die Schiffe auf dem jeweiligen See betreibt; jede Fahrt verlinkt auf seinen eigenen Shop. Wenn Wetter oder Wasserstand den Fahrplan kurzfristig ändern, gilt die Seite des Anbieters. Mehr dazu in der {help|Hilfe}.',
   creditsTitle: 'Bildnachweis',
   creditsIntro: 'Die Fotos stammen von Mitwirkenden von Wikimedia Commons, unter den genannten Lizenzen; verkleinert und zugeschnitten.',
   cruisesLabel: 'Sonderfahrten',
@@ -584,18 +584,18 @@ const ABOUT_FR: AboutContent = frenchSpaces({
     'Ce qu’est Lacus, d’où viennent ses horaires, ses noms de bateaux, ses croisières et ses avis, et ce qu’il n’est pas : ni une compagnie de navigation, ni une billetterie.',
   whatTitle: 'Ce qu’est Lacus',
   what: [
-    `Lacus réunit les horaires des bateaux de douze lacs suisses : ${lakeList('fr')}. Cela représente environ 240 débarcadères et tous les bateaux publics qui les desservent, des bateaux à vapeur à roues aux navettes portuaires et aux bacs pour voitures. Choisissez deux débarcadères et une date, et Lacus trouve les trajets entre les deux, directs ou avec changement.`,
+    `Les horaires des bateaux de douze lacs suisses, réunis en un seul endroit : ${lakeList('fr')}. Cela représente environ 240 débarcadères et tous les bateaux publics qui les desservent, des bateaux à vapeur à roues aux navettes portuaires et aux bacs pour voitures. Choisissez deux débarcadères et une date pour voir les trajets entre les deux, directs ou avec changement.`,
     'Ce site propose la recherche de trajets, les départs du débarcadère principal de chaque lac et un {guides|guide de chaque lac}, en anglais, allemand, français, italien, arabe, japonais, chinois et hindi. Les apps Lacus pour iPhone et Android, bientôt disponibles, sont gratuites et sans compte ; elles ajoutent une carte 3D de chaque lac pour choisir les débarcadères, et les croisières spéciales de tous les lacs.',
   ],
   dataTitle: 'D’où viennent les données',
   data: [
     {
       label: 'Horaires',
-      text: 'l’horaire officiel des transports publics suisses, publié par la Plateforme open data Mobilité Suisse ({otd|opentransportdata.swiss}). Lacus le vérifie chaque jour : une nouvelle saison ou un nouveau débarcadère apparaît dès que l’opérateur l’a publié. Toutes les heures sont indiquées en heure suisse.',
+      text: 'l’horaire officiel des transports publics suisses, publié par la Plateforme open data Mobilité Suisse ({otd|opentransportdata.swiss}). Il est vérifié chaque jour : une nouvelle saison ou un nouveau débarcadère apparaît dès que l’opérateur l’a publié. Toutes les heures sont indiquées en heure suisse.',
     },
     {
       label: 'Noms des bateaux',
-      text: 'sur le lac des Quatre-Cantons, le lac de Zurich et le lac Léman, les opérateurs (SGV, ZSG et CGN) publient quel bateau assure chaque trajet chaque jour. Ailleurs, Lacus n’indique aucun bateau plutôt que d’en deviner un.',
+      text: 'sur le lac des Quatre-Cantons, le lac de Zurich et le lac Léman, les opérateurs (SGV, ZSG et CGN) publient quel bateau assure chaque trajet chaque jour. Ailleurs, aucun bateau n’est indiqué : aucun n’est jamais deviné.',
     },
     {
       label: 'Croisières spéciales',
@@ -615,7 +615,7 @@ const ABOUT_FR: AboutContent = frenchSpaces({
     },
   ],
   notTitle: 'Ce que Lacus n’est pas',
-  not: 'Lacus n’est pas une compagnie de navigation et ne vend rien. Les billets s’achètent auprès de l’opérateur qui exploite les bateaux de chaque lac ; chaque trajet renvoie à la boutique de l’opérateur. Quand la météo ou le niveau de l’eau modifie l’horaire à bref délai, c’est la page de l’opérateur qui fait foi. Plus de détails dans l’{help|aide}.',
+  not: 'Ce site n’est pas celui d’une compagnie de navigation, et rien n’y est vendu. Les billets s’achètent auprès de l’opérateur qui exploite les bateaux de chaque lac ; chaque trajet renvoie à la boutique de l’opérateur. Quand la météo ou le niveau de l’eau modifie l’horaire à bref délai, c’est la page de l’opérateur qui fait foi. Plus de détails dans l’{help|aide}.',
   creditsTitle: 'Crédits photo',
   creditsIntro: 'Les photos proviennent de contributeurs de Wikimedia Commons, sous les licences indiquées ; elles ont été redimensionnées et recadrées.',
   cruisesLabel: 'Croisières',
@@ -631,18 +631,18 @@ const ABOUT_IT: AboutContent = {
     'Cos’è Lacus, da dove vengono i suoi orari, i nomi dei battelli, le crociere e gli avvisi, e cosa non è: né una compagnia di navigazione né un negozio di biglietti.',
   whatTitle: 'Cos’è Lacus',
   what: [
-    `Lacus riunisce gli orari dei battelli di dodici laghi svizzeri: ${lakeList('it')}. Sono circa 240 approdi e tutti i battelli pubblici che li servono, dai piroscafi a ruote alle navette portuali e ai traghetti per auto. Scegli due approdi e una data, e Lacus trova le corse tra i due, dirette o con cambi.`,
+    `Gli orari dei battelli di dodici laghi svizzeri, riuniti in un solo posto: ${lakeList('it')}. Sono circa 240 approdi e tutti i battelli pubblici che li servono, dai piroscafi a ruote alle navette portuali e ai traghetti per auto. Scegli due approdi e una data per vedere le corse tra i due, dirette o con cambi.`,
     'Questo sito offre la ricerca delle corse, le partenze dall’approdo principale di ogni lago e una {guides|guida per ogni lago}, in inglese, tedesco, francese, italiano, arabo, giapponese, cinese e hindi. Le app Lacus per iPhone e Android, in arrivo a breve, sono gratis e senza account; aggiungono una mappa 3D di ogni lago su cui scegliere gli approdi, e le crociere speciali di tutti i laghi.',
   ],
   dataTitle: 'Da dove vengono i dati',
   data: [
     {
       label: 'Orari',
-      text: 'l’orario ufficiale dei trasporti pubblici svizzeri, pubblicato dalla Piattaforma open data Mobilità Svizzera ({otd|opentransportdata.swiss}). Lacus lo controlla ogni giorno, quindi una nuova stagione o un nuovo approdo compare appena l’operatore lo pubblica. Tutti gli orari sono nell’ora svizzera.',
+      text: 'l’orario ufficiale dei trasporti pubblici svizzeri, pubblicato dalla Piattaforma open data Mobilità Svizzera ({otd|opentransportdata.swiss}). Viene controllato ogni giorno, quindi una nuova stagione o un nuovo approdo compare appena l’operatore lo pubblica. Tutti gli orari sono nell’ora svizzera.',
     },
     {
       label: 'Nomi dei battelli',
-      text: 'sul lago dei Quattro Cantoni, sul lago di Zurigo e sul lago Lemano gli operatori (SGV, ZSG e CGN) pubblicano quale battello effettua ogni corsa ogni giorno. Altrove Lacus non indica nessun battello invece di tirare a indovinare.',
+      text: 'sul lago dei Quattro Cantoni, sul lago di Zurigo e sul lago Lemano gli operatori (SGV, ZSG e CGN) pubblicano quale battello effettua ogni corsa ogni giorno. Altrove non è indicato nessun battello: non se ne tira mai a indovinare uno.',
     },
     {
       label: 'Crociere speciali',
@@ -662,7 +662,7 @@ const ABOUT_IT: AboutContent = {
     },
   ],
   notTitle: 'Cosa Lacus non è',
-  not: 'Lacus non è una compagnia di navigazione e non vende nulla. I biglietti si comprano presso l’operatore che gestisce i battelli di ogni lago; ogni corsa rimanda al suo negozio online. Quando il tempo o il livello dell’acqua cambiano l’orario all’ultimo momento, fa fede la pagina dell’operatore. Maggiori informazioni nella pagina {help|Aiuto}.',
+  not: 'Questo non è il sito di una compagnia di navigazione, e qui non si vende nulla. I biglietti si comprano presso l’operatore che gestisce i battelli di ogni lago; ogni corsa rimanda al suo negozio online. Quando il tempo o il livello dell’acqua cambiano l’orario all’ultimo momento, fa fede la pagina dell’operatore. Maggiori informazioni nella pagina {help|Aiuto}.',
   creditsTitle: 'Crediti fotografici',
   creditsIntro: 'Le foto sono di contributori di Wikimedia Commons, con le licenze indicate; ridimensionate e ritagliate.',
   cruisesLabel: 'Crociere',

@@ -3,11 +3,11 @@ description: Bateaux sur le lac de Morat : le tour du lac depuis Morat, les bat
 ---
 # Lac de Morat : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Morat et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et quels billets et abonnements sont valables. Le lac de Morat, Murtensee en allemand, est le plus petit des trois lacs du pied du Jura, et le canal de la Broye le relie au lac de Neuchâtel. Ses bateaux font le tour du lac au départ de la ville fortifiée de Morat et rejoignent Neuchâtel par le canal. Lacus réunit tous les débarcadères et tous les bateaux de ce réseau dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Morat et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et quels billets et abonnements sont valables. Le lac de Morat, Murtensee en allemand, est le plus petit des trois lacs du pied du Jura, et le canal de la Broye le relie au lac de Neuchâtel. Ses bateaux font le tour du lac au départ de la ville fortifiée de Morat et rejoignent Neuchâtel par le canal. Tous les débarcadères et tous les bateaux de ce réseau sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
-Les bateaux réguliers du lac de Morat sont exploités par la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), qui exploite le lac de Morat et le lac de Neuchâtel comme un seul réseau. Ses bateaux passent d’un lac à l’autre par le canal de la Broye. C’est pourquoi Lacus affiche les mêmes débarcadères et les mêmes trajets pour le lac de Morat et pour le lac de Neuchâtel.
+Les bateaux réguliers du lac de Morat sont exploités par la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), qui exploite le lac de Morat et le lac de Neuchâtel comme un seul réseau. Ses bateaux passent d’un lac à l’autre par le canal de la Broye. C’est pourquoi les débarcadères et les trajets sont les mêmes pour le lac de Morat et pour le lac de Neuchâtel.
 
 Les bateaux ne circulent que du printemps à l’automne. Pour 2026, les périodes sont les suivantes :
 
@@ -41,7 +41,7 @@ Le tableau montre les bateaux directs de la LNM un jour de semaine ordinaire en 
 | Murten/Morat | Sugiez | env. 20 min | env. 20 min | 3 | aucun |
 | Murten/Morat | La Sauge | env. 45 min | env. 45 min | 3 | aucun |
 
-Le tour du lac se fait dans un seul sens : Praz est à 15 minutes de Murten/Morat, mais Faoug, au bout de la boucle, à 55 minutes. En été, les bateaux du tour du lac quittent Murten/Morat à 10:50, 12:15, 14:15, 15:40 et, en juillet et en août, à 17:10. Les jours de basse saison, il y en a deux, à 12:15 et à 14:15, et deux bateaux dans chaque sens entre Murten/Morat et Neuchâtel. Le bateau quotidien de la BSG pour Biel/Bienne n’est pas compté ici ; dans Lacus, il se trouve dans la recherche du lac de Bienne.
+Le tour du lac se fait dans un seul sens : Praz est à 15 minutes de Murten/Morat, mais Faoug, au bout de la boucle, à 55 minutes. En été, les bateaux du tour du lac quittent Murten/Morat à 10:50, 12:15, 14:15, 15:40 et, en juillet et en août, à 17:10. Les jours de basse saison, il y en a deux, à 12:15 et à 14:15, et deux bateaux dans chaque sens entre Murten/Morat et Neuchâtel. Le bateau quotidien de la BSG pour Biel/Bienne n’est pas compté ici ; il se trouve dans la recherche du lac de Bienne.
 
 [[search]]
 
@@ -85,7 +85,7 @@ L’Abonnement 3 Lacs+, un abonnement de saison, est valable sur tous les bateau
 
 ## Croisières spéciales
 
-La LNM propose aussi des croisières spéciales, comme des croisières brunch et fondue. Celles annoncées pour la fin de 2026 partent toutes de Neuchâtel, et non de Morat : parmi les exemples récents figurent la croisière Halloween, la croisière Brunch et la croisière Fondue. Lacus présente ces croisières spéciales, avec leurs dates et leurs prix, dans l’application.
+La LNM propose aussi des croisières spéciales, comme des croisières brunch et fondue. Celles annoncées pour la fin de 2026 partent toutes de Neuchâtel, et non de Morat : parmi les exemples récents figurent la croisière Halloween, la croisière Brunch et la croisière Fondue. Ces croisières spéciales figurent, avec leurs dates et leurs prix, dans l’application.
 
 ## Le lac en chiffres
 
@@ -102,14 +102,14 @@ La LNM propose aussi des croisières spéciales, comme des croisières brunch et
 
 ## Le lac de Morat dans Lacus
 
-Recherchez des trajets entre deux débarcadères quelconques du réseau de la LNM, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Cela comprend les débarcadères du lac de Neuchâtel et ceux du lac de Bienne desservis par la LNM. Chaque résultat ouvre le site de la LNM si vous voulez acheter un billet. Lacus affiche le nom du bateau d’un trajet lorsque l’exploitant le publie ; pour le lac de Morat, ce n’est pas encore le cas.
+Recherchez des trajets entre deux débarcadères quelconques du réseau de la LNM, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Cela comprend les débarcadères du lac de Neuchâtel et ceux du lac de Bienne desservis par la LNM. Chaque résultat ouvre le site de la LNM si vous voulez acheter un billet. Un trajet indique le nom de son bateau lorsque l’exploitant le publie ; pour le lac de Morat, il n’y a pas encore de noms de bateaux.
 
 Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir vos débarcadères sur une carte 3D du lac et voir les croisières spéciales de la LNM avec leurs dates et leurs prix.
 
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la LNM, la compagnie de navigation, en ligne sur son site ; Lacus relie chaque trajet à ce site.
+Non. Aucun billet n’est vendu ici. Vous achetez votre billet auprès de la LNM, la compagnie de navigation, en ligne sur son site ; chaque trajet renvoie à ce site.
 
 **Les bateaux du lac de Morat circulent-ils en hiver ?**
 Non. En 2026, les bateaux réguliers circulent du 10 avril au 18 octobre : tous les jours du 19 juin au 27 septembre, et en dehors de cette période du vendredi au dimanche et les jours fériés.
@@ -131,4 +131,4 @@ Oui, s’il y a de la place ; la LNM n’a aucune obligation de transporter les
 
 ---
 
-Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez dans Lacus les heures exactes pour votre date avant de partir.
+Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles utilisées pour chaque recherche ici. Les horaires changent chaque année : vérifiez ici les heures exactes pour votre date avant de partir.

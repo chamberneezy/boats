@@ -3,7 +3,7 @@ description: Battelli sul lago di Zugo: giri da Zugo ad Arth, durate delle corse
 ---
 # Lago di Zugo: battelli e orari
 
-Questa guida presenta i battelli sul lago di Zugo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zugo, in tedesco Zugersee, si trova nella Svizzera centrale tra la città di Zugo e le falde del Rigi, e i suoi battelli fanno il giro del lago collegando Zugo con Cham, Walchwil, Immensee e Arth. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli dell'orario ufficiale.
+Questa guida presenta i battelli sul lago di Zugo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zugo, in tedesco Zugersee, si trova nella Svizzera centrale tra la città di Zugo e le falde del Rigi, e i suoi battelli fanno il giro del lago collegando Zugo con Cham, Walchwil, Immensee e Arth. Tutti gli approdi e tutti i battelli dell'orario ufficiale sono riuniti in un'unica ricerca.
 
 ## Come funzionano i battelli
 
@@ -59,7 +59,7 @@ La pagina della flotta della SGZ descrive due motonavi:
 
 La MS Zug è la nave ammiraglia. È lunga 45,6 m, è stata costruita dalla ÖSWAG a Linz, in Austria, e nel 2004 ha vinto l'iF Design Award. La MS Rigi è stata rinnovata nel 2011 e i suoi interni sono stati modernizzati nel 2024. La piccola MS Schwan, battezzata nel 2001, porta gruppi fino a 40 persone in corse a noleggio.
 
-Le corse della SGZ sono accessibili in sedia a rotelle, con una toilette accessibile a bordo, e la MS Zug ha un ascensore fino al ponte superiore. Tra gli approdi, Pro Infirmis valuta Risch e Buonas come poco adatti o non adatti per salire a bordo. Lacus mostra il nome del battello di una corsa solo dove la società di navigazione lo pubblica, e per il lago di Zugo non ne mostra.
+Le corse della SGZ sono accessibili in sedia a rotelle, con una toilette accessibile a bordo, e la MS Zug ha un ascensore fino al ponte superiore. Tra gli approdi, Pro Infirmis valuta Risch e Buonas come poco adatti o non adatti per salire a bordo. Il nome del battello di una corsa compare solo dove la società di navigazione lo pubblica, e per il lago di Zugo non compare.
 
 ## Biglietti e abbonamenti
 
@@ -79,7 +79,7 @@ Sulle crociere speciali non ci sono tariffe ridotte.
 
 ## Crociere speciali
 
-Oltre all'orario, la SGZ propone crociere speciali tutto l'anno, anche in inverno, quando non ci sono battelli di linea. Esempi recenti dalla sua pagina degli eventi sono il Lightboat, una serata Escape game, una serata di fondue chinoise, i buffet del brunch domenicale, un brunch con San Nicolao e la New Year's Eve Cruise con cena di gala. Partono da Zug Bahnhofsteg e per lo più terminano all'approdo Zug Schützenmatt, a circa 350 m lungo la riva. Lacus elenca queste crociere speciali, con date, orari e prezzi, nell'app.
+Oltre all'orario, la SGZ propone crociere speciali tutto l'anno, anche in inverno, quando non ci sono battelli di linea. Esempi recenti dalla sua pagina degli eventi sono il Lightboat, una serata Escape game, una serata di fondue chinoise, i buffet del brunch domenicale, un brunch con San Nicolao e la New Year's Eve Cruise con cena di gala. Partono da Zug Bahnhofsteg e per lo più terminano all'approdo Zug Schützenmatt, a circa 350 m lungo la riva. Queste crociere speciali, con date, orari e prezzi, sono nell'app.
 
 ![Una treccia (Zopf), il pane intrecciato del brunch svizzero](photo:theme-brunch)
 
@@ -105,7 +105,7 @@ Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla SGZ, la società di navigazione, online o a bordo; Lacus collega ogni corsa al negozio online dei biglietti della SGZ.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla SGZ, la società di navigazione, online o a bordo; ogni corsa rimanda al negozio online dei biglietti della SGZ.
 
 **I battelli sul lago di Zugo circolano anche in inverno?**
 In inverno non circolano battelli di linea. La stagione 2026 va dal 12 aprile al 1º novembre. In inverno la SGZ propone solo crociere speciali, come il Lightboat e la crociera di San Silvestro.
@@ -130,4 +130,4 @@ Sì, se c'è posto. Un biglietto per la bicicletta costa CHF 5 e vale tutto il g
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

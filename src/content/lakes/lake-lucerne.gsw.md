@@ -3,7 +3,7 @@ description: Mit em Schiff ufem Vierwaldstättersee: wo d Schiff hifahred, wie l
 ---
 # Vierwaldstättersee: Schiff fahre und Fahrplan
 
-Do findsch alles zum Schiff fahre ufem Vierwaldstättersee und zum Fahrplan: wo d Schiff hifahred, wie lang e Fahrt goht, wie hüüfig s im Summer und im Winter fahred und weli Billett und Abos gälted. De Vierwaldstättersee isch e See mit mehrere lange Ärm i de Innerschwiiz. Siini Kursschiff verbinded Lozärn mit de Dörfer am Ufer, mit Bergbahne und mit em Rütli. Lacus bringt jede Steg und jedes Schiff vom See i eini Suechi, us em offizielle Fahrplan.
+Do findsch alles zum Schiff fahre ufem Vierwaldstättersee und zum Fahrplan: wo d Schiff hifahred, wie lang e Fahrt goht, wie hüüfig s im Summer und im Winter fahred und weli Billett und Abos gälted. De Vierwaldstättersee isch e See mit mehrere lange Ärm i de Innerschwiiz. Siini Kursschiff verbinded Lozärn mit de Dörfer am Ufer, mit Bergbahne und mit em Rütli. Alli Steg und alli Schiff vom See sind i einere einzige Suechi, us em offizielle Fahrplan.
 
 ## So fahred d Schiff
 
@@ -76,7 +76,7 @@ D Stadt Luzern isch s Flaggschiff vo de SGV. Di meischte Dampfer fahred nur i de
 
 D Dampfer fahred au ganz normali Kurs, ned nur Sonderfahrte. Im Septämber und Oktober 2026 hed d SGV jede Tag mindeschtens ei Raddampfer uf normale Kurs iigsetzt. Im veröffentlichte Schiffsiisatz vo de SGV vom 19. Oktober bis am 21. Dezämber 2026, im Winterfahrplan, fahred Motorschiff alli normale Kurs, und d Unterwalden fahrt a es paar Fritig und Samschtig Sonderfahrte.
 
-Zu de 14 Motorschiff ghöred d Diamant, d Bürgenstock, d Saphir, d Europa, d Gotthard und di chli elektrisch Rütli. Jedes Schiff vo de SGV usser de Rütli isch ganz rollstuehlgängig und hed es rollstuehlgängigs WC. Uf de Diamant goht en Lift i di erscht Klass ufem Oberdeck. Lacus zeigt bi jeder Fahrt de Name vom Schiff, sobald d SGV ne veröffentlicht.
+Zu de 14 Motorschiff ghöred d Diamant, d Bürgenstock, d Saphir, d Europa, d Gotthard und di chli elektrisch Rütli. Jedes Schiff vo de SGV usser de Rütli isch ganz rollstuehlgängig und hed es rollstuehlgängigs WC. Uf de Diamant goht en Lift i di erscht Klass ufem Oberdeck. Bi jeder Fahrt stoht de Name vom Schiff, sobald d SGV ne veröffentlicht.
 
 ## Billett und Abos
 
@@ -101,7 +101,7 @@ Mit emne Streckebillett chasch underwägs usstiige und wieder iistiige. Mit emne
 
 ## Sonderfahrte
 
-Näbem Fahrplan biitet d SGV Sonderfahrte aa, öppe mit Brunch, Fondue oder a Silväschter. Biispiel us de letschte Ziit sind de Fondue- und Raclette-Dampfer, de Brunch-Dampfer und d Silvester-Galafahrt. Lacus zeigt die Sonderfahrte mit Datum, Schiff und Ziite i de App.
+Näbem Fahrplan biitet d SGV Sonderfahrte aa, öppe mit Brunch, Fondue oder a Silväschter. Biispiel us de letschte Ziit sind de Fondue- und Raclette-Dampfer, de Brunch-Dampfer und d Silvester-Galafahrt. Die Sonderfahrte gfindsch mit Datum, Schiff und Ziite i de App.
 
 ![Es Chäsfondue, wie s uf de Fondue-Schiff serviert wird](photo:theme-fondue)
 
@@ -127,7 +127,7 @@ I de Lacus-App, wo gratis isch und kei Konto bruucht, chasch dini Stege au uf er
 ## Hüüfigi Froge
 
 **Chan i bi Lacus es Billett chaufe?**
-Nei. Lacus verchauft kei Billett und au süscht nüüt. Dis Billett chaufsch bi de SGV, de Schifffahrtsgsellschaft, i ihrem Onlineshop; Lacus verlinkt jedi Fahrt mit dem Shop, wo d Fahrt scho iitreit isch.
+Nei. Do wärded kei Billett verchauft und au süscht nüüt. Dis Billett chaufsch bi de SGV, de Schifffahrtsgsellschaft, i ihrem Onlineshop; jedi Fahrt isch mit dem Shop verlinkt, wo d Fahrt scho iitreit isch.
 
 **Muess i e Schifffahrt ufem Vierwaldstättersee im Voruus bueche?**
 Nei. För di offene Deck bruuchsch kei Reservation, und Plätz chasch dört au ned reserviere. Dis Billett chasch ohni Zueschlag a Bord chaufe. Tisch i de Bordrestaurant chasch reserviere.
@@ -155,4 +155,4 @@ Jo, wenn s Platz hed. Es Velobillett choschtet CHF 10 eifach oder CHF 12 retour.
 
 ---
 
-Aktualisiert am 19. Oktober 2026. D Zahl vo de Schiff und d Ziite obe sind us de offizielle Fahrplandate vo de Schwiiz grächnet (opentransportdata.swiss), de gliiche Date, wo Lacus för jedi Suechi bruucht. Fahrplän wächsled jedes Johr; lueg drum d gnaue Ziite för dis Datum i Lacus nache, bevor du gohsch.
+Aktualisiert am 19. Oktober 2026. D Zahl vo de Schiff und d Ziite obe sind us de offizielle Fahrplandate vo de Schwiiz grächnet (opentransportdata.swiss), de gliiche Date, wo do hinder jeder Suechi stönd. Fahrplän wächsled jedes Johr; lueg drum d gnaue Ziite för dis Datum i de Suechi nache, bevor du gohsch.

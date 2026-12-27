@@ -1,10 +1,10 @@
 # Lake Murten boat trips and timetable
 
-This guide covers Lake Murten boat trips and the timetable: where the boats go, how long they take, how often they run in summer, and which tickets and passes are valid. Lake Murten, the Lac de Morat, is the smallest of the three lakes at the foot of the Jura, and the Broye canal links it to Lake Neuchâtel. Its boats go round the lake from the walled town of Murten and through the canal to Neuchâtel. Lacus puts every pier and every boat of this network into one search, from the official timetable.
+This guide covers Lake Murten boat trips and the timetable: where the boats go, how long they take, how often they run in summer, and which tickets and passes are valid. Lake Murten, the Lac de Morat, is the smallest of the three lakes at the foot of the Jura, and the Broye canal links it to Lake Neuchâtel. Its boats go round the lake from the walled town of Murten and through the canal to Neuchâtel. Every pier and every boat of this network is in one search, from the official timetable.
 
 ## How the boats work
 
-The regular boats on Lake Murten are run by the Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), which runs Lake Murten and Lake Neuchâtel as one network. Its boats pass between the two lakes through the Broye canal. Because of this, Lacus shows the same piers and trips for Lake Murten and Lake Neuchâtel.
+The regular boats on Lake Murten are run by the Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), which runs Lake Murten and Lake Neuchâtel as one network. Its boats pass between the two lakes through the Broye canal. Because of this, the piers and trips for Lake Murten and Lake Neuchâtel are the same.
 
 The boats run from spring to autumn only. For 2026 the periods are:
 
@@ -38,7 +38,7 @@ The table shows direct LNM boats on an ordinary summer weekday, Wednesday 15 Jul
 | Murten/Morat | Sugiez | about 20 min | about 20 min | 3 | none |
 | Murten/Morat | La Sauge | about 45 min | about 45 min | 3 | none |
 
-The round trip runs in one direction only, so Praz is 15 minutes from Murten/Morat but Faoug, at the end of the loop, 55 minutes. In summer, the boats round the lake leave Murten/Morat at 10:50, 12:15, 14:15, 15:40 and, in July and August, 17:10. On low-season days there are two of them, at 12:15 and 14:15, and two boats each way between Murten/Morat and Neuchâtel. BSG's daily boat to Biel/Bienne is not counted here; in Lacus it is in the Lake Biel search.
+The round trip runs in one direction only, so Praz is 15 minutes from Murten/Morat but Faoug, at the end of the loop, 55 minutes. In summer, the boats round the lake leave Murten/Morat at 10:50, 12:15, 14:15, 15:40 and, in July and August, 17:10. On low-season days there are two of them, at 12:15 and 14:15, and two boats each way between Murten/Morat and Neuchâtel. BSG's daily boat to Biel/Bienne is not counted here; it is in the Lake Biel search.
 
 [[search]]
 
@@ -82,7 +82,7 @@ The 3 Lakes+ season pass (Abonnement 3lacs+) is valid on all timetable boats of 
 
 ## Special cruises
 
-LNM also runs special cruises, such as brunch and fondue cruises. The ones listed for late 2026 all leave from Neuchâtel, not from Murten: recent examples are the Halloween cruise, the Brunch cruise and the Fondue cruise. Lacus lists these special cruises, with their dates and prices, in the app.
+LNM also runs special cruises, such as brunch and fondue cruises. The ones listed for late 2026 all leave from Neuchâtel, not from Murten: recent examples are the Halloween cruise, the Brunch cruise and the Fondue cruise. These special cruises, with their dates and prices, are in the app.
 
 ## Lake facts
 
@@ -99,14 +99,14 @@ LNM also runs special cruises, such as brunch and fondue cruises. The ones liste
 
 ## Lake Murten in Lacus
 
-Search trips between any two piers of the LNM network, on this website or in the Lacus app, for any date in the timetable. That includes the piers on Lake Neuchâtel and those on Lake Biel that LNM serves. Each result opens LNM's website when you want to buy a ticket. Lacus shows the name of the boat for a trip when the operator publishes it; for Lake Murten it does not yet.
+Search trips between any two piers of the LNM network, on this website or in the Lacus app, for any date in the timetable. That includes the piers on Lake Neuchâtel and those on Lake Biel that LNM serves. Each result opens LNM's website when you want to buy a ticket. A trip shows the name of its boat when the operator publishes it; for Lake Murten there are no boat names yet.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake and see LNM's special cruises with their dates and prices.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from LNM, the boat operator, online on its website; Lacus links each trip to that website.
+No. Tickets are not sold here. You buy your ticket from LNM, the boat operator, online on its website; each trip links to that website.
 
 **Do the boats on Lake Murten run in winter?**
 No. In 2026 the regular boats run from 10 April to 18 October, every day from 19 June to 27 September and on Fridays to Sundays and public holidays outside that.
@@ -128,4 +128,4 @@ Yes, if there is space; there is no obligation to carry bikes. You load your bik
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date here before you travel.

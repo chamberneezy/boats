@@ -1,10 +1,10 @@
 # Lake Neuchâtel boat trips and timetable
 
-This guide covers Lake Neuchâtel boat trips and the timetable: where the boats go, how long they take, how often they run in summer, and which tickets and passes are valid. Lake Neuchâtel is the largest lake that lies entirely in Switzerland, and canals link it to Lake Murten and Lake Biel, so a boat from Neuchâtel can take you to Murten or Biel/Bienne. Lacus puts every pier and every boat of this network into one search, from the official timetable.
+This guide covers Lake Neuchâtel boat trips and the timetable: where the boats go, how long they take, how often they run in summer, and which tickets and passes are valid. Lake Neuchâtel is the largest lake that lies entirely in Switzerland, and canals link it to Lake Murten and Lake Biel, so a boat from Neuchâtel can take you to Murten or Biel/Bienne. Every pier and every boat of this network is in one search, from the official timetable.
 
 ## How the boats work
 
-The regular boats on Lake Neuchâtel are run by the Société de Navigation sur les lacs de Neuchâtel et Morat (LNM). LNM runs Lake Neuchâtel and Lake Murten as one network: its boats pass from one lake to the other through the Broye canal, and through the Thielle canal (the Zihl canal) to Lake Biel. Because of this, Lacus shows the same piers and trips for Lake Neuchâtel and Lake Murten.
+The regular boats on Lake Neuchâtel are run by the Société de Navigation sur les lacs de Neuchâtel et Morat (LNM). LNM runs Lake Neuchâtel and Lake Murten as one network: its boats pass from one lake to the other through the Broye canal, and through the Thielle canal (the Zihl canal) to Lake Biel. Because of this, the piers and trips for Lake Neuchâtel and Lake Murten are the same.
 
 The boats run from spring to autumn only. For 2026 the periods are:
 
@@ -42,7 +42,7 @@ The table shows direct LNM boats on an ordinary summer weekday, Wednesday 15 Jul
 | Neuchâtel | St. Petersinsel Nord | about 1 h 35 min | about 1 h 35 min | 1 | none |
 | Neuchâtel | Biel/Bienne | about 2 h 25 min | about 2 h 25 min | 1 | none |
 
-The loop to Cudrefin and Portalban runs in one direction, so Cudrefin is 30 minutes out and Portalban 30 minutes back. In summer, the one boat to Estavayer-le-Lac leaves Neuchâtel at 09:05 and the one boat to Biel/Bienne at 11:40. On low-season days there are fewer boats: two each way between Neuchâtel and Murten/Morat, and none to Estavayer-le-Lac. BSG's daily boat between Biel/Bienne, Neuchâtel and Murten/Morat is not counted here; in Lacus it is in the Lake Biel search.
+The loop to Cudrefin and Portalban runs in one direction, so Cudrefin is 30 minutes out and Portalban 30 minutes back. In summer, the one boat to Estavayer-le-Lac leaves Neuchâtel at 09:05 and the one boat to Biel/Bienne at 11:40. On low-season days there are fewer boats: two each way between Neuchâtel and Murten/Morat, and none to Estavayer-le-Lac. BSG's daily boat between Biel/Bienne, Neuchâtel and Murten/Morat is not counted here; it is in the Lake Biel search.
 
 [[search]]
 
@@ -88,7 +88,7 @@ The 3 Lakes+ season pass (Abonnement 3lacs+) is valid on all timetable boats of 
 
 ## Special cruises
 
-Besides the timetable, LNM runs special cruises, many of them from Neuchâtel and some on the steamer. They continue after the timetable boats stop for the winter. Recent examples include the Halloween cruise, the Brunch cruise and the Fondue cruise, all from Neuchâtel. Lacus lists these special cruises, with their dates and prices, in the app.
+Besides the timetable, LNM runs special cruises, many of them from Neuchâtel and some on the steamer. They continue after the timetable boats stop for the winter. Recent examples include the Halloween cruise, the Brunch cruise and the Fondue cruise, all from Neuchâtel. These special cruises, with their dates and prices, are in the app.
 
 ![A cheese fondue, as served on the fondue cruises](photo:theme-fondue)
 
@@ -107,14 +107,14 @@ Besides the timetable, LNM runs special cruises, many of them from Neuchâtel an
 
 ## Lake Neuchâtel in Lacus
 
-Search trips between any two piers of the LNM network, on this website or in the Lacus app, for any date in the timetable. That includes the piers on Lake Murten and those on Lake Biel that LNM serves. Each result opens LNM's website when you want to buy a ticket. Lacus shows the name of the boat for a trip when the operator publishes it; for Lake Neuchâtel it does not yet.
+Search trips between any two piers of the LNM network, on this website or in the Lacus app, for any date in the timetable. That includes the piers on Lake Murten and those on Lake Biel that LNM serves. Each result opens LNM's website when you want to buy a ticket. A trip shows the name of its boat when the operator publishes it; for Lake Neuchâtel there are no boat names yet.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake and see LNM's special cruises with their dates and prices.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from LNM, the boat operator, online on its website; Lacus links each trip to that website.
+No. Tickets are not sold here. You buy your ticket from LNM, the boat operator, online on its website; each trip links to that website.
 
 **Do the boats on Lake Neuchâtel run in winter?**
 No. In 2026 the regular boats run from 10 April to 18 October, every day from 19 June to 27 September and on Fridays to Sundays and public holidays outside that. LNM's special cruises, such as the Fondue cruise, continue into December.
@@ -136,4 +136,4 @@ LNM recommends a reservation for its onboard restaurants and asks individual tra
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date here before you travel.

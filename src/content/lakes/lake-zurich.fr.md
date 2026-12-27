@@ -3,7 +3,7 @@ description: Bateaux et horaires sur le lac de Zurich : lignes de la ZSG de Zur
 ---
 # Lac de Zurich : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Zurich et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zurich, Zürichsee en allemand, est un lac long et étroit qui s’étend de la ville de Zurich jusqu’à Rapperswil et, au-delà, jusqu’au lac supérieur, et ses bateaux relient la ville aux villages des deux rives, à l’île d’Ufenau et à la Limmat. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Zurich et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zurich, Zürichsee en allemand, est un lac long et étroit qui s’étend de la ville de Zurich jusqu’à Rapperswil et, au-delà, jusqu’au lac supérieur, et ses bateaux relient la ville aux villages des deux rives, à l’île d’Ufenau et à la Limmat. Tous les débarcadères et tous les bateaux du lac sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
@@ -26,13 +26,13 @@ L’horaire change avec les saisons. Pour 2026, les périodes sont les suivantes
 - Les navettes d’une rive à l’autre entre Wädenswil, Männedorf et Stäfa, et entre Thalwil, Erlenbach et Küsnacht.
 - La croisière sur la Limmat, un circuit d’environ une heure au départ du Landesmuseum.
 
-Un bac pour voitures entre Horgen et Meilen est exploité par une compagnie distincte, Zürichsee-Fähre Horgen-Meilen AG. Il prend aussi les piétons et les vélos, et le trajet dure environ 10 minutes. Dans Lacus, ses débarcadères sont Horgen Autoquai et Meilen Autoquai. Seule une partie de ses départs figure dans les données officielles de l’horaire : Lacus montre donc moins de bacs qu’il n’en circule réellement.
+Un bac pour voitures entre Horgen et Meilen est exploité par une compagnie distincte, Zürichsee-Fähre Horgen-Meilen AG. Il prend aussi les piétons et les vélos, et le trajet dure environ 10 minutes. Ses débarcadères sont Horgen Autoquai et Meilen Autoquai. Seule une partie de ses départs figure dans les données officielles de l’horaire : il y a donc moins de bacs indiqués qu’il n’en circule réellement.
 
 ### L’horaire de basses eaux
 
 Depuis le 19 octobre 2026, la ZSG applique un horaire réduit de basses eaux, sans date de fin annoncée. Küsnacht et Erlenbach ne sont pas desservis. Le bateau de Thalwil fait escale à Küsnacht Goldbach au lieu de Küsnacht. Le petit tour du lac ne circule qu’entre Bürkliplatz et Kilchberg. Le grand tour du lac est remplacé par un circuit d’environ une heure trois quarts au départ de Bürkliplatz, avec un arrêt soit à Horgen, soit à Meilen. La navette Wädenswil–Stäfa circule normalement. En raison de rampes raides, la ZSG déconseille de venir à bord avec un fauteuil roulant ou une poussette tant que cet horaire s’applique.
 
-Lacus ne montre que les trajets qui circulent selon l’horaire de basses eaux. Les données officielles de l’horaire ne contiennent que l’aller du nouveau circuit : Lacus montre donc le bateau de Bürkliplatz à Horgen ou à Meilen, mais pas le retour.
+Seuls les trajets qui circulent selon l’horaire de basses eaux sont indiqués. Les données officielles de l’horaire ne contiennent que l’aller du nouveau circuit : le bateau de Bürkliplatz à Horgen ou à Meilen est donc indiqué, mais pas le retour.
 
 ## Trajets populaires
 
@@ -75,7 +75,7 @@ La ZSG possède deux bateaux à vapeur à roues de la Belle Époque, tous deux c
 
 Le Stadt Zürich est le plus ancien bateau de la ZSG. Les deux vapeurs ont été maintenus en service grâce à l’association Aktion pro Raddampfer, fondée en 1970, et tous deux circulent encore régulièrement. Les vapeurs assurent aussi des trajets réguliers de l’horaire. Dans la seconde moitié de septembre 2026, le plan d’engagement des bateaux publié par la ZSG affectait le Stadt Zürich au grand tour du lac au départ de Bürkliplatz. Du 1er au 23 octobre 2026, fin du plan publié, des bateaux à moteur assurent tous les trajets réguliers.
 
-Parmi les bateaux à moteur figurent l’Helvetia (1964), navire amiral de la ZSG, le Linth (1952), premier bateau à moteur à trois ponts de Suisse, le Panta Rhei (2007), construit pour circuler toute l’année, et les bateaux de la classe Albis. L’Uetliberg a été converti à la propulsion électrique, et ses deux bateaux jumeaux doivent suivre. Lacus indique le nom du bateau de chaque trajet lorsque la ZSG le publie, en général quatre à cinq jours à l’avance.
+Parmi les bateaux à moteur figurent l’Helvetia (1964), navire amiral de la ZSG, le Linth (1952), premier bateau à moteur à trois ponts de Suisse, le Panta Rhei (2007), construit pour circuler toute l’année, et les bateaux de la classe Albis. L’Uetliberg a été converti à la propulsion électrique, et ses deux bateaux jumeaux doivent suivre. Chaque trajet indique le nom de son bateau lorsque la ZSG le publie, en général quatre à cinq jours à l’avance.
 
 ## Billets et abonnements
 
@@ -96,7 +96,7 @@ Les croisières à thème sont différentes : la croisière fondue au fromage, 
 
 ## Croisières spéciales
 
-En plus de l’horaire, la ZSG propose des croisières à thème qu’elle appelle Unique Cruises, comme la croisière fondue au fromage, la croisière fondue chinoise, la croisière brunch, la croisière du Père Noël et la croisière de la Saint-Sylvestre. La croisière fondue au fromage part de Bürkliplatz à 19:30 et revient à 21:45, avec fondue ou raclette à volonté, dès CHF 75 pour les adultes. Dans l’application, Lacus montre les trajets spéciaux qui figurent dans le plan d’engagement publié par la ZSG, avec leurs dates, leurs horaires et leurs bateaux ; les croisières à thème ci-dessus n’en font pas toujours partie.
+En plus de l’horaire, la ZSG propose des croisières à thème qu’elle appelle Unique Cruises, comme la croisière fondue au fromage, la croisière fondue chinoise, la croisière brunch, la croisière du Père Noël et la croisière de la Saint-Sylvestre. La croisière fondue au fromage part de Bürkliplatz à 19:30 et revient à 21:45, avec fondue ou raclette à volonté, dès CHF 75 pour les adultes. Les trajets spéciaux qui figurent dans le plan d’engagement publié par la ZSG se trouvent dans l’application, avec leurs dates, leurs horaires et leurs bateaux ; les croisières à thème ci-dessus n’en font pas toujours partie.
 
 ![Une fondue au fromage, telle qu’on la sert sur les bateaux fondue](photo:theme-fondue)
 
@@ -122,7 +122,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni rien d’autre. Les bateaux de la ZSG appliquent les tarifs du ZVV : vous achetez donc un billet ZVV en ligne, par exemple dans la boutique ou l’application du ZVV. Lacus relie chaque trajet à l’horaire du ZVV, avec le trajet déjà saisi, où vous pouvez acheter le billet correspondant.
+Non. On ne vend ici ni billets ni rien d’autre. Les bateaux de la ZSG appliquent les tarifs du ZVV : vous achetez donc un billet ZVV en ligne, par exemple dans la boutique ou l’application du ZVV. Chaque trajet renvoie à l’horaire du ZVV, avec le trajet déjà saisi, où vous pouvez acheter le billet correspondant.
 
 **Le bateau sur le lac de Zurich est-il compris dans le Swiss Travel Pass ?**
 Oui. Le Swiss Travel Pass et le Swiss Travel Pass Flex sont valables sur les lignes régulières de la ZSG, y compris le trajet de Zurich à Rapperswil et retour. Les croisières à thème comme la croisière fondue au fromage nécessitent un billet spécial de la ZSG.
@@ -147,4 +147,4 @@ Seulement s’il y a de la place, car la ZSG ne peut pas garantir le transport d
 
 ---
 
-Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans Lacus avant de partir.
+Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données sur lesquelles repose chaque recherche ici. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans la recherche avant de partir.

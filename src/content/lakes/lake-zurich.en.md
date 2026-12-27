@@ -1,6 +1,6 @@
 # Lake Zurich boat trips and timetable
 
-This guide covers Lake Zurich boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Zurich, the Zürichsee, is a long, narrow lake that stretches from the city of Zurich to Rapperswil and the upper lake beyond, and its boats link the city with the villages on both shores, the island of Ufenau and the river Limmat. Lacus puts every pier and every boat on the lake into one search, from the official timetable.
+This guide covers Lake Zurich boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Zurich, the Zürichsee, is a long, narrow lake that stretches from the city of Zurich to Rapperswil and the upper lake beyond, and its boats link the city with the villages on both shores, the island of Ufenau and the river Limmat. Every pier and every boat on the lake is in one search, from the official timetable.
 
 ## How the boats work
 
@@ -23,13 +23,13 @@ In Zurich, the lake boats leave from Bürkliplatz, which has several numbered pi
 - Cross-lake shuttles between Wädenswil, Männedorf and Stäfa, and between Thalwil, Erlenbach and Küsnacht.
 - The river cruise on the Limmat, a round trip of about an hour from the Landesmuseum.
 
-A car ferry between Horgen and Meilen is run by a separate company, Zürichsee-Fähre Horgen-Meilen AG. It also takes foot passengers and bicycles, and the trip takes about 10 minutes. In Lacus its piers are Horgen Autoquai and Meilen Autoquai. Only some of its departures are in the official timetable data, so Lacus shows fewer ferries than actually run.
+A car ferry between Horgen and Meilen is run by a separate company, Zürichsee-Fähre Horgen-Meilen AG. It also takes foot passengers and bicycles, and the trip takes about 10 minutes. Its piers are Horgen Autoquai and Meilen Autoquai. Only some of its departures are in the official timetable data, so fewer ferries are listed than actually run.
 
 ### The low-water timetable
 
 Since 19 October 2026, ZSG has run a reduced low-water timetable, with no end date announced. Küsnacht and Erlenbach are not served. The Thalwil boat calls at Küsnacht Goldbach instead of Küsnacht. The short lake cruise runs only between Bürkliplatz and Kilchberg. The long lake cruise is replaced by a round trip of about 1¾ hours from Bürkliplatz, with a stop at either Horgen or Meilen. The Wädenswil–Stäfa shuttle runs as normal. Because of steep ramps, ZSG advises against bringing wheelchairs or pushchairs on its boats while it applies.
 
-Lacus shows only the trips that run under the low-water timetable. The official timetable data holds only the outward part of the new round trip, so Lacus shows the boat from Bürkliplatz to Horgen or Meilen but not the way back.
+Only the trips that run under the low-water timetable are listed. The official timetable data holds only the outward part of the new round trip, so the boat from Bürkliplatz to Horgen or Meilen is listed but not the way back.
 
 ## Popular trips
 
@@ -72,7 +72,7 @@ ZSG has two paddle steamers from the Belle Époque, both built by Escher Wyss:
 
 The Stadt Zürich is ZSG's oldest boat. Both steamers were kept in service thanks to the society Aktion pro Raddampfer, founded in 1970, and both still run regularly. The steamers also run regular timetable trips. In the second half of September 2026, ZSG's published boat plan put the Stadt Zürich on the long lake cruise from Bürkliplatz. From 1 to 23 October 2026, the end of the published plan, motor ships run every regular trip.
 
-The motor ships include the Helvetia (1964), ZSG's flagship, the Linth (1952), the first three-deck motor ship in Switzerland, the Panta Rhei (2007), built for use all year, and the Albis-class boats. The Uetliberg has been converted to electric power, and its two sister ships are to follow. Lacus shows the name of the boat for each trip when ZSG publishes it, usually four to five days ahead.
+The motor ships include the Helvetia (1964), ZSG's flagship, the Linth (1952), the first three-deck motor ship in Switzerland, the Panta Rhei (2007), built for use all year, and the Albis-class boats. The Uetliberg has been converted to electric power, and its two sister ships are to follow. Each trip shows the boat's name once ZSG publishes it, usually four to five days ahead.
 
 ## Tickets and passes
 
@@ -93,7 +93,7 @@ Themed cruises are different: the Cheese Fondue Cruise, for example, needs a spe
 
 ## Special cruises
 
-Besides the timetable, ZSG runs themed cruises it calls Unique Cruises, such as the Cheese Fondue Cruise, the Fondue Chinoise Cruise, the Brunch Cruise, the Santa Claus Cruise and the New Year's Eve Cruise. The Cheese Fondue Cruise leaves Bürkliplatz at 19:30 and returns at 21:45, with fondue or raclette as much as you like, from CHF 75 for adults. In the app, Lacus shows the special trips that appear in ZSG's published boat plan, with their dates, times and boats; the themed cruises above are not always among them.
+Besides the timetable, ZSG runs themed cruises it calls Unique Cruises, such as the Cheese Fondue Cruise, the Fondue Chinoise Cruise, the Brunch Cruise, the Santa Claus Cruise and the New Year's Eve Cruise. The Cheese Fondue Cruise leaves Bürkliplatz at 19:30 and returns at 21:45, with fondue or raclette as much as you like, from CHF 75 for adults. The special trips in ZSG's published boat plan are in the app, with their dates, times and boats; the themed cruises above are not always among them.
 
 ![A cheese fondue, as served on the fondue boats](photo:theme-fondue)
 
@@ -119,7 +119,7 @@ In the Lacus app, which is free and needs no account, you can also pick your pie
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. ZSG's boats use ZVV fares, so you buy a ZVV ticket online, for example in ZVV's ticket shop or app. Lacus links each trip to ZVV's timetable, already filled in with the trip, where you can buy the matching ticket.
+No. Tickets are not sold here, nor is anything else. ZSG's boats use ZVV fares, so you buy a ZVV ticket online, for example in ZVV's ticket shop or app. Each trip links to ZVV's timetable, already filled in with the trip, where you can buy the matching ticket.
 
 **Is the Lake Zurich boat included in the Swiss Travel Pass?**
 Yes. The Swiss Travel Pass and the Swiss Travel Pass Flex are valid on ZSG's scheduled routes, including the trip from Zurich to Rapperswil and back. Themed cruises such as the Cheese Fondue Cruise need a special ZSG ticket.
@@ -144,4 +144,4 @@ Only if there is space, because ZSG cannot guarantee to carry bicycles. You need
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

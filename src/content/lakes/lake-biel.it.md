@@ -3,7 +3,7 @@ description: Battelli sul lago di Bienne: le corse BSG da Bienne all'isola di Sa
 ---
 # Lago di Bienne: battelli e orari
 
-Questa guida spiega i battelli sul lago di Bienne e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Bienne, in tedesco Bielersee e in francese lac de Bienne, si trova sul confine linguistico tra la Svizzera tedesca e la Svizzera francese, con vigneti lungo la sponda nord e l'isola di San Pietro. I suoi battelli vanno anche lungo l'Aar fino a Soletta e attraverso i canali fino a Neuchâtel e a Morat. Lacus riunisce ogni approdo e ogni battello del lago in un'unica ricerca, partendo dall'orario ufficiale.
+Questa guida spiega i battelli sul lago di Bienne e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Bienne, in tedesco Bielersee e in francese lac de Bienne, si trova sul confine linguistico tra la Svizzera tedesca e la Svizzera francese, con vigneti lungo la sponda nord e l'isola di San Pietro. I suoi battelli vanno anche lungo l'Aar fino a Soletta e attraverso i canali fino a Neuchâtel e a Morat. Tutti gli approdi e tutti i battelli del lago sono riuniti in un'unica ricerca, partendo dall'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -32,7 +32,7 @@ I battelli circolano tutto l'anno, ma in inverno solo la domenica. Per il 2026�
 
 Tra il 7 dicembre 2026 e il 27 febbraio 2027 non ci sono battelli di linea. A Soletta, a Morat e a Biel/Bienne ogni corsa finisce e tutti i passeggeri scendono dal battello, anche se proseguono con un altro battello della BSG.
 
-Anche la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), che gestisce i battelli sul lago di Neuchâtel e sul lago di Morat, fa circolare un battello al giorno in ogni direzione tra Neuchâtel e Biel/Bienne durante la sua stagione. In Lacus si trova nella ricerca del lago di Neuchâtel.
+Anche la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), che gestisce i battelli sul lago di Neuchâtel e sul lago di Morat, fa circolare un battello al giorno in ogni direzione tra Neuchâtel e Biel/Bienne durante la sua stagione. Questo battello si trova nella ricerca del lago di Neuchâtel.
 
 ## Corse più richieste
 
@@ -77,7 +77,7 @@ La BSG ha nove battelli, dal classico Stadt Biel a un catamarano solare:
 | Rousseau | 2012 | 300 |
 | Engelberg | 2018 | 60 |
 
-Il Petersinsel è il battello di linea più grande della Regione dei Tre Laghi. Il MobiCat è un catamarano elettrico a energia solare, il più grande della Svizzera, e nel 2019 ha vinto lo Swiss Solar Prize. Lo Stadt Biel, con il suo motivo a pelle di mucca, è l'unico battello della flotta con un classico timone a ruota d'altri tempi. Lacus non mostra ancora i nomi dei battelli per il lago di Bienne.
+Il Petersinsel è il battello di linea più grande della Regione dei Tre Laghi. Il MobiCat è un catamarano elettrico a energia solare, il più grande della Svizzera, e nel 2019 ha vinto lo Swiss Solar Prize. Lo Stadt Biel, con il suo motivo a pelle di mucca, è l'unico battello della flotta con un classico timone a ruota d'altri tempi. Per il lago di Bienne i nomi dei battelli non sono ancora mostrati.
 
 ## Biglietti e abbonamenti
 
@@ -97,7 +97,7 @@ L'abbonamento stagionale 3 Lakes+ vale su tutti i battelli di linea della BSG e 
 
 ## Crociere speciali
 
-Oltre all'orario, la BSG propone crociere speciali durante tutto l'anno, molte da Biel/Bienne e alcune sull'Aar da Soletta. Esempi recenti sono il battello fondue di luna piena, il battello raclette sul lago di Bienne e la crociera di gala di San Silvestro. Lacus elenca queste crociere speciali, con date e prezzi, nell'app.
+Oltre all'orario, la BSG propone crociere speciali durante tutto l'anno, molte da Biel/Bienne e alcune sull'Aar da Soletta. Esempi recenti sono il battello fondue di luna piena, il battello raclette sul lago di Bienne e la crociera di gala di San Silvestro. Queste crociere speciali, con date e prezzi, sono nell'app.
 
 ![Una fondue al formaggio, come viene servita sui battelli fondue](photo:theme-fondue)
 
@@ -116,14 +116,14 @@ Oltre all'orario, la BSG propone crociere speciali durante tutto l'anno, molte d
 
 ## Il lago di Bienne in Lacus
 
-Cerca corse tra due approdi qualsiasi della BSG, sul lago di Bienne, sull'Aar e oltre fino a Neuchâtel e Murten/Morat, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina dell'orario della BSG quando vuoi comprare un biglietto. Lacus mostra il nome del battello di una corsa quando la compagnia lo pubblica; per il lago di Bienne non lo fa ancora.
+Cerca corse tra due approdi qualsiasi della BSG, sul lago di Bienne, sull'Aar e oltre fino a Neuchâtel e Murten/Morat, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina dell'orario della BSG quando vuoi comprare un biglietto. Ogni corsa mostra il nome del suo battello dove la compagnia lo pubblica; per il lago di Bienne i nomi dei battelli non sono ancora mostrati.
 
 Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della BSG con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla BSG, la compagnia di navigazione; Lacus collega ogni corsa alla pagina dell'orario sul sito della BSG.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla BSG, la compagnia di navigazione; ogni corsa rimanda alla pagina dell'orario sul sito della BSG.
 
 **I battelli sul lago di Bienne circolano in inverno?**
 Solo la domenica. Dal 26 ottobre al 6 dicembre 2026 e dal 28 febbraio al 9 aprile 2027, ogni domenica due battelli vanno da Biel/Bienne a Erlach e due tornano, con fermata a St. Petersinsel Nord. Dal 7 dicembre 2026 al 27 febbraio 2027 non ci sono battelli di linea.
@@ -148,4 +148,4 @@ Sì, se i passeggeri sono pochi e c'è abbastanza posto. Le biciclette non si po
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

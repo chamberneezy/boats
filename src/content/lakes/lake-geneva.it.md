@@ -3,7 +3,7 @@ description: Orari dei battelli sul lago Lemano: corse CGN da Losanna, Ginevra e
 ---
 # Lago Lemano: battelli e orari
 
-Questa guida presenta i battelli sul lago Lemano e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago Lemano, in francese Lac Léman, è condiviso tra la Svizzera e la Francia, e i suoi battelli collegano Ginevra, Losanna e la Riviera di Montreux con le località sulle due rive. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli CGN del lago, in base all'orario ufficiale.
+Questa guida presenta i battelli sul lago Lemano e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago Lemano, in francese Lac Léman, è condiviso tra la Svizzera e la Francia, e i suoi battelli collegano Ginevra, Losanna e la Riviera di Montreux con le località sulle due rive. Tutti gli approdi e tutti i battelli CGN del lago sono riuniti in un'unica ricerca, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -27,7 +27,7 @@ Le linee del lago si dividono in tre parti. A est, i battelli collegano Lausanne
 
 A Ginevra la maggior parte dei battelli parte dall'approdo Mont-Blanc, sul Quai du Mont-Blanc; alcuni usano Jardin-Anglais, sulla Promenade du Lac, ed Eaux-Vives. A Losanna l'approdo è a Ouchy, sul lungolago.
 
-Le Mouettes genevoises, i piccoli battelli del porto di Ginevra, sono una società a sé. Gestiscono quattro linee, da M1 a M4, tutto l'anno, tra Molard, Pâquis, Eaux-Vives, Port Noir e De-Chateaubriand, e fanno parte della comunità tariffale unireso di Ginevra. Lacus le include: i loro approdi sono nella stessa ricerca dei battelli della CGN.
+Le Mouettes genevoises, i piccoli battelli del porto di Ginevra, sono una società a sé. Gestiscono quattro linee, da M1 a M4, tutto l'anno, tra Molard, Pâquis, Eaux-Vives, Port Noir e De-Chateaubriand, e fanno parte della comunità tariffale unireso di Ginevra. I loro approdi sono nella stessa ricerca dei battelli della CGN.
 
 ## Corse più richieste
 
@@ -77,7 +77,7 @@ Gli altri tre, il Vevey (1907), l'Italie (1908) e l'Helvétie (1926), conservano
 
 I battelli a ruote fanno anche corse di linea, non solo crociere speciali. Dal 27 settembre all'11 ottobre 2026, secondo i tabelloni delle partenze della CGN, i battelli a vapore Montreux e Rhône e il Vevey hanno fatto corse di linea ogni giorno. Le prime domeniche d'inverno, il 18 e il 25 ottobre 2026, il Vevey ha fatto le corse da Ginevra.
 
-Tra le motonavi ci sono il Lausanne, il più grande, per 1200 passeggeri, e l'Évian-les-Bains, un battello ibrido entrato in servizio nel 2024, oltre al Léman, all'Henry-Dunant, al Général-Guisan e al Ville-de-Genève. I piccoli Morges, Lavaux e Valais portano 200 passeggeri ciascuno, e il Valais fa la linea N4. Ogni battello della CGN ha una toilette per persone con disabilità, e l'accesso in sedia a rotelle di solito è possibile, ma dipende dal battello e da quanta gente c'è a bordo. Lacus mostra per ogni corsa il nome del battello, quando la CGN lo pubblica.
+Tra le motonavi ci sono il Lausanne, il più grande, per 1200 passeggeri, e l'Évian-les-Bains, un battello ibrido entrato in servizio nel 2024, oltre al Léman, all'Henry-Dunant, al Général-Guisan e al Ville-de-Genève. I piccoli Morges, Lavaux e Valais portano 200 passeggeri ciascuno, e il Valais fa la linea N4. Ogni battello della CGN ha una toilette per persone con disabilità, e l'accesso in sedia a rotelle di solito è possibile, ma dipende dal battello e da quanta gente c'è a bordo. Ogni corsa riporta il nome del battello, quando la CGN lo pubblica.
 
 ## Biglietti e abbonamenti
 
@@ -122,7 +122,7 @@ Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla CGN, la società di navigazione, nel suo negozio online; Lacus collega ogni corsa a quel negozio, con la corsa già inserita.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla CGN, la società di navigazione, nel suo negozio online; ogni corsa rimanda a quel negozio, con la corsa già inserita.
 
 **Devo prenotare in anticipo una corsa in battello sul lago Lemano?**
 No. Puoi comprare il biglietto a bordo o in biglietteria senza costi aggiuntivi. I posti non sono numerati, quindi comprare online non garantisce un posto.
@@ -150,4 +150,4 @@ Sì, sulla maggior parte delle corse. Un biglietto per la bicicletta costa CHF 1
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

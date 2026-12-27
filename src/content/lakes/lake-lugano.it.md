@@ -3,7 +3,7 @@ description: Battelli sul lago di Lugano (Ceresio): da Lugano a Gandria, Morcote
 ---
 # Lago di Lugano: battelli e orari
 
-Questa guida spiega i battelli sul lago di Lugano e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Lugano, chiamato anche Ceresio, si snoda tra la Svizzera e l'Italia, e i suoi battelli collegano la città di Lugano con villaggi in riva al lago come Gandria e Morcote e con località italiane come Porto Ceresio e Porlezza. Lacus riunisce ogni approdo e ogni battello dell'orario ufficiale in un'unica ricerca, sulla sponda svizzera e su quella italiana.
+Questa guida spiega i battelli sul lago di Lugano e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Lugano, chiamato anche Ceresio, si snoda tra la Svizzera e l'Italia, e i suoi battelli collegano la città di Lugano con villaggi in riva al lago come Gandria e Morcote e con località italiane come Porto Ceresio e Porlezza. Ogni approdo e ogni battello dell'orario ufficiale sono riuniti in un'unica ricerca, sulla sponda svizzera e su quella italiana.
 
 ## Come funzionano i battelli
 
@@ -25,7 +25,7 @@ I battelli non circolano tutto l'anno. Per il 2026 i periodi sono:
 | Autunno | 19 ottobre – 1º novembre 2026 |
 | Tardo autunno | 2 – 8 novembre 2026 |
 
-Dopo l'8 novembre 2026 non ci sono battelli nell'orario di cui dispone Lacus, che arriva fino al 12 dicembre 2026. Nell'inverno 2025–26 ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e il 28 febbraio 2026 è entrato in vigore un orario ridotto.
+Dopo l'8 novembre 2026 non ci sono battelli nell'orario disponibile qui, che arriva fino al 12 dicembre 2026. Nell'inverno 2025–26 ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e il 28 febbraio 2026 è entrato in vigore un orario ridotto.
 
 ## Corse più richieste
 
@@ -69,7 +69,7 @@ La pagina della flotta della SNL elenca 13 battelli, dai piccoli yacht alle moto
 | Paradiso | 1978 |
 | San Gottardo | 2001 |
 
-La Vedetta, per un massimo di 30 passeggeri, è completamente elettrica, e la SNL la definisce il primo battello completamente elettrico della Svizzera. La Lugano è la più grande, con 47 m di lunghezza e posto per un massimo di 600 persone. I due piccoli motoryacht San Lorenzo e Sant'Ambrogio risalgono al 1987 e al 1988. Lacus mostra il nome del battello di una corsa solo dove la compagnia lo pubblica, e per il lago di Lugano non ne mostra.
+La Vedetta, per un massimo di 30 passeggeri, è completamente elettrica, e la SNL la definisce il primo battello completamente elettrico della Svizzera. La Lugano è la più grande, con 47 m di lunghezza e posto per un massimo di 600 persone. I due piccoli motoryacht San Lorenzo e Sant'Ambrogio risalgono al 1987 e al 1988. Una corsa mostra il nome del suo battello solo dove la compagnia lo pubblica; per il lago di Lugano non ci sono nomi di battelli.
 
 ## Biglietti e abbonamenti
 
@@ -102,10 +102,10 @@ Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla SNL, la compagnia di navigazione, nel suo negozio online; Lacus collega ogni corsa a quel negozio, con la corsa già inserita.
+No. Qui non si vendono biglietti. Il biglietto lo compri dalla SNL, la compagnia di navigazione, nel suo negozio online; ogni corsa rimanda a quel negozio, con la corsa già inserita.
 
 **I battelli sul lago di Lugano circolano in inverno?**
-Quasi mai. L'orario 2026 finisce l'8 novembre, e da quel giorno non ci sono battelli almeno fino al 12 dicembre 2026, data in cui finisce l'orario di cui dispone Lacus. Lo scorso inverno ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e i battelli hanno ripreso a circolare dal 28 febbraio 2026.
+Quasi mai. L'orario 2026 finisce l'8 novembre, e da quel giorno non ci sono battelli almeno fino al 12 dicembre 2026, data in cui finisce l'orario disponibile qui. Lo scorso inverno ci sono stati alcuni giri la domenica e nei giorni festivi tra il 14 dicembre 2025 e il 6 gennaio 2026, e i battelli hanno ripreso a circolare dal 28 febbraio 2026.
 
 **Quanto dura la corsa in battello da Lugano a Gandria?**
 Da circa 30 a 50 minuti, a seconda delle fermate. La maggior parte dei battelli impiega circa 35 minuti. In un giorno feriale d'estate ci sono 7 battelli diretti da Lugano Centrale.
@@ -124,4 +124,4 @@ Un battello serale da Lugano ai grotti del bacino nord e ritorno, da giovedì a 
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati usati per ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla qui gli orari esatti per la tua data.

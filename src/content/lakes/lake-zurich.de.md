@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Zürichsee und Fahrplan: ZSG-Strecken von Züri
 ---
 # Zürichsee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Zürichsee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zürichsee ist ein langer, schmaler See, der sich von der Stadt Zürich bis Rapperswil und weiter in den Obersee erstreckt. Seine Schiffe verbinden die Stadt mit den Dörfern an beiden Ufern, mit der Insel Ufenau und mit der Limmat. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Zürichsee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zürichsee ist ein langer, schmaler See, der sich von der Stadt Zürich bis Rapperswil und weiter in den Obersee erstreckt. Seine Schiffe verbinden die Stadt mit den Dörfern an beiden Ufern, mit der Insel Ufenau und mit der Limmat. Alle Anlegestellen und alle Schiffe des Sees sind in einer einzigen Suche vereint, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -26,13 +26,13 @@ In Zürich legen die Seeschiffe am Bürkliplatz ab, der mehrere nummerierte Steg
 - Pendelkurse über den See zwischen Wädenswil, Männedorf und Stäfa sowie zwischen Thalwil, Erlenbach und Küsnacht.
 - Die Flussrundfahrt auf der Limmat, eine Rundfahrt von etwa einer Stunde ab dem Landesmuseum.
 
-Eine Autofähre zwischen Horgen und Meilen betreibt ein eigenes Unternehmen, die Zürichsee-Fähre Horgen-Meilen AG. Sie nimmt auch Fussgänger und Velos mit, und die Fahrt dauert etwa 10 Minuten. In Lacus heissen ihre Stege Horgen Autoquai und Meilen Autoquai. Nur ein Teil ihrer Abfahrten steht in den offiziellen Fahrplandaten, darum zeigt Lacus weniger Fähren, als tatsächlich fahren.
+Eine Autofähre zwischen Horgen und Meilen betreibt ein eigenes Unternehmen, die Zürichsee-Fähre Horgen-Meilen AG. Sie nimmt auch Fussgänger und Velos mit, und die Fahrt dauert etwa 10 Minuten. Ihre Stege heissen Horgen Autoquai und Meilen Autoquai. Nur ein Teil ihrer Abfahrten steht in den offiziellen Fahrplandaten, darum sind weniger Fähren aufgeführt, als tatsächlich fahren.
 
 ### Der Niedrigwasser-Fahrplan
 
 Seit dem 19. Oktober 2026 fährt die ZSG einen reduzierten Niedrigwasser-Fahrplan, ohne angekündigtes Ende. Küsnacht und Erlenbach werden nicht bedient. Das Schiff von und nach Thalwil hält statt in Küsnacht in Küsnacht Goldbach. Die Kleine Seerundfahrt fährt nur zwischen Bürkliplatz und Kilchberg. Die Grosse Seerundfahrt wird durch eine Rundfahrt von etwa 1¾ Stunden ab Bürkliplatz ersetzt, mit einem Halt entweder in Horgen oder in Meilen. Der Pendelkurs Wädenswil–Stäfa fährt normal. Wegen steiler Rampen rät die ZSG, solange der Niedrigwasser-Fahrplan gilt, davon ab, ihre Schiffe mit Rollstuhl oder Kinderwagen zu benützen.
 
-Lacus zeigt nur die Fahrten, die nach dem Niedrigwasser-Fahrplan fahren. Die offiziellen Fahrplandaten enthalten nur den Hinweg der neuen Rundfahrt, darum zeigt Lacus das Schiff vom Bürkliplatz nach Horgen oder Meilen, aber nicht den Rückweg.
+Aufgeführt sind nur die Fahrten, die nach dem Niedrigwasser-Fahrplan fahren. Die offiziellen Fahrplandaten enthalten nur den Hinweg der neuen Rundfahrt, darum ist das Schiff vom Bürkliplatz nach Horgen oder Meilen aufgeführt, aber nicht der Rückweg.
 
 ## Beliebte Fahrten
 
@@ -75,7 +75,7 @@ Die ZSG hat zwei Raddampfer aus der Belle Époque, beide gebaut von Escher Wyss:
 
 Die Stadt Zürich ist das älteste Schiff der ZSG. Beide Dampfer blieben dank dem 1970 gegründeten Verein Aktion pro Raddampfer in Betrieb, und beide fahren noch heute regelmässig. Die Dampfer fahren auch reguläre Kurse. In der zweiten Septemberhälfte 2026 setzte die ZSG laut ihrem veröffentlichten Schiffseinsatz die Stadt Zürich auf der Grossen Seerundfahrt ab Bürkliplatz ein. Vom 1. bis 23. Oktober 2026, dem Ende des veröffentlichten Einsatzplans, fahren Motorschiffe alle regulären Kurse.
 
-Zu den Motorschiffen gehören die Helvetia (1964), das Flaggschiff der ZSG, die Linth (1952), das erste Dreideck-Motorschiff der Schweiz, die Panta Rhei (2007), für den ganzjährigen Einsatz gebaut, und die Schiffe der Albis-Klasse. Die Uetliberg wurde auf Elektroantrieb umgebaut, ihre beiden Schwesterschiffe sollen folgen. Lacus zeigt bei jeder Fahrt den Namen des Schiffs, sobald die ZSG ihn veröffentlicht, meist vier bis fünf Tage im Voraus.
+Zu den Motorschiffen gehören die Helvetia (1964), das Flaggschiff der ZSG, die Linth (1952), das erste Dreideck-Motorschiff der Schweiz, die Panta Rhei (2007), für den ganzjährigen Einsatz gebaut, und die Schiffe der Albis-Klasse. Die Uetliberg wurde auf Elektroantrieb umgebaut, ihre beiden Schwesterschiffe sollen folgen. Bei jeder Fahrt steht der Name des Schiffs, sobald die ZSG ihn veröffentlicht, meist vier bis fünf Tage im Voraus.
 
 ## Billette und Pässe
 
@@ -96,7 +96,7 @@ Anders ist es bei den Themenfahrten: Das Chäs-Fondue-Schiff zum Beispiel brauch
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet die ZSG Themenfahrten an, die sie Erlebnisschiffe nennt, etwa das Chäs-Fondue-Schiff, das Fondue-Chinoise-Schiff, das Brunch-Schiff, das Samichlaus-Schiff und das Silvester-Schiff. Das Chäs-Fondue-Schiff fährt um 19:30 am Bürkliplatz ab und ist um 21:45 zurück, mit Fondue oder Raclette à discrétion, ab CHF 75 für Erwachsene. In der App zeigt Lacus die Sonderfahrten, die im veröffentlichten Schiffseinsatz der ZSG stehen, mit Daten, Zeiten und Schiffen; die Themenfahrten oben sind nicht immer darunter.
+Neben dem Fahrplan bietet die ZSG Themenfahrten an, die sie Erlebnisschiffe nennt, etwa das Chäs-Fondue-Schiff, das Fondue-Chinoise-Schiff, das Brunch-Schiff, das Samichlaus-Schiff und das Silvester-Schiff. Das Chäs-Fondue-Schiff fährt um 19:30 am Bürkliplatz ab und ist um 21:45 zurück, mit Fondue oder Raclette à discrétion, ab CHF 75 für Erwachsene. Die Sonderfahrten, die im veröffentlichten Schiffseinsatz der ZSG stehen, finden Sie mit Daten, Zeiten und Schiffen in der App; die Themenfahrten oben sind nicht immer darunter.
 
 ![Ein Käsefondue, wie es auf den Fondue-Schiffen serviert wird](photo:theme-fondue)
 
@@ -122,7 +122,7 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Auf den Schiffen der ZSG gelten die Tarife des ZVV, darum kaufen Sie ein ZVV-Billett online, zum Beispiel im Ticketshop oder in der App des ZVV. Lacus verlinkt jede Fahrt mit dem Fahrplan des ZVV, in dem die Fahrt bereits eingetragen ist; dort können Sie das passende Billett kaufen.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Auf den Schiffen der ZSG gelten die Tarife des ZVV, darum kaufen Sie ein ZVV-Billett online, zum Beispiel im Ticketshop oder in der App des ZVV. Jede Fahrt ist mit dem Fahrplan des ZVV verlinkt, in dem die Fahrt bereits eingetragen ist; dort können Sie das passende Billett kaufen.
 
 **Ist das Schiff auf dem Zürichsee im Swiss Travel Pass inbegriffen?**
 Ja. Swiss Travel Pass und Swiss Travel Pass Flex gelten auf den Kursstrecken der ZSG, auch auf der Fahrt von Zürich nach Rapperswil und zurück. Themenfahrten wie das Chäs-Fondue-Schiff brauchen ein Spezialticket der ZSG.
@@ -147,4 +147,4 @@ Nur wenn Platz ist, denn die ZSG kann die Mitnahme von Velos nicht garantieren. 
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

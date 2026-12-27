@@ -1,6 +1,6 @@
 # Lake Lucerne boat trips and timetable
 
-This guide covers Lake Lucerne boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Lucerne, the Vierwaldstättersee, is a lake of several long arms in central Switzerland, and its regular boats link Luzern with lakeside villages, mountain railways and the Rütli meadow. Lacus puts every pier and every boat on the lake into one search, from the official timetable.
+This guide covers Lake Lucerne boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Lucerne, the Vierwaldstättersee, is a lake of several long arms in central Switzerland, and its regular boats link Luzern with lakeside villages, mountain railways and the Rütli meadow. Every pier and every boat on the lake is in one search, from the official timetable.
 
 ## How the boats work
 
@@ -73,7 +73,7 @@ Stadt Luzern is SGV's flagship. Most of the steamers run only in the warmer mont
 
 The steamers run regular timetable trips, not only special cruises. In September and October 2026, SGV put at least one paddle steamer on regular trips every day. In SGV's published boat plan from 19 October to 21 December 2026, the winter timetable, motor ships run every regular trip, and the Unterwalden runs special cruises on some Fridays and Saturdays.
 
-The 14 motor ships include the Diamant, the Bürgenstock, the Saphir, the Europa, the Gotthard and the small electric Rütli. Every SGV boat except the Rütli has full wheelchair access and an accessible toilet. On the Diamant, a lift goes up to first class on the upper deck. Lacus shows the name of the boat for each trip when SGV publishes it.
+The 14 motor ships include the Diamant, the Bürgenstock, the Saphir, the Europa, the Gotthard and the small electric Rütli. Every SGV boat except the Rütli has full wheelchair access and an accessible toilet. On the Diamant, a lift goes up to first class on the upper deck. Each trip shows the boat's name once SGV publishes it.
 
 ## Tickets and passes
 
@@ -98,7 +98,7 @@ A route ticket lets you get off and back on along the way. For example, a Luzern
 
 ## Special cruises
 
-Besides the timetable, SGV runs special cruises such as brunch, fondue and New Year's Eve evenings. Recent examples include the Fondue and Raclette Steamboat, the Brunch Steamer and the New Year's Eve Gala Cruise. Lacus lists these special cruises, with their dates, boats and times, in the app.
+Besides the timetable, SGV runs special cruises such as brunch, fondue and New Year's Eve evenings. Recent examples include the Fondue and Raclette Steamboat, the Brunch Steamer and the New Year's Eve Gala Cruise. These special cruises, with their dates, boats and times, are in the app.
 
 ![A cheese fondue, as served on the fondue boats](photo:theme-fondue)
 
@@ -124,7 +124,7 @@ In the Lacus app, which is free and needs no account, you can also pick your pie
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from SGV, the boat operator, in its online shop; Lacus links each trip to that shop, already filled in with the trip.
+No. Tickets are not sold here, nor is anything else. You buy your ticket from SGV, the boat operator, in its online shop; each trip links to that shop, already filled in with the trip.
 
 **Do I need to book a Lake Lucerne boat trip in advance?**
 No. You do not need a reservation for the open decks, and you cannot reserve seats there. You can buy your ticket on board without a surcharge. Tables in the onboard restaurants can be reserved.
@@ -152,4 +152,4 @@ Yes, if there is space. A bike ticket costs CHF 10 one way or CHF 12 return. Bik
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

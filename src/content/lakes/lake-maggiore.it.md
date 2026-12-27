@@ -3,11 +3,11 @@ description: Battelli sul lago Maggiore, sponda svizzera: Locarno, Ascona, le Is
 ---
 # Lago Maggiore: battelli e orari
 
-Questa guida spiega i battelli sul lago Maggiore e il loro orario: dove vanno nella parte svizzera del lago, quanto durano le corse, quanto spesso partono in estate e in inverno e come funzionano i biglietti. Il lago Maggiore è un lago lungo condiviso da Svizzera e Italia, e solo la sua estremità nord è svizzera. Lacus copre i battelli di questa parte svizzera, intorno a Locarno, Ascona e alle Isole di Brissago, più la cittadina italiana di Cannobio, raggiunta dagli stessi battelli. La rete italiana più grande, più a sud, con Stresa e le Isole Borromee, non è in Lacus.
+Questa guida spiega i battelli sul lago Maggiore e il loro orario: dove vanno nella parte svizzera del lago, quanto durano le corse, quanto spesso partono in estate e in inverno e come funzionano i biglietti. Il lago Maggiore è un lago lungo condiviso da Svizzera e Italia, e solo la sua estremità nord è svizzera. L'orario presentato qui copre i battelli di questa parte svizzera, intorno a Locarno, Ascona e alle Isole di Brissago, più la cittadina italiana di Cannobio, raggiunta dagli stessi battelli. La rete italiana più grande, più a sud, con Stresa e le Isole Borromee, non è compresa.
 
 ## Come funzionano i battelli
 
-Nella parte svizzera del lago Maggiore, i battelli in Lacus sono gestiti dalla Società Navigazione del Lago di Lugano (SNL), che ne pubblica gli orari sul suo sito Lake Locarno. Gestisce due servizi:
+Nella parte svizzera del lago Maggiore, i battelli dell'orario presentato qui sono gestiti dalla Società Navigazione del Lago di Lugano (SNL), che ne pubblica gli orari sul suo sito Lake Locarno. Gestisce due servizi:
 
 - **Linea 351, Locarno–Magadino:** una linea breve attraverso l'estremità nord del lago. Circola tutto l'anno, dal primo mattino all'inizio della serata, e fa parte della Comunità tariffale Arcobaleno. Nell'orario estivo alcuni battelli fermano anche a Tenero.
 - **La linea turistica:** battelli da Locarno ad Ascona, alle Isole di Brissago e a Brissago, con alcune corse che fermano a San Nazzaro, Vira, Gerra e Porto Ronco. Nel 2026 circola tutti i giorni dal 18 marzo all'8 novembre.
@@ -24,7 +24,7 @@ La linea turistica ha orari propri più ridotti alla fine della stagione: uno da
 
 Il martedì e la domenica, dal 29 marzo all'8 novembre 2026, alcuni battelli proseguono da Brissago oltre il confine fino a Cannobio, in Italia.
 
-La compagnia italiana Navigazione Laghi gestisce i battelli nella parte italiana del lago, e alcuni dei suoi battelli salgono anche fino a Brissago, Ascona e Locarno. Quei battelli non sono in Lacus.
+La compagnia italiana Navigazione Laghi gestisce i battelli nella parte italiana del lago, e alcuni dei suoi battelli salgono anche fino a Brissago, Ascona e Locarno. Quei battelli non sono compresi nell'orario presentato qui.
 
 ## Corse più richieste
 
@@ -54,7 +54,7 @@ In estate, in un giorno feriale, il primo battello turistico da Locarno alle Iso
 
 ## I battelli
 
-La SNL gestisce i battelli sia sul lago di Lugano sia nella parte svizzera del lago Maggiore. La pagina della sua flotta elenca in tutto 13 battelli, dalla piccola Vedetta elettrica del 1908 al San Gottardo del 2001, ma non dice quali navigano sul lago Maggiore. Lacus mostra il nome del battello di una corsa solo dove la compagnia lo pubblica, e per il lago Maggiore non ne mostra.
+La SNL gestisce i battelli sia sul lago di Lugano sia nella parte svizzera del lago Maggiore. La pagina della sua flotta elenca in tutto 13 battelli, dalla piccola Vedetta elettrica del 1908 al San Gottardo del 2001, ma non dice quali navigano sul lago Maggiore. Una corsa mostra il nome del suo battello solo dove la compagnia lo pubblica; per il lago Maggiore non ci sono nomi di battelli.
 
 ## Biglietti e abbonamenti
 
@@ -79,17 +79,17 @@ La linea turistica e i battelli per Cannobio passano in Italia, e le pagine dell
 
 ## Il lago Maggiore in Lacus
 
-Lacus copre i battelli della SNL nella parte svizzera del lago, da Magadino e Locarno fino a Brissago e alle Isole di Brissago, e oltre fino a Cannobio, in Italia. Cerca corse tra due qualsiasi di questi approdi, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina degli orari e dei biglietti della SNL quando vuoi comprare un biglietto.
+La ricerca copre i battelli della SNL nella parte svizzera del lago, da Magadino e Locarno fino a Brissago e alle Isole di Brissago, e oltre fino a Cannobio, in Italia. Cerca corse tra due qualsiasi di questi approdi, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina degli orari e dei biglietti della SNL quando vuoi comprare un biglietto.
 
 Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla SNL, la compagnia di navigazione, online; Lacus collega ogni corsa alla pagina degli orari e dei biglietti della SNL.
+No. Qui non si vendono biglietti. Il biglietto lo compri dalla SNL, la compagnia di navigazione, online; ogni corsa rimanda alla pagina degli orari e dei biglietti della SNL.
 
-**Lacus mostra i battelli per Stresa e le Isole Borromee?**
-No. Lacus copre solo i battelli della SNL nella parte svizzera del lago, più Cannobio. I battelli nella parte italiana del lago, per Stresa e le Isole Borromee, sono gestiti da Navigazione Laghi e non sono in Lacus.
+**I battelli per Stresa e le Isole Borromee sono compresi nell'orario presentato qui?**
+No. L'orario presentato qui copre solo i battelli della SNL nella parte svizzera del lago, più Cannobio. I battelli nella parte italiana del lago, per Stresa e le Isole Borromee, sono gestiti da Navigazione Laghi e non sono compresi.
 
 **Come arrivo alle Isole di Brissago in battello?**
 Prendi la linea turistica da Locarno, Ascona o Brissago. Da Ascona ci vogliono circa 15 minuti, con 8 battelli diretti in un giorno feriale d'estate. Da Locarno ci vogliono da 45 a 65 minuti, con 5 battelli diretti. I battelli circolano e il parco è aperto dal 18 marzo all'8 novembre 2026.
@@ -108,4 +108,4 @@ Non sulla linea 351 tra Locarno e Tenero, dove le biciclette non sono ammesse. G
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati usati per ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla qui gli orari esatti per la tua data.

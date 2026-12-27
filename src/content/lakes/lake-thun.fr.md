@@ -3,7 +3,7 @@ description: Bateaux du lac de Thoune vers Spiez et Interlaken West : durée de
 ---
 # Lac de Thoune : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Thoune et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Thoune, Thunersee en allemand, se trouve dans l’Oberland bernois, entre la ville de Thoune et Interlaken, et ses bateaux réguliers relient les deux en faisant escale à Spiez, à Oberhofen, aux grottes de Saint-Béat et dans d’autres villages riverains. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Thoune et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Thoune, Thunersee en allemand, se trouve dans l’Oberland bernois, entre la ville de Thoune et Interlaken, et ses bateaux réguliers relient les deux en faisant escale à Spiez, à Oberhofen, aux grottes de Saint-Béat et dans d’autres villages riverains. Tous les débarcadères et tous les bateaux du lac sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
@@ -98,14 +98,14 @@ Vous pouvez acheter vos billets à bord, du printemps à l’automne aux guichet
 
 ## Le lac de Thoune dans Lacus
 
-Recherchez des trajets entre deux débarcadères du lac, quels qu’ils soient, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Lacus indique le nom du bateau d’un trajet là où la compagnie le publie ; pour le lac de Thoune, les noms des bateaux ne sont pas encore affichés. Chaque résultat renvoie à la page billets de BLS quand vous voulez acheter un billet.
+Recherchez des trajets entre deux débarcadères du lac, quels qu’ils soient, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Un trajet indique le nom de son bateau là où la compagnie le publie ; pour le lac de Thoune, les noms des bateaux ne sont pas encore affichés. Chaque résultat renvoie à la page billets de BLS quand vous voulez acheter un billet.
 
 Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir vos débarcadères sur une carte 3D du lac.
 
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de BLS, la compagnie de navigation, en ligne dans sa boutique ; Lacus relie chaque trajet à la page billets de BLS.
+Non. Ni billets ni rien d’autre ne sont vendus ici. Vous achetez votre billet auprès de BLS, la compagnie de navigation, en ligne dans sa boutique ; chaque trajet renvoie à la page billets de BLS.
 
 **Les bateaux du lac de Thoune circulent-ils en hiver ?**
 Oui. Les bateaux circulent toute l’année sur le lac de Thoune. Dans l’horaire d’hiver, du 15 novembre 2026 au 21 mars 2027, un bateau par jour circule dans chaque sens entre Thun et Interlaken West, et le dimanche un bateau brunch fait l’aller-retour de Thun à Spiez. Du 13 février au 21 mars 2027, de courts allers-retours de Thun à Spiez circulent aussi du vendredi au dimanche. Les vélos ne sont pas transportés du 1er janvier au 21 mars 2027.
@@ -127,4 +127,4 @@ Oui. Les chiens de moins de 30 cm au garrot voyagent gratuitement dans un panier
 
 ---
 
-Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans Lacus avant de partir.
+Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles de chaque recherche sur ce site. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans la recherche avant de partir.

@@ -46,13 +46,13 @@ const LEGAL_EN: LegalContent = {
     {
       title: 'Not a boat company',
       paragraphs: [
-        'Lacus is not a boat operator and is not run by or affiliated with any operator, SBB or the Swiss public transport industry. Lacus sells nothing: a “Buy ticket” link opens the operator’s own shop.',
+        'This site is not a boat operator and is not run by or affiliated with any operator, SBB or the Swiss public transport industry. Nothing is sold here: a “Buy ticket” link opens the operator’s own shop.',
       ],
     },
     {
       title: 'Timetables without guarantee',
       paragraphs: [
-        'The timetables come from the official Swiss timetable data and the operators’ own pages ({about|where the data comes from}). We take care that they are shown correctly, but boats can change at short notice, for low water, bad weather or events, and the operator’s own page is the one to trust. Lacus gives no guarantee that times, trips, prices or other information are correct, complete or up to date, and, as far as the law allows, accepts no liability for loss or damage from using this site.',
+        'The timetables come from the official Swiss timetable data and the operators’ own pages ({about|where the data comes from}). We take care that they are shown correctly, but boats can change at short notice, for low water, bad weather or events, and the operator’s own page is the one to trust. We give no guarantee that times, trips, prices or other information are correct, complete or up to date, and, as far as the law allows, accept no liability for loss or damage from using this site.',
       ],
     },
     {
@@ -82,13 +82,13 @@ const LEGAL_DE: LegalContent = {
     {
       title: 'Keine Schifffahrtsgesellschaft',
       paragraphs: [
-        'Lacus betreibt keine Schiffe und wird weder von einer Schifffahrtsgesellschaft, der SBB noch der Schweizer ÖV-Branche betrieben, noch ist es mit ihnen verbunden. Lacus verkauft nichts: Ein Link «Billett kaufen» öffnet den Shop der Schifffahrtsgesellschaft.',
+        'Diese Website betreibt keine Schiffe und wird weder von einer Schifffahrtsgesellschaft, der SBB noch der Schweizer ÖV-Branche betrieben, noch ist sie mit ihnen verbunden. Hier wird nichts verkauft: Ein Link «Billett kaufen» öffnet den Shop der Schifffahrtsgesellschaft.',
       ],
     },
     {
       title: 'Fahrpläne ohne Gewähr',
       paragraphs: [
-        'Die Fahrpläne stammen aus den offiziellen Schweizer Fahrplandaten und von den Seiten der Schifffahrtsgesellschaften ({about|woher die Daten stammen}). Wir achten darauf, dass sie richtig angezeigt werden, doch Fahrten können kurzfristig ändern, etwa bei Niedrigwasser, schlechtem Wetter oder Veranstaltungen; massgebend ist die Seite der Schifffahrtsgesellschaft. Lacus übernimmt keine Gewähr dafür, dass Zeiten, Fahrten, Preise oder andere Angaben richtig, vollständig oder aktuell sind, und haftet, soweit gesetzlich zulässig, nicht für Schäden aus der Nutzung dieser Website.',
+        'Die Fahrpläne stammen aus den offiziellen Schweizer Fahrplandaten und von den Seiten der Schifffahrtsgesellschaften ({about|woher die Daten stammen}). Wir achten darauf, dass sie richtig angezeigt werden, doch Fahrten können kurzfristig ändern, etwa bei Niedrigwasser, schlechtem Wetter oder Veranstaltungen; massgebend ist die Seite der Schifffahrtsgesellschaft. Wir übernehmen keine Gewähr dafür, dass Zeiten, Fahrten, Preise oder andere Angaben richtig, vollständig oder aktuell sind, und haften, soweit gesetzlich zulässig, nicht für Schäden aus der Nutzung dieser Website.',
       ],
     },
     {
@@ -118,13 +118,13 @@ const LEGAL_FR: LegalContent = {
     {
       title: 'Pas une compagnie de navigation',
       paragraphs: [
-        'Lacus n’exploite aucun bateau et n’est ni géré par une compagnie de navigation, les CFF ou la branche suisse des transports publics, ni lié à eux. Lacus ne vend rien\u00a0: un lien «\u00a0Acheter un billet\u00a0» ouvre la boutique de la compagnie.',
+        'Ce site n’exploite aucun bateau et n’est ni géré par une compagnie de navigation, les CFF ou la branche suisse des transports publics, ni lié à eux. Rien n’y est vendu\u00a0: un lien «\u00a0Acheter un billet\u00a0» ouvre la boutique de la compagnie.',
       ],
     },
     {
       title: 'Horaires sans garantie',
       paragraphs: [
-        'Les horaires proviennent des données horaires officielles suisses et des pages des compagnies ({about|d’où viennent les données}). Nous veillons à les afficher correctement, mais les horaires peuvent changer à bref délai, en cas de basses eaux, de mauvais temps ou d’événements, et la page de la compagnie fait foi. Lacus ne garantit pas que les horaires, trajets, prix ou autres informations soient exacts, complets ou à jour et, dans la mesure permise par la loi, décline toute responsabilité pour les dommages résultant de l’utilisation de ce site.',
+        'Les horaires proviennent des données horaires officielles suisses et des pages des compagnies ({about|d’où viennent les données}). Nous veillons à les afficher correctement, mais les horaires peuvent changer à bref délai, en cas de basses eaux, de mauvais temps ou d’événements, et la page de la compagnie fait foi. Nous ne garantissons pas que les horaires, trajets, prix ou autres informations soient exacts, complets ou à jour et, dans la mesure permise par la loi, déclinons toute responsabilité pour les dommages résultant de l’utilisation de ce site.',
       ],
     },
     {
@@ -154,13 +154,13 @@ const LEGAL_IT: LegalContent = {
     {
       title: 'Non una compagnia di navigazione',
       paragraphs: [
-        'Lacus non gestisce battelli e non è gestito da una compagnia di navigazione, dalle FFS o dal settore svizzero dei trasporti pubblici, né è legato a loro. Lacus non vende nulla: un link «Acquista il biglietto» apre il negozio della compagnia.',
+        'Questo sito non gestisce battelli e non è gestito da una compagnia di navigazione, dalle FFS o dal settore svizzero dei trasporti pubblici, né è legato a loro. Qui non si vende nulla: un link «Acquista il biglietto» apre il negozio della compagnia.',
       ],
     },
     {
       title: 'Orari senza garanzia',
       paragraphs: [
-        'Gli orari provengono dai dati orari ufficiali svizzeri e dalle pagine delle compagnie ({about|da dove vengono i dati}). Facciamo attenzione a mostrarli correttamente, ma le corse possono cambiare con poco preavviso, in caso di acque basse, maltempo o eventi, e fa fede la pagina della compagnia. Lacus non garantisce che orari, corse, prezzi o altre informazioni siano corretti, completi o aggiornati e, nei limiti consentiti dalla legge, non risponde di danni derivanti dall’uso di questo sito.',
+        'Gli orari provengono dai dati orari ufficiali svizzeri e dalle pagine delle compagnie ({about|da dove vengono i dati}). Facciamo attenzione a mostrarli correttamente, ma le corse possono cambiare con poco preavviso, in caso di acque basse, maltempo o eventi, e fa fede la pagina della compagnia. Non garantiamo che orari, corse, prezzi o altre informazioni siano corretti, completi o aggiornati e, nei limiti consentiti dalla legge, non rispondiamo di danni derivanti dall’uso di questo sito.',
       ],
     },
     {
@@ -230,7 +230,7 @@ const PRIVACY_EN: LegalContent = {
     {
       title: 'Your rights',
       paragraphs: [
-        'You can ask us at any time which data about you we process, and ask for it to be corrected or deleted: {mail|info@lacusapp.ch}. As Lacus keeps no personal data itself, such a request mostly concerns the services named above, and we will help you with it. You can also turn to the Federal Data Protection and Information Commissioner ({fdpic|FDPIC}).',
+        'You can ask us at any time which data about you we process, and ask for it to be corrected or deleted: {mail|info@lacusapp.ch}. As we keep no personal data ourselves, such a request mostly concerns the services named above, and we will help you with it. You can also turn to the Federal Data Protection and Information Commissioner ({fdpic|FDPIC}).',
       ],
     },
     {
@@ -292,7 +292,7 @@ const PRIVACY_DE: LegalContent = {
     {
       title: 'Ihre Rechte',
       paragraphs: [
-        'Sie können uns jederzeit fragen, welche Daten wir über Sie bearbeiten, und deren Berichtigung oder Löschung verlangen: {mail|info@lacusapp.ch}. Da Lacus selbst keine Personendaten speichert, betrifft eine solche Anfrage meist die oben genannten Dienste; wir helfen Ihnen dabei. Sie können sich auch an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten ({fdpic|EDÖB}) wenden.',
+        'Sie können uns jederzeit fragen, welche Daten wir über Sie bearbeiten, und deren Berichtigung oder Löschung verlangen: {mail|info@lacusapp.ch}. Da wir selbst keine Personendaten speichern, betrifft eine solche Anfrage meist die oben genannten Dienste; wir helfen Ihnen dabei. Sie können sich auch an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten ({fdpic|EDÖB}) wenden.',
       ],
     },
     {
@@ -357,7 +357,7 @@ const PRIVACY_FR: LegalContent = {
     {
       title: 'Vos droits',
       paragraphs: [
-        'Vous pouvez nous demander à tout moment quelles données vous concernant nous traitons, et en demander la rectification ou l’effacement\u00a0: {mail|info@lacusapp.ch}. Comme Lacus ne conserve lui-même aucune donnée personnelle, une telle demande concerne surtout les services cités ci-dessus\u00a0; nous vous aiderons. Vous pouvez aussi vous adresser au Préposé fédéral à la protection des données et à la transparence ({fdpic|PFPDT}).',
+        'Vous pouvez nous demander à tout moment quelles données vous concernant nous traitons, et en demander la rectification ou l’effacement\u00a0: {mail|info@lacusapp.ch}. Comme nous ne conservons nous-mêmes aucune donnée personnelle, une telle demande concerne surtout les services cités ci-dessus\u00a0; nous vous aiderons. Vous pouvez aussi vous adresser au Préposé fédéral à la protection des données et à la transparence ({fdpic|PFPDT}).',
       ],
     },
     {
@@ -422,7 +422,7 @@ const PRIVACY_IT: LegalContent = {
     {
       title: 'I tuoi diritti',
       paragraphs: [
-        'Puoi chiederci in qualsiasi momento quali dati che ti riguardano trattiamo, e chiederne la rettifica o la cancellazione: {mail|info@lacusapp.ch}. Poiché Lacus non conserva dati personali, una tale richiesta riguarda soprattutto i servizi citati sopra; ti aiuteremo. Puoi anche rivolgerti all’Incaricato federale della protezione dei dati e della trasparenza ({fdpic|IFPDT}).',
+        'Puoi chiederci in qualsiasi momento quali dati che ti riguardano trattiamo, e chiederne la rettifica o la cancellazione: {mail|info@lacusapp.ch}. Poiché non conserviamo dati personali, una tale richiesta riguarda soprattutto i servizi citati sopra; ti aiuteremo. Puoi anche rivolgerti all’Incaricato federale della protezione dei dati e della trasparenza ({fdpic|IFPDT}).',
       ],
     },
     {

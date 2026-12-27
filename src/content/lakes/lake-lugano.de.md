@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Luganersee: von Lugano nach Gandria, Morcote, P
 ---
 # Luganersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Luganersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Luganersee, italienisch Lago di Lugano oder Ceresio, windet sich zwischen der Schweiz und Italien. Seine Schiffe verbinden die Stadt Lugano mit Dörfern am Ufer wie Gandria und Morcote und mit italienischen Orten wie Porto Ceresio und Porlezza. Lacus vereint alle Anlegestellen und alle Schiffe aus dem offiziellen Fahrplan in einer einzigen Suche, am Schweizer und am italienischen Ufer.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Luganersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Luganersee, italienisch Lago di Lugano oder Ceresio, windet sich zwischen der Schweiz und Italien. Seine Schiffe verbinden die Stadt Lugano mit Dörfern am Ufer wie Gandria und Morcote und mit italienischen Orten wie Porto Ceresio und Porlezza. Alle Anlegestellen und alle Schiffe aus dem offiziellen Fahrplan sind in einer einzigen Suche vereint, am Schweizer und am italienischen Ufer.
 
 ## So funktioniert die Schifffahrt
 
@@ -25,7 +25,7 @@ Die Schiffe fahren nicht das ganze Jahr. Für 2026 gelten diese Perioden:
 | Herbst | 19. Oktober – 1. November 2026 |
 | Spätherbst | 2. – 8. November 2026 |
 
-Nach dem 8. November 2026 enthält der Fahrplan in Lacus keine Schiffe mehr; er reicht bis zum 12. Dezember 2026. Im Winter 2025–26 fuhren zwischen dem 14. Dezember 2025 und dem 6. Januar 2026 an Sonn- und Feiertagen einige Rundfahrten, und am 28. Februar 2026 begann ein reduzierter Fahrplan.
+Nach dem 8. November 2026 enthält der Fahrplan hier keine Schiffe mehr; er reicht bis zum 12. Dezember 2026. Im Winter 2025–26 fuhren zwischen dem 14. Dezember 2025 und dem 6. Januar 2026 an Sonn- und Feiertagen einige Rundfahrten, und am 28. Februar 2026 begann ein reduzierter Fahrplan.
 
 ## Beliebte Fahrten
 
@@ -69,7 +69,7 @@ Die Flottenseite der SNL führt 13 Schiffe auf, von kleinen Yachten bis zu Motor
 | Paradiso | 1978 |
 | San Gottardo | 2001 |
 
-Die Vedetta für bis zu 30 Fahrgäste fährt vollelektrisch, und die SNL nennt sie das erste vollelektrische Schiff der Schweiz. Die Lugano ist mit 47 m das grösste Schiff und bietet Platz für bis zu 600 Personen. Die beiden kleinen Motoryachten San Lorenzo und Sant'Ambrogio stammen aus den Jahren 1987 und 1988. Lacus zeigt den Namen des Schiffs einer Fahrt nur, wo das Schifffahrtsunternehmen ihn veröffentlicht, und für den Luganersee zeigt es keinen.
+Die Vedetta für bis zu 30 Fahrgäste fährt vollelektrisch, und die SNL nennt sie das erste vollelektrische Schiff der Schweiz. Die Lugano ist mit 47 m das grösste Schiff und bietet Platz für bis zu 600 Personen. Die beiden kleinen Motoryachten San Lorenzo und Sant'Ambrogio stammen aus den Jahren 1987 und 1988. Eine Fahrt zeigt den Namen ihres Schiffs nur, wo das Schifffahrtsunternehmen ihn veröffentlicht; für den Luganersee gibt es keine Schiffsnamen.
 
 ## Billette und Pässe
 
@@ -102,10 +102,10 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der SNL, dem Schifffahrtsunternehmen, in ihrem Onlineshop; Lacus verlinkt jede Fahrt mit diesem Shop, in dem die Fahrt bereits eingetragen ist.
+Nein. Hier werden keine Billette verkauft. Ihr Billett kaufen Sie bei der SNL, dem Schifffahrtsunternehmen, in ihrem Onlineshop; jede Fahrt ist mit diesem Shop verlinkt, in dem die Fahrt bereits eingetragen ist.
 
 **Fahren die Schiffe auf dem Luganersee im Winter?**
-Kaum. Der Fahrplan 2026 endet am 8. November, und danach fahren mindestens bis zum 12. Dezember 2026, an dem der Fahrplan in Lacus endet, keine Schiffe. Im letzten Winter fuhren zwischen dem 14. Dezember 2025 und dem 6. Januar 2026 an Sonn- und Feiertagen einige Rundfahrten, und ab dem 28. Februar 2026 fuhren wieder Schiffe.
+Kaum. Der Fahrplan 2026 endet am 8. November, und danach fahren mindestens bis zum 12. Dezember 2026, an dem der Fahrplan hier endet, keine Schiffe. Im letzten Winter fuhren zwischen dem 14. Dezember 2025 und dem 6. Januar 2026 an Sonn- und Feiertagen einige Rundfahrten, und ab dem 28. Februar 2026 fuhren wieder Schiffe.
 
 **Wie lange dauert die Schifffahrt von Lugano nach Gandria?**
 Je nach Halten etwa 30 bis 50 Minuten. Die meisten Schiffe brauchen etwa 35 Minuten. An einem Wochentag im Sommer fahren 7 direkte Schiffe ab Lugano Centrale.
@@ -124,4 +124,4 @@ Ein Abendschiff von Lugano zu den Grotti im Nordbecken und zurück, von Donnerst
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen jede Suche hier beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum hier, bevor Sie reisen.

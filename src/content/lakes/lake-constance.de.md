@@ -3,7 +3,7 @@ description: Bodensee-Fahrplan: Schiffe zwischen Konstanz, Mainau, Meersburg, Li
 ---
 # Bodensee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Bodensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Den Bodensee teilen sich die Schweiz, Deutschland und Österreich. Seine Kursschiffe verbinden Konstanz, Meersburg, die Insel Mainau, Lindau, Bregenz und das Schweizer Ufer von Kreuzlingen bis Rorschach. Lacus vereint die Kursschiffe des Sees und die Fähre Friedrichshafen–Romanshorn in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Bodensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Den Bodensee teilen sich die Schweiz, Deutschland und Österreich. Seine Kursschiffe verbinden Konstanz, Meersburg, die Insel Mainau, Lindau, Bregenz und das Schweizer Ufer von Kreuzlingen bis Rorschach. Die Kursschiffe des Sees und die Fähre Friedrichshafen–Romanshorn finden Sie in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -86,7 +86,7 @@ Billette können Sie an Bord kaufen. Auf den Schiffen der BSB zahlen Sie bar, mi
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet Vorarlberg Lines Sonderfahrten an, etwa Brunches, Dinners und Silvesterabende. Beispiele aus jüngster Zeit sind das Fondue-Schiff, der Weihnachts-Brunch, das Nikolaus-Schiff, die Silvestergala auf der MS Sonnenkönigin und die ABBA Dinner Show auf dem Bodensee. Lacus zeigt die Sonderfahrten von Vorarlberg Lines mit Daten und Preisen in der App.
+Neben dem Fahrplan bietet Vorarlberg Lines Sonderfahrten an, etwa Brunches, Dinners und Silvesterabende. Beispiele aus jüngster Zeit sind das Fondue-Schiff, der Weihnachts-Brunch, das Nikolaus-Schiff, die Silvestergala auf der MS Sonnenkönigin und die ABBA Dinner Show auf dem Bodensee. Die Sonderfahrten von Vorarlberg Lines finden Sie mit Daten und Preisen in der App.
 
 ![Ein Käsefondue, wie es auf den Fondue-Schiffen serviert wird](photo:theme-fondue)
 
@@ -105,14 +105,14 @@ Neben dem Fahrplan bietet Vorarlberg Lines Sonderfahrten an, etwa Brunches, Dinn
 
 ## Der Bodensee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplanseite der BSB, eines der Schifffahrtsunternehmen des Sees, wenn Sie ein Billett kaufen möchten. Auf dem Bodensee zeigt Lacus keine Schiffsnamen, weil die Unternehmen nicht veröffentlichen, welches Schiff auf welcher Fahrt eingesetzt wird.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplanseite der BSB, eines der Schifffahrtsunternehmen des Sees, wenn Sie ein Billett kaufen möchten. Auf dem Bodensee zeigen die Fahrten keine Schiffsnamen, weil die Unternehmen nicht veröffentlichen, welches Schiff auf welcher Fahrt eingesetzt wird.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees und sehen die Sonderfahrten von Vorarlberg Lines mit Daten und Preisen.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie beim Schifffahrtsunternehmen: online bei den BSB (Bodensee-Schiffsbetriebe) oder an Bord. Lacus verlinkt jede Fahrt mit der Fahrplanseite der BSB, wo Sie die Fahrt suchen und das Billett kaufen; die Fahrt ist dort nicht schon eingetragen.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie beim Schifffahrtsunternehmen: online bei den BSB (Bodensee-Schiffsbetriebe) oder an Bord. Jede Fahrt verlinkt auf die Fahrplanseite der BSB, wo Sie die Fahrt suchen und das Billett kaufen; die Fahrt ist dort nicht schon eingetragen.
 
 **Muss ich eine Schifffahrt auf dem Bodensee im Voraus buchen?**
 Nein. Ihr Billett können Sie an Bord oder am Steg kaufen. Auf den Kursschiffen werden Plätze normalerweise nicht reserviert. Gruppen ab 10 Personen sollten sich im Voraus anmelden.
@@ -137,4 +137,4 @@ Hunde fahren auf den Kursschiffen der BSB und der SBS und auf der Fähre gratis,
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

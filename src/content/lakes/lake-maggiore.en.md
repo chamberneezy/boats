@@ -1,10 +1,10 @@
 # Lake Maggiore boat trips and timetable
 
-This guide covers Lake Maggiore boat trips and the timetable: where the boats go on the Swiss end of the lake, how long they take, how often they run in summer and in winter, and how tickets work. Lake Maggiore is a long lake shared by Switzerland and Italy, and only its northern end is Swiss. Lacus covers the boats of that Swiss end, around Locarno, Ascona and the Brissago Islands, plus the Italian town of Cannobio, which the same boats reach. The larger Italian network further south, with Stresa and the Borromean Islands, is not in Lacus.
+This guide covers Lake Maggiore boat trips and the timetable: where the boats go on the Swiss end of the lake, how long they take, how often they run in summer and in winter, and how tickets work. Lake Maggiore is a long lake shared by Switzerland and Italy, and only its northern end is Swiss. The timetable here covers the boats of that Swiss end, around Locarno, Ascona and the Brissago Islands, plus the Italian town of Cannobio, which the same boats reach. The larger Italian network further south, with Stresa and the Borromean Islands, is not included.
 
 ## How the boats work
 
-On the Swiss end of Lake Maggiore, the boats in Lacus are run by the Società Navigazione del Lago di Lugano (SNL), the Lake Lugano Navigation Company, which publishes their timetables on its Lake Locarno site. It runs two services:
+On the Swiss end of Lake Maggiore, the boats in the timetable here are run by the Società Navigazione del Lago di Lugano (SNL), the Lake Lugano Navigation Company, which publishes their timetables on its Lake Locarno site. It runs two services:
 
 - **Line 351, Locarno–Magadino:** a short line across the top of the lake. It runs all year, from early morning to early evening, and is part of the Arcobaleno fare network (Comunità tariffale Arcobaleno). In the summer timetable some boats also call at Tenero.
 - **The tourist line:** boats from Locarno to Ascona, the Brissago Islands and Brissago, with some trips calling at San Nazzaro, Vira, Gerra and Porto Ronco. In 2026 it runs every day from 18 March to 8 November.
@@ -21,7 +21,7 @@ The tourist line has its own shorter timetables at the end of the season: one fr
 
 On Tuesdays and Sundays from 29 March to 8 November 2026, a few boats go on from Brissago over the border to Cannobio, in Italy.
 
-The Italian company Navigazione Laghi runs the boats on the Italian part of the lake, and some of its boats also come up to Brissago, Ascona and Locarno. Those boats are not in Lacus.
+The Italian company Navigazione Laghi runs the boats on the Italian part of the lake, and some of its boats also come up to Brissago, Ascona and Locarno. Those boats are not in the timetable here.
 
 ## Popular trips
 
@@ -51,7 +51,7 @@ In summer, the first tourist boat from Locarno to the Brissago Islands on a week
 
 ## The boats
 
-SNL runs the boats on both Lake Lugano and the Swiss end of Lake Maggiore. Its fleet page lists 13 boats in all, from the small electric Vedetta of 1908 to the San Gottardo of 2001, but it does not say which of them run on Lake Maggiore. Lacus shows the name of the boat for a trip only where the operator publishes it, and for Lake Maggiore it does not show one.
+SNL runs the boats on both Lake Lugano and the Swiss end of Lake Maggiore. Its fleet page lists 13 boats in all, from the small electric Vedetta of 1908 to the San Gottardo of 2001, but it does not say which of them run on Lake Maggiore. A trip shows the name of its boat only where the operator publishes it; for Lake Maggiore there are no boat names.
 
 ## Tickets and passes
 
@@ -76,17 +76,17 @@ The tourist line and the boats to Cannobio cross into Italy, and SNL's pages do 
 
 ## Lake Maggiore in Lacus
 
-Lacus covers SNL's boats on the Swiss end of the lake, from Magadino and Locarno to Brissago and the Brissago Islands, and on to Cannobio in Italy. Search trips between any two of these piers, on this website or in the Lacus app, for any date in the timetable. Each result opens SNL's timetable and ticket page when you want to buy a ticket.
+The search covers SNL's boats on the Swiss end of the lake, from Magadino and Locarno to Brissago and the Brissago Islands, and on to Cannobio in Italy. Search trips between any two of these piers, on this website or in the Lacus app, for any date in the timetable. Each result opens SNL's timetable and ticket page when you want to buy a ticket.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from SNL, the boat operator, online; Lacus links each trip to SNL's timetable and ticket page.
+No. Tickets are not sold here. You buy your ticket from SNL, the boat operator, online; each trip links to SNL's timetable and ticket page.
 
-**Does Lacus show the boats to Stresa and the Borromean Islands?**
-No. Lacus covers only SNL's boats on the Swiss end of the lake, plus Cannobio. The boats on the Italian part of the lake, to Stresa and the Borromean Islands, are run by Navigazione Laghi and are not in Lacus.
+**Are the boats to Stresa and the Borromean Islands in the timetable here?**
+No. The timetable here covers only SNL's boats on the Swiss end of the lake, plus Cannobio. The boats on the Italian part of the lake, to Stresa and the Borromean Islands, are run by Navigazione Laghi and are not included.
 
 **How do I get to the Brissago Islands by boat?**
 Take the tourist line from Locarno, Ascona or Brissago. From Ascona it takes about 15 minutes, with 8 direct boats on a summer weekday. From Locarno it takes 45 to 65 minutes, with 5 direct boats. The boats and the garden run from 18 March to 8 November 2026.
@@ -105,4 +105,4 @@ Not on line 351 between Locarno and Tenero, where bicycles are not carried. SNL'
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date here before you travel.

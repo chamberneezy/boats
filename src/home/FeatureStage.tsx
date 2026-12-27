@@ -64,7 +64,7 @@ export function FeatureStage({ cruises }: { cruises: CruiseCard[] }) {
     <section className="hm-fs" ref={ref}>
       <div className="hm-fs-head">
         <div>
-          <span className="hm-eyebrow">What Lacus does</span>
+          <span className="hm-eyebrow">What you can do</span>
           <h2 className="hm-fs-title">Search it. Point at it. Book the evening.</h2>
         </div>
         <p className="hm-fs-lead hm-desktop-only">Three ways onto the lakes. Each one runs below on example data, ready to try.</p>

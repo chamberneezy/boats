@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Thunersee von Thun nach Spiez und Interlaken We
 ---
 # Thunersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Thunersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Thunersee liegt im Berner Oberland zwischen der Stadt Thun und Interlaken. Seine Kursschiffe verbinden die beiden und halten unterwegs in Spiez, in Oberhofen, bei den St. Beatus-Höhlen und in weiteren Dörfern am Ufer. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Thunersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Thunersee liegt im Berner Oberland zwischen der Stadt Thun und Interlaken. Seine Kursschiffe verbinden die beiden und halten unterwegs in Spiez, in Oberhofen, bei den St. Beatus-Höhlen und in weiteren Dörfern am Ufer. Alle Anlegestellen und alle Schiffe des Sees finden Sie in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -98,14 +98,14 @@ Billette kaufen Sie an Bord, vom Frühling bis in den Herbst an den Billettschal
 
 ## Der Thunersee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Lacus zeigt bei einer Fahrt den Namen des Schiffs, wo das Unternehmen ihn veröffentlicht; für den Thunersee werden noch keine Schiffsnamen angezeigt. Jedes Ergebnis verlinkt auf die Billettseite der BLS, wenn Sie ein Billett kaufen möchten.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Eine Fahrt zeigt den Namen ihres Schiffs, wo das Unternehmen ihn veröffentlicht; für den Thunersee werden noch keine Schiffsnamen angezeigt. Jedes Ergebnis verlinkt auf die Billettseite der BLS, wenn Sie ein Billett kaufen möchten.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der BLS, der Schifffahrtsgesellschaft, online in ihrem Shop; Lacus verlinkt jede Fahrt mit der Billettseite der BLS.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie bei der BLS, der Schifffahrtsgesellschaft, online in ihrem Shop; jede Fahrt verlinkt auf die Billettseite der BLS.
 
 **Fahren die Schiffe auf dem Thunersee im Winter?**
 Ja. Auf dem Thunersee fahren das ganze Jahr Schiffe. Im Winterfahrplan vom 15. November 2026 bis 21. März 2027 fährt pro Tag ein Schiff in jede Richtung zwischen Thun und Interlaken West, und sonntags fährt ein Brunchschiff von Thun nach Spiez und zurück. Vom 13. Februar bis 21. März 2027 fahren von Freitag bis Sonntag zusätzlich kurze Rundfahrten von Thun nach Spiez. Vom 1. Januar bis 21. März 2027 werden keine Velos mitgenommen.
@@ -127,4 +127,4 @@ Ja. Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Korb oder einer T
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

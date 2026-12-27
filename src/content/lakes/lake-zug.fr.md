@@ -3,7 +3,7 @@ description: Bateaux sur le lac de Zoug : tours du lac de Zoug à Arth, durée 
 ---
 # Lac de Zoug : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Zoug et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zoug, Zugersee en allemand, se trouve en Suisse centrale, entre la ville de Zoug et le pied du Rigi, et ses bateaux relient Zoug à Cham, Walchwil, Immensee et Arth lors de tours du lac. Lacus réunit tous les débarcadères et tous les bateaux de l’horaire officiel dans une seule recherche.
+Ce guide présente les bateaux du lac de Zoug et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Zoug, Zugersee en allemand, se trouve en Suisse centrale, entre la ville de Zoug et le pied du Rigi, et ses bateaux relient Zoug à Cham, Walchwil, Immensee et Arth lors de tours du lac. Tous les débarcadères et tous les bateaux de l’horaire officiel sont réunis dans une seule recherche.
 
 ## Comment fonctionnent les bateaux
 
@@ -59,7 +59,7 @@ La page de la SGZ consacrée à sa flotte présente deux bateaux à moteur :
 
 Le MS Zug est le navire amiral. Il mesure 45,6 m de long, a été construit par ÖSWAG à Linz, en Autriche, et a reçu le prix iF Design en 2004. Le MS Rigi a été rénové en 2011, et son intérieur a été modernisé en 2024. Le petit MS Schwan, baptisé en 2001, transporte des groupes de 40 personnes au maximum lors de sorties privées.
 
-Les trajets de la SGZ sont accessibles en fauteuil roulant, avec des toilettes accessibles à bord, et le MS Zug dispose d’un ascenseur vers le pont supérieur. Parmi les débarcadères, Pro Infirmis juge Risch et Buonas peu adaptés ou inadaptés à l’embarquement. Lacus n’indique le nom du bateau d’un trajet que là où la compagnie le publie, et pour le lac de Zoug il n’en indique pas.
+Les trajets de la SGZ sont accessibles en fauteuil roulant, avec des toilettes accessibles à bord, et le MS Zug dispose d’un ascenseur vers le pont supérieur. Parmi les débarcadères, Pro Infirmis juge Risch et Buonas peu adaptés ou inadaptés à l’embarquement. Le nom du bateau d’un trajet n’est indiqué que là où la compagnie le publie, et il ne l’est pas pour le lac de Zoug.
 
 ## Billets et abonnements
 
@@ -79,7 +79,7 @@ Il n’y a pas de tarif réduit sur les croisières spéciales.
 
 ## Croisières spéciales
 
-En plus de l’horaire, la SGZ propose des croisières spéciales toute l’année, y compris en hiver, quand aucun bateau régulier ne circule. Parmi les exemples récents présentés sur sa page d’événements figurent le Lightboat, une soirée Escape game, une soirée fondue chinoise, des brunchs en buffet le dimanche, un brunch de la Saint-Nicolas et la croisière de la Saint-Sylvestre avec souper de gala. Elles partent de Zug Bahnhofsteg, et la plupart se terminent au débarcadère Zug Schützenmatt, à environ 350 m le long de la rive. Lacus présente ces croisières spéciales, avec leurs dates, leurs horaires et leurs prix, dans l’application.
+En plus de l’horaire, la SGZ propose des croisières spéciales toute l’année, y compris en hiver, quand aucun bateau régulier ne circule. Parmi les exemples récents présentés sur sa page d’événements figurent le Lightboat, une soirée Escape game, une soirée fondue chinoise, des brunchs en buffet le dimanche, un brunch de la Saint-Nicolas et la croisière de la Saint-Sylvestre avec souper de gala. Elles partent de Zug Bahnhofsteg, et la plupart se terminent au débarcadère Zug Schützenmatt, à environ 350 m le long de la rive. Ces croisières spéciales, avec leurs dates, leurs horaires et leurs prix, se trouvent dans l’application.
 
 ![Une tresse, le pain tressé du brunch suisse](photo:theme-brunch)
 
@@ -105,7 +105,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de la SGZ, la compagnie de navigation, en ligne ou à bord ; Lacus relie chaque trajet à la billetterie en ligne de la SGZ.
+Non. On ne vend ici ni billets ni rien d’autre. Vous achetez votre billet auprès de la SGZ, la compagnie de navigation, en ligne ou à bord ; chaque trajet renvoie à la billetterie en ligne de la SGZ.
 
 **Les bateaux du lac de Zoug circulent-ils en hiver ?**
 Aucun bateau régulier ne circule en hiver. La saison 2026 va du 12 avril au 1er novembre. En hiver, la SGZ ne propose que des croisières spéciales, comme le Lightboat et la croisière de la Saint-Sylvestre.
@@ -130,4 +130,4 @@ Oui, s’il y a de la place. Un billet pour vélo coûte CHF 5 et est valable to
 
 ---
 
-Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans Lacus avant de partir.
+Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données sur lesquelles repose chaque recherche ici. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans la recherche avant de partir.

@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Bielersee: BSG-Schiffe von Biel zur St. Petersi
 ---
 # Bielersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Bielersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Bielersee, französisch Lac de Bienne, liegt an der Sprachgrenze zwischen der deutschen und der französischen Schweiz, mit Rebbergen am Nordufer und der St. Petersinsel. Seine Schiffe fahren auch auf der Aare nach Solothurn und durch die Kanäle nach Neuchâtel und Murten. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Bielersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Bielersee, französisch Lac de Bienne, liegt an der Sprachgrenze zwischen der deutschen und der französischen Schweiz, mit Rebbergen am Nordufer und der St. Petersinsel. Seine Schiffe fahren auch auf der Aare nach Solothurn und durch die Kanäle nach Neuchâtel und Murten. Alle Anlegestellen und alle Schiffe des Sees finden Sie in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -32,7 +32,7 @@ Die Schiffe fahren das ganze Jahr, im Winter aber nur sonntags. Für 2026–27 g
 
 Zwischen dem 7. Dezember 2026 und dem 27. Februar 2027 fahren keine Kursschiffe. In Solothurn, Murten und Biel/Bienne endet jede Fahrt, und alle Fahrgäste müssen das Schiff verlassen, auch wenn sie mit einem anderen Schiff der BSG weiterfahren.
 
-Die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), die die Schiffe auf dem Neuenburgersee und dem Murtensee betreibt, führt in ihrer Saison ebenfalls täglich ein Schiff in jede Richtung zwischen Neuchâtel und Biel/Bienne. In Lacus finden Sie es in der Suche zum Neuenburgersee.
+Die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), die die Schiffe auf dem Neuenburgersee und dem Murtensee betreibt, führt in ihrer Saison ebenfalls täglich ein Schiff in jede Richtung zwischen Neuchâtel und Biel/Bienne. Sie finden dieses Schiff in der Suche zum Neuenburgersee.
 
 ## Beliebte Fahrten
 
@@ -77,7 +77,7 @@ Die BSG hat neun Schiffe, von der klassischen Stadt Biel bis zu einem Solarkatam
 | Rousseau | 2012 | 300 |
 | Engelberg | 2018 | 60 |
 
-Die Petersinsel ist das grösste Kursschiff im Drei-Seen-Land. Die MobiCat ist ein elektrischer Katamaran mit Solarantrieb, der grösste der Schweiz, und gewann 2019 den Schweizer Solarpreis. Die Stadt Biel mit ihrem Kuhfell-Muster ist das einzige Schiff der Flotte mit einem alten, klassischen Steuerrad. Für den Bielersee zeigt Lacus noch keine Schiffsnamen.
+Die Petersinsel ist das grösste Kursschiff im Drei-Seen-Land. Die MobiCat ist ein elektrischer Katamaran mit Solarantrieb, der grösste der Schweiz, und gewann 2019 den Schweizer Solarpreis. Die Stadt Biel mit ihrem Kuhfell-Muster ist das einzige Schiff der Flotte mit einem alten, klassischen Steuerrad. Für den Bielersee werden noch keine Schiffsnamen angezeigt.
 
 ## Billette und Pässe
 
@@ -97,7 +97,7 @@ Das Saisonabo 3-Seenabo+ gilt auf allen Kursschiffen der BSG und der LNM auf der
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet die BSG das ganze Jahr Sonderfahrten an, viele ab Biel/Bienne und einige auf der Aare ab Solothurn. Beispiele aus jüngster Zeit sind das Vollmond-Fondue-Schiff, das Raclette-Schiff auf dem Bielersee und die Silvester-Galafahrt. Lacus zeigt diese Sonderfahrten mit Daten und Preisen in der App.
+Neben dem Fahrplan bietet die BSG das ganze Jahr Sonderfahrten an, viele ab Biel/Bienne und einige auf der Aare ab Solothurn. Beispiele aus jüngster Zeit sind das Vollmond-Fondue-Schiff, das Raclette-Schiff auf dem Bielersee und die Silvester-Galafahrt. Diese Sonderfahrten finden Sie mit Daten und Preisen in der App.
 
 ![Ein Käsefondue, wie es auf den Fondue-Schiffen serviert wird](photo:theme-fondue)
 
@@ -116,14 +116,14 @@ Neben dem Fahrplan bietet die BSG das ganze Jahr Sonderfahrten an, viele ab Biel
 
 ## Der Bielersee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen der BSG, auf dem Bielersee, auf der Aare und weiter nach Neuchâtel und Murten/Morat, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplanseite der BSG, wenn Sie ein Billett kaufen möchten. Lacus zeigt den Namen des Schiffs einer Fahrt, sobald das Schifffahrtsunternehmen ihn veröffentlicht; für den Bielersee ist das noch nicht der Fall.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen der BSG, auf dem Bielersee, auf der Aare und weiter nach Neuchâtel und Murten/Morat, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Jedes Ergebnis öffnet die Fahrplanseite der BSG, wenn Sie ein Billett kaufen möchten. Eine Fahrt zeigt den Namen ihres Schiffs, wo das Schifffahrtsunternehmen ihn veröffentlicht; für den Bielersee werden noch keine Schiffsnamen angezeigt.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees und sehen die Sonderfahrten der BSG mit Daten und Preisen.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der BSG, dem Schifffahrtsunternehmen; Lacus verlinkt jede Fahrt mit der Fahrplanseite auf der Website der BSG.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie bei der BSG, dem Schifffahrtsunternehmen; jede Fahrt verlinkt auf die Fahrplanseite auf der Website der BSG.
 
 **Fahren die Schiffe auf dem Bielersee im Winter?**
 Nur sonntags. Vom 26. Oktober bis 6. Dezember 2026 und vom 28. Februar bis 9. April 2027 fahren jeden Sonntag zwei Schiffe von Biel/Bienne nach Erlach und zwei zurück, mit Halt in St. Petersinsel Nord. Vom 7. Dezember 2026 bis 27. Februar 2027 fahren keine Kursschiffe.
@@ -148,4 +148,4 @@ Ja, wenn nicht zu viele Fahrgäste an Bord sind und genug Platz ist. Velos lasse
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

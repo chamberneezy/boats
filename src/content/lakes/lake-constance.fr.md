@@ -3,7 +3,7 @@ description: Horaire des bateaux du lac de Constance : Constance, Mainau, Meers
 ---
 # Lac de Constance : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Constance et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Constance, Bodensee en allemand, est partagé entre la Suisse, l’Allemagne et l’Autriche, et ses bateaux réguliers relient Constance, Meersburg, l’île de Mainau, Lindau, Bregenz et la rive suisse, de Kreuzlingen à Rorschach. Lacus réunit les bateaux réguliers de l’horaire du lac et le ferry Friedrichshafen–Romanshorn dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Constance et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Constance, Bodensee en allemand, est partagé entre la Suisse, l’Allemagne et l’Autriche, et ses bateaux réguliers relient Constance, Meersburg, l’île de Mainau, Lindau, Bregenz et la rive suisse, de Kreuzlingen à Rorschach. Les bateaux réguliers de l’horaire du lac et le ferry Friedrichshafen–Romanshorn sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
@@ -86,7 +86,7 @@ Vous pouvez acheter votre billet à bord. Sur les bateaux de la BSB, vous pouvez
 
 ## Croisières spéciales
 
-En plus de l’horaire, Vorarlberg Lines propose des croisières spéciales comme des brunchs, des soupers et des soirées de la Saint-Sylvestre. Parmi les exemples récents figurent la croisière fondue, le brunch de Noël, le bateau de la Saint-Nicolas, le gala de la Saint-Sylvestre sur le MS Sonnenkönigin et le souper-spectacle ABBA sur le lac de Constance. Lacus présente les croisières de Vorarlberg Lines, avec leurs dates et leurs prix, dans l’application.
+En plus de l’horaire, Vorarlberg Lines propose des croisières spéciales comme des brunchs, des soupers et des soirées de la Saint-Sylvestre. Parmi les exemples récents figurent la croisière fondue, le brunch de Noël, le bateau de la Saint-Nicolas, le gala de la Saint-Sylvestre sur le MS Sonnenkönigin et le souper-spectacle ABBA sur le lac de Constance. Les croisières de Vorarlberg Lines, avec leurs dates et leurs prix, se trouvent dans l’application.
 
 ![Une fondue au fromage, telle qu’on la sert lors des croisières fondue](photo:theme-fondue)
 
@@ -105,14 +105,14 @@ En plus de l’horaire, Vorarlberg Lines propose des croisières spéciales comm
 
 ## Le lac de Constance dans Lacus
 
-Recherchez des trajets entre deux débarcadères quelconques du lac, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Chaque résultat ouvre la page d’horaire de la BSB, l’un des exploitants du lac, si vous voulez acheter un billet. Lacus n’affiche pas le nom des bateaux sur le lac de Constance, car les exploitants ne publient pas quel bateau assure quel trajet.
+Recherchez des trajets entre deux débarcadères quelconques du lac, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Chaque résultat ouvre la page d’horaire de la BSB, l’un des exploitants du lac, si vous voulez acheter un billet. Les trajets sur le lac de Constance n’indiquent pas le nom des bateaux, car les exploitants ne publient pas quel bateau assure quel trajet.
 
 Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir vos débarcadères sur une carte 3D du lac et voir les croisières spéciales de Vorarlberg Lines avec leurs dates et leurs prix.
 
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de l’exploitant des bateaux : en ligne auprès de la BSB (Bodensee-Schiffsbetriebe), ou à bord. Lacus relie chaque trajet à la page d’horaire de la BSB, où vous trouvez le trajet et achetez le billet ; le trajet n’y est pas prérempli.
+Non. Ni billets ni rien d’autre ne sont vendus ici. Vous achetez votre billet auprès de l’exploitant des bateaux : en ligne auprès de la BSB (Bodensee-Schiffsbetriebe), ou à bord. Chaque trajet renvoie à la page d’horaire de la BSB, où vous trouvez le trajet et achetez le billet ; le trajet n’y est pas prérempli.
 
 **Faut-il réserver à l’avance un trajet en bateau sur le lac de Constance ?**
 Non. Vous pouvez acheter votre billet à bord ou au débarcadère. Les places ne sont normalement pas réservées sur les bateaux réguliers. Les groupes de 10 personnes ou plus devraient s’annoncer à l’avance.
@@ -137,4 +137,4 @@ Les chiens voyagent gratuitement sur les bateaux réguliers de la BSB et de la S
 
 ---
 
-Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez dans Lacus les heures exactes pour votre date avant de partir.
+Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles de chaque recherche sur ce site. Les horaires changent chaque année : vérifiez dans la recherche les heures exactes pour votre date avant de partir.

@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Zugersee: Rundfahrten von Zug nach Arth, Fahrze
 ---
 # Zugersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Zugersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zugersee liegt in der Zentralschweiz zwischen der Stadt Zug und dem Fuss der Rigi. Seine Schiffe verbinden Zug auf Rundfahrten über den See mit Cham, Walchwil, Immensee und Arth. Lacus vereint alle Anlegestellen und alle Schiffe aus dem offiziellen Fahrplan in einer einzigen Suche.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Zugersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Zugersee liegt in der Zentralschweiz zwischen der Stadt Zug und dem Fuss der Rigi. Seine Schiffe verbinden Zug auf Rundfahrten über den See mit Cham, Walchwil, Immensee und Arth. Alle Anlegestellen und alle Schiffe aus dem offiziellen Fahrplan sind in einer einzigen Suche vereint.
 
 ## So funktioniert die Schifffahrt
 
@@ -59,7 +59,7 @@ Die Flottenseite der SGZ beschreibt zwei Motorschiffe:
 
 Die MS Zug ist das Flaggschiff. Sie ist 45,6 m lang, wurde von der ÖSWAG in Linz (Österreich) gebaut und gewann 2004 den iF Design Award. Die MS Rigi wurde 2011 renoviert und ihr Innenraum 2024 modernisiert. Die kleine MS Schwan, 2001 getauft, befördert auf Charterfahrten Gruppen von bis zu 40 Personen.
 
-Die Fahrten der SGZ sind rollstuhlgängig, mit einem rollstuhlgängigen WC an Bord, und die MS Zug hat einen Lift aufs Oberdeck. Von den Stegen stuft Pro Infirmis Risch und Buonas als wenig geeignet oder ungeeignet zum Einsteigen ein. Lacus zeigt den Namen des Schiffs nur dort, wo das Unternehmen ihn veröffentlicht, und für den Zugersee zeigt es keinen.
+Die Fahrten der SGZ sind rollstuhlgängig, mit einem rollstuhlgängigen WC an Bord, und die MS Zug hat einen Lift aufs Oberdeck. Von den Stegen stuft Pro Infirmis Risch und Buonas als wenig geeignet oder ungeeignet zum Einsteigen ein. Der Name des Schiffs steht bei einer Fahrt nur dort, wo das Unternehmen ihn veröffentlicht; für den Zugersee steht keiner.
 
 ## Billette und Pässe
 
@@ -79,7 +79,7 @@ Auf Sonderfahrten gibt es keine Ermässigungen.
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet die SGZ das ganze Jahr Sonderfahrten an, auch im Winter, wenn keine regulären Schiffe fahren. Zu den jüngsten Beispielen auf ihrer Veranstaltungsseite gehören das Lichterschiff, ein Escape-Game-Abend, ein Fondue-Chinoise-Abend, Brunchbuffets am Sonntag, ein Samichlausbrunch und die Silvesterfahrt mit Galadinner. Sie fahren am Steg Zug Bahnhofsteg ab, und die meisten enden am Steg Zug Schützenmatt, etwa 350 m dem Ufer entlang. Lacus zeigt diese Sonderfahrten mit Daten, Zeiten und Preisen in der App.
+Neben dem Fahrplan bietet die SGZ das ganze Jahr Sonderfahrten an, auch im Winter, wenn keine regulären Schiffe fahren. Zu den jüngsten Beispielen auf ihrer Veranstaltungsseite gehören das Lichterschiff, ein Escape-Game-Abend, ein Fondue-Chinoise-Abend, Brunchbuffets am Sonntag, ein Samichlausbrunch und die Silvesterfahrt mit Galadinner. Sie fahren am Steg Zug Bahnhofsteg ab, und die meisten enden am Steg Zug Schützenmatt, etwa 350 m dem Ufer entlang. Diese Sonderfahrten finden Sie mit Daten, Zeiten und Preisen in der App.
 
 ![Ein Zopf, das geflochtene Brot eines Schweizer Brunchs](photo:theme-brunch)
 
@@ -105,7 +105,7 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der SGZ, der Schifffahrtsgesellschaft, online oder an Bord; Lacus verlinkt jede Fahrt mit dem Onlineshop der SGZ.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie bei der SGZ, der Schifffahrtsgesellschaft, online oder an Bord; jede Fahrt ist mit dem Onlineshop der SGZ verlinkt.
 
 **Fahren die Schiffe auf dem Zugersee im Winter?**
 Im Winter fahren keine regulären Schiffe. Die Saison 2026 dauert vom 12. April bis 1. November. Im Winter bietet die SGZ nur Sonderfahrten an, etwa das Lichterschiff und die Silvesterfahrt.
@@ -130,4 +130,4 @@ Ja, wenn Platz ist. Ein Velobillett kostet CHF 5 und gilt den ganzen Tag, und na
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

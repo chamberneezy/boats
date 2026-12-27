@@ -3,11 +3,11 @@ description: Bateaux sur le lac de Neuchâtel : trajets LNM de Neuchâtel à Mo
 ---
 # Lac de Neuchâtel : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Neuchâtel et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et quels billets et abonnements sont valables. Le lac de Neuchâtel est le plus grand lac entièrement situé en Suisse, et des canaux le relient au lac de Morat et au lac de Bienne : depuis Neuchâtel, un bateau peut donc vous emmener à Morat ou à Biel/Bienne. Lacus réunit tous les débarcadères et tous les bateaux de ce réseau dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Neuchâtel et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et quels billets et abonnements sont valables. Le lac de Neuchâtel est le plus grand lac entièrement situé en Suisse, et des canaux le relient au lac de Morat et au lac de Bienne : depuis Neuchâtel, un bateau peut donc vous emmener à Morat ou à Biel/Bienne. Tous les débarcadères et tous les bateaux de ce réseau sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
-Les bateaux réguliers du lac de Neuchâtel sont exploités par la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM). La LNM exploite le lac de Neuchâtel et le lac de Morat comme un seul réseau : ses bateaux passent d’un lac à l’autre par le canal de la Broye, et rejoignent le lac de Bienne par le canal de la Thielle (Zihlkanal en allemand). C’est pourquoi Lacus affiche les mêmes débarcadères et les mêmes trajets pour le lac de Neuchâtel et pour le lac de Morat.
+Les bateaux réguliers du lac de Neuchâtel sont exploités par la Société de Navigation sur les lacs de Neuchâtel et Morat (LNM). La LNM exploite le lac de Neuchâtel et le lac de Morat comme un seul réseau : ses bateaux passent d’un lac à l’autre par le canal de la Broye, et rejoignent le lac de Bienne par le canal de la Thielle (Zihlkanal en allemand). C’est pourquoi les débarcadères et les trajets sont les mêmes pour le lac de Neuchâtel et pour le lac de Morat.
 
 Les bateaux ne circulent que du printemps à l’automne. Pour 2026, les périodes sont les suivantes :
 
@@ -45,7 +45,7 @@ Le tableau montre les bateaux directs de la LNM un jour de semaine ordinaire en 
 | Neuchâtel | St. Petersinsel Nord | env. 1 h 35 min | env. 1 h 35 min | 1 | aucun |
 | Neuchâtel | Biel/Bienne | env. 2 h 25 min | env. 2 h 25 min | 1 | aucun |
 
-La boucle vers Cudrefin et Portalban se fait dans un seul sens : Cudrefin est donc à 30 minutes de Neuchâtel à l’aller, et Portalban à 30 minutes de Neuchâtel au retour. En été, l’unique bateau pour Estavayer-le-Lac quitte Neuchâtel à 09:05, et l’unique bateau pour Biel/Bienne à 11:40. Les jours de basse saison, il y a moins de bateaux : deux dans chaque sens entre Neuchâtel et Murten/Morat, et aucun vers Estavayer-le-Lac. Le bateau quotidien de la BSG entre Biel/Bienne, Neuchâtel et Murten/Morat n’est pas compté ici ; dans Lacus, il se trouve dans la recherche du lac de Bienne.
+La boucle vers Cudrefin et Portalban se fait dans un seul sens : Cudrefin est donc à 30 minutes de Neuchâtel à l’aller, et Portalban à 30 minutes de Neuchâtel au retour. En été, l’unique bateau pour Estavayer-le-Lac quitte Neuchâtel à 09:05, et l’unique bateau pour Biel/Bienne à 11:40. Les jours de basse saison, il y a moins de bateaux : deux dans chaque sens entre Neuchâtel et Murten/Morat, et aucun vers Estavayer-le-Lac. Le bateau quotidien de la BSG entre Biel/Bienne, Neuchâtel et Murten/Morat n’est pas compté ici ; il se trouve dans la recherche du lac de Bienne.
 
 [[search]]
 
@@ -91,7 +91,7 @@ L’Abonnement 3 Lacs+, un abonnement de saison, est valable sur tous les bateau
 
 ## Croisières spéciales
 
-En plus de l’horaire, la LNM propose des croisières spéciales, dont beaucoup partent de Neuchâtel et certaines se font à bord du vapeur. Elles continuent après l’arrêt des bateaux de l’horaire pour l’hiver. Parmi les exemples récents figurent la croisière Halloween, la croisière Brunch et la croisière Fondue, toutes au départ de Neuchâtel. Lacus présente ces croisières spéciales, avec leurs dates et leurs prix, dans l’application.
+En plus de l’horaire, la LNM propose des croisières spéciales, dont beaucoup partent de Neuchâtel et certaines se font à bord du vapeur. Elles continuent après l’arrêt des bateaux de l’horaire pour l’hiver. Parmi les exemples récents figurent la croisière Halloween, la croisière Brunch et la croisière Fondue, toutes au départ de Neuchâtel. Ces croisières spéciales figurent, avec leurs dates et leurs prix, dans l’application.
 
 ![Une fondue au fromage, telle qu’on la sert lors des croisières fondue](photo:theme-fondue)
 
@@ -110,14 +110,14 @@ En plus de l’horaire, la LNM propose des croisières spéciales, dont beaucoup
 
 ## Le lac de Neuchâtel dans Lacus
 
-Recherchez des trajets entre deux débarcadères quelconques du réseau de la LNM, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Cela comprend les débarcadères du lac de Morat et ceux du lac de Bienne desservis par la LNM. Chaque résultat ouvre le site de la LNM si vous voulez acheter un billet. Lacus affiche le nom du bateau d’un trajet lorsque l’exploitant le publie ; pour le lac de Neuchâtel, ce n’est pas encore le cas.
+Recherchez des trajets entre deux débarcadères quelconques du réseau de la LNM, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Cela comprend les débarcadères du lac de Morat et ceux du lac de Bienne desservis par la LNM. Chaque résultat ouvre le site de la LNM si vous voulez acheter un billet. Un trajet indique le nom de son bateau lorsque l’exploitant le publie ; pour le lac de Neuchâtel, il n’y a pas encore de noms de bateaux.
 
 Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir vos débarcadères sur une carte 3D du lac et voir les croisières spéciales de la LNM avec leurs dates et leurs prix.
 
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la LNM, la compagnie de navigation, en ligne sur son site ; Lacus relie chaque trajet à ce site.
+Non. Aucun billet n’est vendu ici. Vous achetez votre billet auprès de la LNM, la compagnie de navigation, en ligne sur son site ; chaque trajet renvoie à ce site.
 
 **Les bateaux du lac de Neuchâtel circulent-ils en hiver ?**
 Non. En 2026, les bateaux réguliers circulent du 10 avril au 18 octobre : tous les jours du 19 juin au 27 septembre, et en dehors de cette période du vendredi au dimanche et les jours fériés. Les croisières spéciales de la LNM, comme la croisière Fondue, continuent jusqu’en décembre.
@@ -139,4 +139,4 @@ La LNM recommande de réserver pour ses restaurants à bord et demande aux voyag
 
 ---
 
-Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez dans Lacus les heures exactes pour votre date avant de partir.
+Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles utilisées pour chaque recherche ici. Les horaires changent chaque année : vérifiez ici les heures exactes pour votre date avant de partir.

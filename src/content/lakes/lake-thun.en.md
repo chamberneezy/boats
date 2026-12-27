@@ -1,6 +1,6 @@
 # Lake Thun boat trips and timetable
 
-This guide covers Lake Thun boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Thun, the Thunersee, lies in the Bernese Oberland between the town of Thun and Interlaken, and its regular boats link the two, calling at Spiez, Oberhofen, the St. Beatus Caves and other lakeside villages on the way. Lacus puts every pier and every boat on the lake into one search, from the official timetable.
+This guide covers Lake Thun boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Thun, the Thunersee, lies in the Bernese Oberland between the town of Thun and Interlaken, and its regular boats link the two, calling at Spiez, Oberhofen, the St. Beatus Caves and other lakeside villages on the way. Every pier and every boat on the lake is in one search, from the official timetable.
 
 ## How the boats work
 
@@ -95,14 +95,14 @@ You can buy tickets on board, from spring to autumn at BLS's ticket offices at t
 
 ## Lake Thun in Lacus
 
-Search trips between any two of the lake's piers, on this website or in the Lacus app, for any date in the timetable. Lacus shows the name of the boat on a trip where the operator publishes it; for Lake Thun, boat names are not shown yet. Each result links to BLS's ticket page when you want to buy a ticket.
+Search trips between any two of the lake's piers, on this website or in the Lacus app, for any date in the timetable. A trip shows the name of its boat where the operator publishes it; for Lake Thun, boat names are not shown yet. Each result links to BLS's ticket page when you want to buy a ticket.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from BLS, the boat operator, online in its shop; Lacus links each trip to BLS's ticket page.
+No. Tickets are not sold here, and neither is anything else. You buy your ticket from BLS, the boat operator, online in its shop; each trip links to BLS's ticket page.
 
 **Do the boats on Lake Thun run in winter?**
 Yes. Boats run on Lake Thun all year. In the winter timetable, from 15 November 2026 to 21 March 2027, one boat a day runs each way between Thun and Interlaken West, and on Sundays a brunch boat runs from Thun to Spiez and back. From 13 February to 21 March 2027, short round trips from Thun to Spiez also run from Friday to Sunday. Bikes are not carried from 1 January to 21 March 2027.
@@ -124,4 +124,4 @@ Yes. Dogs under 30 cm at the shoulder travel free in a suitable basket or bag. O
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

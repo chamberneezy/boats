@@ -1,6 +1,6 @@
 # Lake Zug boat trips and timetable
 
-This guide covers Lake Zug boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Zug, the Zugersee, lies in central Switzerland between the town of Zug and the foot of the Rigi, and its boats link Zug with Cham, Walchwil, Immensee and Arth on round trips of the lake. Lacus puts every pier and every boat in the official timetable into one search.
+This guide covers Lake Zug boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Zug, the Zugersee, lies in central Switzerland between the town of Zug and the foot of the Rigi, and its boats link Zug with Cham, Walchwil, Immensee and Arth on round trips of the lake. Every pier and every boat in the official timetable is in one search.
 
 ## How the boats work
 
@@ -56,7 +56,7 @@ SGZ's fleet page describes two motor ships:
 
 MS Zug is the flagship. It is 45.6 m long, was built by ÖSWAG in Linz, Austria, and won the iF Design award in 2004. MS Rigi was renovated in 2011 and its interior modernised in 2024. The small MS Schwan, christened in 2001, carries groups of up to 40 people on charter trips.
 
-SGZ's trips are wheelchair accessible, with a wheelchair-accessible toilet on board, and MS Zug has a lift to the upper deck. Of the piers, Pro Infirmis rates Risch and Buonas as less suitable or unsuitable for boarding. Lacus shows the name of the boat for a trip only where the operator publishes it, and for Lake Zug it does not show one.
+SGZ's trips are wheelchair accessible, with a wheelchair-accessible toilet on board, and MS Zug has a lift to the upper deck. Of the piers, Pro Infirmis rates Risch and Buonas as less suitable or unsuitable for boarding. A trip shows the boat's name only where the operator publishes it, and on Lake Zug no boat names are shown.
 
 ## Tickets and passes
 
@@ -76,7 +76,7 @@ There are no reduced fares on special cruises.
 
 ## Special cruises
 
-Besides the timetable, SGZ runs special cruises all year, also in winter when there are no regular boats. Recent examples on its events page include the Lightboat, an Escape game evening, a Fondue Chinoise evening, Sunday brunch buffets, a Santa brunch and the New Year's Eve Cruise with gala dinner. They leave from Zug Bahnhofsteg, and most end at the Zug Schützenmatt pier, about 350 m along the shore. Lacus lists these special cruises, with their dates, times and prices, in the app.
+Besides the timetable, SGZ runs special cruises all year, also in winter when there are no regular boats. Recent examples on its events page include the Lightboat, an Escape game evening, a Fondue Chinoise evening, Sunday brunch buffets, a Santa brunch and the New Year's Eve Cruise with gala dinner. They leave from Zug Bahnhofsteg, and most end at the Zug Schützenmatt pier, about 350 m along the shore. These special cruises, with their dates, times and prices, are in the app.
 
 ![A Zopf, the braided bread of a Swiss brunch](photo:theme-brunch)
 
@@ -102,7 +102,7 @@ In the Lacus app, which is free and needs no account, you can also pick your pie
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from SGZ, the boat operator, online or on board; Lacus links each trip to SGZ's online ticket shop.
+No. Tickets are not sold here, nor is anything else. You buy your ticket from SGZ, the boat operator, online or on board; each trip links to SGZ's online ticket shop.
 
 **Do the boats on Lake Zug run in winter?**
 No regular boats run in winter. The 2026 season runs from 12 April to 1 November. In winter SGZ runs only special cruises, such as the Lightboat and the New Year's Eve cruise.
@@ -127,4 +127,4 @@ Yes, if there is space. A bike ticket costs CHF 5 and is valid all day, and nati
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

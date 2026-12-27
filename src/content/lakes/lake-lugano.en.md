@@ -1,6 +1,6 @@
 # Lake Lugano boat trips and timetable
 
-This guide covers Lake Lugano boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Lugano, the Lago di Lugano or Ceresio, winds between Switzerland and Italy, and its boats link the city of Lugano with lakeside villages such as Gandria and Morcote and with Italian towns such as Porto Ceresio and Porlezza. Lacus puts every pier and every boat in the official timetable into one search, on the Swiss and the Italian shores.
+This guide covers Lake Lugano boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Lugano, the Lago di Lugano or Ceresio, winds between Switzerland and Italy, and its boats link the city of Lugano with lakeside villages such as Gandria and Morcote and with Italian towns such as Porto Ceresio and Porlezza. Every pier and every boat in the official timetable is in one search, on the Swiss and the Italian shores.
 
 ## How the boats work
 
@@ -22,7 +22,7 @@ The boats do not run all year. For 2026 the periods are:
 | Autumn | 19 October – 1 November 2026 |
 | Late autumn | 2 – 8 November 2026 |
 
-After 8 November 2026 there are no boats in the timetable that Lacus has, which runs to 12 December 2026. In the winter of 2025–26, a few round trips ran on Sundays and holidays between 14 December 2025 and 6 January 2026, and a reduced timetable started on 28 February 2026.
+After 8 November 2026 there are no boats in the timetable here, which runs to 12 December 2026. In the winter of 2025–26, a few round trips ran on Sundays and holidays between 14 December 2025 and 6 January 2026, and a reduced timetable started on 28 February 2026.
 
 ## Popular trips
 
@@ -66,7 +66,7 @@ SNL's fleet page lists 13 boats, from small yachts to motor ships for several hu
 | Paradiso | 1978 |
 | San Gottardo | 2001 |
 
-The Vedetta, for up to 30 passengers, is fully electric, and SNL calls it the first fully electric boat in Switzerland. The Lugano is the largest, at 47 m, with room for up to 600 people. The two small motor yachts San Lorenzo and Sant'Ambrogio date from 1987 and 1988. Lacus shows the name of the boat for a trip only where the operator publishes it, and for Lake Lugano it does not show one.
+The Vedetta, for up to 30 passengers, is fully electric, and SNL calls it the first fully electric boat in Switzerland. The Lugano is the largest, at 47 m, with room for up to 600 people. The two small motor yachts San Lorenzo and Sant'Ambrogio date from 1987 and 1988. A trip shows the name of its boat only where the operator publishes it; for Lake Lugano there are no boat names.
 
 ## Tickets and passes
 
@@ -99,10 +99,10 @@ In the Lacus app, which is free and needs no account, you can also pick your pie
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from SNL, the boat operator, in its online shop; Lacus links each trip to that shop, already filled in with the trip.
+No. Tickets are not sold here. You buy your ticket from SNL, the boat operator, in its online shop; each trip links to that shop, already filled in with the trip.
 
 **Do the boats on Lake Lugano run in winter?**
-Hardly. The 2026 timetable ends on 8 November, and there are no boats from then until at least 12 December 2026, where the timetable Lacus has ends. Last winter, a few round trips ran on Sundays and holidays between 14 December 2025 and 6 January 2026, and boats ran again from 28 February 2026.
+Hardly. The 2026 timetable ends on 8 November, and there are no boats from then until at least 12 December 2026, where the timetable here ends. Last winter, a few round trips ran on Sundays and holidays between 14 December 2025 and 6 January 2026, and boats ran again from 28 February 2026.
 
 **How long is the boat from Lugano to Gandria?**
 About 30 to 50 minutes, depending on the stops. Most boats take about 35 minutes. On a summer weekday there are 7 direct boats from Lugano Centrale.
@@ -121,4 +121,4 @@ An evening boat from Lugano to the grotto restaurants on the north basin and bac
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date here before you travel.

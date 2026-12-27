@@ -3,7 +3,7 @@ description: Battelli e orari sul lago di Zurigo: linee ZSG da Zurigo a Rappersw
 ---
 # Lago di Zurigo: battelli e orari
 
-Questa guida presenta i battelli sul lago di Zurigo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zurigo, in tedesco Zürichsee, è un lago lungo e stretto che si estende dalla città di Zurigo fino a Rapperswil e, oltre, all'Obersee, e i suoi battelli collegano la città con i villaggi delle due rive, con l'isola di Ufenau e con il fiume Limmat. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
+Questa guida presenta i battelli sul lago di Zurigo e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Zurigo, in tedesco Zürichsee, è un lago lungo e stretto che si estende dalla città di Zurigo fino a Rapperswil e, oltre, all'Obersee, e i suoi battelli collegano la città con i villaggi delle due rive, con l'isola di Ufenau e con il fiume Limmat. Tutti gli approdi e tutti i battelli del lago sono riuniti in un'unica ricerca, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -26,13 +26,13 @@ A Zurigo i battelli del lago partono da Bürkliplatz, che ha diversi approdi num
 - Navette da una riva all'altra tra Wädenswil, Männedorf e Stäfa, e tra Thalwil, Erlenbach e Küsnacht.
 - La crociera fluviale sulla Limmat, un giro di circa un'ora con partenza e arrivo al Landesmuseum.
 
-Un traghetto per auto tra Horgen e Meilen è gestito da una società a sé, la Zürichsee-Fähre Horgen-Meilen AG. Trasporta anche passeggeri a piedi e biciclette, e la corsa dura circa 10 minuti. In Lacus i suoi approdi sono Horgen Autoquai e Meilen Autoquai. Solo una parte delle sue partenze figura nei dati ufficiali dell'orario, per cui Lacus mostra meno traghetti di quanti ne circolino in realtà.
+Un traghetto per auto tra Horgen e Meilen è gestito da una società a sé, la Zürichsee-Fähre Horgen-Meilen AG. Trasporta anche passeggeri a piedi e biciclette, e la corsa dura circa 10 minuti. I suoi approdi sono Horgen Autoquai e Meilen Autoquai. Solo una parte delle sue partenze figura nei dati ufficiali dell'orario, per cui i traghetti indicati sono meno di quelli che circolano in realtà.
 
 ### L'orario per acque basse
 
 Dal 19 ottobre 2026 la ZSG applica un orario ridotto per acque basse, senza una data di fine annunciata. Küsnacht ed Erlenbach non sono servite. Il battello di Thalwil ferma a Küsnacht Goldbach invece che a Küsnacht. La crociera breve sul lago circola solo tra Bürkliplatz e Kilchberg. La crociera lunga sul lago è sostituita da un giro di circa 1 ora e tre quarti con partenza e arrivo a Bürkliplatz, con una fermata a Horgen oppure a Meilen. La navetta Wädenswil–Stäfa circola normalmente. A causa delle rampe ripide, finché vale quest'orario la ZSG sconsiglia di salire sui suoi battelli con sedie a rotelle o passeggini.
 
-Lacus mostra solo le corse che circolano con l'orario per acque basse. I dati ufficiali dell'orario contengono solo l'andata del nuovo giro, per cui Lacus mostra il battello da Bürkliplatz a Horgen o a Meilen, ma non il ritorno.
+Sono indicate solo le corse che circolano con l'orario per acque basse. I dati ufficiali dell'orario contengono solo l'andata del nuovo giro, per cui è indicato il battello da Bürkliplatz a Horgen o a Meilen, ma non il ritorno.
 
 ## Corse più richieste
 
@@ -75,7 +75,7 @@ La ZSG ha due battelli a vapore a ruote della Belle Époque, entrambi costruiti 
 
 Lo Stadt Zürich è il battello più vecchio della ZSG. Entrambi i battelli a vapore sono rimasti in servizio grazie all'associazione Aktion pro Raddampfer, fondata nel 1970, ed entrambi circolano ancora regolarmente. I battelli a vapore fanno anche corse di linea. Nella seconda metà di settembre 2026 il piano d'impiego dei battelli pubblicato dalla ZSG prevedeva lo Stadt Zürich sulla crociera lunga sul lago da Bürkliplatz. Dal 1º al 23 ottobre 2026, fino alla fine del piano pubblicato, tutte le corse di linea sono effettuate da motonavi.
 
-Tra le motonavi ci sono la Helvetia (1964), la nave ammiraglia della ZSG, la Linth (1952), la prima motonave a tre ponti della Svizzera, la Panta Rhei (2007), costruita per circolare tutto l'anno, e i battelli della classe Albis. L'Uetliberg è stata convertita alla propulsione elettrica, e le sue due navi gemelle seguiranno. Lacus mostra per ogni corsa il nome del battello, quando la ZSG lo pubblica, di solito da quattro a cinque giorni prima.
+Tra le motonavi ci sono la Helvetia (1964), la nave ammiraglia della ZSG, la Linth (1952), la prima motonave a tre ponti della Svizzera, la Panta Rhei (2007), costruita per circolare tutto l'anno, e i battelli della classe Albis. L'Uetliberg è stata convertita alla propulsione elettrica, e le sue due navi gemelle seguiranno. Ogni corsa riporta il nome del battello, quando la ZSG lo pubblica, di solito da quattro a cinque giorni prima.
 
 ## Biglietti e abbonamenti
 
@@ -96,7 +96,7 @@ Le crociere a tema sono diverse: la Cheese Fondue Cruise, per esempio, richiede 
 
 ## Crociere speciali
 
-Oltre all'orario, la ZSG propone crociere a tema che chiama Unique Cruises, come la Cheese Fondue Cruise, la Fondue Chinoise Cruise, la Brunch Cruise, la Santa Claus Cruise e la New Year's Eve Cruise. La Cheese Fondue Cruise parte da Bürkliplatz alle 19:30 e rientra alle 21:45, con fondue o raclette a volontà, da CHF 75 per gli adulti. Nell'app, Lacus mostra le corse speciali che figurano nel piano d'impiego dei battelli pubblicato dalla ZSG, con date, orari e battelli; le crociere a tema elencate sopra non sempre ne fanno parte.
+Oltre all'orario, la ZSG propone crociere a tema che chiama Unique Cruises, come la Cheese Fondue Cruise, la Fondue Chinoise Cruise, la Brunch Cruise, la Santa Claus Cruise e la New Year's Eve Cruise. La Cheese Fondue Cruise parte da Bürkliplatz alle 19:30 e rientra alle 21:45, con fondue o raclette a volontà, da CHF 75 per gli adulti. Le corse speciali che figurano nel piano d'impiego dei battelli pubblicato dalla ZSG sono nell'app, con date, orari e battelli; le crociere a tema elencate sopra non sempre ne fanno parte.
 
 ![Una fondue al formaggio, come viene servita sui battelli della fondue](photo:theme-fondue)
 
@@ -122,7 +122,7 @@ Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Sui battelli della ZSG valgono le tariffe ZVV, quindi compri un biglietto ZVV online, per esempio nel ticket shop o nell'app della ZVV. Lacus collega ogni corsa all'orario della ZVV, con la corsa già inserita, dove puoi comprare il biglietto giusto.
+No. Qui non si vendono biglietti né altro. Sui battelli della ZSG valgono le tariffe ZVV, quindi compri un biglietto ZVV online, per esempio nel ticket shop o nell'app della ZVV. Ogni corsa rimanda all'orario della ZVV, con la corsa già inserita, dove puoi comprare il biglietto giusto.
 
 **Il battello sul lago di Zurigo è incluso nello Swiss Travel Pass?**
 Sì. Lo Swiss Travel Pass e lo Swiss Travel Pass Flex valgono sulle linee regolari della ZSG, compresa la corsa da Zurigo a Rapperswil e ritorno. Le crociere a tema come la Cheese Fondue Cruise richiedono un biglietto speciale della ZSG.
@@ -147,4 +147,4 @@ Solo se c'è posto, perché la ZSG non può garantire il trasporto delle bicicle
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

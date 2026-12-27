@@ -1,6 +1,6 @@
 # Lake Geneva boat trips and timetable
 
-This guide covers Lake Geneva boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Geneva, the Lac Léman, is shared by Switzerland and France, and its boats link Geneva, Lausanne and the Montreux Riviera with lakeside towns on both shores. Lacus puts every CGN pier and boat on the lake into one search, from the official timetable.
+This guide covers Lake Geneva boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Geneva, the Lac Léman, is shared by Switzerland and France, and its boats link Geneva, Lausanne and the Montreux Riviera with lakeside towns on both shores. Every CGN pier and boat on the lake is in one search, from the official timetable.
 
 ## How the boats work
 
@@ -24,7 +24,7 @@ The lake lines fall into three parts. In the east, boats link Lausanne-Ouchy wit
 
 In Geneva, most boats leave from the Mont-Blanc pier, on the Quai du Mont-Blanc; a few use Jardin-Anglais, on the Promenade du Lac, and Eaux-Vives. In Lausanne, the pier is at Ouchy, on the lakefront.
 
-The Mouettes genevoises, the small boats in the Geneva harbour, are a separate company. They run four lines, M1 to M4, all year, between Molard, Pâquis, Eaux-Vives, Port Noir and De-Chateaubriand, and they are part of Geneva's unireso fare network. Lacus includes them: their piers are in the same search as the CGN boats.
+The Mouettes genevoises, the small boats in the Geneva harbour, are a separate company. They run four lines, M1 to M4, all year, between Molard, Pâquis, Eaux-Vives, Port Noir and De-Chateaubriand, and they are part of Geneva's unireso fare network. Their piers are in the same search as the CGN boats.
 
 ## Popular trips
 
@@ -74,7 +74,7 @@ The other three, Vevey (1907), Italie (1908) and Helvétie (1926), keep their pa
 
 The paddle boats run regular timetable trips, not only special cruises. From 27 September to 11 October 2026, according to CGN's departure boards, the steamers Montreux and Rhône and the Vevey ran regular trips every day. On the first winter Sundays, 18 and 25 October 2026, the Vevey ran the trips from Geneva.
 
-The motor ships include the Lausanne, the largest, for 1,200 passengers, and the Évian-les-Bains, a hybrid boat that entered service in 2024, as well as the Léman, Henry-Dunant, Général-Guisan and Ville-de-Genève. The small Morges, Lavaux and Valais take 200 passengers each, and the Valais runs line N4. Every CGN boat has a toilet for disabled people, and wheelchair access is usually possible but depends on the boat and how busy it is. Lacus shows the name of the boat for each trip when CGN publishes it.
+The motor ships include the Lausanne, the largest, for 1,200 passengers, and the Évian-les-Bains, a hybrid boat that entered service in 2024, as well as the Léman, Henry-Dunant, Général-Guisan and Ville-de-Genève. The small Morges, Lavaux and Valais take 200 passengers each, and the Valais runs line N4. Every CGN boat has a toilet for disabled people, and wheelchair access is usually possible but depends on the boat and how busy it is. Each trip shows the boat's name once CGN publishes it.
 
 ## Tickets and passes
 
@@ -119,7 +119,7 @@ In the Lacus app, which is free and needs no account, you can also pick your pie
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from CGN, the boat operator, in its online shop; Lacus links each trip to that shop, already filled in with the trip.
+No. Tickets are not sold here, nor is anything else. You buy your ticket from CGN, the boat operator, in its online shop; each trip links to that shop, already filled in with the trip.
 
 **Do I need to book a Lake Geneva boat trip in advance?**
 No. You can buy your ticket on board or at a ticket office at no extra cost. Seats are not numbered, so buying online does not guarantee a seat.
@@ -147,4 +147,4 @@ Yes, on most trips. A bike ticket costs CHF 15 and is valid for the whole day. B
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

@@ -3,7 +3,7 @@ description: Bateaux sur le lac de Bienne : trajets BSG de Bienne à l’île S
 ---
 # Lac de Bienne : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Bienne et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Bienne, Bielersee en allemand, se trouve sur la frontière linguistique entre la Suisse alémanique et la Suisse romande, avec des vignobles le long de sa rive nord et l’île Saint-Pierre. Ses bateaux vont aussi sur l’Aar jusqu’à Soleure et, par les canaux, jusqu’à Neuchâtel et Morat. Lacus réunit tous les débarcadères et tous les bateaux du lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac de Bienne et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Bienne, Bielersee en allemand, se trouve sur la frontière linguistique entre la Suisse alémanique et la Suisse romande, avec des vignobles le long de sa rive nord et l’île Saint-Pierre. Ses bateaux vont aussi sur l’Aar jusqu’à Soleure et, par les canaux, jusqu’à Neuchâtel et Morat. Tous les débarcadères et tous les bateaux du lac sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
@@ -32,7 +32,7 @@ Les bateaux circulent toute l’année, mais en hiver seulement le dimanche. Pou
 
 Entre le 7 décembre 2026 et le 27 février 2027, il n’y a pas de bateaux réguliers. À Solothurn, à Murten et à Biel/Bienne, chaque trajet se termine et tous les passagers quittent le bateau, même s’ils continuent avec un autre bateau de la BSG.
 
-La Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), qui exploite les bateaux du lac de Neuchâtel et du lac de Morat, assure aussi pendant sa saison un bateau par jour dans chaque sens entre Neuchâtel et Biel/Bienne. Dans Lacus, il se trouve dans la recherche du lac de Neuchâtel.
+La Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), qui exploite les bateaux du lac de Neuchâtel et du lac de Morat, assure aussi pendant sa saison un bateau par jour dans chaque sens entre Neuchâtel et Biel/Bienne. Ce bateau se trouve dans la recherche du lac de Neuchâtel.
 
 ## Trajets populaires
 
@@ -77,7 +77,7 @@ La BSG possède neuf bateaux, du classique Stadt Biel à un catamaran solaire :
 | Rousseau | 2012 | 300 |
 | Engelberg | 2018 | 60 |
 
-Le Petersinsel est le plus grand bateau de l’horaire de la région des Trois-Lacs. Le MobiCat est un catamaran électrique à propulsion solaire, le plus grand de Suisse, qui a remporté le Prix Solaire Suisse en 2019. Le Stadt Biel, avec son motif en peau de vache, est le seul bateau de la flotte doté d’une ancienne roue de gouvernail classique. Lacus n’affiche pas encore le nom des bateaux pour le lac de Bienne.
+Le Petersinsel est le plus grand bateau de l’horaire de la région des Trois-Lacs. Le MobiCat est un catamaran électrique à propulsion solaire, le plus grand de Suisse, qui a remporté le Prix Solaire Suisse en 2019. Le Stadt Biel, avec son motif en peau de vache, est le seul bateau de la flotte doté d’une ancienne roue de gouvernail classique. Les noms des bateaux ne sont pas encore affichés pour le lac de Bienne.
 
 ## Billets et abonnements
 
@@ -97,7 +97,7 @@ L’Abonnement 3 Lacs+, un abonnement de saison, est valable sur tous les bateau
 
 ## Croisières spéciales
 
-En plus de l’horaire, la BSG propose des croisières spéciales toute l’année, beaucoup au départ de Biel/Bienne et certaines sur l’Aar au départ de Solothurn. Parmi les exemples récents figurent le Bateau fondue pleine lune, le Bateau Raclette Lac de Bienne et la Croisière de gala du réveillon du Nouvel An. Lacus présente ces croisières spéciales, avec leurs dates et leurs prix, dans l’application.
+En plus de l’horaire, la BSG propose des croisières spéciales toute l’année, beaucoup au départ de Biel/Bienne et certaines sur l’Aar au départ de Solothurn. Parmi les exemples récents figurent le Bateau fondue pleine lune, le Bateau Raclette Lac de Bienne et la Croisière de gala du réveillon du Nouvel An. Ces croisières spéciales, avec leurs dates et leurs prix, se trouvent dans l’application.
 
 ![Une fondue au fromage, telle qu’on la sert sur les bateaux fondue](photo:theme-fondue)
 
@@ -116,14 +116,14 @@ En plus de l’horaire, la BSG propose des croisières spéciales toute l’ann�
 
 ## Le lac de Bienne dans Lacus
 
-Recherchez des trajets entre deux débarcadères quelconques de la BSG, sur le lac de Bienne, sur l’Aar et jusqu’à Neuchâtel et Murten/Morat, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Chaque résultat ouvre la page d’horaire de la BSG si vous voulez acheter un billet. Lacus affiche le nom du bateau d’un trajet lorsque l’exploitant le publie ; pour le lac de Bienne, ce n’est pas encore le cas.
+Recherchez des trajets entre deux débarcadères quelconques de la BSG, sur le lac de Bienne, sur l’Aar et jusqu’à Neuchâtel et Murten/Morat, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Chaque résultat ouvre la page d’horaire de la BSG si vous voulez acheter un billet. Un trajet indique le nom de son bateau là où l’exploitant le publie ; pour le lac de Bienne, les noms des bateaux ne sont pas encore affichés.
 
 Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir vos débarcadères sur une carte 3D du lac et voir les croisières spéciales de la BSG avec leurs dates et leurs prix.
 
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la BSG, la compagnie de navigation ; Lacus relie chaque trajet à la page d’horaire de la BSG sur son site.
+Non. Ni billets ni rien d’autre ne sont vendus ici. Vous achetez votre billet auprès de la BSG, la compagnie de navigation ; chaque trajet renvoie à la page d’horaire de la BSG sur son site.
 
 **Les bateaux du lac de Bienne circulent-ils en hiver ?**
 Seulement le dimanche. Du 26 octobre au 6 décembre 2026 et du 28 février au 9 avril 2027, deux bateaux partent chaque dimanche de Biel/Bienne pour Erlach et deux reviennent, avec arrêt à St. Petersinsel Nord. Il n’y a pas de bateaux réguliers du 7 décembre 2026 au 27 février 2027.
@@ -148,4 +148,4 @@ Oui, si le nombre de passagers et la place le permettent. Les vélos ne peuvent 
 
 ---
 
-Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez dans Lacus les heures exactes pour votre date avant de partir.
+Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles de chaque recherche sur ce site. Les horaires changent chaque année : vérifiez dans la recherche les heures exactes pour votre date avant de partir.

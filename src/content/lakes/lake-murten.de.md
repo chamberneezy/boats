@@ -3,11 +3,11 @@ description: Schifffahrt auf dem Murtensee: die Rundfahrt ab Murten, Schiffe dur
 ---
 # Murtensee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Murtensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer fahren und welche Billette und Pässe gelten. Der Murtensee, französisch Lac de Morat, ist der kleinste der drei Seen am Fuss des Juras, und der Broyekanal verbindet ihn mit dem Neuenburgersee. Seine Schiffe fahren vom Städtchen Murten mit seiner Ringmauer rund um den See und durch den Kanal nach Neuchâtel. Lacus vereint alle Anlegestellen und alle Schiffe dieses Netzes in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Murtensee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer fahren und welche Billette und Pässe gelten. Der Murtensee, französisch Lac de Morat, ist der kleinste der drei Seen am Fuss des Juras, und der Broyekanal verbindet ihn mit dem Neuenburgersee. Seine Schiffe fahren vom Städtchen Murten mit seiner Ringmauer rund um den See und durch den Kanal nach Neuchâtel. Alle Anlegestellen und alle Schiffe dieses Netzes sind in einer einzigen Suche vereint, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
-Die Kursschiffe auf dem Murtensee fährt die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), die den Murtensee und den Neuenburgersee als ein Netz betreibt. Ihre Schiffe fahren durch den Broyekanal zwischen den beiden Seen hin und her. Darum zeigt Lacus für den Murtensee und den Neuenburgersee dieselben Stege und Fahrten.
+Die Kursschiffe auf dem Murtensee fährt die Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), die den Murtensee und den Neuenburgersee als ein Netz betreibt. Ihre Schiffe fahren durch den Broyekanal zwischen den beiden Seen hin und her. Darum sind die Stege und Fahrten für den Murtensee und den Neuenburgersee dieselben.
 
 Die Schiffe fahren nur vom Frühling bis in den Herbst. Für 2026 gelten diese Perioden:
 
@@ -41,7 +41,7 @@ Die Tabelle zeigt direkte Schiffe der LNM an einem gewöhnlichen Wochentag im So
 | Murten/Morat | Sugiez | ca. 20 min | ca. 20 min | 3 | keine |
 | Murten/Morat | La Sauge | ca. 45 min | ca. 45 min | 3 | keine |
 
-Die Rundfahrt fährt nur in eine Richtung, darum liegt Praz 15 Minuten von Murten/Morat entfernt, Faoug am Ende der Runde aber 55 Minuten. Im Sommer fahren die Schiffe rund um den See um 10:50, 12:15, 14:15, 15:40 und im Juli und August um 17:10 in Murten/Morat ab. An Tagen der Nebensaison sind es zwei, um 12:15 und 14:15, und zwischen Murten/Morat und Neuchâtel fahren zwei Schiffe in jede Richtung. Das tägliche Schiff der BSG nach Biel/Bienne ist hier nicht mitgezählt; in Lacus finden Sie es in der Suche zum Bielersee.
+Die Rundfahrt fährt nur in eine Richtung, darum liegt Praz 15 Minuten von Murten/Morat entfernt, Faoug am Ende der Runde aber 55 Minuten. Im Sommer fahren die Schiffe rund um den See um 10:50, 12:15, 14:15, 15:40 und im Juli und August um 17:10 in Murten/Morat ab. An Tagen der Nebensaison sind es zwei, um 12:15 und 14:15, und zwischen Murten/Morat und Neuchâtel fahren zwei Schiffe in jede Richtung. Das tägliche Schiff der BSG nach Biel/Bienne ist hier nicht mitgezählt; Sie finden es in der Suche zum Bielersee.
 
 [[search]]
 
@@ -85,7 +85,7 @@ Das Saisonabo 3-Seenabo+ (Abonnement 3lacs+) gilt auf allen Kursschiffen der LNM
 
 ## Sonderfahrten
 
-Die LNM bietet auch Sonderfahrten an, etwa Brunch- und Fondue-Fahrten. Die für Ende 2026 ausgeschriebenen fahren alle ab Neuchâtel, nicht ab Murten: Beispiele aus jüngster Zeit sind die Halloween-Fahrt, die Brunch-Fahrt und die Fondue-Fahrt. Lacus zeigt diese Sonderfahrten mit Daten und Preisen in der App.
+Die LNM bietet auch Sonderfahrten an, etwa Brunch- und Fondue-Fahrten. Die für Ende 2026 ausgeschriebenen fahren alle ab Neuchâtel, nicht ab Murten: Beispiele aus jüngster Zeit sind die Halloween-Fahrt, die Brunch-Fahrt und die Fondue-Fahrt. Diese Sonderfahrten finden Sie mit Daten und Preisen in der App.
 
 ## Der See in Zahlen
 
@@ -102,14 +102,14 @@ Die LNM bietet auch Sonderfahrten an, etwa Brunch- und Fondue-Fahrten. Die für 
 
 ## Der Murtensee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen des LNM-Netzes, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Dazu gehören die Stege am Neuenburgersee und die Stege am Bielersee, die die LNM bedient. Jedes Ergebnis öffnet die Website der LNM, wenn Sie ein Billett kaufen möchten. Lacus zeigt den Namen des Schiffs einer Fahrt, sobald das Schifffahrtsunternehmen ihn veröffentlicht; für den Murtensee ist das noch nicht der Fall.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen des LNM-Netzes, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Dazu gehören die Stege am Neuenburgersee und die Stege am Bielersee, die die LNM bedient. Jedes Ergebnis öffnet die Website der LNM, wenn Sie ein Billett kaufen möchten. Eine Fahrt zeigt den Namen ihres Schiffs, sobald das Schifffahrtsunternehmen ihn veröffentlicht; für den Murtensee gibt es noch keine Schiffsnamen.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees und sehen die Sonderfahrten der LNM mit Daten und Preisen.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der LNM, dem Schifffahrtsunternehmen, online auf ihrer Website; Lacus verlinkt jede Fahrt mit dieser Website.
+Nein. Hier werden keine Billette verkauft. Ihr Billett kaufen Sie bei der LNM, dem Schifffahrtsunternehmen, online auf ihrer Website; jede Fahrt ist mit dieser Website verlinkt.
 
 **Fahren die Schiffe auf dem Murtensee im Winter?**
 Nein. 2026 fahren die Kursschiffe vom 10. April bis 18. Oktober, vom 19. Juni bis 27. September jeden Tag und ausserhalb dieser Zeit von Freitag bis Sonntag und an Feiertagen.
@@ -131,4 +131,4 @@ Ja, wenn Platz ist; eine Pflicht zur Mitnahme von Velos gibt es nicht. Ihr Velo 
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen jede Suche hier beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum hier, bevor Sie reisen.

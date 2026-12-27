@@ -3,11 +3,11 @@ description: Bateaux sur le lac Majeur, rive suisse : Locarno, Ascona, les île
 ---
 # Lac Majeur : bateaux et horaires
 
-Ce guide présente les bateaux du lac Majeur et leur horaire : où vont les bateaux dans la partie suisse du lac, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et comment fonctionnent les billets. Le lac Majeur est un long lac partagé entre la Suisse et l’Italie, et seule son extrémité nord est suisse. Lacus couvre les bateaux de cette partie suisse, autour de Locarno, d’Ascona et des îles de Brissago, ainsi que la localité italienne de Cannobio, que desservent les mêmes bateaux. Le réseau italien, plus étendu et situé plus au sud, avec Stresa et les îles Borromées, ne figure pas dans Lacus.
+Ce guide présente les bateaux du lac Majeur et leur horaire : où vont les bateaux dans la partie suisse du lac, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et comment fonctionnent les billets. Le lac Majeur est un long lac partagé entre la Suisse et l’Italie, et seule son extrémité nord est suisse. L’horaire présenté ici couvre les bateaux de cette partie suisse, autour de Locarno, d’Ascona et des îles de Brissago, ainsi que la localité italienne de Cannobio, que desservent les mêmes bateaux. Le réseau italien, plus étendu et situé plus au sud, avec Stresa et les îles Borromées, n’y figure pas.
 
 ## Comment fonctionnent les bateaux
 
-Dans la partie suisse du lac Majeur, les bateaux présents dans Lacus sont exploités par la Società Navigazione del Lago di Lugano (SNL), la compagnie de navigation du lac de Lugano, qui publie leurs horaires sur son site Lake Locarno. Elle assure deux services :
+Dans la partie suisse du lac Majeur, les bateaux de l’horaire présenté ici sont exploités par la Società Navigazione del Lago di Lugano (SNL), la compagnie de navigation du lac de Lugano, qui publie leurs horaires sur son site Lake Locarno. Elle assure deux services :
 
 - **Ligne 351, Locarno–Magadino :** une courte ligne qui relie les deux rives à l’extrémité nord du lac. Elle circule toute l’année, du petit matin au début de la soirée, et fait partie de la communauté tarifaire Arcobaleno (Comunità tariffale Arcobaleno). Dans l’horaire d’été, certains bateaux s’arrêtent aussi à Tenero.
 - **La ligne touristique :** des bateaux de Locarno vers Ascona, les îles de Brissago et Brissago, certains trajets s’arrêtant à San Nazzaro, Vira, Gerra et Porto Ronco. En 2026, elle circule tous les jours du 18 mars au 8 novembre.
@@ -24,7 +24,7 @@ La ligne touristique a ses propres horaires réduits en fin de saison : l’un 
 
 Le mardi et le dimanche, du 29 mars au 8 novembre 2026, quelques bateaux continuent de Brissago au-delà de la frontière jusqu’à Cannobio, en Italie.
 
-La compagnie italienne Navigazione Laghi exploite les bateaux de la partie italienne du lac, et certains de ses bateaux remontent aussi jusqu’à Brissago, Ascona et Locarno. Ces bateaux ne figurent pas dans Lacus.
+La compagnie italienne Navigazione Laghi exploite les bateaux de la partie italienne du lac, et certains de ses bateaux remontent aussi jusqu’à Brissago, Ascona et Locarno. Ces bateaux ne figurent pas dans l’horaire présenté ici.
 
 ## Trajets populaires
 
@@ -54,7 +54,7 @@ En été, le premier bateau touristique de Locarno pour les îles de Brissago pa
 
 ## Les bateaux
 
-La SNL exploite les bateaux du lac de Lugano et de la partie suisse du lac Majeur. Sa page de la flotte liste 13 bateaux en tout, du petit Vedetta électrique de 1908 au San Gottardo de 2001, mais elle n’indique pas lesquels naviguent sur le lac Majeur. Lacus n’affiche le nom du bateau d’un trajet que là où l’exploitant le publie, et pour le lac Majeur, il n’en affiche aucun.
+La SNL exploite les bateaux du lac de Lugano et de la partie suisse du lac Majeur. Sa page de la flotte liste 13 bateaux en tout, du petit Vedetta électrique de 1908 au San Gottardo de 2001, mais elle n’indique pas lesquels naviguent sur le lac Majeur. Un trajet n’indique le nom de son bateau que là où l’exploitant le publie ; pour le lac Majeur, il n’y a aucun nom de bateau.
 
 ## Billets et abonnements
 
@@ -79,17 +79,17 @@ La ligne touristique et les bateaux pour Cannobio passent en Italie, et les page
 
 ## Le lac Majeur dans Lacus
 
-Lacus couvre les bateaux de la SNL dans la partie suisse du lac, de Magadino et Locarno jusqu’à Brissago et aux îles de Brissago, et au-delà jusqu’à Cannobio, en Italie. Recherchez des trajets entre deux de ces débarcadères, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Chaque résultat ouvre la page horaires et billets de la SNL si vous voulez acheter un billet.
+La recherche couvre les bateaux de la SNL dans la partie suisse du lac, de Magadino et Locarno jusqu’à Brissago et aux îles de Brissago, et au-delà jusqu’à Cannobio, en Italie. Recherchez des trajets entre deux de ces débarcadères, sur ce site ou dans l’application Lacus, pour n’importe quelle date de l’horaire. Chaque résultat ouvre la page horaires et billets de la SNL si vous voulez acheter un billet.
 
 Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir vos débarcadères sur une carte 3D du lac.
 
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, la compagnie de navigation, en ligne ; Lacus relie chaque trajet à la page horaires et billets de la SNL.
+Non. Aucun billet n’est vendu ici. Vous achetez votre billet auprès de la SNL, la compagnie de navigation, en ligne ; chaque trajet renvoie à la page horaires et billets de la SNL.
 
-**Lacus affiche-t-il les bateaux pour Stresa et les îles Borromées ?**
-Non. Lacus couvre seulement les bateaux de la SNL dans la partie suisse du lac, plus Cannobio. Les bateaux de la partie italienne du lac, vers Stresa et les îles Borromées, sont exploités par Navigazione Laghi et ne figurent pas dans Lacus.
+**Les bateaux pour Stresa et les îles Borromées figurent-ils dans l’horaire présenté ici ?**
+Non. L’horaire présenté ici couvre seulement les bateaux de la SNL dans la partie suisse du lac, plus Cannobio. Les bateaux de la partie italienne du lac, vers Stresa et les îles Borromées, sont exploités par Navigazione Laghi et n’y figurent pas.
 
 **Comment aller en bateau aux îles de Brissago ?**
 Prenez la ligne touristique depuis Locarno, Ascona ou Brissago. Depuis Ascona, le trajet dure environ 15 minutes, avec 8 bateaux directs un jour de semaine en été. Depuis Locarno, il dure de 45 à 65 minutes, avec 5 bateaux directs. Les bateaux circulent et le jardin est ouvert du 18 mars au 8 novembre 2026.
@@ -108,4 +108,4 @@ Pas sur la ligne 351 entre Locarno et Tenero, où les vélos ne sont pas transpo
 
 ---
 
-Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez dans Lacus les heures exactes pour votre date avant de partir.
+Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles utilisées pour chaque recherche ici. Les horaires changent chaque année : vérifiez ici les heures exactes pour votre date avant de partir.

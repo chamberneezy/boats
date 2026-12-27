@@ -1,6 +1,6 @@
 # Lake Brienz boat trips and timetable
 
-This guide covers Lake Brienz boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in the late season, and which tickets and passes are valid. Lake Brienz, the Brienzersee, is a turquoise mountain lake in the Bernese Oberland between Interlaken and the village of Brienz, and its boats link the two with lakeside villages and the Giessbach falls. Unlike Lake Thun, it has no boats in the middle of winter. Lacus puts every pier and every boat on the lake into one search, from the official timetable.
+This guide covers Lake Brienz boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in the late season, and which tickets and passes are valid. Lake Brienz, the Brienzersee, is a turquoise mountain lake in the Bernese Oberland between Interlaken and the village of Brienz, and its boats link the two with lakeside villages and the Giessbach falls. Unlike Lake Thun, it has no boats in the middle of winter. Every pier and every boat on the lake is in one search, from the official timetable.
 
 ## How the boats work
 
@@ -92,14 +92,14 @@ You can buy tickets on board, from spring to autumn at BLS's ticket offices at t
 
 ## Lake Brienz in Lacus
 
-Search trips between any two of the lake's piers, on this website or in the Lacus app, for any date in the timetable. Lacus shows the name of the boat on a trip where the operator publishes it; for Lake Brienz, boat names are not shown yet. Each result links to BLS's ticket page when you want to buy a ticket.
+Search trips between any two of the lake's piers, on this website or in the Lacus app, for any date in the timetable. A trip shows the name of its boat where the operator publishes it; for Lake Brienz, boat names are not shown yet. Each result links to BLS's ticket page when you want to buy a ticket.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from BLS, the boat operator, online in its shop; Lacus links each trip to BLS's ticket page.
+No. Tickets are not sold here, and neither is anything else. You buy your ticket from BLS, the boat operator, online in its shop; each trip links to BLS's ticket page.
 
 **Do the boats on Lake Brienz run in winter?**
 Not in the middle of winter. The 2026 season ends on 6 December, and there are no boats until 26 March 2027. From 12 October to 6 December 2026, two boats a day run each way between Interlaken Ost and Brienz.
@@ -124,4 +124,4 @@ Yes. Dogs under 30 cm at the shoulder travel free in a suitable basket or bag. O
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

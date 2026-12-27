@@ -3,7 +3,7 @@ description: Battelli sul lago di Brienz da Interlaken Ost a Iseltwald, Giessbac
 ---
 # Lago di Brienz: battelli e orari
 
-Questa guida presenta i battelli sul lago di Brienz e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e a fine stagione e quali biglietti e abbonamenti valgono. Il lago di Brienz, in tedesco Brienzersee, è un lago di montagna color turchese nell'Oberland bernese, tra Interlaken e il villaggio di Brienz, e i suoi battelli collegano le due località con i villaggi sulla riva e con le cascate del Giessbach. A differenza del lago di Thun, in pieno inverno non ha battelli. Lacus riunisce in un'unica ricerca tutti gli approdi e tutti i battelli del lago, in base all'orario ufficiale.
+Questa guida presenta i battelli sul lago di Brienz e il loro orario: dove vanno, quanto dura una corsa, quanto spesso circolano in estate e a fine stagione e quali biglietti e abbonamenti valgono. Il lago di Brienz, in tedesco Brienzersee, è un lago di montagna color turchese nell'Oberland bernese, tra Interlaken e il villaggio di Brienz, e i suoi battelli collegano le due località con i villaggi sulla riva e con le cascate del Giessbach. A differenza del lago di Thun, in pieno inverno non ha battelli. Tutti gli approdi e tutti i battelli del lago sono riuniti in un'unica ricerca, in base all'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -95,14 +95,14 @@ Puoi comprare i biglietti a bordo, dalla primavera all'autunno alle biglietterie
 
 ## Il lago di Brienz in Lacus
 
-Cerca le corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Lacus mostra il nome del battello di una corsa dove la società di navigazione lo pubblica; per il lago di Brienz i nomi dei battelli non sono ancora mostrati. Ogni risultato rimanda alla pagina dei biglietti della BLS, se vuoi comprare un biglietto.
+Cerca le corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni corsa mostra il nome del suo battello dove la società di navigazione lo pubblica; per il lago di Brienz i nomi dei battelli non sono ancora mostrati. Ogni risultato rimanda alla pagina dei biglietti della BLS, se vuoi comprare un biglietto.
 
 Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla BLS, la società di navigazione, online nel suo negozio; Lacus collega ogni corsa alla pagina dei biglietti della BLS.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla BLS, la società di navigazione, online nel suo negozio; ogni corsa rimanda alla pagina dei biglietti della BLS.
 
 **I battelli sul lago di Brienz circolano anche in inverno?**
 Non in pieno inverno. La stagione 2026 termina il 6 dicembre e non ci sono battelli fino al 26 marzo 2027. Dal 12 ottobre al 6 dicembre 2026 ci sono due battelli al giorno per direzione tra Interlaken Ost e Brienz.
@@ -127,4 +127,4 @@ Sì. I cani sotto i 30 cm al garrese viaggiano gratis in un cesto o in una borsa
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

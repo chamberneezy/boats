@@ -106,7 +106,7 @@ const EN: HomeText = {
     "Boat timetables and trips on all twelve Swiss lakes: Lake Lucerne, Lake Geneva, Lake Zurich and nine more. Every pier, every boat, with the operators' own schedules.",
   srH1: 'Every pier. Every boat. Boat timetables for every Swiss lake.',
   heroFrameTitle: 'Lake Lucerne, its piers and boat routes',
-  featuresEyebrow: 'What Lacus does',
+  featuresEyebrow: 'What you can do',
   featuresTitle: 'Search it. Point at it. Book the evening.',
 
   searchEyebrow: 'How search works',
@@ -159,7 +159,7 @@ const EN: HomeText = {
   cruisesAppText: 'Every special cruise, by lake and date.',
   cruisesAppTextLong: 'Every special cruise, by lake and date. For iOS and Android.',
 
-  dirEyebrow: 'Where Lacus runs',
+  dirEyebrow: 'Where the boats run',
   dirTitle: 'Twelve lakes. One search.',
   dirLead: 'Select a lake to open the search with its piers ready.',
   dirLeadLong: 'Every pier and every boat, lake by lake. Select one to open the search with its piers ready.',
@@ -171,7 +171,7 @@ const EN: HomeText = {
   guideEyebrow: 'Boats on Swiss lakes',
   guideTitle: 'Every Swiss lake boat, in one timetable.',
   guideLead:
-    'Lacus brings together the boat timetables of twelve Swiss lakes. Find a trip between any two piers, see which boat runs it, and plan a day on the water before you even arrive in Switzerland.',
+    'The boat timetables of twelve Swiss lakes, in one place. Find a trip between any two piers, see which boat runs it, and plan a day on the water before you even arrive in Switzerland.',
   points: [
     {
       title: 'Plan before you travel',
@@ -183,7 +183,7 @@ const EN: HomeText = {
     },
     {
       title: 'Timetables from the operators',
-      text: 'Lacus reads the official Swiss timetable data three times a day, so seasonal changes and new piers appear as soon as the operators publish them.',
+      text: 'The timetables come from the official Swiss timetable data, updated three times a day, so seasonal changes and new piers appear as soon as the operators publish them.',
     },
     {
       title: 'Special cruises',
@@ -195,7 +195,7 @@ const EN: HomeText = {
     { q: 'Which Swiss lakes does Lacus cover?', a: `Twelve: ${lakes}.` },
     {
       q: 'Do the boats run all year?',
-      a: 'On many lakes they do, with far fewer boats in winter; on others the regular boats stop between late autumn and spring, and some piers are served in summer only. Lacus shows the boats that run on the date you choose.',
+      a: 'On many lakes they do, with far fewer boats in winter; on others the regular boats stop between late autumn and spring, and some piers are served in summer only. Only the boats that run on the date you choose are listed.',
     },
     {
       q: 'Are Swiss travel passes valid on the boats?',
@@ -203,11 +203,11 @@ const EN: HomeText = {
     },
     {
       q: 'Can I buy tickets in Lacus?',
-      a: 'No. Lacus doesn’t sell tickets or anything else. You buy your ticket online from the operator that runs the boats on that lake; Lacus links each trip to the operator’s own web shop.',
+      a: 'No. Nothing is sold here, tickets included. You buy your ticket online from the operator that runs the boats on that lake; each trip links to the operator’s own web shop.',
     },
     {
       q: 'Is Lacus free?',
-      a: 'Yes. Lacus is free, on this website and in the apps for iPhone and Android, which are coming soon. There is nothing to buy and no account is needed. The apps also let you pick your piers on a 3D map of the lake and show the special cruises of every lake.',
+      a: 'Yes. This website and the apps for iPhone and Android, which are coming soon, are free. There is nothing to buy and no account is needed. The apps also let you pick your piers on a 3D map of the lake and show the special cruises of every lake.',
     },
   ],
 
@@ -225,7 +225,7 @@ const DE: HomeText = {
     'Schiffsfahrpläne und Fahrten auf allen zwölf Schweizer Seen: Vierwaldstättersee, Genfersee, Zürichsee und neun weitere. Jeder Steg, jedes Schiff, mit den Fahrplänen der Schifffahrtsgesellschaften.',
   srH1: 'Jeder Steg. Jedes Schiff. Schiffsfahrpläne für alle Schweizer Seen.',
   heroFrameTitle: 'Der Vierwaldstättersee mit seinen Stegen und Schiffsrouten',
-  featuresEyebrow: 'Was Lacus kann',
+  featuresEyebrow: 'Was Sie tun können',
   featuresTitle: 'Suchen. Antippen. Den Abend buchen.',
 
   searchEyebrow: 'So funktioniert die Suche',
@@ -280,7 +280,7 @@ const DE: HomeText = {
   cruisesAppText: 'Jede Sonderfahrt, nach See und Datum.',
   cruisesAppTextLong: 'Jede Sonderfahrt, nach See und Datum. Für iOS und Android.',
 
-  dirEyebrow: 'Wo Lacus unterwegs ist',
+  dirEyebrow: 'Wo die Schiffe fahren',
   dirTitle: 'Zwölf Seen. Eine Suche.',
   dirLead: 'Wählen Sie einen See, und die Suche öffnet sich mit seinen Stegen.',
   dirLeadLong: 'Jeder Steg und jedes Schiff, See für See. Wählen Sie einen, und die Suche öffnet sich mit seinen Stegen.',
@@ -292,7 +292,7 @@ const DE: HomeText = {
   guideEyebrow: 'Schiffe auf Schweizer Seen',
   guideTitle: 'Jedes Schiff auf Schweizer Seen, in einem Fahrplan.',
   guideLead:
-    'Lacus vereint die Schiffsfahrpläne von zwölf Schweizer Seen. Finden Sie eine Fahrt zwischen zwei beliebigen Stegen, sehen Sie, welches Schiff sie fährt, und planen Sie einen Tag auf dem Wasser, noch bevor Sie in der Schweiz ankommen.',
+    'Die Schiffsfahrpläne von zwölf Schweizer Seen an einem Ort. Finden Sie eine Fahrt zwischen zwei beliebigen Stegen, sehen Sie, welches Schiff sie fährt, und planen Sie einen Tag auf dem Wasser, noch bevor Sie in der Schweiz ankommen.',
   points: [
     {
       title: 'Vor der Reise planen',
@@ -304,7 +304,7 @@ const DE: HomeText = {
     },
     {
       title: 'Fahrpläne der Schifffahrtsgesellschaften',
-      text: 'Lacus liest dreimal täglich die offiziellen Fahrplandaten der Schweiz. So erscheinen saisonale Änderungen und neue Stege, sobald die Schifffahrtsgesellschaften sie veröffentlichen.',
+      text: 'Die Fahrpläne stammen aus den offiziellen Fahrplandaten der Schweiz und werden dreimal täglich aktualisiert. So erscheinen saisonale Änderungen und neue Stege, sobald die Schifffahrtsgesellschaften sie veröffentlichen.',
     },
     {
       title: 'Sonderfahrten',
@@ -316,7 +316,7 @@ const DE: HomeText = {
     { q: 'Welche Schweizer Seen deckt Lacus ab?', a: `Zwölf: ${lakes}.` },
     {
       q: 'Fahren die Schiffe das ganze Jahr?',
-      a: 'Auf vielen Seen ja, im Winter mit viel weniger Schiffen. Auf anderen pausieren die Kursschiffe zwischen Spätherbst und Frühling, und manche Stege werden nur im Sommer bedient. Lacus zeigt die Schiffe, die am gewählten Datum fahren.',
+      a: 'Auf vielen Seen ja, im Winter mit viel weniger Schiffen. Auf anderen pausieren die Kursschiffe zwischen Spätherbst und Frühling, und manche Stege werden nur im Sommer bedient. Aufgeführt sind nur die Schiffe, die am gewählten Datum fahren.',
     },
     {
       q: 'Gelten GA und Swiss Travel Pass auf den Schiffen?',
@@ -324,11 +324,11 @@ const DE: HomeText = {
     },
     {
       q: 'Kann ich in Lacus Billette kaufen?',
-      a: 'Nein. Lacus verkauft weder Billette noch sonst etwas. Ihr Billett kaufen Sie online bei der Schifffahrtsgesellschaft, die auf diesem See fährt; Lacus verlinkt jede Fahrt mit deren eigenem Webshop.',
+      a: 'Nein. Hier wird nichts verkauft, auch keine Billette. Ihr Billett kaufen Sie online bei der Schifffahrtsgesellschaft, die auf diesem See fährt; jede Fahrt ist mit deren eigenem Webshop verlinkt.',
     },
     {
       q: 'Ist Lacus kostenlos?',
-      a: 'Ja. Lacus ist kostenlos, auf dieser Website und in den Apps für iPhone und Android, die bald verfügbar sind. Es gibt nichts zu kaufen, und es braucht kein Konto. In den Apps wählen Sie Ihre Stege zudem auf einer 3D-Karte des Sees und sehen die Sonderfahrten jedes Sees.',
+      a: 'Ja. Diese Website und die Apps für iPhone und Android, die bald verfügbar sind, sind kostenlos. Es gibt nichts zu kaufen, und es braucht kein Konto. In den Apps wählen Sie Ihre Stege zudem auf einer 3D-Karte des Sees und sehen die Sonderfahrten jedes Sees.',
     },
   ],
 
@@ -345,7 +345,7 @@ const FR: HomeText = {
   description: `Horaires et trajets en bateau sur les douze lacs suisses${NB}: lac des Quatre-Cantons, Léman, lac de Zurich et neuf autres. Chaque débarcadère, chaque bateau, avec les horaires des compagnies.`,
   srH1: 'Chaque débarcadère. Chaque bateau. Les horaires des bateaux sur tous les lacs suisses.',
   heroFrameTitle: 'Le lac des Quatre-Cantons, ses débarcadères et ses lignes de bateau',
-  featuresEyebrow: 'Ce que fait Lacus',
+  featuresEyebrow: 'Ce que vous pouvez faire',
   featuresTitle: 'Cherchez. Touchez. Réservez la soirée.',
 
   searchEyebrow: 'Comment fonctionne la recherche',
@@ -398,7 +398,7 @@ const FR: HomeText = {
   cruisesAppText: 'Chaque croisière spéciale, par lac et par date.',
   cruisesAppTextLong: 'Chaque croisière spéciale, par lac et par date. Pour iOS et Android.',
 
-  dirEyebrow: 'Les lacs de Lacus',
+  dirEyebrow: 'Où naviguent les bateaux',
   dirTitle: 'Douze lacs. Une recherche.',
   dirLead: 'Choisissez un lac pour ouvrir la recherche avec ses débarcadères.',
   dirLeadLong: 'Chaque débarcadère et chaque bateau, lac par lac. Choisissez-en un pour ouvrir la recherche avec ses débarcadères.',
@@ -410,7 +410,7 @@ const FR: HomeText = {
   guideEyebrow: 'Bateaux sur les lacs suisses',
   guideTitle: 'Tous les bateaux des lacs suisses, dans un seul horaire.',
   guideLead:
-    'Lacus réunit les horaires des bateaux de douze lacs suisses. Trouvez un trajet entre deux débarcadères de votre choix, voyez quel bateau l’assure et préparez une journée sur l’eau avant même d’arriver en Suisse.',
+    'Les horaires des bateaux de douze lacs suisses, réunis en un seul endroit. Trouvez un trajet entre deux débarcadères de votre choix, voyez quel bateau l’assure et préparez une journée sur l’eau avant même d’arriver en Suisse.',
   points: [
     {
       title: 'Planifier avant de partir',
@@ -422,7 +422,7 @@ const FR: HomeText = {
     },
     {
       title: 'Les horaires des compagnies',
-      text: `Lacus lit trois fois par jour les données officielles de l’horaire suisse${NB}: les changements de saison et les nouveaux débarcadères apparaissent dès que les compagnies les publient.`,
+      text: `Les horaires viennent des données officielles de l’horaire suisse, mises à jour trois fois par jour${NB}: les changements de saison et les nouveaux débarcadères apparaissent dès que les compagnies les publient.`,
     },
     {
       title: 'Croisières spéciales',
@@ -434,7 +434,7 @@ const FR: HomeText = {
     { q: `Quels lacs suisses Lacus couvre-t-il${NB}?`, a: `Douze${NB}: ${lakes}.` },
     {
       q: `Les bateaux circulent-ils toute l’année${NB}?`,
-      a: `Sur beaucoup de lacs, oui, avec bien moins de bateaux en hiver${NB}; sur d’autres, les bateaux réguliers s’arrêtent entre la fin de l’automne et le printemps, et certains débarcadères ne sont desservis qu’en été. Lacus montre les bateaux qui circulent à la date choisie.`,
+      a: `Sur beaucoup de lacs, oui, avec bien moins de bateaux en hiver${NB}; sur d’autres, les bateaux réguliers s’arrêtent entre la fin de l’automne et le printemps, et certains débarcadères ne sont desservis qu’en été. Seuls les bateaux qui circulent à la date choisie sont affichés.`,
     },
     {
       q: `L’AG et le Swiss Travel Pass sont-ils valables sur les bateaux${NB}?`,
@@ -442,11 +442,11 @@ const FR: HomeText = {
     },
     {
       q: `Puis-je acheter des billets dans Lacus${NB}?`,
-      a: `Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet en ligne auprès de la compagnie qui exploite les bateaux de ce lac${NB}; Lacus relie chaque trajet à la boutique en ligne de la compagnie.`,
+      a: `Non. Rien n’est vendu ici, billets compris. Vous achetez votre billet en ligne auprès de la compagnie qui exploite les bateaux de ce lac${NB}; chaque trajet renvoie à la boutique en ligne de la compagnie.`,
     },
     {
       q: `Lacus est-il gratuit${NB}?`,
-      a: 'Oui. Lacus est gratuit, sur ce site et dans les apps pour iPhone et Android, bientôt disponibles. Il n’y a rien à acheter et aucun compte n’est nécessaire. Les apps permettent aussi de choisir vos débarcadères sur une carte 3D du lac et montrent les croisières spéciales de chaque lac.',
+      a: 'Oui. Ce site et les apps pour iPhone et Android, bientôt disponibles, sont gratuits. Il n’y a rien à acheter et aucun compte n’est nécessaire. Les apps permettent aussi de choisir vos débarcadères sur une carte 3D du lac et montrent les croisières spéciales de chaque lac.',
     },
   ],
 
@@ -464,7 +464,7 @@ const IT: HomeText = {
     'Orari e corse in battello su tutti i dodici laghi svizzeri: lago dei Quattro Cantoni, lago Lemano, lago di Zurigo e altri nove. Ogni approdo, ogni battello, con gli orari delle compagnie.',
   srH1: 'Ogni approdo. Ogni battello. Gli orari dei battelli su tutti i laghi svizzeri.',
   heroFrameTitle: 'Il lago dei Quattro Cantoni, i suoi approdi e le linee dei battelli',
-  featuresEyebrow: 'Cosa fa Lacus',
+  featuresEyebrow: 'Cosa puoi fare',
   featuresTitle: 'Cerca. Tocca. Prenota la serata.',
 
   searchEyebrow: 'Come funziona la ricerca',
@@ -518,7 +518,7 @@ const IT: HomeText = {
   cruisesAppText: 'Ogni crociera speciale, per lago e per data.',
   cruisesAppTextLong: 'Ogni crociera speciale, per lago e per data. Per iOS e Android.',
 
-  dirEyebrow: 'Dove naviga Lacus',
+  dirEyebrow: 'Dove navigano i battelli',
   dirTitle: 'Dodici laghi. Una ricerca.',
   dirLead: 'Scegli un lago per aprire la ricerca con i suoi approdi.',
   dirLeadLong: 'Ogni approdo e ogni battello, lago per lago. Scegline uno per aprire la ricerca con i suoi approdi.',
@@ -530,7 +530,7 @@ const IT: HomeText = {
   guideEyebrow: 'Battelli sui laghi svizzeri',
   guideTitle: 'Tutti i battelli dei laghi svizzeri, in un solo orario.',
   guideLead:
-    'Lacus riunisce gli orari dei battelli di dodici laghi svizzeri. Trova una corsa tra due approdi qualsiasi, guarda quale battello la effettua e pianifica una giornata sull’acqua prima ancora di arrivare in Svizzera.',
+    'Gli orari dei battelli di dodici laghi svizzeri, riuniti in un unico posto. Trova una corsa tra due approdi qualsiasi, guarda quale battello la effettua e pianifica una giornata sull’acqua prima ancora di arrivare in Svizzera.',
   points: [
     {
       title: 'Pianifica prima di partire',
@@ -542,7 +542,7 @@ const IT: HomeText = {
     },
     {
       title: 'Gli orari delle compagnie',
-      text: 'Lacus legge tre volte al giorno i dati ufficiali dell’orario svizzero, così le modifiche stagionali e i nuovi approdi compaiono appena le compagnie li pubblicano.',
+      text: 'Gli orari vengono dai dati ufficiali dell’orario svizzero, aggiornati tre volte al giorno, così le modifiche stagionali e i nuovi approdi compaiono appena le compagnie li pubblicano.',
     },
     {
       title: 'Crociere speciali',
@@ -554,7 +554,7 @@ const IT: HomeText = {
     { q: 'Quali laghi svizzeri copre Lacus?', a: `Dodici: ${lakes}.` },
     {
       q: 'I battelli navigano tutto l’anno?',
-      a: 'Su molti laghi sì, con molti meno battelli in inverno; su altri i battelli di linea si fermano tra il tardo autunno e la primavera, e alcuni approdi sono serviti solo d’estate. Lacus mostra i battelli che navigano nella data che scegli.',
+      a: 'Su molti laghi sì, con molti meno battelli in inverno; su altri i battelli di linea si fermano tra il tardo autunno e la primavera, e alcuni approdi sono serviti solo d’estate. Sono elencati solo i battelli che navigano nella data che scegli.',
     },
     {
       q: 'L’AG e lo Swiss Travel Pass valgono sui battelli?',
@@ -562,11 +562,11 @@ const IT: HomeText = {
     },
     {
       q: 'Posso comprare i biglietti in Lacus?',
-      a: 'No. Lacus non vende biglietti né altro. Compri il biglietto online dalla compagnia che gestisce i battelli di quel lago; Lacus collega ogni corsa al negozio online della compagnia.',
+      a: 'No. Qui non si vende niente, nemmeno i biglietti. Compri il biglietto online dalla compagnia che gestisce i battelli di quel lago; ogni corsa rimanda al negozio online della compagnia.',
     },
     {
       q: 'Lacus è gratuito?',
-      a: 'Sì. Lacus è gratuito, su questo sito e nelle app per iPhone e Android, presto disponibili. Non c’è niente da comprare e non serve un account. Con le app puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali di ogni lago.',
+      a: 'Sì. Questo sito e le app per iPhone e Android, presto disponibili, sono gratuiti. Non c’è niente da comprare e non serve un account. Con le app puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali di ogni lago.',
     },
   ],
 
@@ -586,7 +586,7 @@ const GSW: HomeText = {
     'Schiffsfahrplän und Fahrte uf allne zwölf Schwiizer Seeä: Vierwaldstättersee, Genfersee, Zürisee und nüün wiiteri. Jede Steg, jedes Schiff, us de Fahrplän vo de Schifffahrtsgsellschafte.',
   srH1: 'Jede Steg. Jedes Schiff. Schiffsfahrplän för alli Schwiizer Seeä.',
   heroFrameTitle: 'De Vierwaldstättersee mit siine Stege und Schiffsroute',
-  featuresEyebrow: 'Was Lacus macht',
+  featuresEyebrow: 'Was du chasch mache',
   featuresTitle: 'Sueche. Aatippe. De Obig bueche.',
 
   searchEyebrow: 'So goht d Suechi',
@@ -641,7 +641,7 @@ const GSW: HomeText = {
   cruisesAppText: 'Jedi Sonderfahrt, nach See und Datum.',
   cruisesAppTextLong: 'Jedi Sonderfahrt, nach See und Datum. För iOS und Android.',
 
-  dirEyebrow: 'Wo Lacus underwägs isch',
+  dirEyebrow: 'Wo d Schiff fahred',
   dirTitle: 'Zwölf Seeä. Ei Suechi.',
   dirLead: 'Wähl en See, denn goht d Suechi mit siine Stege uf.',
   dirLeadLong: 'Jede Steg und jedes Schiff, See för See. Wähl eine, denn goht d Suechi mit siine Stege uf.',
@@ -653,7 +653,7 @@ const GSW: HomeText = {
   guideEyebrow: 'Schiff uf de Schwiizer Seeä',
   guideTitle: 'Jedes Schiff uf de Schwiizer Seeä, i eim Fahrplan.',
   guideLead:
-    'Lacus bringt d Schiffsfahrplän vo zwölf Schwiizer Seeä zäme. Find e Fahrt zwüsche zwee Stege, wo du wotsch, lueg, weles Schiff si fahrt, und plan en Tag ufem Wasser, no bevor du losgohsch.',
+    'D Schiffsfahrplän vo zwölf Schwiizer Seeä, alli amne Ort. Find e Fahrt zwüsche zwee Stege, wo du wotsch, lueg, weles Schiff si fahrt, und plan en Tag ufem Wasser, no bevor du losgohsch.',
   points: [
     {
       title: 'Vor de Reis plane',
@@ -665,7 +665,7 @@ const GSW: HomeText = {
     },
     {
       title: 'Fahrplän vo de Schifffahrtsgsellschafte',
-      text: 'Lacus liest drümol am Tag di offizielle Fahrplandate vo de Schwiiz. So erschiined saisonali Änderige und neui Stege, sobald d Schifffahrtsgsellschafte si veröffentliched.',
+      text: 'D Fahrplän chömed us de offizielle Fahrplandate vo de Schwiiz und wärded drümol am Tag aktualisiert. So erschiined saisonali Änderige und neui Stege, sobald d Schifffahrtsgsellschafte si veröffentliched.',
     },
     {
       title: 'Sonderfahrte',
@@ -677,7 +677,7 @@ const GSW: HomeText = {
     { q: 'Weli Schwiizer Seeä hed Lacus?', a: `Zwölf: ${lakes}.` },
     {
       q: 'Fahred d Schiff s ganz Johr?',
-      a: 'Uf vill Seeä scho, im Winter aber mit vill weniger Schiff. Uf andere mached d Kursschiff zwüsche Spötherbscht und Früelig Pause, und es paar Stege wärded nur im Summer aagfahre. Lacus zeigt d Schiff, wo a dim Datum fahred.',
+      a: 'Uf vill Seeä scho, im Winter aber mit vill weniger Schiff. Uf andere mached d Kursschiff zwüsche Spötherbscht und Früelig Pause, und es paar Stege wärded nur im Summer aagfahre. Ufgfüehrt sind nur d Schiff, wo a dim Datum fahred.',
     },
     {
       q: 'Gälted GA und Swiss Travel Pass uf de Schiff?',
@@ -685,11 +685,11 @@ const GSW: HomeText = {
     },
     {
       q: 'Chan i bi Lacus es Billett chaufe?',
-      a: 'Nei. Lacus verchauft kei Billett und au süscht nüüt. Dis Billett chaufsch online bi de Schifffahrtsgsellschaft, wo uf dem See fahrt; Lacus verlinkt jedi Fahrt mit ihrem eigete Webshop.',
+      a: 'Nei. Do wird nüüt verchauft, au kei Billett. Dis Billett chaufsch online bi de Schifffahrtsgsellschaft, wo uf dem See fahrt; jedi Fahrt isch mit ihrem eigete Webshop verlinkt.',
     },
     {
       q: 'Isch Lacus gratis?',
-      a: 'Jo. Lacus isch gratis, uf dere Websiite und i de Apps för iPhone und Android, wo bald chömed. Es git nüüt z chaufe, und es bruucht kei Konto. I de Apps chasch dini Stege au uf ere 3D-Charte vom See wähle und gsehsch d Sonderfahrte vo jedem See.',
+      a: 'Jo. Die Websiite und d Apps för iPhone und Android, wo bald chömed, sind gratis. Es git nüüt z chaufe, und es bruucht kei Konto. I de Apps chasch dini Stege au uf ere 3D-Charte vom See wähle und gsehsch d Sonderfahrte vo jedem See.',
     },
   ],
 

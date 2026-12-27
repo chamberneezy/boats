@@ -3,7 +3,7 @@ description: Horaire des bateaux du lac Léman : trajets CGN de Lausanne, Genè
 ---
 # Lac Léman : bateaux et horaires
 
-Ce guide présente les bateaux du lac Léman et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le Léman, ou lac Léman, est partagé entre la Suisse et la France, et ses bateaux relient Genève, Lausanne et la Riviera montreusienne aux localités des deux rives. Lacus réunit tous les débarcadères et tous les bateaux de la CGN sur le lac dans une seule recherche, à partir de l’horaire officiel.
+Ce guide présente les bateaux du lac Léman et leur horaire : où vont les bateaux, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le Léman, ou lac Léman, est partagé entre la Suisse et la France, et ses bateaux relient Genève, Lausanne et la Riviera montreusienne aux localités des deux rives. Tous les débarcadères et tous les bateaux de la CGN sur le lac sont réunis dans une seule recherche, à partir de l’horaire officiel.
 
 ## Comment fonctionnent les bateaux
 
@@ -27,7 +27,7 @@ Les lignes touristiques se répartissent en trois secteurs. À l’est, les bate
 
 À Genève, la plupart des bateaux partent du débarcadère du Mont-Blanc, sur le quai du Mont-Blanc ; quelques-uns partent du Jardin-Anglais, sur la promenade du Lac, et des Eaux-Vives. À Lausanne, le débarcadère se trouve à Ouchy, au bord du lac.
 
-Les Mouettes genevoises, les petits bateaux du port de Genève, sont une compagnie distincte. Elles exploitent toute l’année quatre lignes, M1 à M4, entre Molard, Pâquis, Eaux-Vives, Port Noir et De-Chateaubriand, et font partie de la communauté tarifaire genevoise unireso. Lacus les inclut : leurs débarcadères sont dans la même recherche que les bateaux de la CGN.
+Les Mouettes genevoises, les petits bateaux du port de Genève, sont une compagnie distincte. Elles exploitent toute l’année quatre lignes, M1 à M4, entre Molard, Pâquis, Eaux-Vives, Port Noir et De-Chateaubriand, et font partie de la communauté tarifaire genevoise unireso. Leurs débarcadères sont dans la même recherche que les bateaux de la CGN.
 
 ## Trajets populaires
 
@@ -77,7 +77,7 @@ Les trois autres, Vevey (1907), Italie (1908) et Helvétie (1926), ont gardé le
 
 Les bateaux à roues assurent des trajets réguliers de l’horaire, pas seulement des croisières spéciales. Du 27 septembre au 11 octobre 2026, selon les tableaux des départs de la CGN, les vapeurs Montreux et Rhône ainsi que le Vevey ont assuré des trajets réguliers chaque jour. Les premiers dimanches d’hiver, les 18 et 25 octobre 2026, le Vevey a assuré les trajets au départ de Genève.
 
-Parmi les bateaux à moteur figurent le Lausanne, le plus grand, pour 1200 passagers, et l’Évian-les-Bains, un bateau hybride mis en service en 2024, ainsi que le Léman, le Henry-Dunant, le Général-Guisan et le Ville-de-Genève. Les petits Morges, Lavaux et Valais accueillent chacun 200 passagers, et le Valais assure la ligne N4. Chaque bateau de la CGN dispose de toilettes pour personnes handicapées, et l’accès en fauteuil roulant est généralement possible, mais dépend du bateau et de l’affluence. Lacus indique le nom du bateau de chaque trajet lorsque la CGN le publie.
+Parmi les bateaux à moteur figurent le Lausanne, le plus grand, pour 1200 passagers, et l’Évian-les-Bains, un bateau hybride mis en service en 2024, ainsi que le Léman, le Henry-Dunant, le Général-Guisan et le Ville-de-Genève. Les petits Morges, Lavaux et Valais accueillent chacun 200 passagers, et le Valais assure la ligne N4. Chaque bateau de la CGN dispose de toilettes pour personnes handicapées, et l’accès en fauteuil roulant est généralement possible, mais dépend du bateau et de l’affluence. Chaque trajet indique le nom de son bateau lorsque la CGN le publie.
 
 ## Billets et abonnements
 
@@ -122,7 +122,7 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni rien d’autre. Vous achetez votre billet auprès de la CGN, la compagnie de navigation, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
+Non. On ne vend ici ni billets ni rien d’autre. Vous achetez votre billet auprès de la CGN, la compagnie de navigation, dans sa boutique en ligne ; chaque trajet renvoie à cette boutique, avec le trajet déjà saisi.
 
 **Faut-il réserver à l’avance un trajet en bateau sur le lac Léman ?**
 Non. Vous pouvez acheter votre billet à bord ou à un guichet, sans supplément. Les places ne sont pas numérotées : l’achat en ligne ne garantit donc pas une place.
@@ -150,4 +150,4 @@ Oui, sur la plupart des trajets. Un billet pour vélo coûte CHF 15 et est valab
 
 ---
 
-Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans Lacus avant de partir.
+Mis à jour le 19 octobre 2026. Les nombres de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données sur lesquelles repose chaque recherche ici. Les horaires changent chaque année : vérifiez donc les heures exactes pour votre date dans la recherche avant de partir.

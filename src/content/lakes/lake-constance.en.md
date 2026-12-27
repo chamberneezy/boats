@@ -1,6 +1,6 @@
 # Lake Constance boat trips and timetable
 
-This guide covers Lake Constance boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Constance, the Bodensee, is shared by Switzerland, Germany and Austria, and its regular boats link Konstanz, Meersburg, the island of Mainau, Lindau, Bregenz and the Swiss shore from Kreuzlingen to Rorschach. Lacus puts the lake's regular timetable boats and the Friedrichshafen–Romanshorn ferry into one search, from the official timetable.
+This guide covers Lake Constance boat trips and the timetable: where the boats go, how long they take, how often they run in summer and in winter, and which tickets and passes are valid. Lake Constance, the Bodensee, is shared by Switzerland, Germany and Austria, and its regular boats link Konstanz, Meersburg, the island of Mainau, Lindau, Bregenz and the Swiss shore from Kreuzlingen to Rorschach. The lake's regular timetable boats and the Friedrichshafen–Romanshorn ferry are in one search, from the official timetable.
 
 ## How the boats work
 
@@ -83,7 +83,7 @@ You can buy tickets on board. On BSB boats you can pay in cash, and by card only
 
 ## Special cruises
 
-Besides the timetable, Vorarlberg Lines runs special cruises such as brunches, dinners and New Year's Eve evenings. Recent examples include the Fondue Cruise, the Christmas Brunch, the Nicholas Ship, the New Year's Eve Gala MS Sonnenkönigin and the ABBA Dinner Show on Lake Constance. Lacus lists the Vorarlberg Lines cruises, with their dates and prices, in the app.
+Besides the timetable, Vorarlberg Lines runs special cruises such as brunches, dinners and New Year's Eve evenings. Recent examples include the Fondue Cruise, the Christmas Brunch, the Nicholas Ship, the New Year's Eve Gala MS Sonnenkönigin and the ABBA Dinner Show on Lake Constance. The Vorarlberg Lines cruises, with their dates and prices, are in the app.
 
 ![A cheese fondue, as served on the fondue cruises](photo:theme-fondue)
 
@@ -102,14 +102,14 @@ Besides the timetable, Vorarlberg Lines runs special cruises such as brunches, d
 
 ## Lake Constance in Lacus
 
-Search trips between any two of the lake's piers, on this website or in the Lacus app, for any date in the timetable. Each result opens the timetable page of BSB, one of the lake's operators, when you want to buy a ticket. Lacus does not show boat names on Lake Constance, because the operators do not publish which boat runs which trip.
+Search trips between any two of the lake's piers, on this website or in the Lacus app, for any date in the timetable. Each result opens the timetable page of BSB, one of the lake's operators, when you want to buy a ticket. Trips on Lake Constance show no boat names, because the operators do not publish which boat runs which trip.
 
 In the Lacus app, which is free and needs no account, you can also pick your piers on a 3D map of the lake and see the Vorarlberg Lines special cruises with their dates and prices.
 
 ## Frequently asked questions
 
 **Can I buy a ticket in Lacus?**
-No. Lacus doesn't sell tickets or anything else. You buy your ticket from the boat operator: online from BSB (Bodensee-Schiffsbetriebe), or on board. Lacus links each trip to BSB's timetable page, where you find the trip and buy the ticket; the trip is not filled in for you.
+No. Tickets are not sold here, and neither is anything else. You buy your ticket from the boat operator: online from BSB (Bodensee-Schiffsbetriebe), or on board. Each trip links to BSB's timetable page, where you find the trip and buy the ticket; the trip is not filled in for you.
 
 **Do I need to book a Lake Constance boat trip in advance?**
 No. You can buy your ticket on board or at the pier. Seats are not normally reserved on the regular boats. Groups of 10 or more should register in advance.
@@ -134,4 +134,4 @@ Dogs travel free on BSB and SBS regular boats and the ferry, but not on themed t
 
 ---
 
-Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data Lacus uses for every search. Timetables change each year, so check the exact times for your date in Lacus before you travel.
+Updated 19 October 2026. The boat counts and times above are computed from the official Swiss timetable data (opentransportdata.swiss), the same data behind every search here. Timetables change each year, so check the exact times for your date in the search before you travel.

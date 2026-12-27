@@ -94,7 +94,7 @@ function Account() {
         <h1 className="m-0 font-display text-[28px] font-medium leading-tight text-deep-lake md:text-[32px]">Account</h1>
         <div className="mt-2 md:mt-6">{body}</div>
         <p className="m-0 mt-5 font-body text-[13px] leading-relaxed text-stone-grey">
-          Lacus keeps only your email address and a random account number. Saved trips stay on your device and are
+          Your account holds only your email address and a random account number. Saved trips stay on your device and are
           never uploaded.
         </p>
       </div>

@@ -3,11 +3,11 @@ description: Battelli sul lago di Morat: il giro del lago da Morat, i battelli p
 ---
 # Lago di Morat: battelli e orari
 
-Questa guida spiega i battelli sul lago di Morat e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e quali biglietti e abbonamenti valgono. Il lago di Morat, in tedesco Murtensee, è il più piccolo dei tre laghi ai piedi del Giura, e il canale della Broye lo collega al lago di Neuchâtel. I suoi battelli fanno il giro del lago dalla cittadina murata di Morat e passano per il canale fino a Neuchâtel. Lacus riunisce ogni approdo e ogni battello di questa rete in un'unica ricerca, partendo dall'orario ufficiale.
+Questa guida spiega i battelli sul lago di Morat e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e quali biglietti e abbonamenti valgono. Il lago di Morat, in tedesco Murtensee, è il più piccolo dei tre laghi ai piedi del Giura, e il canale della Broye lo collega al lago di Neuchâtel. I suoi battelli fanno il giro del lago dalla cittadina murata di Morat e passano per il canale fino a Neuchâtel. Ogni approdo e ogni battello di questa rete sono riuniti in un'unica ricerca, sulla base dell'orario ufficiale.
 
 ## Come funzionano i battelli
 
-I battelli di linea sul lago di Morat sono gestiti dalla Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), che gestisce il lago di Morat e il lago di Neuchâtel come un'unica rete. I suoi battelli passano da un lago all'altro attraverso il canale della Broye. Per questo Lacus mostra gli stessi approdi e le stesse corse per il lago di Morat e per il lago di Neuchâtel.
+I battelli di linea sul lago di Morat sono gestiti dalla Société de Navigation sur les lacs de Neuchâtel et Morat (LNM), che gestisce il lago di Morat e il lago di Neuchâtel come un'unica rete. I suoi battelli passano da un lago all'altro attraverso il canale della Broye. Per questo gli approdi e le corse sono gli stessi per il lago di Morat e per il lago di Neuchâtel.
 
 I battelli circolano solo dalla primavera all'autunno. Per il 2026 i periodi sono:
 
@@ -41,7 +41,7 @@ La tabella mostra i battelli diretti della LNM in un normale giorno feriale d'es
 | Murten/Morat | Sugiez | circa 20 min | circa 20 min | 3 | nessuno |
 | Murten/Morat | La Sauge | circa 45 min | circa 45 min | 3 | nessuno |
 
-Il giro si fa in un solo senso, quindi Praz è a 15 minuti da Murten/Morat, ma Faoug, alla fine del giro, a 55 minuti. In estate i battelli del giro del lago partono da Murten/Morat alle 10:50, 12:15, 14:15, 15:40 e, in luglio e agosto, alle 17:10. Nei giorni di bassa stagione ce ne sono due, alle 12:15 e alle 14:15, e due battelli in ogni direzione tra Murten/Morat e Neuchâtel. Il battello giornaliero della BSG per Biel/Bienne non è contato qui; in Lacus si trova nella ricerca del lago di Bienne.
+Il giro si fa in un solo senso, quindi Praz è a 15 minuti da Murten/Morat, ma Faoug, alla fine del giro, a 55 minuti. In estate i battelli del giro del lago partono da Murten/Morat alle 10:50, 12:15, 14:15, 15:40 e, in luglio e agosto, alle 17:10. Nei giorni di bassa stagione ce ne sono due, alle 12:15 e alle 14:15, e due battelli in ogni direzione tra Murten/Morat e Neuchâtel. Il battello giornaliero della BSG per Biel/Bienne non è contato qui; si trova nella ricerca del lago di Bienne.
 
 [[search]]
 
@@ -85,7 +85,7 @@ L'abbonamento stagionale 3 Lakes+ (Abonnement 3lacs+) vale su tutti i battelli d
 
 ## Crociere speciali
 
-La LNM propone anche crociere speciali, come le crociere brunch e fondue. Quelle in programma per la fine del 2026 partono tutte da Neuchâtel, non da Morat: esempi recenti sono la crociera di Halloween, la crociera brunch e la crociera fondue. Lacus elenca queste crociere speciali, con date e prezzi, nell'app.
+La LNM propone anche crociere speciali, come le crociere brunch e fondue. Quelle in programma per la fine del 2026 partono tutte da Neuchâtel, non da Morat: esempi recenti sono la crociera di Halloween, la crociera brunch e la crociera fondue. Queste crociere speciali, con date e prezzi, sono nell'app.
 
 ## Il lago in cifre
 
@@ -102,14 +102,14 @@ La LNM propone anche crociere speciali, come le crociere brunch e fondue. Quelle
 
 ## Il lago di Morat in Lacus
 
-Cerca corse tra due approdi qualsiasi della rete LNM, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Sono compresi gli approdi sul lago di Neuchâtel e quelli sul lago di Bienne serviti dalla LNM. Ogni risultato apre il sito della LNM quando vuoi comprare un biglietto. Lacus mostra il nome del battello di una corsa quando la compagnia lo pubblica; per il lago di Morat non lo fa ancora.
+Cerca corse tra due approdi qualsiasi della rete LNM, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Sono compresi gli approdi sul lago di Neuchâtel e quelli sul lago di Bienne serviti dalla LNM. Ogni risultato apre il sito della LNM quando vuoi comprare un biglietto. Una corsa mostra il nome del suo battello quando la compagnia lo pubblica; per il lago di Morat non ci sono ancora nomi di battelli.
 
 Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della LNM con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla LNM, la compagnia di navigazione, online sul suo sito; Lacus collega ogni corsa a quel sito.
+No. Qui non si vendono biglietti. Il biglietto lo compri dalla LNM, la compagnia di navigazione, online sul suo sito; ogni corsa rimanda a quel sito.
 
 **I battelli sul lago di Morat circolano in inverno?**
 No. Nel 2026 i battelli di linea circolano dal 10 aprile al 18 ottobre, tutti i giorni dal 19 giugno al 27 settembre e, fuori da quel periodo, da venerdì a domenica e nei giorni festivi.
@@ -131,4 +131,4 @@ Sì, se c'è posto; non c'è l'obbligo di trasportare biciclette. La bicicletta 
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati usati per ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla qui gli orari esatti per la tua data.

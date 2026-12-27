@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Brienzersee ab Interlaken Ost nach Iseltwald, G
 ---
 # Brienzersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Brienzersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und in der Nachsaison fahren und welche Billette und Pässe gelten. Der Brienzersee ist ein türkisfarbener Bergsee im Berner Oberland zwischen Interlaken und dem Dorf Brienz. Seine Schiffe verbinden die beiden mit Dörfern am Ufer und mit den Giessbachfällen. Anders als auf dem Thunersee fahren hier mitten im Winter keine Schiffe. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Brienzersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und in der Nachsaison fahren und welche Billette und Pässe gelten. Der Brienzersee ist ein türkisfarbener Bergsee im Berner Oberland zwischen Interlaken und dem Dorf Brienz. Seine Schiffe verbinden die beiden mit Dörfern am Ufer und mit den Giessbachfällen. Anders als auf dem Thunersee fahren hier mitten im Winter keine Schiffe. Alle Anlegestellen und alle Schiffe des Sees finden Sie in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -95,14 +95,14 @@ Billette kaufen Sie an Bord, vom Frühling bis in den Herbst an den Billettschal
 
 ## Der Brienzersee in Lacus
 
-Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Lacus zeigt bei einer Fahrt den Namen des Schiffs, wo das Unternehmen ihn veröffentlicht; für den Brienzersee werden noch keine Schiffsnamen angezeigt. Jedes Ergebnis verlinkt auf die Billettseite der BLS, wenn Sie ein Billett kaufen möchten.
+Suchen Sie Fahrten zwischen zwei beliebigen Stegen des Sees, auf dieser Website oder in der Lacus-App, für jedes Datum im Fahrplan. Eine Fahrt zeigt den Namen ihres Schiffs, wo das Unternehmen ihn veröffentlicht; für den Brienzersee werden noch keine Schiffsnamen angezeigt. Jedes Ergebnis verlinkt auf die Billettseite der BLS, wenn Sie ein Billett kaufen möchten.
 
 In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege auch auf einer 3D-Karte des Sees.
 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der BLS, der Schifffahrtsgesellschaft, online in ihrem Shop; Lacus verlinkt jede Fahrt mit der Billettseite der BLS.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie bei der BLS, der Schifffahrtsgesellschaft, online in ihrem Shop; jede Fahrt verlinkt auf die Billettseite der BLS.
 
 **Fahren die Schiffe auf dem Brienzersee im Winter?**
 Nicht mitten im Winter. Die Saison 2026 endet am 6. Dezember, und bis 26. März 2027 fahren keine Schiffe. Vom 12. Oktober bis 6. Dezember 2026 fahren zwei Schiffe pro Tag in jede Richtung zwischen Interlaken Ost und Brienz.
@@ -127,4 +127,4 @@ Ja. Hunde unter 30 cm Schulterhöhe fahren in einem geeigneten Korb oder einer T
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

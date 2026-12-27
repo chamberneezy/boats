@@ -3,7 +3,7 @@ description: Schifffahrt auf dem Vierwaldstättersee: Ziele, Fahrzeiten, wie oft
 ---
 # Vierwaldstättersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Vierwaldstättersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Vierwaldstättersee ist ein See mit mehreren langen Armen in der Zentralschweiz. Seine Kursschiffe verbinden Luzern mit den Dörfern am Ufer, mit Bergbahnen und mit der Rütliwiese. Lacus vereint alle Anlegestellen und alle Schiffe des Sees in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Vierwaldstättersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Vierwaldstättersee ist ein See mit mehreren langen Armen in der Zentralschweiz. Seine Kursschiffe verbinden Luzern mit den Dörfern am Ufer, mit Bergbahnen und mit der Rütliwiese. Alle Anlegestellen und alle Schiffe des Sees sind in einer einzigen Suche vereint, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -76,7 +76,7 @@ Die Stadt Luzern ist das Flaggschiff der SGV. Die meisten Dampfer fahren nur in 
 
 Die Dampfer fahren auch reguläre Kurse, nicht nur Sonderfahrten. Im September und Oktober 2026 setzte die SGV jeden Tag mindestens einen Raddampfer auf regulären Kursen ein. Im veröffentlichten Schiffseinsatz der SGV vom 19. Oktober bis 21. Dezember 2026, dem Winterfahrplan, fahren Motorschiffe alle regulären Kurse, und die Unterwalden fährt an einigen Freitagen und Samstagen Sonderfahrten.
 
-Zu den 14 Motorschiffen gehören die Diamant, die Bürgenstock, die Saphir, die Europa, die Gotthard und die kleine elektrische Rütli. Jedes Schiff der SGV ausser der Rütli ist voll rollstuhlgängig und hat ein rollstuhlgängiges WC. Auf der Diamant führt ein Lift in die 1. Klasse auf dem Oberdeck. Lacus zeigt bei jeder Fahrt den Namen des Schiffs, sobald die SGV ihn veröffentlicht.
+Zu den 14 Motorschiffen gehören die Diamant, die Bürgenstock, die Saphir, die Europa, die Gotthard und die kleine elektrische Rütli. Jedes Schiff der SGV ausser der Rütli ist voll rollstuhlgängig und hat ein rollstuhlgängiges WC. Auf der Diamant führt ein Lift in die 1. Klasse auf dem Oberdeck. Bei jeder Fahrt steht der Name des Schiffs, sobald die SGV ihn veröffentlicht.
 
 ## Billette und Pässe
 
@@ -101,7 +101,7 @@ Mit einem Streckenbillett dürfen Sie unterwegs aussteigen und wieder einsteigen
 
 ## Sonderfahrten
 
-Neben dem Fahrplan bietet die SGV Sonderfahrten an, etwa mit Brunch, Fondue oder an Silvester. Jüngere Beispiele sind der «Fondue- und Raclette Dampfer», der «Brunch Dampfer» und die «Silvester Galafahrt». Lacus zeigt diese Sonderfahrten mit Daten, Schiffen und Zeiten in der App.
+Neben dem Fahrplan bietet die SGV Sonderfahrten an, etwa mit Brunch, Fondue oder an Silvester. Jüngere Beispiele sind der «Fondue- und Raclette Dampfer», der «Brunch Dampfer» und die «Silvester Galafahrt». Diese Sonderfahrten finden Sie mit Daten, Schiffen und Zeiten in der App.
 
 ![Ein Käsefondue, wie es auf den Fondue-Schiffen serviert wird](photo:theme-fondue)
 
@@ -127,7 +127,7 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der SGV, der Schifffahrtsgesellschaft, in ihrem Onlineshop; Lacus verlinkt jede Fahrt mit diesem Shop, in dem die Fahrt bereits eingetragen ist.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie bei der SGV, der Schifffahrtsgesellschaft, in ihrem Onlineshop; jede Fahrt ist mit diesem Shop verlinkt, in dem die Fahrt bereits eingetragen ist.
 
 **Muss ich eine Schifffahrt auf dem Vierwaldstättersee im Voraus buchen?**
 Nein. Für die offenen Decks brauchen Sie keine Reservation, und Plätze lassen sich dort nicht reservieren. Ihr Billett können Sie ohne Zuschlag an Bord kaufen. Tische in den Bordrestaurants lassen sich reservieren.
@@ -155,4 +155,4 @@ Ja, wenn Platz ist. Ein Velobillett kostet CHF 10 einfach oder CHF 12 retour. Ve
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

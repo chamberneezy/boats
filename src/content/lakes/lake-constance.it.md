@@ -3,7 +3,7 @@ description: Orari dei battelli sul lago di Costanza: corse tra Costanza, Mainau
 ---
 # Lago di Costanza: battelli e orari
 
-Questa guida spiega i battelli sul lago di Costanza e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Costanza, in tedesco Bodensee, è condiviso da Svizzera, Germania e Austria, e i suoi battelli di linea collegano Costanza, Meersburg, l'isola di Mainau, Lindau, Bregenz e la sponda svizzera da Kreuzlingen a Rorschach. Lacus riunisce i battelli di linea del lago e il traghetto Friedrichshafen–Romanshorn in un'unica ricerca, partendo dall'orario ufficiale.
+Questa guida spiega i battelli sul lago di Costanza e il loro orario: dove vanno, quanto durano le corse, quanto spesso partono in estate e in inverno e quali biglietti e abbonamenti valgono. Il lago di Costanza, in tedesco Bodensee, è condiviso da Svizzera, Germania e Austria, e i suoi battelli di linea collegano Costanza, Meersburg, l'isola di Mainau, Lindau, Bregenz e la sponda svizzera da Kreuzlingen a Rorschach. I battelli di linea del lago e il traghetto Friedrichshafen–Romanshorn sono riuniti in un'unica ricerca, partendo dall'orario ufficiale.
 
 ## Come funzionano i battelli
 
@@ -86,7 +86,7 @@ Puoi comprare il biglietto a bordo. Sui battelli della BSB puoi pagare in contan
 
 ## Crociere speciali
 
-Oltre all'orario, la Vorarlberg Lines propone crociere speciali come brunch, cene e serate di San Silvestro. Esempi recenti sono la crociera fondue, il brunch di Natale, il battello di San Nicolao, il gala di San Silvestro sulla MS Sonnenkönigin e l'ABBA Dinner Show sul lago di Costanza. Lacus elenca le crociere della Vorarlberg Lines, con date e prezzi, nell'app.
+Oltre all'orario, la Vorarlberg Lines propone crociere speciali come brunch, cene e serate di San Silvestro. Esempi recenti sono la crociera fondue, il brunch di Natale, il battello di San Nicolao, il gala di San Silvestro sulla MS Sonnenkönigin e l'ABBA Dinner Show sul lago di Costanza. Le crociere della Vorarlberg Lines, con date e prezzi, sono nell'app.
 
 ![Una fondue al formaggio, come viene servita nelle crociere fondue](photo:theme-fondue)
 
@@ -105,14 +105,14 @@ Oltre all'orario, la Vorarlberg Lines propone crociere speciali come brunch, cen
 
 ## Il lago di Costanza in Lacus
 
-Cerca corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina dell'orario della BSB, una delle compagnie del lago, quando vuoi comprare un biglietto. Lacus non mostra i nomi dei battelli sul lago di Costanza, perché le compagnie non pubblicano quale battello fa quale corsa.
+Cerca corse tra due approdi qualsiasi del lago, su questo sito o nell'app Lacus, per qualsiasi data dell'orario. Ogni risultato apre la pagina dell'orario della BSB, una delle compagnie del lago, quando vuoi comprare un biglietto. Le corse sul lago di Costanza non mostrano i nomi dei battelli, perché le compagnie non pubblicano quale battello fa quale corsa.
 
 Nell'app Lacus, che è gratuita e non richiede un account, puoi anche scegliere gli approdi su una mappa 3D del lago e vedere le crociere speciali della Vorarlberg Lines con date e prezzi.
 
 ## Domande frequenti
 
 **Posso comprare un biglietto in Lacus?**
-No. Lacus non vende biglietti né altro. Il biglietto lo compri dalla compagnia di navigazione: online dalla BSB (Bodensee-Schiffsbetriebe) oppure a bordo. Lacus collega ogni corsa alla pagina dell'orario della BSB, dove trovi la corsa e compri il biglietto; la corsa non viene inserita automaticamente.
+No. Qui non si vendono biglietti né altro. Il biglietto lo compri dalla compagnia di navigazione: online dalla BSB (Bodensee-Schiffsbetriebe) oppure a bordo. Ogni corsa rimanda alla pagina dell'orario della BSB, dove trovi la corsa e compri il biglietto; la corsa non viene inserita automaticamente.
 
 **Devo prenotare in anticipo una corsa in battello sul lago di Costanza?**
 No. Puoi comprare il biglietto a bordo o all'approdo. Sui battelli di linea di solito i posti non si prenotano. I gruppi di 10 o più persone dovrebbero annunciarsi in anticipo.
@@ -137,4 +137,4 @@ I cani viaggiano gratis sui battelli di linea della BSB e della SBS e sul traghe
 
 ---
 
-Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati che Lacus usa per ogni ricerca. Gli orari cambiano ogni anno: prima di partire controlla in Lacus gli orari esatti per la tua data.
+Aggiornato il 19 ottobre 2026. Il numero di battelli e gli orari qui sopra sono calcolati dai dati ufficiali dell'orario svizzero (opentransportdata.swiss), gli stessi dati su cui si basa ogni ricerca qui. Gli orari cambiano ogni anno: prima di partire controlla nella ricerca gli orari esatti per la tua data.

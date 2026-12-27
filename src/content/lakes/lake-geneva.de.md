@@ -3,7 +3,7 @@ description: Fahrplan der Schifffahrt auf dem Genfersee: CGN-Schiffe ab Lausanne
 ---
 # Genfersee: Schifffahrt und Fahrplan
 
-Dieser Reiseführer erklärt die Schifffahrt auf dem Genfersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Genfersee, französisch Lac Léman, gehört zur Schweiz und zu Frankreich. Seine Schiffe verbinden Genf, Lausanne und die Riviera von Montreux mit Orten an beiden Ufern. Lacus vereint alle Anlegestellen und alle Schiffe der CGN auf dem See in einer einzigen Suche, auf Grundlage des offiziellen Fahrplans.
+Dieser Reiseführer erklärt die Schifffahrt auf dem Genfersee und ihren Fahrplan: wohin die Schiffe fahren, wie lange eine Fahrt dauert, wie oft sie im Sommer und im Winter fahren und welche Billette und Pässe gelten. Der Genfersee, französisch Lac Léman, gehört zur Schweiz und zu Frankreich. Seine Schiffe verbinden Genf, Lausanne und die Riviera von Montreux mit Orten an beiden Ufern. Alle Anlegestellen und alle Schiffe der CGN auf dem See sind in einer einzigen Suche vereint, auf Grundlage des offiziellen Fahrplans.
 
 ## So funktioniert die Schifffahrt
 
@@ -27,7 +27,7 @@ Die Seelinien bestehen aus drei Teilen. Im Osten verbinden Schiffe Lausanne-Ouch
 
 In Genf legen die meisten Schiffe am Steg Mont-Blanc am Quai du Mont-Blanc ab; einige legen am Steg Jardin-Anglais an der Promenade du Lac und am Steg Eaux-Vives ab. In Lausanne liegt der Steg in Ouchy, am Seeufer.
 
-Die Mouettes genevoises, die kleinen Boote im Genfer Hafen, sind ein eigenes Unternehmen. Sie fahren das ganze Jahr vier Linien, M1 bis M4, zwischen Molard, Pâquis, Eaux-Vives, Port Noir und De-Chateaubriand und gehören zum Genfer Tarifverbund unireso. Lacus enthält sie: Die Stege der Mouettes sind in derselben Suche wie die Schiffe der CGN.
+Die Mouettes genevoises, die kleinen Boote im Genfer Hafen, sind ein eigenes Unternehmen. Sie fahren das ganze Jahr vier Linien, M1 bis M4, zwischen Molard, Pâquis, Eaux-Vives, Port Noir und De-Chateaubriand und gehören zum Genfer Tarifverbund unireso. Die Stege der Mouettes sind in derselben Suche wie die Schiffe der CGN.
 
 ## Beliebte Fahrten
 
@@ -77,7 +77,7 @@ Die anderen drei, Vevey (1907), Italie (1908) und Helvétie (1926), haben ihre S
 
 Die Radschiffe fahren auch reguläre Kurse, nicht nur Sonderfahrten. Vom 27. September bis 11. Oktober 2026 fuhren laut den Abfahrtsanzeigen der CGN die Dampfer Montreux und Rhône sowie die Vevey jeden Tag reguläre Kurse. An den ersten Wintersonntagen, dem 18. und 25. Oktober 2026, fuhr die Vevey die Kurse ab Genf.
 
-Zu den Motorschiffen gehören die Lausanne, das grösste Schiff, für 1200 Passagiere, und die Évian-les-Bains, ein Hybridschiff, das 2024 in Dienst kam, sowie die Léman, die Henry-Dunant, die Général-Guisan und die Ville-de-Genève. Die kleinen Schiffe Morges, Lavaux und Valais fassen je 200 Passagiere, und die Valais fährt die Linie N4. Jedes Schiff der CGN hat ein WC für Menschen mit Behinderung; der Zugang mit dem Rollstuhl ist meist möglich, hängt aber vom Schiff und vom Andrang ab. Lacus zeigt bei jeder Fahrt den Namen des Schiffs, sobald die CGN ihn veröffentlicht.
+Zu den Motorschiffen gehören die Lausanne, das grösste Schiff, für 1200 Passagiere, und die Évian-les-Bains, ein Hybridschiff, das 2024 in Dienst kam, sowie die Léman, die Henry-Dunant, die Général-Guisan und die Ville-de-Genève. Die kleinen Schiffe Morges, Lavaux und Valais fassen je 200 Passagiere, und die Valais fährt die Linie N4. Jedes Schiff der CGN hat ein WC für Menschen mit Behinderung; der Zugang mit dem Rollstuhl ist meist möglich, hängt aber vom Schiff und vom Andrang ab. Bei jeder Fahrt steht der Name des Schiffs, sobald die CGN ihn veröffentlicht.
 
 ## Billette und Pässe
 
@@ -122,7 +122,7 @@ In der Lacus-App, die gratis ist und kein Konto braucht, wählen Sie Ihre Stege 
 ## Häufige Fragen
 
 **Kann ich in Lacus ein Billett kaufen?**
-Nein. Lacus verkauft keine Billette und auch sonst nichts. Ihr Billett kaufen Sie bei der CGN, der Schifffahrtsgesellschaft, in ihrem Onlineshop; Lacus verlinkt jede Fahrt mit diesem Shop, in dem die Fahrt bereits eingetragen ist.
+Nein. Hier werden keine Billette verkauft und auch sonst nichts. Ihr Billett kaufen Sie bei der CGN, der Schifffahrtsgesellschaft, in ihrem Onlineshop; jede Fahrt ist mit diesem Shop verlinkt, in dem die Fahrt bereits eingetragen ist.
 
 **Muss ich eine Schifffahrt auf dem Genfersee im Voraus buchen?**
 Nein. Ihr Billett können Sie ohne Zuschlag an Bord oder an einem Billettschalter kaufen. Die Plätze sind nicht nummeriert, darum garantiert ein Online-Kauf keinen Sitzplatz.
@@ -150,4 +150,4 @@ Ja, auf den meisten Fahrten. Ein Velobillett kostet CHF 15 und gilt den ganzen T
 
 ---
 
-Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, die Lacus für jede Suche nutzt. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in Lacus, bevor Sie reisen.
+Aktualisiert am 19. Oktober 2026. Die Zahl der Schiffe und die Zeiten oben sind aus den offiziellen Fahrplandaten der Schweiz berechnet (opentransportdata.swiss), denselben Daten, auf denen hier jede Suche beruht. Fahrpläne ändern sich jedes Jahr; prüfen Sie die genauen Zeiten für Ihr Datum in der Suche, bevor Sie reisen.

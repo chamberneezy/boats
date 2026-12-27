@@ -3,7 +3,7 @@ description: Bateaux sur le lac de Lugano : de Lugano à Gandria, Morcote, Port
 ---
 # Lac de Lugano : bateaux et horaires
 
-Ce guide présente les bateaux du lac de Lugano et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Lugano, Lago di Lugano ou Ceresio en italien, serpente entre la Suisse et l’Italie, et ses bateaux relient la ville de Lugano à des villages riverains comme Gandria et Morcote, et à des localités italiennes comme Porto Ceresio et Porlezza. Lacus réunit dans une seule recherche tous les débarcadères et tous les bateaux de l’horaire officiel, sur la rive suisse comme sur la rive italienne.
+Ce guide présente les bateaux du lac de Lugano et leur horaire : où ils vont, combien de temps durent les trajets, à quelle fréquence ils circulent en été et en hiver, et quels billets et abonnements sont valables. Le lac de Lugano, Lago di Lugano ou Ceresio en italien, serpente entre la Suisse et l’Italie, et ses bateaux relient la ville de Lugano à des villages riverains comme Gandria et Morcote, et à des localités italiennes comme Porto Ceresio et Porlezza. Tous les débarcadères et tous les bateaux de l’horaire officiel sont réunis dans une seule recherche, sur la rive suisse comme sur la rive italienne.
 
 ## Comment fonctionnent les bateaux
 
@@ -25,7 +25,7 @@ Les bateaux ne circulent pas toute l’année. Pour 2026, les périodes sont les
 | Automne | 19 octobre – 1er novembre 2026 |
 | Fin d’automne | 2 – 8 novembre 2026 |
 
-Après le 8 novembre 2026, il n’y a plus de bateaux dans l’horaire dont dispose Lacus, qui va jusqu’au 12 décembre 2026. Durant l’hiver 2025–26, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et un horaire réduit a commencé le 28 février 2026.
+Après le 8 novembre 2026, il n’y a plus de bateaux dans l’horaire disponible ici, qui va jusqu’au 12 décembre 2026. Durant l’hiver 2025–26, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et un horaire réduit a commencé le 28 février 2026.
 
 ## Trajets populaires
 
@@ -69,7 +69,7 @@ La page de la flotte de la SNL liste 13 bateaux, des petits yachts aux bateaux �
 | Paradiso | 1978 |
 | San Gottardo | 2001 |
 
-Le Vedetta, pour 30 passagers au maximum, est entièrement électrique, et la SNL le présente comme le premier bateau entièrement électrique de Suisse. Le Lugano est le plus grand : il mesure 47 m et peut accueillir jusqu’à 600 personnes. Les deux petits yachts à moteur San Lorenzo et Sant’Ambrogio datent de 1987 et 1988. Lacus n’affiche le nom du bateau d’un trajet que là où l’exploitant le publie, et pour le lac de Lugano, il n’en affiche aucun.
+Le Vedetta, pour 30 passagers au maximum, est entièrement électrique, et la SNL le présente comme le premier bateau entièrement électrique de Suisse. Le Lugano est le plus grand : il mesure 47 m et peut accueillir jusqu’à 600 personnes. Les deux petits yachts à moteur San Lorenzo et Sant’Ambrogio datent de 1987 et 1988. Un trajet n’indique le nom de son bateau que là où l’exploitant le publie ; pour le lac de Lugano, il n’y a aucun nom de bateau.
 
 ## Billets et abonnements
 
@@ -102,10 +102,10 @@ Dans l’application Lacus, gratuite et sans compte, vous pouvez aussi choisir v
 ## Questions fréquentes
 
 **Puis-je acheter un billet dans Lacus ?**
-Non. Lacus ne vend ni billets ni quoi que ce soit d’autre. Vous achetez votre billet auprès de la SNL, la compagnie de navigation, dans sa boutique en ligne ; Lacus relie chaque trajet à cette boutique, avec le trajet déjà saisi.
+Non. Aucun billet n’est vendu ici. Vous achetez votre billet auprès de la SNL, la compagnie de navigation, dans sa boutique en ligne ; chaque trajet renvoie à cette boutique, avec le trajet déjà saisi.
 
 **Les bateaux du lac de Lugano circulent-ils en hiver ?**
-Pratiquement pas. L’horaire 2026 se termine le 8 novembre, et il n’y a ensuite plus de bateaux, au moins jusqu’au 12 décembre 2026, date à laquelle se termine l’horaire dont dispose Lacus. L’hiver dernier, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et les bateaux ont repris dès le 28 février 2026.
+Pratiquement pas. L’horaire 2026 se termine le 8 novembre, et il n’y a ensuite plus de bateaux, au moins jusqu’au 12 décembre 2026, date à laquelle se termine l’horaire disponible ici. L’hiver dernier, quelques circuits ont eu lieu les dimanches et jours fériés entre le 14 décembre 2025 et le 6 janvier 2026, et les bateaux ont repris dès le 28 février 2026.
 
 **Combien de temps dure le trajet en bateau de Lugano à Gandria ?**
 De 30 à 50 minutes environ, selon les arrêts. La plupart des bateaux mettent environ 35 minutes. Un jour de semaine en été, il y a 7 bateaux directs au départ de Lugano Centrale.
@@ -124,4 +124,4 @@ Un bateau du soir au départ de Lugano vers les grottos du bassin nord, aller et
 
 ---
 
-Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que Lacus utilise pour chaque recherche. Les horaires changent chaque année : vérifiez dans Lacus les heures exactes pour votre date avant de partir.
+Mis à jour le 19 octobre 2026. Le nombre de bateaux et les horaires ci-dessus sont calculés à partir des données officielles de l’horaire suisse (opentransportdata.swiss), les mêmes données que celles utilisées pour chaque recherche ici. Les horaires changent chaque année : vérifiez ici les heures exactes pour votre date avant de partir.
