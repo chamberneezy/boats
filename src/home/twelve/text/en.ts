@@ -38,12 +38,6 @@ export interface TwelveText {
   /** Neuchâtel and Murten share one network: "piers, with Lake Murten". */
   piersWith: (lake: string) => string;
   tripsToday: string;
-  /** When today has no timetable yet: "trips on 14 July". */
-  tripsOn: (date: string) => string;
-  /** The count for a Wednesday in summer: "on Wed 14 July". */
-  onSummerWednesday: (date: string) => string;
-  /** Placeholder while loading. */
-  onSummerDay: string;
   factLabel: string;
   areaKm2: (km2: string) => string;
   deepest: (metres: string) => string;
@@ -62,7 +56,6 @@ export interface TwelveText {
   dayLoading: string;
   summer: string;
   winter: string;
-  seasonTimetable: (summer: boolean, trips: number) => string;
   seasonGroup: string;
   noTripsThisDay: string;
   noBoatYet: (first: string) => string;
@@ -145,9 +138,6 @@ export const EN: TwelveText = {
   piers: 'piers',
   piersWith: (lake) => `piers, with ${lake}`,
   tripsToday: 'trips today',
-  tripsOn: (date) => `trips on ${date}`,
-  onSummerWednesday: (date) => `on Wed ${date}`,
-  onSummerDay: 'on a summer day',
   factLabel: 'Fact',
   areaKm2: (km2) => `${km2} km²`,
   deepest: (metres) => `${metres} m at its deepest`,
@@ -164,7 +154,6 @@ export const EN: TwelveText = {
   dayLoading: 'Lake Lucerne, loading the timetable',
   summer: 'Summer',
   winter: 'Winter',
-  seasonTimetable: (summer, trips) => `${summer ? 'Summer' : 'Winter'} timetable · ${trips} trips`,
   seasonGroup: 'Timetable season',
   noTripsThisDay: 'No trips on this day.',
   noBoatYet: (first) => `No boat out yet. The first leaves at ${first}.`,

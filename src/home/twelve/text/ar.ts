@@ -14,7 +14,6 @@ const count = (n: number, one: string, two: string, few: string, many: string) =
 };
 
 const boats = (n: number) => count(n, 'قارب واحد', 'قاربان', 'قوارب', 'قاربًا');
-const trips = (n: number) => count(n, 'رحلة واحدة', 'رحلتان', 'رحلات', 'رحلة');
 const steamers = (n: number) => count(n, 'باخرة واحدة', 'باخرتان', 'بواخر', 'باخرة');
 const named = (n: number) => count(n, 'قارب مُسمّى واحد', 'قاربان مُسمّيان', 'قوارب مُسمّاة', 'قاربًا مُسمّى');
 
@@ -59,9 +58,6 @@ export const AR: TwelveText = {
   piers: 'مراسٍ',
   piersWith: (lake) => `مراسٍ، منها مراسي ${lake}`,
   tripsToday: 'رحلات اليوم',
-  tripsOn: (date) => `رحلات يوم ${date}`,
-  onSummerWednesday: (date) => `يوم الأربعاء ${date}`,
-  onSummerDay: 'في يوم صيفي',
   factLabel: 'معلومة',
   areaKm2: (km2) => `${km2} كم²`,
   deepest: (metres) => `أقصى عمق ${metres} م`,
@@ -79,7 +75,6 @@ export const AR: TwelveText = {
   dayLoading: 'بحيرة لوسيرن، جارٍ تحميل جدول المواعيد',
   summer: 'الصيف',
   winter: 'الشتاء',
-  seasonTimetable: (summer, n) => `جدول مواعيد ${summer ? 'الصيف' : 'الشتاء'} · ${trips(n)}`,
   seasonGroup: 'موسم جدول المواعيد',
   noTripsThisDay: 'لا توجد رحلات في هذا اليوم.',
   noBoatYet: (first) => `لم يخرج أي قارب بعد. يغادر القارب الأول الساعة ${first}.`,

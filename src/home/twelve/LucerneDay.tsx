@@ -133,9 +133,6 @@ export function LucerneDay({ index, shape, failed, reduce, pageVisible }: Props)
         </div>
         <div>
           <div className="tl-day-title">{day ? longDate(day.date, locale) : <span className="tl-skel tl-skel--title" />}</div>
-          <div className="tl-day-sub">
-            {day ? x.seasonTimetable(season === 'summer', day.trips.length) : <span className="tl-skel tl-skel--line" />}
-          </div>
         </div>
         <div className="tl-clock" aria-live="off">
           {hhmm(time)}

@@ -16,7 +16,7 @@ import { dayOf, pickDate, todayInSwitzerland, LAKE_LIST, lakePhoto } from '../pr
 import { useInView, useLazyLake, usePageVisible, useReducedMotion } from './hooks';
 import { LakeShapeNow } from './LakeShape';
 import { LucerneDay } from './LucerneDay';
-import { pad2, shortDate, twelveLakes, type TwelveLake } from './lakes';
+import { pad2, twelveLakes, type TwelveLake } from './lakes';
 import { useTwelve } from './useTwelve';
 import './style.css';
 
@@ -280,8 +280,7 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
     const ids = new Set(getPiers(lake.id).map((p) => p.id));
     const count = (date: string) => dayOf(index, date).trips.filter((trip) => trip.calls.some((c) => ids.has(c.stopId))).length;
     const today = pickDate(index, 'today');
-    const summer = pickDate(index, 'summer');
-    return { today: count(today), todayIsToday: today === todayInSwitzerland(), todayDate: today, summer: count(summer), summerDate: summer };
+    return { today: count(today), todayIsToday: today === todayInSwitzerland() };
   }, [index, lake.id]);
 
   const piers = getPiers(lake.id).length;
@@ -301,16 +300,10 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
         <b>{piers}</b>
         <span>{lake.shared ? x.piersWith(lake.shared) : x.piers}</span>
       </div>
-      {!failed && (
+      {!failed && !(stats && !stats.todayIsToday) && (
         <div className="tl-stat">
           <b>{stats ? stats.today : <span className="tl-skel tl-skel--num" aria-hidden="true" />}</b>
-          <span>{stats && !stats.todayIsToday ? x.tripsOn(shortDate(stats.todayDate, locale)) : x.tripsToday}</span>
-        </div>
-      )}
-      {!failed && (
-        <div className="tl-stat">
-          <b>{stats ? stats.summer : <span className="tl-skel tl-skel--num" aria-hidden="true" />}</b>
-          <span>{stats ? x.onSummerWednesday(shortDate(stats.summerDate, locale)) : x.onSummerDay}</span>
+          <span>{x.tripsToday}</span>
         </div>
       )}
     </div>

@@ -6,7 +6,6 @@ import { type TwelveText } from './en';
 
 /** "1 नाव", "3 नावें". */
 const boats = (n: number) => (n === 1 ? '1 नाव' : `${n} नावें`);
-const trips = (n: number) => (n === 1 ? '1 यात्रा' : `${n} यात्राएँ`);
 
 export const HI: TwelveText = {
   introEyebrow: 'बारह स्विस झीलों की हर सार्वजनिक नाव',
@@ -49,9 +48,6 @@ export const HI: TwelveText = {
   piers: 'घाट',
   piersWith: (lake) => `घाट, ${lake} के घाटों सहित`,
   tripsToday: 'आज की यात्राएँ',
-  tripsOn: (date) => `${date} की यात्राएँ`,
-  onSummerWednesday: (date) => `बुधवार, ${date} को`,
-  onSummerDay: 'गर्मियों के किसी दिन',
   factLabel: 'तथ्य',
   areaKm2: (km2) => `${km2} km²`,
   deepest: (metres) => `अधिकतम गहराई ${metres} मीटर`,
@@ -71,7 +67,6 @@ export const HI: TwelveText = {
   dayLoading: 'ल्यूसर्न झील, समय-सारणी लोड हो रही है',
   summer: 'गर्मियाँ',
   winter: 'सर्दियाँ',
-  seasonTimetable: (summer, n) => `${summer ? 'गर्मियों' : 'सर्दियों'} की समय-सारणी · ${trips(n)}`,
   seasonGroup: 'समय-सारणी का मौसम',
   noTripsThisDay: 'इस दिन कोई यात्रा नहीं है।',
   noBoatYet: (first) => `अभी कोई नाव पानी पर नहीं है। पहली नाव ${first} बजे रवाना होगी।`,
