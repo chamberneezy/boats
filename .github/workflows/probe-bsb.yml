@@ -1,0 +1,36 @@
+name: One-off BSB cruise page test
+
+# One-off (owner, 2026-12-28): can GitHub's servers read BSB's cruise pages? bsb.de refused this
+# machine after a few requests. Reads robots.txt and two cruise pages, 15 s apart, with the cruise
+# scraper's own name and a normal HTML Accept header, and stops at the first refusal. Never retried
+# or worked around. Delete this file after the run.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read a few BSB pages
+        run: |
+          mkdir -p out
+          UA='lacus-boat-schedule/0.1 (daily fetch)'
+          ACC='text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+          n=0
+          for path in robots.txt de/bodensee-erlebnisse de/bodensee-erlebnisse/fahrten-im-herbst-winter; do
+            [ $n -gt 0 ] && sleep 15
+            n=$((n+1))
+            file="out/$(echo "$path" | tr '/' '_').html"
+            code=$(curl -s -o "$file" -w '%{http_code}' -A "$UA" -H "Accept: $ACC" -H 'Accept-Language: de-DE,de;q=0.9' --max-time 30 "https://www.bsb.de/$path")
+            echo "$path -> HTTP $code, $(wc -c < "$file") bytes"
+            if [ "$code" != "200" ]; then echo "Refused: stopping."; break; fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bsb-pages
+          path: out/
+          retention-days: 3
