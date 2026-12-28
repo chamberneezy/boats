@@ -108,6 +108,65 @@ export function joinThroughBoats(list: BuiltTrip[], log: (message: string) => vo
   return result;
 }
 
+/**
+ * The feed sometimes lists one boat twice: the same line, Kurs, piers, times and pier numbers,
+ * under two running patterns that overlap (Lake Lucerne 2027, Kurs 47, 55, 56, 63 and 64 between
+ * 5 July and 14 August), so riders saw e.g. Luzern - Alpnachstad 09:38 twice. Identical trips
+ * whose days overlap become one trip that runs on all of their days (a new running pattern, the
+ * union, reused when it already exists); identical trips on separate days stay as they are.
+ * The kept trip is the one with the smallest id, so the result doesn't depend on the feed's order.
+ */
+export function mergeDuplicateTrips(list: BuiltTrip[], services: TimetableService[], log: (message: string) => void): BuiltTrip[] {
+  const bytesOf = (service: number) => Buffer.from(services[service].days, 'base64');
+  const overlap = (a: Buffer, b: Buffer) => a.some((byte, i) => (byte & (b[i] ?? 0)) !== 0);
+  const groups = new Map<string, BuiltTrip[]>();
+  for (const trip of list) {
+    const key = JSON.stringify([trip.line, trip.kurs, trip.alsoKurs ?? [], trip.pierIds, trip.stops.map(([, arrival, departure, platform]) => [arrival, departure, platform])]);
+    groups.set(key, [...(groups.get(key) ?? []), trip]);
+  }
+  const byDays = new Map(services.map((service, i) => [service.days, i]));
+  const result: BuiltTrip[] = [];
+  let merged = 0;
+  for (const group of groups.values()) {
+    if (group.length === 1) {
+      result.push(group[0]);
+      continue;
+    }
+    // Trips joined by overlapping days, directly or through another trip of the group.
+    const parts: { trips: BuiltTrip[]; days: Buffer }[] = [];
+    for (const trip of [...group].sort((a, b) => a.id.localeCompare(b.id))) {
+      let days = Buffer.from(bytesOf(trip.service));
+      const trips = [trip];
+      for (let i = parts.length - 1; i >= 0; i--) {
+        if (overlap(parts[i].days, days)) {
+          trips.unshift(...parts[i].trips);
+          days = Buffer.from(days.map((byte, j) => byte | (parts[i].days[j] ?? 0)));
+          parts.splice(i, 1);
+        }
+      }
+      parts.push({ trips, days });
+    }
+    for (const part of parts) {
+      const [kept, ...others] = [...part.trips].sort((a, b) => a.id.localeCompare(b.id));
+      if (!others.length) {
+        result.push(kept);
+        continue;
+      }
+      const days = part.days.toString('base64');
+      let service = byDays.get(days);
+      if (service === undefined) {
+        service = services.length;
+        services.push({ id: part.trips.map((trip) => services[trip.service].id).sort().join('|'), days });
+        byDays.set(days, service);
+      }
+      result.push({ ...kept, service });
+      merged += others.length;
+    }
+  }
+  if (merged) log(`${merged} duplicate trip(s) merged: the same boat listed twice on overlapping days`);
+  return result;
+}
+
 export async function buildPackage(
   zipPath: string,
   feedName: string,
@@ -215,6 +274,7 @@ export async function buildPackage(
     });
   }
   tripList = joinThroughBoats(tripList, log);
+  tripList = mergeDuplicateTrips(tripList, serviceList, log);
 
   const sortedIds = [...stopInfo.keys()].sort();
   const stopIndex = new Map(sortedIds.map((id, i) => [id, i]));
