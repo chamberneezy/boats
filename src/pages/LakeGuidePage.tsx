@@ -22,6 +22,7 @@ import { lakePhotoLarge } from '../home/data';
 import { searchPath } from '../routes';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
+import { Photo } from '../components/Photo';
 
 export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
   const { slug } = useParams();
@@ -54,7 +55,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
   return (
     <main className="pb-16">
       <div className="relative h-[300px] overflow-hidden bg-deep-lake md:h-[420px]">
-        <img src={lakePhotoLarge(guide.lakeId)} alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <Photo src={lakePhotoLarge(guide.lakeId)} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-deep-lake/90 via-deep-lake/30 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 mx-auto max-w-[1440px] px-5 pb-6 md:px-16 md:pb-10">
           <Link to={lakesPathIn(lang)} className="font-body text-[13px] uppercase tracking-[0.08em] text-chalk/80 no-underline">

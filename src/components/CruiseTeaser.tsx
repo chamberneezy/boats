@@ -5,6 +5,7 @@ import { dataLangOf, type UiLang } from '../i18n/i18n';
 import type { UiStrings } from '../i18n/ui';
 import { useInterval, useOnScreen, useReducedMotion } from '../home/hooks';
 import { StoreBadges } from './StoreBadges';
+import { Photo } from './Photo';
 
 const SECONDS_EACH = 6;
 
@@ -60,8 +61,9 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
     <aside ref={ref} className="mt-8 overflow-hidden rounded-[14px] bg-deep-lake text-chalk shadow-card md:rounded-[16px]">
       <div className="relative h-[220px] overflow-hidden md:h-[280px]">
         {items.map((item, i) => (
-          <img
+          <Photo
             key={item.key}
+            sizes="(min-width: 768px) 720px, 100vw"
             src={item.img}
             alt=""
             loading="lazy"
@@ -91,7 +93,7 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
               aria-pressed={i === current}
               className={`flex w-[200px] shrink-0 items-center gap-2.5 rounded-[12px] p-2 text-start transition-colors md:w-auto ${i === current ? 'bg-chalk/12' : 'hover:bg-chalk/6'}`}
             >
-              <img src={item.img} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded-[8px] object-cover" />
+              <Photo sizes="44px" src={item.img} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded-[8px] object-cover" />
               <span className="min-w-0">
                 <span className="block font-body text-xs leading-4 text-chalk/70">{shown(item, lang, t, locale).day}</span>
                 <span className="line-clamp-2 font-display text-sm font-medium leading-[18px]">{shown(item, lang, t, locale).title}</span>

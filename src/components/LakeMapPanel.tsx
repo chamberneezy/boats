@@ -6,6 +6,7 @@ import { RELIEF_LAKES } from '../data/reliefLakes';
 import { useUi } from '../i18n/useUi';
 import { MapCredit, ReliefCredit } from './MapCredit';
 import { StoreBadges } from './StoreBadges';
+import { Photo } from './Photo';
 
 const BASE = import.meta.env.BASE_URL;
 type MapWindow = Window & { __heroPaused?: boolean };
@@ -77,7 +78,7 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
         ) : (
           photo && (
             <>
-              <img src={`${BASE}lakes/${lakeId}.jpg`} alt={lakeName} className="absolute inset-0 h-full w-full object-cover" />
+              <Photo sizes="(min-width: 768px) 50vw, 100vw" src={`${BASE}lakes/${lakeId}.jpg`} alt={lakeName} className="absolute inset-0 h-full w-full object-cover" />
               <span className="absolute bottom-2 left-3 right-3 font-body text-[10px] leading-4 text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.7)]">
                 {t.photo}
                 {t.colon}{' '}

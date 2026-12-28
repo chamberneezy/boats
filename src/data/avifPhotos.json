@@ -1,0 +1,345 @@
+{
+  "lakes/lake-biel": {
+    "base": "lakes/img/lake-biel",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-biel-dark": {
+    "base": "lakes/img/lake-biel-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-brienz": {
+    "base": "lakes/img/lake-brienz",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-brienz-dark": {
+    "base": "lakes/img/lake-brienz-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-constance": {
+    "base": "lakes/img/lake-constance",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-constance-dark": {
+    "base": "lakes/img/lake-constance-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-geneva": {
+    "base": "lakes/img/lake-geneva",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-geneva-dark": {
+    "base": "lakes/img/lake-geneva-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-lucerne": {
+    "base": "lakes/img/lake-lucerne",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-lucerne-dark": {
+    "base": "lakes/img/lake-lucerne-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-lugano": {
+    "base": "lakes/img/lake-lugano",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-lugano-dark": {
+    "base": "lakes/img/lake-lugano-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-maggiore": {
+    "base": "lakes/img/lake-maggiore",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-maggiore-dark": {
+    "base": "lakes/img/lake-maggiore-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-murten": {
+    "base": "lakes/img/lake-murten",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-murten-dark": {
+    "base": "lakes/img/lake-murten-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-neuchatel": {
+    "base": "lakes/img/lake-neuchatel",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-neuchatel-dark": {
+    "base": "lakes/img/lake-neuchatel-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-thun": {
+    "base": "lakes/img/lake-thun",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-thun-dark": {
+    "base": "lakes/img/lake-thun-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-zug": {
+    "base": "lakes/img/lake-zug",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-zug-dark": {
+    "base": "lakes/img/lake-zug-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-zurich": {
+    "base": "lakes/img/lake-zurich",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "lakes/lake-zurich-dark": {
+    "base": "lakes/img/lake-zurich-dark",
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "home/lake-biel-day": {
+    "base": "home/img/lake-biel-day",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-biel-evening": {
+    "base": "home/img/lake-biel-evening",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-constance-day": {
+    "base": "home/img/lake-constance-day",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-constance-evening": {
+    "base": "home/img/lake-constance-evening",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-lucerne-day": {
+    "base": "home/img/lake-lucerne-day",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-lucerne-evening": {
+    "base": "home/img/lake-lucerne-evening",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-zug-day": {
+    "base": "home/img/lake-zug-day",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/lake-zug-evening": {
+    "base": "home/img/lake-zug-evening",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/place-bregenz-evening": {
+    "base": "home/img/place-bregenz-evening",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-beer": {
+    "base": "home/img/theme-beer",
+    "widths": [
+      480,
+      656
+    ]
+  },
+  "home/theme-brunch": {
+    "base": "home/img/theme-brunch",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-christmas": {
+    "base": "home/img/theme-christmas",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-dinner": {
+    "base": "home/img/theme-dinner",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-fireworks": {
+    "base": "home/img/theme-fireworks",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-fondue": {
+    "base": "home/img/theme-fondue",
+    "widths": [
+      480,
+      960,
+      1000
+    ]
+  },
+  "home/theme-halloween": {
+    "base": "home/img/theme-halloween",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-moon": {
+    "base": "home/img/theme-moon",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-mussels": {
+    "base": "home/img/theme-mussels",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  },
+  "home/theme-raclette": {
+    "base": "home/img/theme-raclette",
+    "widths": [
+      480,
+      960,
+      1280
+    ]
+  }
+}

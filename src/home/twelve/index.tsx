@@ -19,6 +19,7 @@ import { LucerneDay } from './LucerneDay';
 import { pad2, twelveLakes, type TwelveLake } from './lakes';
 import { useTwelve } from './useTwelve';
 import './style.css';
+import { Photo } from '../../components/Photo';
 
 const Arrow = ({ size = 18 }: { size?: number }) => (
   <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -121,7 +122,7 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
             </h2>
             <div className="tl-photo-phone" aria-hidden="true">
               {lakes.map((l, i) =>
-                near.has(i) ? <img key={l.id} className={`tl-ph${i === cur ? ' is-cur' : ''}`} src={l.photo} alt="" decoding="async" /> : null,
+                near.has(i) ? <Photo key={l.id} sizes="100vw" className={`tl-ph${i === cur ? ' is-cur' : ''}`} src={l.photo} alt="" decoding="async" /> : null,
               )}
               <span className="tl-tag">{lake.name}</span>
             </div>
@@ -151,7 +152,7 @@ function Intro({ lakes, reduce, pageVisible }: { lakes: TwelveLake[]; reduce: bo
           <div className="tl-stack">
             <div className="tl-stack-big">
               {lakes.map((l, i) =>
-                near.has(i) ? <img key={l.id} className={`tl-ph${i === cur ? ' is-cur' : ''}`} src={l.photo} alt={i === cur ? `${l.name}` : ''} decoding="async" /> : null,
+                near.has(i) ? <Photo key={l.id} sizes="(min-width: 1200px) 45vw, 100vw" className={`tl-ph${i === cur ? ' is-cur' : ''}`} src={l.photo} alt={i === cur ? `${l.name}` : ''} decoding="async" /> : null,
               )}
               <span className="tl-tag">{lake.name}</span>
             </div>
@@ -356,7 +357,7 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
   if (dark) {
     return (
       <section ref={nearRef} id={`tl-${lake.id}`} data-ch={idx} className="tl-ch tl-ch--dark" aria-label={lake.name}>
-        <img className="tl-ch-bg tl-zoom tl-rv" data-rv="" src={lake.photo} alt={`${lake.name}`} loading="lazy" decoding="async" />
+        <Photo sizes="100vw" className="tl-ch-bg tl-zoom tl-rv" data-rv="" src={lake.photo} alt={`${lake.name}`} loading="lazy" decoding="async" />
         <div className="tl-ch-shade" aria-hidden="true" />
         <div ref={viewRef} className="tl-wrap tl-ch-dark-in">
           {head}
@@ -413,7 +414,7 @@ function Chapter({ lake, idx, count, dark, variant, reduce, pageVisible }: Chapt
         <div className={`tl-g2${variant % 2 ? ' is-flip' : ''}`}>
           <div className="tl-media">
             <div className="tl-win tl-rv" data-rv="">
-              <img className="tl-zoom" src={lake.photo} alt={`${lake.name}`} loading="lazy" decoding="async" />
+              <Photo sizes="(min-width: 1200px) 50vw, 100vw" className="tl-zoom" src={lake.photo} alt={`${lake.name}`} loading="lazy" decoding="async" />
             </div>
             {!isLucerne && <div className="tl-shape-inset">{shapeCard('light', 230)}</div>}
           </div>
@@ -490,7 +491,7 @@ function Numbers({ reduce, pageVisible }: { reduce: boolean; pageVisible: boolea
         <div ref={liveRef} className={`tl-num-field${inView && pageVisible && !reduce ? ' is-live' : ''}`}>
           {DRIFT.map((p) => (
             <div key={p.lake} className="tl-par" style={{ top: p.top, left: p.left, width: p.w, '--p': p.p } as CSSProperties}>
-              <img className="tl-drift" src={lakePhoto(p.lake, p.evening)} alt="" loading="lazy" decoding="async" style={{ height: p.h, '--r': p.r, '--d': p.d } as CSSProperties} />
+              <Photo sizes="(min-width: 1200px) 20vw, 40vw" className="tl-drift" src={lakePhoto(p.lake, p.evening)} alt="" loading="lazy" decoding="async" style={{ height: p.h, '--r': p.r, '--d': p.d } as CSSProperties} />
             </div>
           ))}
           {rows.map((n) => (

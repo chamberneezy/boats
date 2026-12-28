@@ -3,6 +3,7 @@ import { Link } from 'react-router';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { searchPath } from '../routes';
 import type { Lake } from '../lakes';
+import { Photo } from './Photo';
 
 interface LakeCardProps {
   lake: Lake;
@@ -20,7 +21,8 @@ export function LakeCard({ lake, isFavorite, onToggleFavorite }: LakeCardProps) 
         {!hasPhoto && <span className="font-body text-xs text-stone-grey">Photo of {lake.name}</span>}
       </div>
       {hasPhoto && (
-        <img
+        <Photo
+          sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
           src={`${import.meta.env.BASE_URL}lakes/${lake.id}.jpg`}
           alt=""
           loading="lazy"

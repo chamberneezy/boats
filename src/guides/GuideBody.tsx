@@ -8,6 +8,7 @@ import { searchPath } from '../routes';
 import { pierNamed, routePagePath } from '../places';
 import { routeText, stringsFor, uiLangOf, type Lang } from '../i18n/i18n';
 import { inline, tableRows, type GuideBlock } from './markdown';
+import { Photo } from '../components/Photo';
 
 const TH = 'border-b border-hairline px-4 py-3 text-start align-bottom font-display text-[13px] font-medium text-stone-grey';
 const BODY = 'm-0 font-body text-[16px] leading-[26px] text-deep-lake md:text-[17px] md:leading-[27px]';
@@ -64,7 +65,7 @@ export function GuideBody({ blocks, lakeId, lakeName, lang = 'en' }: { blocks: G
             const credit = HOME_PHOTOS[key];
             return (
               <figure key={i} className="m-0 overflow-hidden rounded-[16px] bg-deep-lake shadow-card">
-                <img src={homePhoto(key)} alt={alt} loading="lazy" className="block aspect-[16/9] w-full object-cover" />
+                <Photo sizes="(min-width: 768px) 720px, 100vw" src={homePhoto(key)} alt={alt} loading="lazy" className="block aspect-[16/9] w-full object-cover" />
                 {credit && (
                   <figcaption className="bg-surface-card px-4 py-2 font-body text-[12px] text-stone-grey">
                     {alt}. {t.photo}{t.colon}{' '}

@@ -11,6 +11,7 @@ import { lakePhoto, lakePhotoLarge } from '../home/data';
 import { LAKES } from '../lakes';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
+import { Photo } from '../components/Photo';
 
 const MOST_USED = ['lake-lucerne', 'lake-geneva', 'lake-zurich'];
 const THEN = ['lake-constance', 'lake-maggiore', 'lake-lugano', 'lake-zug', 'lake-thun', 'lake-brienz', 'lake-neuchatel', 'lake-biel', 'lake-murten'];
@@ -26,8 +27,9 @@ function LakeCard({ lakeId, large, lang }: { lakeId: string; large: boolean; lan
   const fallback = guide && guide.lang !== lang;
   const body = (
     <>
-      <img
+      <Photo
         src={large ? lakePhotoLarge(lakeId) : lakePhoto(lakeId)}
+        sizes={large ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw'}
         alt=""
         loading={large ? 'eager' : 'lazy'}
         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
