@@ -48,6 +48,29 @@ config = {
     # Only where no file matches: trips, searches with their piers, unknown addresses.
     'rewrites': [{'glob': '**', 'path': '/app.html'}],
     'headers': [
+        # Security headers on every answer (security audit step 2, 2026-12-29). The content policy is
+        # report-only first: it names every outside host the site loads (keep it in step with the
+        # privacy notice); switch to enforcing once a few weeks of browsing show no blocked request.
+        {'glob': '**', 'headers': {
+            'X-Content-Type-Options': 'nosniff',
+            'Referrer-Policy': 'strict-origin-when-cross-origin',
+            'X-Frame-Options': 'SAMEORIGIN',
+            'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+            'Content-Security-Policy-Report-Only': '; '.join([
+                "default-src 'self'",
+                "script-src 'self' 'unsafe-inline' https://unpkg.com",
+                "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+                "font-src 'self' https://fonts.gstatic.com",
+                "img-src 'self' data: blob: https://tile.openstreetmap.org",
+                "connect-src 'self' https://storage.googleapis.com https://transport.opendata.ch https://unpkg.com",
+                "frame-src 'self'",
+                "worker-src 'self' blob:",
+                "object-src 'none'",
+                "base-uri 'self'",
+                "form-action 'self'",
+                "frame-ancestors 'self'",
+            ]),
+        }},
         {'glob': '/assets/**', 'headers': {'Cache-Control': 'public, max-age=31536000, immutable'}},
         {'glob': '/lakes/**', 'headers': {'Cache-Control': 'public, max-age=604800'}},
         {'glob': '/hero/**', 'headers': {'Cache-Control': 'public, max-age=604800'}},
