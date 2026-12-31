@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-30T13:06:46.523Z",
+   "fetchedAt": "2026-12-31T13:26:31.840Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1604,7 +1604,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-30T13:06:52.031Z",
+   "fetchedAt": "2026-12-31T13:26:35.383Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1745,7 +1745,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-30T13:07:24.118Z",
+   "fetchedAt": "2026-12-31T13:27:13.381Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -10478,7 +10478,8 @@
        "depart": "19:30",
        "to": "Zug Bahnhofsteg",
        "arrive": "00:30",
-       "booking": "https://reservation.zvb.ch/buchung/594/21313?lang=en"
+       "booking": "javascript:void(0);",
+       "soldOut": true
       }
      ]
     },
@@ -13297,7 +13298,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-30T13:08:19.109Z",
+   "fetchedAt": "2026-12-31T13:28:09.243Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -15752,7 +15753,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-30T13:09:18.428Z",
+   "fetchedAt": "2026-12-31T13:29:07.711Z",
    "cruises": [
     {
      "id": "sgv:craft-ship",
@@ -16310,7 +16311,7 @@
   },
   "sbs": {
    "source": "https://www.bodensee-schiffe.ch/erlebnisfahrten/",
-   "fetchedAt": "2026-12-30T13:09:35.955Z",
+   "fetchedAt": "2026-12-31T13:29:25.581Z",
    "cruises": [
     {
      "id": "sbs:burger",
@@ -16754,7 +16755,7 @@
   },
   "bls": {
    "source": "https://www.bls-schiff.ch/de/schiffserlebnisse",
-   "fetchedAt": "2026-12-30T13:11:13.035Z",
+   "fetchedAt": "2026-12-31T13:30:23.831Z",
    "cruises": [
     {
      "id": "bls:1-august-auf-dem-brienzersee",
