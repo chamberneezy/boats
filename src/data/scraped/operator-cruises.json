@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2026-12-31T13:26:31.840Z",
+   "fetchedAt": "2027-01-01T13:55:36.901Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1604,7 +1604,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2026-12-31T13:26:35.383Z",
+   "fetchedAt": "2027-01-01T13:55:40.624Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1745,7 +1745,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2026-12-31T13:27:13.381Z",
+   "fetchedAt": "2027-01-01T13:56:10.160Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -10459,31 +10459,6 @@
      ]
     },
     {
-     "id": "sgz:new-years-eve-cruise",
-     "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/new-years-eve-cruise/",
-     "title": {
-      "en": "New Year's Eve Cruise with gala dinner"
-     },
-     "description": {
-      "en": "Learn more about the musician, Adriana De Toffol: www.adrianadetoffol.ch"
-     },
-     "price": {
-      "amount": 197,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Zug Bahnhofsteg",
-       "depart": "19:30",
-       "to": "Zug Bahnhofsteg",
-       "arrive": "00:30",
-       "booking": "javascript:void(0);",
-       "soldOut": true
-      }
-     ]
-    },
-    {
      "id": "sgz:rigi-queen-of-the-mountains",
      "url": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/experience/rigi-queen-of-the-mountains/",
      "title": {
@@ -13298,7 +13273,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2026-12-31T13:28:09.243Z",
+   "fetchedAt": "2027-01-01T13:57:05.873Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -15064,142 +15039,6 @@
      ]
     },
     {
-     "id": "vlines:new-years-eve-all-inclusive",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/firework-cruises/new-years-eve-all-inclusive",
-     "title": {
-      "en": "New Year's Eve All-inclusive"
-     },
-     "description": {
-      "en": "Then the all-inclusive New Year's Eve aboard the MS Stadt Bregenz is exactly what you're looking for. Enjoy the atmospheric music on the festively decorated and comfortably warm ship. On this traditional and cozy vessel, the onboard gastronomy PIER69 - On Board will indulge you with a New Year's Eve buffet including drinks – excluding spirits – that leaves nothing to be desired."
-     },
-     "price": {
-      "amount": 233,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Bregenz",
-       "depart": "20:00",
-       "to": "Bregenz",
-       "arrive": "01:30",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "20:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "01:30"
-        }
-       ],
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "vlines:new-years-eve-gala",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/firework-cruises/new-years-eve-gala",
-     "title": {
-      "en": "New Year's Eve Gala MS Austria"
-     },
-     "description": {
-      "en": "The cozy warm ships of the Vorarlberg Lines await you, appropriately adorned for the occasion, and the gastronomy aboard PIER69 - On Board leaves no culinary desires unfulfilled with an exclusive New Year's Eve Gala Buffet. At midnight, the grand fireworks take place right on the lake as you raise a toast to the beginning of the new year! \"Prosit Neujahr!\""
-     },
-     "price": {
-      "amount": 186,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Bregenz",
-       "depart": "19:30",
-       "to": "Bregenz",
-       "arrive": "01:00",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "19:30"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "01:00"
-        }
-       ],
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "vlines:new-years-eve-gala-ms-sonnenkoenigin-1-1",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/premium-tours/new-years-eve-gala-ms-sonnenkoenigin-1-1",
-     "title": {
-      "en": "New Year's Eve Gala MS Sonnenkönigin"
-     },
-     "description": {
-      "en": "Clebrate New Year in the ballroom on the “Sonnenkönigin”. In a stylish setting, the MO Catering team will serve a delicious 4-course gala dinner. At midnight, welcome in the New Year with a glas prosecco in this breathtaking setting while viewing the Lake Constance."
-     },
-     "price": {
-      "amount": 234,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Bregenz",
-       "depart": "22:00",
-       "to": "Bregenz",
-       "arrive": "01:30",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "22:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "01:30"
-        }
-       ],
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "vlines:new-years-eve-gala-msvorarlberg",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/firework-cruises/new-years-eve-gala-msvorarlberg",
-     "title": {
-      "en": "New Year's Eve Gala MS Vorarlberg"
-     },
-     "description": {
-      "en": "The MS Vorarlberg awaits you, appropriately adorned for the occasion, and the gastronomy aboard PIER69 - On Board leaves no culinary desires unfulfilled with an exclusive New Year's Eve Gala Buffet. At midnight, the grand fireworks take place right on the lake as you raise a toast to the beginning of the new year! \"Prosit Neujahr!\""
-     },
-     "price": {
-      "amount": 186,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Bregenz",
-       "depart": "20:00",
-       "to": "Bregenz",
-       "arrive": "01:30",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "20:00"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "01:30"
-        }
-       ],
-       "soldOut": true
-      }
-     ]
-    },
-    {
      "id": "vlines:nicholas-ship-1",
      "url": "https://www.vorarlberg-lines.at/en/cruises/cruises/nicholas-ship-1",
      "title": {
@@ -15753,7 +15592,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2026-12-31T13:29:07.711Z",
+   "fetchedAt": "2027-01-01T13:58:05.858Z",
    "cruises": [
     {
      "id": "sgv:craft-ship",
@@ -15874,39 +15713,6 @@
      ]
     },
     {
-     "id": "sgv:gala-cruise",
-     "url": "https://webshop.lakelucerne.ch/en/stories/gala-cruise",
-     "title": {
-      "en": "New Year’s Eve Gala Cruise"
-     },
-     "description": {
-      "en": "New Year’s Eve gala cruise on Lake Lucerne with a 5-course dinner, live music and champagne at midnight. Elegant celebration in Lucerne."
-     },
-     "price": {
-      "amount": 207,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Luzern",
-       "depart": "19:30",
-       "to": "Luzern",
-       "arrive": "00:25",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:30"
-        },
-        {
-         "pier": "Luzern",
-         "time": "00:25"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "sgv:lilu-fondue-cruise",
      "url": "https://webshop.lakelucerne.ch/en/stories/lilu-fondue-cruise",
      "title": {
@@ -15991,39 +15797,6 @@
      ]
     },
     {
-     "id": "sgv:mexican-night",
-     "url": "https://webshop.lakelucerne.ch/en/stories/mexican-night",
-     "title": {
-      "en": "New Year’s Eve Mexican Night with DJ Theo"
-     },
-     "description": {
-      "en": "New Year’s Eve party cruise on Lake Lucerne with DJ and fajitas. Celebrate the countdown on board and enjoy a lively night in Lucerne."
-     },
-     "price": {
-      "amount": 156,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Luzern",
-       "depart": "20:30",
-       "to": "Luzern",
-       "arrive": "00:25",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "20:30"
-        },
-        {
-         "pier": "Luzern",
-         "time": "00:25"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "sgv:new-years-magic",
      "url": "https://webshop.lakelucerne.ch/en/stories/new-years-magic",
      "title": {
@@ -16051,72 +15824,6 @@
         {
          "pier": "Luzern",
          "time": "20:45"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sgv:new-years-raclette-cruise",
-     "url": "https://webshop.lakelucerne.ch/en/stories/new-years-raclette-cruise",
-     "title": {
-      "en": "New Year’s Eve Raclette Cruise"
-     },
-     "description": {
-      "en": "New Year’s Eve raclette cruise on Lake Lucerne. Enjoy raclette à discrétion on board and celebrate the turn of the year in a cosy atmosphere."
-     },
-     "price": {
-      "amount": 116,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Luzern",
-       "depart": "19:45",
-       "to": "Luzern",
-       "arrive": "23:00",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:45"
-        },
-        {
-         "pier": "Luzern",
-         "time": "23:00"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sgv:silvester-chinoise-cruise",
-     "url": "https://webshop.lakelucerne.ch/en/stories/silvester-chinoise-cruise",
-     "title": {
-      "en": "New Year’s Eve Fondue Chinoise Cruise"
-     },
-     "description": {
-      "en": "New Year’s Eve cruise on Lake Lucerne with fondue chinoise. Enjoy a cosy dinner on board and celebrate the turn of the year in a relaxed atmosphere."
-     },
-     "price": {
-      "amount": 146,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Luzern",
-       "depart": "19:30",
-       "to": "Luzern",
-       "arrive": "00:25",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "19:30"
-        },
-        {
-         "pier": "Luzern",
-         "time": "00:25"
         }
        ]
       }
@@ -16311,7 +16018,7 @@
   },
   "sbs": {
    "source": "https://www.bodensee-schiffe.ch/erlebnisfahrten/",
-   "fetchedAt": "2026-12-31T13:29:25.581Z",
+   "fetchedAt": "2027-01-01T13:58:24.449Z",
    "cruises": [
     {
      "id": "sbs:burger",
@@ -16624,78 +16331,6 @@
      ]
     },
     {
-     "id": "sbs:silvester-schiff:ms-rhynegg",
-     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/silvester-schiff/",
-     "title": {
-      "de": "Silvesterschiffe"
-     },
-     "description": {
-      "de": "Feiern Sie den Jahreswechsel auf dem Wasser oder direkt am See und wählen Sie Ihr ganz persönliches Silvestererlebnis!"
-     },
-     "price": {
-      "amount": 159,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Rorschach",
-       "depart": "19:40",
-       "to": "Rorschach",
-       "arrive": "02:15",
-       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=38&hafen"
-      }
-     ]
-    },
-    {
-     "id": "sbs:silvester-schiff:ms-santis",
-     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/silvester-schiff/",
-     "title": {
-      "de": "Silvesterschiffe"
-     },
-     "description": {
-      "de": "Feiern Sie den Jahreswechsel auf dem Wasser oder direkt am See und wählen Sie Ihr ganz persönliches Silvestererlebnis!"
-     },
-     "price": {
-      "amount": 183,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Rorschach",
-       "depart": "19:30",
-       "to": "Rorschach",
-       "arrive": "02:15",
-       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=40&hafen"
-      }
-     ]
-    },
-    {
-     "id": "sbs:silvester-schiff:ms-st-gallen",
-     "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/silvester-schiff/",
-     "title": {
-      "de": "Silvesterschiffe"
-     },
-     "description": {
-      "de": "Feiern Sie den Jahreswechsel auf dem Wasser oder direkt am See und wählen Sie Ihr ganz persönliches Silvestererlebnis!"
-     },
-     "price": {
-      "amount": 199,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Romanshorn",
-       "depart": "19:30",
-       "to": "Romanshorn",
-       "arrive": "02:15",
-       "booking": "https://ticket.sbsag.ch/index.php?&linie_id=39&hafen"
-      }
-     ]
-    },
-    {
      "id": "sbs:sonntagsbrunch",
      "url": "https://www.bodensee-schiffe.ch/erlebnisfahrten/sonntagsbrunch/",
      "title": {
@@ -16755,7 +16390,7 @@
   },
   "bls": {
    "source": "https://www.bls-schiff.ch/de/schiffserlebnisse",
-   "fetchedAt": "2026-12-31T13:30:23.831Z",
+   "fetchedAt": "2027-01-01T13:58:58.096Z",
    "cruises": [
     {
      "id": "bls:1-august-auf-dem-brienzersee",
@@ -17076,64 +16711,6 @@
        "to": "Thun",
        "arrive": "12:20",
        "booking": "https://shop.bls-schiff.ch/de/activity/klassik-familienbrunch-thunersee"
-      }
-     ]
-    },
-    {
-     "id": "bls:silvester-konzertschiff-auf-dem-thunersee-mit-chuelee",
-     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/silvester-konzertschiff-auf-dem-thunersee-mit-chuelee",
-     "lake": "lake-thun",
-     "title": {
-      "de": "Silvester-Konzertschiff auf dem Thunersee mit «ChueLee»",
-      "en": "New Year’s Eve Concert Cruise with «ChueLee»",
-      "fr": "Croisière concert de la Saint-Sylvestre sur le lac de Thoune avec «ChueLee»"
-     },
-     "description": {
-      "de": "Voller Schwung und guter Laune ins neue Jahr. Grosse Silvesterparty auf dem MS «Berner Oberland» mit der bekannten Stimmungs- und Partyband «ChueLee».",
-      "en": "Go into the New Year full of zest and in good spirits: Big New Year party on the MS «Berner Oberland» with the well-known atmospheric party band «ChueLee».",
-      "fr": "Fêtez la nouvelle année dans la joie et la bonne humeur: Grande fête de la Saint-Sylvestre sur le MS «Berner Oberland avec le groupe «ChueLee», connu pour sa musique entraînante et festive."
-     },
-     "price": {
-      "amount": 165,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Thun",
-       "depart": "21:30",
-       "to": "Thun",
-       "arrive": "01:00",
-       "soldOut": true
-      }
-     ]
-    },
-    {
-     "id": "bls:silvester-schiff-auf-dem-thunersee-mit-chronicles-sunshine",
-     "url": "https://www.bls-schiff.ch/de/schiffserlebnisse/silvester-schiff-auf-dem-thunersee-mit-chronicles-sunshine",
-     "lake": "lake-thun",
-     "title": {
-      "de": "Silvester-Schiff auf dem Thunersee mit «Chronicles of Sunshine»",
-      "en": "New Year’s Eve Cruise with «Chronicles of Sunshine»",
-      "fr": "Croisière de la Saint Sylvestre avec «Chronicles of Sunshine»"
-     },
-     "description": {
-      "de": "Lassen Sie das alte Jahr mit einer festlichen Abendrundfahrt auf dem Thunersee ausklingen. An Bord des MS «Schilthorn» sind Sie zu einem köstlichen Silvester-Menü mit Live-Musik von «Chronicles of Sunshine» eingeladen. Lauschen Sie der Musik des Duos, begleitet mit Gitarre und Perkussion und rutschen Sie mit bester Unterhaltung ins neue Jahr.",
-      "en": "Let the old year fade away with a festive evening round trip on Lake Thun. You are invited to a mouth-watering meal on board the motor vessel «Schilthorn» with superb live entertainment by singer-songwriter «Chronicles of Sunshine». Listen to the duo's music, accompanied by guitar and percussion, and slide into the New Year with the best entertainment.",
-      "fr": "Terminez l’année par une soirée festive sur le lac de Thoune. À bord du bateau à moteur «Schilthorn», vous êtes invités à déguster un délicieux menu de réveillon accompagné d'une animation en direct par l'auteur-compositeur-interprète «Chronicles of Sunshine». Écoutez la musique du duo, accompagnée à la guitare et aux percussions, et glissez vers la nouvelle année en vous divertissant au mieux."
-     },
-     "price": {
-      "amount": 165,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2026-12-31",
-       "from": "Thun",
-       "depart": "20:10",
-       "to": "Thun",
-       "arrive": "00:45",
-       "soldOut": true
       }
      ]
     }
