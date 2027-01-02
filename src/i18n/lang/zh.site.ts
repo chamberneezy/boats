@@ -32,6 +32,10 @@ export const ui: UiStrings = {
   comingSoon: '即将推出',
   appStore: 'App Store 上的 Lacus',
   googlePlay: 'Google Play 上的 Lacus',
+  appForIphone: "Lacus iPhone 版",
+  appForAndroid: "Lacus Android 版",
+  appFreeNoAccount: "免费，无需账户",
+  appPitch: "在湖泊的 3D 地图上选择码头，查看每个湖泊的特色游船，并在开船前收到提醒。",
   // The menu's search
   siteSearchPlaceholder: '搜索湖泊和码头',
   siteSearchResults: '搜索结果',

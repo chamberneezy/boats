@@ -3,6 +3,7 @@
 // lakes with its questions (for riders planning ahead and for search engines), then the footer.
 // Every link leads into the search or a lake's guide.
 import { useRef } from 'react';
+import { usePageView } from '../analytics/usePageView';
 import { HomeFooter } from '../home/HomeFooter';
 import { HomeHero } from '../home/HomeHero';
 import { HomeGuide } from '../home/HomeGuide';
@@ -11,10 +12,12 @@ import TwelveLakes from '../home/twelve';
 import '../home/home.css';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
+import { GetTheApp } from '../components/GetTheApp';
 
 export function HomePage() {
   const { lang, h } = useHomeText();
   useDocumentTitle(h.docTitle);
+  usePageView('home');
   useMetaDescription(lang === 'en' ? null : h.description);
 
   // The hero's "Explore Lacus" buttons scroll on to the twelve lakes, the first section under it.
@@ -29,6 +32,8 @@ export function HomePage() {
       <HomeHero onExplore={explore} />
 
       <main>
+        {/* Phones only, once the app is in that store (GetTheApp). */}
+        <GetTheApp band="bg-chalk" uiLocation="home" />
         <div ref={lakes}>
           <TwelveLakes />
         </div>

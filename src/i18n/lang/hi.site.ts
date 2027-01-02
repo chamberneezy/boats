@@ -31,6 +31,10 @@ export const ui: UiStrings = {
   comingSoon: 'जल्द आ रहा है',
   appStore: 'App Store पर Lacus',
   googlePlay: 'Google Play पर Lacus',
+  appForIphone: "iPhone के लिए Lacus",
+  appForAndroid: "Android के लिए Lacus",
+  appFreeNoAccount: "मुफ़्त, बिना खाते के",
+  appPitch: "झील के 3D नक्शे पर अपने घाट चुनें, हर झील के विशेष क्रूज़ देखें और अपनी नाव रवाना होने से पहले रिमाइंडर पाएँ।",
   // The menu's search
   siteSearchPlaceholder: 'झीलें और घाट खोजें',
   siteSearchResults: 'खोज के नतीजे',

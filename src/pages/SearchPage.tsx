@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router';
+import { useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
 import { Button } from '../components/Button';
 import { CruiseTeaser } from '../components/CruiseTeaser';
 import { DepartureCard } from '../components/DepartureCard';
@@ -16,6 +16,12 @@ import type { BoatConnection, PierOption } from '../types';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
 import { formatDayLabel, formatShortDate, isSameDay, nowTimeString, timestampToDateTimeParts, todayDateString } from '../utils';
+import { GetTheApp } from '../components/GetTheApp';
+import { departureDayBucketAt } from '../analytics/events';
+import { arrivalIntent, trackLoadMore, trackSearch, trackTripOpened, type SearchIntent } from '../analytics/searchEvents';
+import { TrackedNavigate } from '../analytics/TrackedNavigate';
+import { viewAttrs } from '../analytics/track';
+import { usePageView } from '../analytics/usePageView';
 
 const EMPTY_PIER: PierOption = { id: '', name: '' };
 // What went wrong, said in the page's language: the timetable did not answer in time, or anything else.
@@ -60,6 +66,9 @@ export function SearchPage() {
   const lakeName = lake ? lakeNameIn(lake.id, lang) : '';
   const [params] = useSearchParams();
   const navigate = useNavigate();
+  const location = useLocation();
+  // Analytics: what started the next search (the form, the summary's swap); none = the address itself.
+  const pendingIntent = useRef<SearchIntent | null>(null);
 
   const query = parseSearchQuery(params, lakeId ?? '');
   const currentKey = query ? queryKey(query) : null;
@@ -84,13 +93,14 @@ export function SearchPage() {
   useDocumentTitle(query ? t.routeTitle(findPier(query.from)?.name ?? '', findPier(query.to)?.name ?? '') : t.searchPageTitle(lakeName || t.lake));
   useMetaDescription(!query && lake ? t.searchDescription(lakeName) : null);
 
-  const runSearch = useCallback(async (q: SearchQuery) => {
+  const runSearch = useCallback(async (q: SearchQuery, intent: SearchIntent) => {
     const requestId = ++latestRequest.current;
     const from = findPier(q.from);
     const to = findPier(q.to);
     if (!from || !to) return;
     setError(null);
     setIsLoading(true);
+    const done = { lakeId: lakeId ?? '', from: q.from, to: q.to, date: q.date, intent };
     try {
       const found = await searchConnections(from, to, q.date, q.time, lakeId);
       if (requestId !== latestRequest.current) return;
@@ -98,11 +108,15 @@ export function SearchPage() {
       setResults(found);
       setSearchedKey(queryKey(q));
       setIsCollapsed(true);
+      pendingIntent.current = null;
+      trackSearch({ ...done, results: found });
     } catch (err) {
       if (requestId !== latestRequest.current) return;
       setResults([]);
       setSearchedKey(null);
       setError(errorOf(err));
+      pendingIntent.current = null;
+      trackSearch({ ...done, error: errorOf(err) });
     } finally {
       if (requestId === latestRequest.current) setIsLoading(false);
     }
@@ -138,20 +152,35 @@ export function SearchPage() {
       setError(null);
       return;
     }
-    void runSearch(query);
+    void runSearch(query, pendingIntent.current ?? arrivalIntent(location.state, location.key));
     // Re-run only when the URL's search changes, not on every render of `query`.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentKey, presetFrom, runSearch]);
 
-  if (!lake) return <Navigate to="/" replace />;
+  usePageView(
+    lake ? (query ? 'results' : 'search') : null,
+    {
+      lake_id: lake?.id,
+      from_pier_id: query?.from,
+      to_pier_id: query?.to,
+      departure_day_bucket: query ? departureDayBucketAt(query.date, Date.now() / 1000) : undefined,
+      noticeDate: query?.date,
+    },
+    ['from', 'to', 'date', 'time'],
+  );
 
-  function handleSearch(pair?: { origin: PierOption; destination: PierOption }) {
+  if (!lake) return <TrackedNavigate to="/" reason="unknown_lake" requested={query ? 'results' : 'search'} />;
+
+  function handleSearch(pair?: { origin: PierOption; destination: PierOption }, method?: 'auto' | 'swap') {
     const next: SearchQuery = { from: (pair?.origin ?? origin).id, to: (pair?.destination ?? destination).id, date, time };
-    if (queryKey(next) === currentKey) {
+    const refresh = queryKey(next) === currentKey;
+    const intent: SearchIntent = { method: refresh ? 'refresh' : (method ?? (pair ? 'auto' : 'button')), uiLocation: 'search_form', at: performance.now() };
+    if (refresh) {
       // Same search as the one in the URL: treat it as a refresh.
       resultsMemory.delete(queryKey(next));
-      void runSearch(next);
+      void runSearch(next, intent);
     } else {
+      pendingIntent.current = intent;
       navigate(searchPath(lake!.id, next, lang));
     }
   }
@@ -163,6 +192,7 @@ export function SearchPage() {
     setError(null);
     try {
       const { date: nextDate, time: nextTime } = timestampToDateTimeParts(lastDeparture + 60);
+      trackLoadMore(lake!.id, query.from, query.to, results.length);
       const more = await loadLaterConnections(findPier(query.from)!, findPier(query.to)!, nextDate, nextTime, lakeId);
       const combined = [...results, ...more];
       resultsMemory.set(queryKey(query), combined);
@@ -176,6 +206,7 @@ export function SearchPage() {
 
   // Reverse the searched trip (same date and time) by changing the URL; the page follows it.
   function handleSwapSearch() {
+    pendingIntent.current = { method: 'swap', uiLocation: 'search_summary', at: performance.now() };
     navigate(searchPath(lake!.id, { from: destination.id, to: origin.id, date, time }, lang));
   }
 
@@ -183,9 +214,10 @@ export function SearchPage() {
     navigate(searchPath(lake!.id, undefined, lang));
   }
 
-  function openTrip(entry: BoatConnection) {
+  function openTrip(entry: BoatConnection, position: number) {
     const departure = entry.boatSections[0].departure.departureTimestamp;
     if (!query || departure === null) return;
+    trackTripOpened(lake!.id, query.from, query.to, entry, position);
     navigate(tripPath(lake!.id, { from: query.from, to: query.to, dep: departure }, lang), { state: { entry } });
   }
 
@@ -194,8 +226,9 @@ export function SearchPage() {
   const showEmpty = Boolean(query) && hasSearched && !isLoading && !error && results.length === 0;
   const searchedQuery = query && searchedKey === queryKey(query) ? query : null;
   // Water taxis (no timetable): after the third trip, or first when no boat runs on the day searched.
-  const taxis = searchedQuery && <WaterTaxis lakeId={lake.id} from={searchedQuery.from} to={searchedQuery.to} date={searchedQuery.date} />;
   const taxisFirst = Boolean(searchedQuery && nextDeparture && firstDepartureDate(nextDeparture, searchedQuery.date) !== searchedQuery.date);
+  const taxiPlacement = showEmpty ? 'results_empty' : taxisFirst ? 'results_first' : 'results_inline';
+  const taxis = searchedQuery && <WaterTaxis lakeId={lake.id} from={searchedQuery.from} to={searchedQuery.to} date={searchedQuery.date} uiLocation={taxiPlacement} />;
   const TAXIS_AFTER = 2; // later trips shown before the taxi card (plus the next departure = 3)
 
   return (
@@ -219,7 +252,7 @@ export function SearchPage() {
       />
 
       {/* What is off from normal on this lake on the day searched (low water, a pier not served). */}
-      <LakeNotices lakeId={lake.id} date={query?.date ?? date} className="mt-4" />
+      <LakeNotices lakeId={lake.id} date={query?.date ?? date} className="mt-4" uiLocation={query ? 'results' : 'search'} />
 
       <section className="mt-8 flex flex-col gap-4" aria-live="polite">
         {error && (
@@ -268,7 +301,12 @@ export function SearchPage() {
             {taxisFirst && taxis}
 
             <div className={EYEBROW}>{t.nextDeparture}</div>
-            <DepartureCard entry={nextDeparture} variant="hero" onOpen={() => openTrip(nextDeparture)} />
+            <DepartureCard
+              entry={nextDeparture}
+              variant="hero"
+              onOpen={() => openTrip(nextDeparture, 1)}
+              attrs={viewAttrs({ content_type: 'trip', content_id: `${searchedQuery.from}-${searchedQuery.to}`, lake_id: lake.id, ui_location: 'results', result_position: 1 })}
+            />
 
             {laterDepartures.length > 0 && (
               <>
@@ -281,7 +319,12 @@ export function SearchPage() {
                     return (
                       <div key={`${timestamp}-${idx}`} className="flex flex-col gap-3">
                         {startsNewDay && <div className={EYEBROW}>{formatDayLabel(timestamp, locale)}</div>}
-                        <DepartureCard entry={entry} variant="list" onOpen={() => openTrip(entry)} />
+                        <DepartureCard
+                          entry={entry}
+                          variant="list"
+                          onOpen={() => openTrip(entry, idx + 2)}
+                          attrs={viewAttrs({ content_type: 'trip', content_id: `${searchedQuery.from}-${searchedQuery.to}`, lake_id: lake.id, ui_location: 'results', result_position: idx + 2 })}
+                        />
                         {!taxisFirst && idx === TAXIS_AFTER - 1 && taxis}
                       </div>
                     );
@@ -300,6 +343,8 @@ export function SearchPage() {
           </>
         )}
       </section>
+
+      {hasSearched && !isLoading && <GetTheApp className="mt-6" uiLocation="results" />}
 
       <CruiseTeaser lakeId={lake.id} lakeName={lakeName} />
     </SearchLayout>

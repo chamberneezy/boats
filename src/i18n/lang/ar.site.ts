@@ -44,6 +44,10 @@ export const ui: UiStrings = {
   comingSoon: 'قريبًا',
   appStore: 'Lacus على App Store',
   googlePlay: 'Lacus على Google Play',
+  appForIphone: "Lacus لأجهزة iPhone",
+  appForAndroid: "Lacus لأجهزة Android",
+  appFreeNoAccount: "مجاني ودون حساب",
+  appPitch: "اختر مراسيك على خريطة ثلاثية الأبعاد للبحيرة، واطّلع على الرحلات الخاصة في كل بحيرة، واحصل على تذكير قبل أن يغادر قاربك.",
   // The menu's search
   siteSearchPlaceholder: 'ابحث عن بحيرات ومراسٍ',
   siteSearchResults: 'نتائج البحث',

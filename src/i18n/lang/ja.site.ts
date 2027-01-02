@@ -33,6 +33,10 @@ export const ui: UiStrings = {
   comingSoon: '近日公開',
   appStore: 'App StoreのLacus',
   googlePlay: 'Google PlayのLacus',
+  appForIphone: "iPhone版Lacus",
+  appForAndroid: "Android版Lacus",
+  appFreeNoAccount: "無料・アカウント不要",
+  appPitch: "湖の3Dマップで船着き場を選び、各湖の特別クルーズを確認し、船の出発前にリマインダーを受け取れます。",
   // The menu's search
   siteSearchPlaceholder: '湖や船着き場を検索',
   siteSearchResults: '検索結果',

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
+import { useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
 import { Button } from '../components/Button';
 import { SearchLayout } from '../components/SearchLayout';
 import { TripDetails } from '../components/TripDetails';
@@ -11,6 +11,11 @@ import { findPier, parseTripQuery, searchPath, type TripQuery } from '../routes'
 import type { BoatConnection } from '../types';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { timestampToDateTimeParts } from '../utils';
+import { GetTheApp } from '../components/GetTheApp';
+import { departureDayBucketOf, exactTripTime } from '../analytics/events';
+import { exactTripOf } from '../analytics/searchEvents';
+import { TrackedNavigate } from '../analytics/TrackedNavigate';
+import { usePageView } from '../analytics/usePageView';
 
 type LoadState = { status: 'loading' } | { status: 'ready'; entry: BoatConnection } | { status: 'missing' };
 
@@ -65,7 +70,28 @@ export function TripPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [from?.id, to?.id, dep]);
 
-  if (!lake || !trip || !from || !to) return <Navigate to="/" replace />;
+  // Analytics: one view once the trip resolves (found or missing), or after 3 s still loading.
+  const [waited, setWaited] = useState(false);
+  useEffect(() => {
+    setWaited(false);
+    const handle = window.setTimeout(() => setWaited(true), 3000);
+    return () => window.clearTimeout(handle);
+  }, [dep]);
+  const tripStatus = state.status === 'ready' ? 'found' : state.status === 'missing' ? 'missing' : waited ? 'pending' : null;
+  usePageView(
+    lake && trip && from && to && tripStatus ? 'trip' : null,
+    {
+      lake_id: lake?.id,
+      from_pier_id: trip?.from,
+      to_pier_id: trip?.to,
+      departure_day_bucket: trip ? departureDayBucketOf(trip.dep, Date.now() / 1000) : undefined,
+      ...(trip ? (state.status === 'ready' ? exactTripOf(state.entry, trip.dep) : exactTripTime(trip.dep)) : {}),
+      trip_status: tripStatus ?? undefined,
+    },
+    ['from', 'to', 'dep'],
+  );
+
+  if (!lake || !trip || !from || !to) return <TrackedNavigate to="/" reason={lake ? 'invalid_trip' : 'unknown_lake'} requested="trip" />;
 
   const backToSearch = () => {
     // Coming from the results list, go back through history so the list is restored as it was.
@@ -80,6 +106,7 @@ export function TripPage() {
   return (
     <SearchLayout lakeId={lake.id} lakeName={lakeNameIn(lake.id, lang)} showMapOnPhone={false}>
       {state.status === 'ready' && <TripDetails entry={state.entry} lakeId={lake.id} onBack={backToSearch} />}
+      {state.status === 'ready' && <GetTheApp className="mt-6 max-w-[460px] md:max-w-[780px]" uiLocation="trip" />}
 
       {state.status === 'loading' && (
         <div className="max-w-[460px] rounded-[14px] bg-surface-card p-6 shadow-card md:max-w-[780px] md:rounded-[16px] md:p-10" aria-busy="true">
