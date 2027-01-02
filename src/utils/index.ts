@@ -48,6 +48,17 @@ export function formatDayLabel(timestampSeconds: number, locale = 'en-GB'): stri
   });
 }
 
+// A day heading for departures: "Today", "Tomorrow" (in the page's language, from the browser's own
+// words), else "Wednesday 30 December". `date` and `today` are `YYYY-MM-DD` in Swiss time.
+export function relativeDayLabel(date: string, today: string, locale = 'en-GB'): string {
+  const days = Math.round((Date.parse(`${date}T12:00:00Z`) - Date.parse(`${today}T12:00:00Z`)) / 86_400_000);
+  if (days === 0 || days === 1) {
+    const word = new Intl.RelativeTimeFormat(locale, { numeric: 'auto' }).format(days, 'day');
+    return word.charAt(0).toLocaleUpperCase(locale) + word.slice(1);
+  }
+  return formatDayLabel(Date.parse(`${date}T12:00:00Z`) / 1000, locale);
+}
+
 // "Tue 15 Sept" (de "Di. 15. Sept.") for a `YYYY-MM-DD` date string.
 export function formatShortDate(date: string, locale = 'en-GB'): string {
   return new Date(`${date}T00:00:00`)

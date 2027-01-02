@@ -1,12 +1,14 @@
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import { loadUpcomingDepartures, type UpcomingDeparture } from '../connections';
+import { usePageView } from '../analytics/usePageView';
 import { SAMPLE_SCHEDULES } from '../data/sampleSchedules';
 import { lakeNameIn, toArrow } from '../i18n/i18n';
 import { useUi } from '../i18n/useUi';
 import { getHubPier, pierLabel } from '../piers';
 import { useDocumentTitle } from '../useDocumentTitle';
 import { useMetaDescription } from '../useMetaDescription';
-import { formatShortDate, formatTime, isSameDay } from '../utils';
+import { formatTime, relativeDayLabel } from '../utils';
+import { zurichNow, zurichParts } from '../timetable/zurich';
 
 // Enough upcoming departures that every destination served from the pier turns up at least once.
 const FETCH_COUNT = 60;
@@ -62,20 +64,30 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
     return <li className="px-4 py-3.5 font-body text-[13px] text-stone-grey">{t.noDepartures}</li>;
   }
 
-  const nowSeconds = Date.now() / 1000;
+  // Departures on more than one day are grouped under "Today", "Tomorrow" or the date (owner,
+  // 2026-12-29), never a date beside each destination; only a list that is all today has no heading.
+  const today = zurichNow().date;
+  const dateOf = (departure: UpcomingDeparture) => zurichParts(departure.timestamp).date;
+  const manyDays = departures.some((departure) => dateOf(departure) !== today);
   return (
     <>
-      {departures.map((departure) => (
-        <li key={`${departure.timestamp}-${departure.destination}`} className={ROW}>
-          <span className={TIME}>{formatTime(departure.timestamp)}</span>
-          <span className="flex-1 font-body text-[13px] text-deep-lake">{toArrow(lang)} {pierLabel({ name: departure.destination })}</span>
-          {!isSameDay(departure.timestamp, nowSeconds) && (
-            <span className="font-body text-xs text-stone-grey">
-              {formatShortDate(new Date(departure.timestamp * 1000).toLocaleDateString('sv-SE'), locale)}
-            </span>
-          )}
-        </li>
-      ))}
+      {departures.map((departure, index) => {
+        const date = dateOf(departure);
+        const startsDay = manyDays && (index === 0 || dateOf(departures[index - 1]) !== date);
+        return (
+          <Fragment key={`${departure.timestamp}-${departure.destination}`}>
+            {startsDay && (
+              <li className="border-b border-hairline bg-surface-sunken/60 px-4 py-2 font-body text-xs font-medium text-alpine-sky">
+                {relativeDayLabel(date, today, locale)}
+              </li>
+            )}
+            <li className={ROW}>
+              <span className={TIME}>{formatTime(departure.timestamp)}</span>
+              <span className="flex-1 font-body text-[13px] text-deep-lake">{toArrow(lang)} {pierLabel({ name: departure.destination })}</span>
+            </li>
+          </Fragment>
+        );
+      })}
     </>
   );
 }
@@ -83,6 +95,7 @@ function HubDepartures({ lakeId, pier }: { lakeId: string; pier: ReturnType<type
 export function SchedulesPage() {
   const { lang, t } = useUi();
   useDocumentTitle(t.timetablesPageTitle);
+  usePageView('timetables');
   useMetaDescription(t.timetablesDescription);
 
   return (
