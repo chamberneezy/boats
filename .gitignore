@@ -38,3 +38,6 @@ CLAUDE.md
 pipeline/relief/.cache/
 pipeline/relief/out/
 .site-cache
+
+# Local Firebase web config (never commit; the browser key was deleted 2027-01-02)
+.env.development
