@@ -30,6 +30,36 @@ export interface LegalContent {
   updated?: string;
 }
 
+/**
+ * The privacy notice's words once visitor statistics are switched on (2026-12-30, GA4 through Google
+ * Tag Manager; `VITE_GTM_ID`, see src/analytics/). The notice shows them exactly when the build sends
+ * statistics (`ANALYTICS_BUILD` in src/analytics/track.ts), so it never says "no analytics" while a
+ * tag runs, nor describes one that is not there. Facts as configured: GA4 property "Lacus", web
+ * stream G-5R0HC1C6VL, Google signals and ad personalisation off, data sharing only "Technical
+ * support", event data kept 14 months, cookies at most 13 months. Change them here, in every
+ * language, when a setting changes.
+ */
+export interface PrivacyAnalytics {
+  intro: string;
+  description: string;
+  /** Replaces the paragraphs of "What we do not do" (sections[1]). */
+  notDo: string[];
+  /** Inserted after "Other services the site loads" (sections[3]). */
+  section: LegalSection;
+  /** Replaces the paragraphs of "Your rights" (sections[7]). */
+  rights: string[];
+  updated: string;
+}
+
+/** The privacy notice with the visitor statistics overlay applied. */
+export function withAnalytics(content: LegalContent, overlay: PrivacyAnalytics): LegalContent {
+  const sections = content.sections.map((section, index) =>
+    index === 1 ? { ...section, paragraphs: overlay.notDo } : index === 7 ? { ...section, paragraphs: overlay.rights } : section,
+  );
+  sections.splice(4, 0, overlay.section);
+  return { ...content, intro: overlay.intro, description: overlay.description, sections, updated: overlay.updated };
+}
+
 // ---- Legal notice ------------------------------------------------------------------------------
 
 const LEGAL_EN: LegalContent = {
@@ -442,6 +472,108 @@ export const PRIVACY: Record<UiLang, LegalContent> = {
   ja: JA.privacy,
   zh: ZH.privacy,
   hi: HI.privacy,
+};
+
+// ---- Privacy notice with visitor statistics (drafts for the owner's review, 2026-12-30) ----------
+
+const PRIVACY_ANALYTICS_EN: PrivacyAnalytics = {
+  intro: 'What happens to your data when you use lacusapp.ch. In short: no account and no advertising; visits are counted with Google Analytics, which you can decline.',
+  description: 'How lacusapp.ch handles your data: no account or advertising; visitor statistics with Google Analytics, which services your browser contacts and what stays on your device.',
+  notDo: [
+    'lacusapp.ch has no accounts, shows no advertising and does not follow you across other sites or apps. We do not ask for your name, email address or location, and nothing is sold or passed on for advertising.',
+  ],
+  section: {
+    title: 'Visitor statistics (Google Analytics)',
+    paragraphs: [
+      'Visits are counted with Google Analytics 4, a service of Google (Google Ireland Limited and Google LLC, USA), loaded through Google Tag Manager (www.googletagmanager.com); the counts go to Google’s servers (google-analytics.com). The purpose is to learn which pages and features are used, so that the site and the apps can be improved.',
+      'What is counted: the pages you open (their address without the date and time of a trip), the language, and actions such as a search, a trip opened, a ticket link or a water taxi contact followed, recorded with the ids of the lake and the piers. When you open a trip or follow its ticket link, also which boat it is: its date, its departure time and its course number in the timetable. Also the type of device and browser, and the country and region, which Google derives from your IP address without storing it. Not collected: your name, email address, city or precise location, anything you type or advertising IDs.',
+      'A random ID is kept in two cookies, _ga and _ga_5R0HC1C6VL, for at most 13 months, so that visits from the same browser count together; one entry in your browser’s storage keeps your choice. No user ID is set, and Google signals and ad personalisation are off. Of Google’s data-sharing settings only “Technical support” is on, which lets Google’s support staff see the statistics when we ask them for help. Google processes the data on our behalf and does not use it for advertising. The detailed data is deleted after 14 months.',
+      'If your device is set to Swiss time, visits are counted unless you decline (our interest in improving the site; you can object at any time). Elsewhere nothing is counted until you accept. You can change your choice at any time under “Privacy settings” in the menu and at the foot of the home page, or block cookies in your browser.',
+      'The site is not aimed at children, and no age or interest profiles are made.',
+    ],
+  },
+  rights: [
+    'You can ask us at any time which data about you we process, and ask for it to be corrected or deleted, the visitor statistics included: {mail|info@lacusapp.ch}. For the other services named above we will help you with such a request. You can also turn to the Federal Data Protection and Information Commissioner ({fdpic|FDPIC}).',
+  ],
+  updated: 'Last updated: 31 December 2026',
+};
+
+const PRIVACY_ANALYTICS_DE: PrivacyAnalytics = {
+  intro: 'Was mit Ihren Daten geschieht, wenn Sie lacusapp.ch nutzen. Kurz: kein Konto und keine Werbung; Besuche werden mit Google Analytics gezählt, was Sie ablehnen können.',
+  description: 'Wie lacusapp.ch mit Ihren Daten umgeht: kein Konto und keine Werbung; Besucherstatistik mit Google Analytics, welche Dienste Ihr Browser kontaktiert und was auf Ihrem Gerät bleibt.',
+  notDo: [
+    'lacusapp.ch hat keine Konten, zeigt keine Werbung und verfolgt Sie nicht über andere Websites oder Apps hinweg. Wir fragen nicht nach Ihrem Namen, Ihrer E-Mail-Adresse oder Ihrem Standort, und nichts wird verkauft oder für Werbung weitergegeben.',
+  ],
+  section: {
+    title: 'Besucherstatistik (Google Analytics)',
+    paragraphs: [
+      'Besuche werden mit Google Analytics 4 gezählt, einem Dienst von Google (Google Ireland Limited und Google LLC, USA), geladen über den Google Tag Manager (www.googletagmanager.com); die Zählungen gehen an die Server von Google (google-analytics.com). Zweck ist zu erfahren, welche Seiten und Funktionen genutzt werden, damit die Website und die Apps verbessert werden können.',
+      'Was gezählt wird: die Seiten, die Sie öffnen (ihre Adresse ohne Datum und Uhrzeit einer Fahrt), die Sprache und Aktionen wie eine Suche, eine geöffnete Fahrt, ein angeklickter Ticket-Link oder Wassertaxi-Kontakt, erfasst mit den Kennungen des Sees und der Schiffstationen. Wenn Sie eine Fahrt öffnen oder ihrem Ticket-Link folgen, auch um welches Schiff es sich handelt: Datum, Abfahrtszeit und Kursnummer im Fahrplan. Ausserdem Geräte- und Browsertyp sowie Land und Region, die Google aus Ihrer IP-Adresse ableitet, ohne diese zu speichern. Nicht erfasst werden: Ihr Name, Ihre E-Mail-Adresse, Ort oder genauer Standort, alles, was Sie eintippen, und Werbe-IDs.',
+      'Eine zufällige Kennung wird in zwei Cookies, _ga und _ga_5R0HC1C6VL, höchstens 13 Monate lang gespeichert, damit Besuche aus demselben Browser zusammen gezählt werden; ein Eintrag im Speicher Ihres Browsers hält Ihre Wahl fest. Es wird keine Benutzerkennung gesetzt, Google Signals und personalisierte Werbung sind ausgeschaltet. Von den Datenfreigabe-Einstellungen von Google ist nur «Technischer Support» eingeschaltet: So kann der Support von Google die Statistik einsehen, wenn wir ihn um Hilfe bitten. Google bearbeitet die Daten in unserem Auftrag und nutzt sie nicht für Werbung. Die Einzeldaten werden nach 14 Monaten gelöscht.',
+      'Ist Ihr Gerät auf Schweizer Zeit eingestellt, werden Besuche gezählt, sofern Sie nicht ablehnen (unser Interesse, die Website zu verbessern; Sie können jederzeit widersprechen). Andernorts wird nichts gezählt, bevor Sie zustimmen. Ihre Wahl können Sie jederzeit unter «Datenschutz-Einstellungen» im Menü und am Fuss der Startseite ändern oder Cookies in Ihrem Browser sperren.',
+      'Die Website richtet sich nicht an Kinder, und es werden keine Alters- oder Interessenprofile erstellt.',
+    ],
+  },
+  rights: [
+    'Sie können jederzeit Auskunft darüber verlangen, welche Daten wir über Sie bearbeiten, und deren Berichtigung oder Löschung verlangen, die Besucherstatistik eingeschlossen: {mail|info@lacusapp.ch}. Bei den übrigen oben genannten Diensten helfen wir Ihnen mit einem solchen Gesuch. Sie können sich auch an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten ({fdpic|EDÖB}) wenden.',
+  ],
+  updated: 'Stand: 31. Dezember 2026',
+};
+
+const PRIVACY_ANALYTICS_FR: PrivacyAnalytics = {
+  intro: 'Ce qu’il advient de vos données lorsque vous utilisez lacusapp.ch. En bref\u00a0: pas de compte ni de publicité\u00a0; les visites sont mesurées avec Google Analytics, ce que vous pouvez refuser.',
+  description: 'Comment lacusapp.ch traite vos données\u00a0: ni compte ni publicité\u00a0; mesure d’audience avec Google Analytics, les services que votre navigateur contacte et ce qui reste sur votre appareil.',
+  notDo: [
+    'lacusapp.ch n’a pas de comptes, n’affiche aucune publicité et ne vous suit pas sur d’autres sites ou applications. Nous ne demandons ni votre nom, ni votre adresse e-mail, ni votre position, et rien n’est vendu ni transmis à des fins publicitaires.',
+  ],
+  section: {
+    title: 'Mesure d’audience (Google Analytics)',
+    paragraphs: [
+      'Les visites sont mesurées avec Google Analytics 4, un service de Google (Google Ireland Limited et Google LLC, États-Unis), chargé par Google Tag Manager (www.googletagmanager.com)\u00a0; les mesures sont envoyées aux serveurs de Google (google-analytics.com). Le but est de savoir quelles pages et fonctions sont utilisées, afin d’améliorer le site et les applications.',
+      'Ce qui est mesuré\u00a0: les pages que vous ouvrez (leur adresse sans la date ni l’heure d’un trajet), la langue et des actions comme une recherche, un trajet ouvert, un lien vers un billet ou un contact de bateau-taxi suivi, enregistrées avec les identifiants du lac et des débarcadères. Lorsque vous ouvrez un trajet ou suivez son lien vers un billet, aussi de quel bateau il s’agit\u00a0: sa date, son heure de départ et son numéro de course dans l’horaire. Également le type d’appareil et de navigateur, ainsi que le pays et la région, que Google déduit de votre adresse IP sans la conserver. Ne sont pas collectés\u00a0: votre nom, votre adresse e-mail, votre ville ou position précise, ce que vous tapez ni les identifiants publicitaires.',
+      'Un identifiant aléatoire est conservé dans deux cookies, _ga et _ga_5R0HC1C6VL, pendant 13 mois au plus, afin que les visites d’un même navigateur soient comptées ensemble\u00a0; une entrée dans le stockage de votre navigateur garde votre choix. Aucun identifiant d’utilisateur n’est défini, et Google Signals ainsi que la personnalisation des annonces sont désactivés. Parmi les paramètres de partage de données de Google, seul «\u00a0Assistance technique\u00a0» est activé\u00a0: il permet au support de Google de consulter les statistiques lorsque nous lui demandons de l’aide. Google traite les données pour notre compte et ne les utilise pas pour la publicité. Les données détaillées sont effacées après 14 mois.',
+      'Si votre appareil est réglé sur l’heure suisse, les visites sont mesurées sauf si vous refusez (notre intérêt à améliorer le site\u00a0; vous pouvez vous y opposer à tout moment). Ailleurs, rien n’est mesuré avant que vous acceptiez. Vous pouvez modifier votre choix à tout moment sous «\u00a0Paramètres de confidentialité\u00a0» dans le menu et au bas de la page d’accueil, ou bloquer les cookies dans votre navigateur.',
+      'Le site ne s’adresse pas aux enfants, et aucun profil d’âge ou d’intérêts n’est établi.',
+    ],
+  },
+  rights: [
+    'Vous pouvez à tout moment nous demander quelles données vous concernant nous traitons, et en demander la rectification ou l’effacement, statistiques de visite comprises\u00a0: {mail|info@lacusapp.ch}. Pour les autres services nommés ci-dessus, nous vous aiderons dans une telle demande. Vous pouvez aussi vous adresser au Préposé fédéral à la protection des données et à la transparence ({fdpic|PFPDT}).',
+  ],
+  updated: 'Dernière mise à jour\u00a0: 31 décembre 2026',
+};
+
+const PRIVACY_ANALYTICS_IT: PrivacyAnalytics = {
+  intro: 'Che cosa succede ai tuoi dati quando usi lacusapp.ch. In breve: nessun account e nessuna pubblicità; le visite sono contate con Google Analytics, e puoi rifiutarlo.',
+  description: 'Come lacusapp.ch tratta i tuoi dati: nessun account né pubblicità; statistiche delle visite con Google Analytics, quali servizi contatta il tuo browser e che cosa resta sul tuo dispositivo.',
+  notDo: [
+    'lacusapp.ch non ha account, non mostra pubblicità e non ti segue su altri siti o app. Non chiediamo il tuo nome, il tuo indirizzo e-mail o la tua posizione, e niente viene venduto o ceduto a scopi pubblicitari.',
+  ],
+  section: {
+    title: 'Statistiche delle visite (Google Analytics)',
+    paragraphs: [
+      'Le visite sono contate con Google Analytics 4, un servizio di Google (Google Ireland Limited e Google LLC, USA), caricato tramite Google Tag Manager (www.googletagmanager.com); i conteggi vanno ai server di Google (google-analytics.com). Lo scopo è sapere quali pagine e funzioni vengono usate, per migliorare il sito e le app.',
+      'Che cosa viene contato: le pagine che apri (il loro indirizzo senza la data e l’ora di una corsa), la lingua e azioni come una ricerca, una corsa aperta, un link al biglietto o un contatto di un taxi lacustre seguito, registrate con gli identificativi del lago e degli approdi. Quando apri una corsa o segui il suo link al biglietto, anche di quale battello si tratta: la data, l’ora di partenza e il numero di corsa nell’orario. Inoltre il tipo di dispositivo e di browser, e il paese e la regione, che Google ricava dal tuo indirizzo IP senza conservarlo. Non vengono raccolti: il tuo nome, il tuo indirizzo e-mail, la città o la posizione precisa, ciò che digiti né gli identificativi pubblicitari.',
+      'Un identificativo casuale è conservato in due cookie, _ga e _ga_5R0HC1C6VL, per al massimo 13 mesi, così che le visite dallo stesso browser siano contate insieme; una voce nella memoria del tuo browser conserva la tua scelta. Nessun identificativo utente viene impostato, e Google Signals e la personalizzazione degli annunci sono disattivati. Tra le impostazioni di condivisione dei dati di Google è attiva solo «Assistenza tecnica», che permette al supporto di Google di vedere le statistiche quando gli chiediamo aiuto. Google tratta i dati per nostro conto e non li usa per la pubblicità. I dati dettagliati vengono cancellati dopo 14 mesi.',
+      'Se il tuo dispositivo è impostato sull’ora svizzera, le visite sono contate a meno che tu non rifiuti (il nostro interesse a migliorare il sito; puoi opporti in qualsiasi momento). Altrove non viene contato nulla prima che tu accetti. Puoi cambiare la tua scelta in qualsiasi momento in «Impostazioni privacy» nel menu e in fondo alla pagina iniziale, oppure bloccare i cookie nel tuo browser.',
+      'Il sito non è rivolto ai bambini e non vengono creati profili di età o di interessi.',
+    ],
+  },
+  rights: [
+    'Puoi chiederci in qualsiasi momento quali dati che ti riguardano trattiamo, e chiederne la rettifica o la cancellazione, statistiche delle visite comprese: {mail|info@lacusapp.ch}. Per gli altri servizi indicati sopra ti aiuteremo con una tale richiesta. Puoi anche rivolgerti all’Incaricato federale della protezione dei dati e della trasparenza ({fdpic|IFPDT}).',
+  ],
+  updated: 'Ultimo aggiornamento: 31 dicembre 2026',
+};
+
+/** The visitor statistics overlay per language (Swiss German pages show the German one). */
+export const PRIVACY_ANALYTICS: Record<UiLang, PrivacyAnalytics> = {
+  en: PRIVACY_ANALYTICS_EN,
+  de: PRIVACY_ANALYTICS_DE,
+  fr: PRIVACY_ANALYTICS_FR,
+  it: PRIVACY_ANALYTICS_IT,
+  ar: AR.privacyAnalytics,
+  ja: JA.privacyAnalytics,
+  zh: ZH.privacyAnalytics,
+  hi: HI.privacyAnalytics,
 };
 
 /** The FDPIC's own site (it opens in the visitor's language). */

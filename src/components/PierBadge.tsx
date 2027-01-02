@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useUi } from '../i18n/useUi';
+import { track } from '../analytics/track';
 import { packagePiers } from '../timetable/client';
 import type { TimetablePier } from '../timetable/types';
 import { PierMap } from './PierMap';
@@ -40,7 +41,10 @@ export function PierBadge({ platform, stop, lakeId }: PierBadgeProps) {
     <>
       <button
         type="button"
-        onClick={() => setOpen(true)}
+        onClick={() => {
+          if (lakeId && stopId) track('open_pier_map', { lake_id: lakeId, pier_id: stopId });
+          setOpen(true);
+        }}
         aria-label={t.pierOnMap(platform)}
         className={`${TAG} pier-pulse cursor-pointer border-0`}
       >

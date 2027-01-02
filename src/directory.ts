@@ -10,6 +10,7 @@
 import bundled from './data/directory.json' with { type: 'json' };
 import type { DirectoryManifest, DirectoryPackage } from './timetable/types.ts';
 import { DIRECTORY_SCHEMA_VERSION } from './timetable/types.ts';
+import { reportDataLoadFailed } from './dataSourceMonitor.ts';
 
 const FETCH_TIMEOUT_MS = 8000;
 const STORAGE_KEY = 'lacus_directory';
@@ -77,6 +78,7 @@ export function refreshDirectory(dataBaseUrl: string): Promise<void> {
       }
     } catch {
       // offline or the bucket unreachable: what we have stays
+      reportDataLoadFailed('directory');
     }
   })();
   return refreshing;

@@ -13,6 +13,7 @@ import type { UpcomingItem } from './toConnections.ts';
 import { TIMETABLE_SCHEMA_VERSION } from './types.ts';
 import type { TimetableManifest, TimetablePackage, TimetablePier } from './types.ts';
 import { zurichNow } from './zurich.ts';
+import { reportDataLoadFailed } from '../dataSourceMonitor.ts';
 
 const DEFAULT_LAKE = 'lake-lucerne';
 const FETCH_TIMEOUT_MS = 8000;
@@ -84,7 +85,7 @@ export function getTimetable(lakeId = DEFAULT_LAKE): Promise<Loaded | null> {
             store(lakeId, latest);
             loading.set(lakeId, Promise.resolve(latest));
           })
-          .catch(() => {});
+          .catch(() => reportDataLoadFailed('package', lakeId));
         return stored;
       }
       try {
@@ -92,6 +93,7 @@ export function getTimetable(lakeId = DEFAULT_LAKE): Promise<Loaded | null> {
         if (latest) store(lakeId, latest);
         return latest;
       } catch {
+        reportDataLoadFailed('package', lakeId);
         return null;
       }
     })();

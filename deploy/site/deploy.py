@@ -50,7 +50,9 @@ config = {
     'headers': [
         # Security headers on every answer (security audit step 2, 2026-12-29). The content policy is
         # report-only first: it names every outside host the site loads (keep it in step with the
-        # privacy notice); switch to enforcing once a few weeks of browsing show no blocked request.
+        # privacy notice; the Google Tag Manager and Analytics hosts are used only once VITE_GTM_ID is
+        # set and the visitor's consent allows it); switch to enforcing once a few weeks of browsing
+        # show no blocked request.
         {'glob': '**', 'headers': {
             'X-Content-Type-Options': 'nosniff',
             'Referrer-Policy': 'strict-origin-when-cross-origin',
@@ -58,11 +60,11 @@ config = {
             'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
             'Content-Security-Policy-Report-Only': '; '.join([
                 "default-src 'self'",
-                "script-src 'self' 'unsafe-inline' https://unpkg.com",
+                "script-src 'self' 'unsafe-inline' https://unpkg.com https://www.googletagmanager.com",
                 "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
                 "font-src 'self' https://fonts.gstatic.com",
-                "img-src 'self' data: blob: https://tile.openstreetmap.org",
-                "connect-src 'self' https://storage.googleapis.com https://transport.opendata.ch https://unpkg.com",
+                "img-src 'self' data: blob: https://tile.openstreetmap.org https://*.google-analytics.com https://www.googletagmanager.com",
+                "connect-src 'self' https://storage.googleapis.com https://transport.opendata.ch https://unpkg.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
                 "frame-src 'self'",
                 "worker-src 'self' blob:",
                 "object-src 'none'",

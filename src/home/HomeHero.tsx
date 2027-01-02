@@ -2,6 +2,7 @@
 // (same origin), paused while scrolled out of view. Its "Explore Lacus" buttons call `onExplore`;
 // its logo links to Home, which is this page.
 import { useEffect, useRef } from 'react';
+import { useReliefFailure } from '../analytics/dataLoad';
 import { MenuButton } from '../components/Menu';
 import { HERO_SRC } from './data';
 import { useHomeText } from './homeText';
@@ -11,6 +12,8 @@ export function HomeHero({ onExplore }: { onExplore: () => void }) {
   const hero = useRef<HTMLIFrameElement>(null);
   const explore = useRef(onExplore);
   explore.current = onExplore;
+  // The hero is Lake Lucerne's relief.
+  useReliefFailure('lake-lucerne');
 
   // The hero draws a 3D scene every frame: stop it while it is scrolled out of view.
   useEffect(() => {

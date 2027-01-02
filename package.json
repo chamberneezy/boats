@@ -22,7 +22,9 @@
     "build:lake-facts": "node --disable-warning=ExperimentalWarning pipeline/build-lake-facts.ts",
     "build:app-texts": "node --disable-warning=ExperimentalWarning pipeline/build-app-texts.ts",
     "build:water-taxis": "node --disable-warning=ExperimentalWarning pipeline/build-water-taxis.ts",
+    "build:gtm": "node --disable-warning=ExperimentalWarning pipeline/build-gtm.ts",
     "test:data": "node --disable-warning=ExperimentalWarning --test \"pipeline/tests/*.test.ts\"",
+    "test:analytics": "node --disable-warning=ExperimentalWarning --test pipeline/tests/analytics.test.ts",
     "build:landing": "tsc -b && vite build --config vite.landing.config.ts",
     "build:site": "tsc -b && BASE_PATH=/ OUT_DIR=dist-site vite build && BASE_PATH=/ OUT_DIR=dist-site node scripts/prerender.mjs && node deploy/site/assemble.mjs",
     "make:photos": "node scripts/make-photos.mjs"
@@ -32,7 +34,8 @@
     "lucide-react": "^1.26.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-router": "^8.4.0"
+    "react-router": "^8.4.0",
+    "web-vitals": "^6.2.3"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type Ref } from 'react';
+import { track } from '../analytics/track';
 import { DateTime, Swap } from '../icons/lacus';
 import { loadConnectedPiers } from '../connections';
 import { isExactPierName, searchPiers } from '../piers';
@@ -23,7 +24,8 @@ interface SearchFormProps {
   onTimeChange: (time: string) => void;
   // A pair given: search it at once (the rider has just completed it, so the props may not hold it
   // yet). None: search what the form shows.
-  onSearch: (pair?: { origin: PierOption; destination: PierOption }) => void;
+  // `method` (analytics): 'swap' when the open form's swap reversed a full pair, else the completed pair.
+  onSearch: (pair?: { origin: PierOption; destination: PierOption }, method?: 'auto' | 'swap') => void;
   isLoading: boolean;
   // After a search the form folds into a one-line summary that re-opens on tap.
   collapsed: boolean;
@@ -245,10 +247,11 @@ export function SearchForm({
     onDestinationChange(origin);
     closePicker();
     // A full pair reversed is a new trip: show it at once, as the folded summary's swap does.
-    if (origin.id && destination.id) onSearch({ origin: destination, destination: origin });
+    if (origin.id && destination.id) onSearch({ origin: destination, destination: origin }, 'swap');
   }
 
-  function pick(field: Field, pier: PierOption) {
+  function pick(field: Field, pier: PierOption, method: 'tap' | 'enter' | 'exact_name' = 'tap') {
+    track('select_pier', { lake_id: lakeId, pier_id: pier.id, pier_role: field === 'origin' ? 'from' : 'to', ui_location: 'search_form', input_method: method });
     (field === 'origin' ? onOriginChange : onDestinationChange)(pier);
     closePicker();
     const pair = field === 'origin' ? { origin: pier, destination } : { origin, destination: pier };
@@ -260,7 +263,7 @@ export function SearchForm({
     }
     // Both piers chosen: the trips show at once, no Search tap needed (owner, 2026-12-25). The
     // button stays for a new date or time.
-    if (pair.origin.id && pair.destination.id && pair.origin.id !== pair.destination.id) onSearch(pair);
+    if (pair.origin.id && pair.destination.id && pair.origin.id !== pair.destination.id) onSearch(pair, 'auto');
   }
 
   // Typing an exact, unambiguous name ("Weggis") picks it without needing a tap. A name that
@@ -270,13 +273,13 @@ export function SearchForm({
     if (!text.trim()) return;
     const excludeId = (field === 'origin' ? destination.id : origin.id) || undefined;
     const matches = searchPiers(lakeId, text, excludeId, allowedFor(field));
-    if (matches.length === 1 && isExactPierName(matches[0], text)) pick(field, matches[0]);
+    if (matches.length === 1 && isExactPierName(matches[0], text)) pick(field, matches[0], 'exact_name');
   }
 
   function pickFirstMatch(field: Field) {
     const excludeId = (field === 'origin' ? destination.id : origin.id) || undefined;
     const [first] = searchPiers(lakeId, typed ?? '', excludeId, allowedFor(field));
-    if (first) pick(field, first);
+    if (first) pick(field, first, 'enter');
   }
 
   if (collapsed) {

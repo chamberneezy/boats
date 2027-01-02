@@ -305,8 +305,11 @@ async function capture(cdp, url) {
   try {
     await send('Page.enable');
     await send('Network.enable');
-    // The 3D relief pages and three.js are not part of the text; skip them.
-    await send('Network.setBlockedURLs', { urls: ['*/hero/*.html', '*unpkg.com*'] });
+    // The 3D relief pages and three.js are not part of the text; skip them. Analytics never runs in the
+    // pre-render (src/analytics): the flag stops the consent script and the app's dataLayer code, and
+    // Google's tag hosts are blocked as well, so no build sends page views or bakes GTM into a page.
+    await send('Page.addScriptToEvaluateOnNewDocument', { source: 'window.__LACUS_PRERENDER__ = true;' });
+    await send('Network.setBlockedURLs', { urls: ['*/hero/*.html', '*unpkg.com*', '*googletagmanager.com*', '*google-analytics.com*'] });
     await send('Page.navigate', { url });
     const deadline = Date.now() + 20_000;
     // Loaded, and the network quiet for a moment (the data packages fetched).

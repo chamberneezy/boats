@@ -17,6 +17,9 @@ import { searchPath } from '../routes';
 import { zurichNow } from '../timetable/zurich';
 import { INFO_BODY, InfoPage } from './InfoPage';
 import { PLACE_LINK, PLACE_TABLE, PLACE_TD, PLACE_TH } from './placeShared';
+import { pairId } from '../analytics/events';
+import { track } from '../analytics/track';
+import { usePageView } from '../analytics/usePageView';
 
 // The two days the guides' tables were counted on (see each guide's "Popular trips").
 const SUMMER_DAY = '2026-07-15';
@@ -69,17 +72,25 @@ export function PlannerPage() {
 
   const trips = useMemo(() => plannerTrips(LAKE_GUIDES.filter((g) => g.lang === 'en')), []);
   const matches = plannerMatches(trips, season, length);
+  usePageView('planner');
+  // Analytics: a filter changed (the page stays the same view), with the number of trips it leaves.
+  const choose = (key: 'season' | 'length', value: Season | TripLength) => {
+    if (value === (key === 'season' ? season : length)) return;
+    const left = plannerMatches(trips, key === 'season' ? (value as Season) : season, key === 'length' ? (value as TripLength) : length).length;
+    track('select_filter', { filter_name: key, filter_value: value, filtered_route_count: left });
+    set(key, value);
+  };
   const byLake = LAKES.map((lake) => [lake.id, matches.filter((trip) => trip.lakeId === lake.id)] as [string, PlannerTrip[]]).filter(([, list]) => list.length);
 
   return (
     <InfoPage eyebrow={t.navPlanner} title={t.heading} intro={t.intro} pageTitle={t.title} description={t.description}>
       <div className="mt-8 flex flex-col gap-5 md:mt-12 md:flex-row md:gap-10">
-        <Choices<Season> label={t.when} options={[['summer', t.summer], ['winter', t.winter]]} value={season} onChange={(value) => set('season', value)} />
+        <Choices<Season> label={t.when} options={[['summer', t.summer], ['winter', t.winter]]} value={season} onChange={(value) => choose('season', value)} />
         <Choices<TripLength>
           label={t.length}
           options={LENGTHS.map((key) => [key, t[key]])}
           value={length}
-          onChange={(value) => set('length', value)}
+          onChange={(value) => choose('length', value)}
         />
       </div>
 
@@ -94,10 +105,15 @@ export function PlannerPage() {
           <section key={lakeId} className="mt-10 md:mt-12">
             <h2 className="m-0 font-display text-[22px] font-semibold leading-[28px] text-deep-lake md:text-[26px] md:leading-[32px]">{name}</h2>
             <div className="mt-1 flex flex-wrap gap-x-5 gap-y-1 font-body text-[15px]">
-              <Link to={guidePage} className={PLACE_LINK}>
+              <Link to={guidePage} className={PLACE_LINK} onClick={() => track('select_link', { cta_id: 'planner_guide', ui_location: 'planner', lake_id: lakeId })}>
                 {guide.readGuide}
               </Link>
-              <Link to={searchPath(lakeId, undefined, lang)} className={PLACE_LINK}>
+              <Link
+                to={searchPath(lakeId, undefined, lang)}
+                state={{ ui_location: 'planner' }}
+                className={PLACE_LINK}
+                onClick={() => track('select_link', { cta_id: 'planner_search', ui_location: 'planner', lake_id: lakeId })}
+              >
                 {t.searchLake}
               </Link>
             </div>
@@ -111,12 +127,26 @@ export function PlannerPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  {list.map((trip) => {
+                  {list.map((trip, index) => {
                     const count = season === 'summer' ? trip.summer : trip.winter;
                     return (
                       <tr key={`${trip.fromId}>${trip.toId}`}>
                         <td className={PLACE_TD}>
-                          <Link to={routePagePath(trip.fromId, trip.toId, lang)} className={PLACE_LINK}>
+                          <Link
+                            to={routePagePath(trip.fromId, trip.toId, lang)}
+                            className={PLACE_LINK}
+                            onClick={() =>
+                              track('select_content', {
+                                content_type: 'route',
+                                content_id: pairId(trip.fromId, trip.toId),
+                                lake_id: lakeId,
+                                from_pier_id: trip.fromId,
+                                to_pier_id: trip.toId,
+                                result_position: index + 1,
+                                ui_location: 'planner',
+                              })
+                            }
+                          >
                             {routeText(trip.fromName, trip.toName, lang)}
                           </Link>
                         </td>

@@ -12,9 +12,11 @@ interface DepartureCardProps {
   // 'hero' is the "next departure" card with a View details button; 'list' the compact rows.
   variant: 'hero' | 'list';
   onOpen: () => void;
+  // Analytics: GTM's exposure attributes (empty while analytics is off).
+  attrs?: Record<string, string>;
 }
 
-export function DepartureCard({ entry, variant, onOpen }: DepartureCardProps) {
+export function DepartureCard({ entry, variant, onOpen, attrs }: DepartureCardProps) {
   const { t } = useUi();
   const first = entry.boatSections[0];
   const last = entry.boatSections[entry.boatSections.length - 1];
@@ -22,6 +24,7 @@ export function DepartureCard({ entry, variant, onOpen }: DepartureCardProps) {
 
   return (
     <div
+      {...attrs}
       role="button"
       tabIndex={0}
       onClick={onOpen}

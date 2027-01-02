@@ -7,6 +7,11 @@ import { DATA_BASE_URL, getTimetable } from './timetable/client.ts'
 import { refreshDirectory } from './directory.ts'
 import { refreshNotices } from './notices.ts'
 import { refreshWaterTaxis } from './waterTaxis.ts'
+// Analytics (dormant unless switched on): data that fails to load, and Core Web Vitals.
+import './analytics/dataLoad.ts'
+import { startWebVitals } from './analytics/webVitals.ts'
+
+startWebVitals()
 
 // Lakes and piers: the copy kept on the device, then the newest published one, in the background.
 void refreshDirectory(DATA_BASE_URL)

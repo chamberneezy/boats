@@ -4,7 +4,9 @@
 // the next day with boats, always with the date written out, so a saved copy never says "today"
 // about another day. In English, German, French and Italian.
 import { useMemo } from 'react';
-import { Link, Navigate, useParams } from 'react-router';
+import { Link, useParams } from 'react-router';
+import { TrackedNavigate } from '../analytics/TrackedNavigate';
+import { usePageView } from '../analytics/usePageView';
 import { LakeNotices } from '../components/LakeNotices';
 import { getDirectory } from '../directory';
 import { PierWaterTaxis } from '../components/WaterTaxis';
@@ -55,7 +57,9 @@ export function PierPage() {
   const name = place?.name ?? '';
   const intro = place ? `${lakes.length === 1 ? text.pierOnLake(name, lakeNames[0]) : text.pierOnLakes(name, lakeNames)} ${text.pierIntro}` : '';
 
-  if (!place) return <Navigate to={lakesPathIn(lang)} replace />;
+  usePageView(place ? 'pier' : null, { lake_id: lakes[0], pier_id: place?.id });
+
+  if (!place) return <TrackedNavigate to={lakesPathIn(lang)} reason="unknown_pier" requested="pier" />;
 
   const day = facts?.day ?? null;
   const direct = new Set(day?.destinations.map((destination) => destination.stopId) ?? []);
@@ -79,7 +83,7 @@ export function PierPage() {
       pageTitle={text.pierPageTitle(name)}
       description={text.pierDescription(name, lakeNames.join(', '))}
     >
-      <PlaceCta title={stringsFor(lang).planYourTrip} text={stringsFor(lang).planYourTripText} to={searchFromPath(firstLake, place.id, lang)} label={text.searchFrom(name)} />
+      <PlaceCta title={stringsFor(lang).planYourTrip} text={stringsFor(lang).planYourTripText} to={searchFromPath(firstLake, place.id, lang)} label={text.searchFrom(name)} link={{ cta_id: 'search_trips_from_pier', ui_location: 'pier', lake_id: firstLake, from_pier_id: place.id }} />
 
       {(place.fullName || place.hasMultiplePiers) && (
         <p className={`${INFO_BODY} mt-6 text-stone-grey`}>
@@ -88,7 +92,7 @@ export function PierPage() {
       )}
 
       {lakes.map((lakeId) => (
-        <LakeNotices key={lakeId} lakeId={lakeId} date={day?.date} className="mt-4" />
+        <LakeNotices key={lakeId} lakeId={lakeId} date={day?.date} className="mt-4" uiLocation="pier" />
       ))}
 
       {loaded === null && <p className={`${INFO_BODY} mt-8 text-stone-grey`}>{t.loading}</p>}

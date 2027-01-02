@@ -51,6 +51,8 @@ if (q.get('big')) document.documentElement.classList.add('big');
 // Always the half-size terrain image: the panel is small, and it is the only one kept for most lakes.
 import('./lacus-3d.js').then(({ mountRelief }) => mountRelief(document.getElementById('stage'), document.getElementById('labels'), { lake, dem: lake + '-dem-half.png',
   titleEl: document.getElementById('routeTitle'), barEl: document.getElementById('bar'), shift: 0, declutter: true, zoom: Number(q.get('zoom')) || 1.15, follow: q.get('follow') != null ? Number(q.get('follow')) : 0.5,
-  introSeconds: Number(q.get('intro')) || 3, routeSeconds: Number(q.get('route')) || 8 }));
+  introSeconds: Number(q.get('intro')) || 3, routeSeconds: Number(q.get('route')) || 8 }))
+  // The host page hears when the relief (three.js or the lake's files) could not be loaded; it sends no details.
+  .catch(() => window.parent.postMessage({ type: 'lacus-relief', event: 'failed' }, location.origin));
 </script>
 </body></html>

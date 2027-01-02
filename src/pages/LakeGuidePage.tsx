@@ -5,6 +5,8 @@
 // Web only. In every language it has (src/i18n/i18n.ts): the route gives the language, the page's
 // words and the lake's name follow it, and the guide links to its other versions.
 import { useEffect, useMemo } from 'react';
+import { track } from '../analytics/track';
+import { usePageView } from '../analytics/usePageView';
 import { Link, Navigate, useParams } from 'react-router';
 import { CruiseTeaser } from '../components/CruiseTeaser';
 import { LakeMapPanel } from '../components/LakeMapPanel';
@@ -34,6 +36,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
+  usePageView(guide ? 'lake' : null, { lake_id: guide?.lakeId });
   if (!guide) {
     // A link copied out of a sentence often keeps its full stop ("…/vierwaldstaettersee."): open
     // that guide at its real address rather than the overview.
@@ -99,7 +102,13 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
               {otherVersions.map((version, i) => (
                 <span key={version.lang}>
                   {i > 0 && ' · '}
-                  <Link to={version.path} hrefLang={version.lang} lang={version.lang} className="text-alpine-sky">
+                  <Link
+                    to={version.path}
+                    hrefLang={version.lang}
+                    lang={version.lang}
+                    className="text-alpine-sky"
+                    onClick={() => track('change_language', { from_language: lang, to_language: version.lang, ui_location: 'lake' })}
+                  >
                     <LangFlag lang={version.lang} />
                     {LANG_NAMES[version.lang]}
                   </Link>
@@ -109,7 +118,7 @@ export function LakeGuidePage({ lang = 'en' }: { lang?: Lang }) {
           )}
 
           {/* Today's notices on this lake: the guide describes the normal timetable. */}
-          <LakeNotices lakeId={guide.lakeId} className="mt-4" />
+          <LakeNotices lakeId={guide.lakeId} className="mt-4" uiLocation="lake" />
 
           {/* On-call water taxis on this lake today (src/data/waterTaxis.json); nothing on a lake without. */}
           <LakeWaterTaxis lakeId={guide.lakeId} lakeName={lakeName} className="mt-4" />

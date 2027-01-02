@@ -2,6 +2,7 @@
 // page (not folded away) and marked up as a FAQ for search engines and AI answers. In English,
 // German, French and Italian (/de/hilfe, /fr/aide, /it/aiuto); the words are in ./infoContent.ts.
 import { lakesPathIn } from '../i18n/i18n';
+import { usePageView } from '../analytics/usePageView';
 import { useUi } from '../i18n/useUi';
 import { DEFAULT_LAKE_ID } from '../lakes';
 import { searchPath } from '../routes';
@@ -10,6 +11,7 @@ import { INFO_BODY, INFO_H2, INFO_H3, InfoPage, richText } from './InfoPage';
 
 export function HelpPage() {
   const { lang } = useUi();
+  usePageView('help');
   const help = HELP[lang];
   const faq = JSON.stringify({
     '@context': 'https://schema.org',

@@ -98,7 +98,7 @@ document.getElementById("brand").setAttribute("aria-label",x.home);document.getE
 document.querySelector("#attr button").setAttribute("aria-label",x.credits);
 const t=document.getElementById("attrText"),a=t.querySelector("a");t.textContent="";t.append(x.attr[0],a,x.attr[1]);}}</script>
 <script>{const q=new URLSearchParams(location.search);const r=document.documentElement.style;r.setProperty("--st",(q.get("st")||0)+"px");r.setProperty("--sb",(q.get("sb")||0)+"px");}</script>
-<script type="module">import { mountRelief } from './lacus-3d.js'; // Lacus web (owner, 2026-10-11): on wide screens the camera comes closer so the map fills the hero; a little less
+<script type="module">// Lacus web (owner, 2026-10-11): on wide screens the camera comes closer so the map fills the hero; a little less
 // while the headline shares the screen (kept close to the later zoom, so the move between them is small), and on screens narrower than 16:9 (the routes must stay in view top to bottom,
 // so a wider screen cannot come closer still). ?zoom= and ?follow= override, for tuning.
 const q = new URLSearchParams(location.search), wide = a => Math.min(Math.max(a / (16 / 9), 0.85), 1), fixed = Number(q.get('zoom')) || 0;
@@ -107,8 +107,10 @@ const q = new URLSearchParams(location.search), wide = a => Math.min(Math.max(a 
 // ?lake= shows another lake built by pipeline/relief/make-lake.mjs (a preview: the page's wording stays Lucerne's).
 const lake = new URLSearchParams(location.search).get('lake') || 'lucerne';
 const lightTerrain = (new URLSearchParams(location.search).get('dem') || (Math.min(screen.width, screen.height) < 700 ? 'half' : 'full')) === 'half';
-mountRelief(document.getElementById('stage'), document.getElementById('labels'), { lake, dem: lightTerrain ? lake + '-dem-half.png' : undefined, calmEl: document.getElementById('copy'), barEl: document.getElementById('bar'), lakeEl: document.getElementById('lakeTitle'), titleEl: document.getElementById('routeTitle'),
+// The host page hears when the relief (three.js or the lake's files) could not be loaded; it sends no details.
+import('./lacus-3d.js').then(({ mountRelief }) => mountRelief(document.getElementById('stage'), document.getElementById('labels'), { lake, dem: lightTerrain ? lake + '-dem-half.png' : undefined, calmEl: document.getElementById('copy'), barEl: document.getElementById('bar'), lakeEl: document.getElementById('lakeTitle'), titleEl: document.getElementById('routeTitle'),
   zoom: fixed || (a => 1.3 * wide(a)), zoomIntro: fixed || (a => 1.16 * wide(a)), follow: q.get('follow') != null ? Number(q.get('follow')) : 0.35,
   // Owner, 2026-10-11: the designed pace (6 s opening, 10 s a route) was too slow: 2.5 s and 3 s. ?intro= and ?route= override.
-  introSeconds: Number(q.get('intro')) || 2.5, routeSeconds: Number(q.get('route')) || 3 });</script>
+  introSeconds: Number(q.get('intro')) || 2.5, routeSeconds: Number(q.get('route')) || 3 }))
+  .catch(() => window.parent.postMessage({ type: 'lacus-relief', event: 'failed' }, location.origin));</script>
 </body></html>

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router';
+import { track } from '../analytics/track';
 import { guideForLake } from '../guides/guides';
 import { Maps, Pier, Search } from '../icons/lacus';
 import { LAKES } from '../lakes';
@@ -72,7 +73,14 @@ export function SiteSearch({ open, onNavigate }: { open: boolean; onNavigate: ()
     if (!open) setQuery('');
   }, [open]);
 
-  function go(result: Result) {
+  function go(result: Result, method: 'tap' | 'enter') {
+    // Analytics: the result picked, never the text typed.
+    if (result.kind === 'lake') {
+      track('select_content', { content_type: 'lake', content_id: result.key, lake_id: result.key, ui_location: 'menu' });
+    } else {
+      const [lakeId, pierId] = result.key.split(':');
+      track('select_pier', { lake_id: lakeId, pier_id: pierId, pier_role: 'from', ui_location: 'menu', input_method: method });
+    }
     onNavigate();
     navigate(result.to);
   }
@@ -88,7 +96,7 @@ export function SiteSearch({ open, onNavigate }: { open: boolean; onNavigate: ()
           onKeyDown={(e) => {
             if (e.key === 'Enter' && results[0]) {
               e.preventDefault();
-              go(results[0]);
+              go(results[0], 'enter');
             }
           }}
           placeholder={t.siteSearchPlaceholder}
@@ -106,7 +114,7 @@ export function SiteSearch({ open, onNavigate }: { open: boolean; onNavigate: ()
               <li key={result.key}>
                 <button
                   type="button"
-                  onClick={() => go(result)}
+                  onClick={() => go(result, 'tap')}
                   className="flex w-full cursor-pointer items-center gap-3 border-0 border-b border-hairline bg-transparent px-1 py-3 text-start"
                 >
                   <Icon className="h-5 w-5 flex-shrink-0 text-stone-grey" aria-hidden="true" />

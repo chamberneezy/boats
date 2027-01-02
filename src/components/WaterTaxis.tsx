@@ -9,6 +9,11 @@ import { getWaterTaxis, subscribeWaterTaxis, waterTaxisFor, waterTaxisFrom, wate
 import { useUi } from '../i18n/useUi';
 import { todayDateString } from '../utils';
 import type { WaterTaxi } from '../timetable/types';
+import { linkDomain, type UiLocation } from '../analytics/events';
+import { linkAttrs, track, viewAttrs } from '../analytics/track';
+
+// Analytics: where a taxi card sits (the results' three places, a lake's guide, a pier's page).
+type TaxiPlace = Extract<UiLocation, 'results_inline' | 'results_first' | 'results_empty' | 'lake' | 'pier'>;
 
 // "+41794458773" -> "+41 79 445 87 73"; other countries are shown as stored.
 function phoneLabel(phone: string): string {
@@ -18,9 +23,11 @@ function phoneLabel(phone: string): string {
 
 const LINK = 'inline-flex items-center gap-1.5 rounded-[10px] bg-surface-sunken px-3 py-2 font-display text-[14px] font-medium leading-5 text-deep-lake no-underline hover:bg-hairline';
 
-function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
+function TaxiRow({ taxi, first, place }: { taxi: WaterTaxi; first: boolean; place: TaxiPlace }) {
   const { lang, t } = useUi();
   const [open, setOpen] = useState(false);
+  const contact = (method: 'phone' | 'whatsapp' | 'online_booking' | 'operator_page', url?: string) =>
+    track('click_water_taxi_contact', { lake_id: taxi.lakeId, water_taxi_id: taxi.id, contact_method: method, link_domain: url ? linkDomain(url) : undefined, ui_location: place });
   const panelId = useId();
   // The operator's area, hours and price in the page's language (published taxis carry de, fr and it).
   const data = dataLangOf(lang);
@@ -34,12 +41,15 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
     taxi.capacity && { label: t.boat, text: t.upTo(taxi.capacity) },
   ].filter(Boolean) as { label: string; text: string }[];
   return (
-    <div className={first ? '' : 'border-t border-hairline'}>
+    <div className={first ? '' : 'border-t border-hairline'} {...viewAttrs({ content_type: 'water_taxi', content_id: taxi.id, lake_id: taxi.lakeId, ui_location: place })}>
       <button
         type="button"
         aria-expanded={open}
         aria-controls={panelId}
-        onClick={() => setOpen((value) => !value)}
+        onClick={() => {
+          if (!open) track('select_content', { content_type: 'water_taxi', content_id: taxi.id, lake_id: taxi.lakeId, water_taxi_id: taxi.id, ui_location: place });
+          setOpen((value) => !value);
+        }}
         className="flex w-full cursor-pointer items-center gap-3 border-0 bg-transparent px-4 py-3 text-start"
       >
         <span className="flex min-w-0 flex-1 flex-col">
@@ -66,18 +76,25 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
           )}
           <div className="flex flex-wrap gap-2">
             {taxi.phone && (
-              <a href={`tel:${taxi.phone}`} className={LINK}>
+              <a href={`tel:${taxi.phone}`} className={LINK} {...linkAttrs('event')} onClick={() => contact('phone')}>
                 <Phone aria-hidden="true" className="h-4 w-4" strokeWidth={2} />
                 {phoneLabel(taxi.phone)}
               </a>
             )}
             {taxi.phone && taxi.whatsapp && (
-              <a href={`https://wa.me/${taxi.phone.slice(1)}`} target="_blank" rel="noopener noreferrer" className={LINK}>
+              <a href={`https://wa.me/${taxi.phone.slice(1)}`} target="_blank" rel="noopener noreferrer" className={LINK} {...linkAttrs('event')} onClick={() => contact('whatsapp', 'https://wa.me/')}>
                 <MessageCircle aria-hidden="true" className="h-4 w-4" strokeWidth={2} />
                 WhatsApp
               </a>
             )}
-            <a href={taxi.booking.url} target="_blank" rel="noopener noreferrer" className={LINK}>
+            <a
+              href={taxi.booking.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={LINK}
+              {...linkAttrs('event')}
+              onClick={() => contact(taxi.booking.online ? 'online_booking' : 'operator_page', taxi.booking.url)}
+            >
               {taxi.booking.online ? t.bookOnline : t.operatorsPage}
               <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" strokeWidth={2} />
             </a>
@@ -88,7 +105,7 @@ function TaxiRow({ taxi, first }: { taxi: WaterTaxi; first: boolean }) {
   );
 }
 
-function TaxiCard({ taxis, title, subtitle, className = '' }: { taxis: WaterTaxi[]; title: string; subtitle: string; className?: string }) {
+function TaxiCard({ taxis, title, subtitle, place, className = '' }: { taxis: WaterTaxi[]; title: string; subtitle: string; place: TaxiPlace; className?: string }) {
   if (taxis.length === 0) return null;
   return (
     <section aria-label={title} className={`overflow-hidden rounded-[14px] bg-surface-card shadow-card ${className}`}>
@@ -100,17 +117,17 @@ function TaxiCard({ taxis, title, subtitle, className = '' }: { taxis: WaterTaxi
         </div>
       </div>
       {taxis.map((taxi, index) => (
-        <TaxiRow key={taxi.id} taxi={taxi} first={index === 0} />
+        <TaxiRow key={taxi.id} taxi={taxi} first={index === 0} place={place} />
       ))}
     </section>
   );
 }
 
 /** The water taxis for a search from pier `from` to pier `to` on `date`, or nothing. */
-export function WaterTaxis({ lakeId, from, to, date }: { lakeId: string; from: string; to: string; date: string }) {
+export function WaterTaxis({ lakeId, from, to, date, uiLocation = 'results_inline' }: { lakeId: string; from: string; to: string; date: string; uiLocation?: TaxiPlace }) {
   const taxis = useSyncExternalStore(subscribeWaterTaxis, getWaterTaxis);
   const { t } = useUi();
-  return <TaxiCard taxis={waterTaxisFor(taxis, lakeId, from, to, date)} title={t.taxiOnRequest} subtitle={t.taxiNoTimetable} />;
+  return <TaxiCard taxis={waterTaxisFor(taxis, lakeId, from, to, date)} title={t.taxiOnRequest} subtitle={t.taxiNoTimetable} place={uiLocation} />;
 }
 
 /**
@@ -125,6 +142,7 @@ export function LakeWaterTaxis({ lakeId, lakeName, className }: { lakeId: string
       taxis={waterTaxisOnLake(taxis, lakeId, todayDateString())}
       title={t.taxisOn(lakeName)}
       subtitle={t.taxisOnText}
+      place="lake"
       className={className}
     />
   );
@@ -135,5 +153,5 @@ export function PierWaterTaxis({ lakeIds, pierId, date, className }: { lakeIds: 
   const taxis = useSyncExternalStore(subscribeWaterTaxis, getWaterTaxis);
   const { t } = useUi();
   const found = [...new Set(lakeIds.flatMap((lakeId) => waterTaxisFrom(taxis, lakeId, pierId, date)))];
-  return <TaxiCard taxis={found} title={t.taxiOnRequest} subtitle={t.taxiNoTimetable} className={className} />;
+  return <TaxiCard taxis={found} title={t.taxiOnRequest} subtitle={t.taxiNoTimetable} place="pier" className={className} />;
 }

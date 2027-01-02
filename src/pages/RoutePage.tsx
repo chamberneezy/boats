@@ -3,7 +3,9 @@
 // its date written out), from the same packages and search as the search page. The pre-render saves
 // the lake guides' popular trips, both ways; any other pair of piers on one lake still opens.
 import { useMemo } from 'react';
-import { Link, Navigate, useParams } from 'react-router';
+import { Link, useParams } from 'react-router';
+import { TrackedNavigate } from '../analytics/TrackedNavigate';
+import { usePageView } from '../analytics/usePageView';
 import { LakeNotices } from '../components/LakeNotices';
 import { WaterTaxis } from '../components/WaterTaxis';
 import { commaIn, guidePathIn, lakeNameIn, lakesPathIn, stringsFor } from '../i18n/i18n';
@@ -33,7 +35,9 @@ export function RoutePage() {
   const today = zurichNow().date;
   const found = useMemo(() => (from && to && indexes ? nextRouteDay(indexes, from.id, to.id, today) : null), [from, to, indexes, today]);
 
-  if (!route || !from || !to) return <Navigate to={lakesPathIn(lang)} replace />;
+  usePageView(route && from && to ? 'route' : null, { lake_id: lakeId || undefined, from_pier_id: from?.id, to_pier_id: to?.id });
+
+  if (!route || !from || !to) return <TrackedNavigate to={lakesPathIn(lang)} reason="unknown_route" requested="route" />;
 
   const lake = lakeNameIn(lakeId, lang);
   const trips = found?.trips ?? [];
@@ -52,9 +56,9 @@ export function RoutePage() {
       pageTitle={text.routePageTitle(from.name, to.name)}
       description={text.routeDescription(from.name, to.name, lake)}
     >
-      <PlaceCta title={stringsFor(lang).planYourTrip} text={stringsFor(lang).planYourTripText} to={searchTo} label={text.searchThisTrip} />
+      <PlaceCta title={stringsFor(lang).planYourTrip} text={stringsFor(lang).planYourTripText} to={searchTo} label={text.searchThisTrip} link={{ cta_id: 'search_this_trip', ui_location: 'route', lake_id: lakeId || undefined, from_pier_id: from.id, to_pier_id: to.id }} />
 
-      <LakeNotices lakeId={lakeId} date={found?.date} className="mt-4" />
+      <LakeNotices lakeId={lakeId} date={found?.date} className="mt-4" uiLocation="route" />
 
       {loaded === null && <p className={`${INFO_BODY} mt-8 text-stone-grey`}>{t.loading}</p>}
       {loaded === 'failed' && <p className={`${INFO_BODY} mt-8 text-stone-grey`}>{t.departuresUnavailable}</p>}

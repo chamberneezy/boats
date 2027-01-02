@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Info } from '../icons/lacus';
+import { linkAttrs } from '../analytics/track';
 import { useUi } from '../i18n/useUi';
 
 // A map's data credit behind a small ⓘ in its corner (owner, 2026-12-23: no credit text lying on the
@@ -35,6 +36,7 @@ export function MapCredit({ children, side = 'left', tone = 'dark', className = 
   return (
     <div
       ref={box}
+      {...linkAttrs('none')}
       className={`absolute bottom-2 z-[3] flex max-w-[calc(100%-16px)] items-end gap-1.5 ${side === 'left' ? 'left-2 flex-row' : 'right-2 flex-row-reverse'} ${className}`}
       onClick={(event) => event.stopPropagation()}
     >

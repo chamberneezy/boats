@@ -4,6 +4,7 @@
 // sources in step when one is added. In English, German, French and Italian (/de/ueber-lacus,
 // /fr/a-propos, /it/chi-siamo); the words are in ./infoContent.ts.
 import { PHOTO_CREDITS } from '../data/photoCredits';
+import { usePageView } from '../analytics/usePageView';
 import { lakeNameIn, lakesPathIn, pagePathIn } from '../i18n/i18n';
 import { useUi } from '../i18n/useUi';
 import { ABOUT } from './infoContent';
@@ -13,6 +14,7 @@ const LIST = `${INFO_BODY} mt-4 flex list-disc flex-col gap-2 ps-5 marker:text-a
 
 export function AboutPage() {
   const { lang, t } = useUi();
+  usePageView('about');
   const about = ABOUT[lang];
   const links = {
     guides: lakesPathIn(lang),

@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
-import { Navigate, Outlet, Route, Routes, useLocation, useNavigationType } from 'react-router';
+import { Outlet, Route, Routes, useLocation, useNavigationType } from 'react-router';
+import { ConsentBanner } from './analytics/ConsentBanner';
+import { TrackedNavigate } from './analytics/TrackedNavigate';
 import { AppHeader, HomeBar } from './components/AppHeader';
 import { MenuPanel, MenuProvider } from './components/Menu';
 import { useMenu } from './menu';
@@ -53,6 +55,8 @@ function Layout() {
         <AppHeader />
         <Outlet />
       </div>
+      {/* Analytics' consent banner: nothing at all unless analytics is switched on (VITE_GTM_ID). */}
+      <ConsentBanner />
     </>
   );
 }
@@ -102,7 +106,7 @@ function App() {
         <Route path={PREVIEW_HOME_PATH} element={<HomeProposalIndex />} />
         <Route path={`${PREVIEW_HOME_PATH}/:id`} element={<HomeProposalPage />} />
         <Route path={ACCOUNT_PATH} element={<AccountPage />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<TrackedNavigate to="/" reason="unknown_path" />} />
       </Route>
       </Routes>
     </MenuProvider>

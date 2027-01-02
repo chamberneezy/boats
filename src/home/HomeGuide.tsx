@@ -5,6 +5,12 @@
 import { HOME_LAKES } from './data';
 import { useHomeText } from './homeText';
 import { lakeInSentence, lakeNameIn } from '../i18n/i18n';
+import { track } from '../analytics/track';
+
+// `faq_id` per question, by its place in the list (the same five questions, in the same order, in every
+// language; named after the English one), so a question counts as one whatever the page's language.
+const FAQ_IDS = ['home_lakes_covered', 'home_year_round', 'home_travel_passes', 'home_buy_tickets', 'home_is_free'];
+const faqId = (index: number) => FAQ_IDS[index] ?? `home_q${index + 1}`;
 
 export function HomeGuide() {
   const { lang, h, locale } = useHomeText();
@@ -40,8 +46,16 @@ export function HomeGuide() {
 
       <div className="hm-guide-faq">
         <h3 className="hm-guide-faq-title">{h.faqTitle}</h3>
-        {questions.map(({ q, a }) => (
-          <details key={q} className="hm-guide-q">
+        {questions.map(({ q, a }, index) => (
+          <details
+            key={q}
+            className="hm-guide-q"
+            onToggle={(event) => {
+              if (event.currentTarget.open) {
+                track('select_content', { content_type: 'faq', content_id: faqId(index), faq_id: faqId(index), result_position: index + 1, ui_location: 'home' });
+              }
+            }}
+          >
             <summary>{q}</summary>
             <p>{a}</p>
           </details>

@@ -8,6 +8,8 @@ import type { BoatConnection, Section, StopTime, Vessel } from '../types';
 import { formatTime, timestampToDateTimeParts } from '../utils';
 import { getVesselsVersion, resolveVesselForJourney, subscribeVessels } from '../utils/vesselResolver';
 import { Button } from './Button';
+import { trackTicketShop } from '../analytics/searchEvents';
+import { linkAttrs } from '../analytics/track';
 import { TripLegend } from './TripLegend';
 import { AmenityIcon, CategoryIcon, categoryInfo } from './CategoryPill';
 import { ConnectionSummary } from './ConnectionSummary';
@@ -181,7 +183,7 @@ export function TripDetails({ entry, lakeId, onBack }: TripDetailsProps) {
           ))}
         </div>
 
-        <Button fullWidth href={ticketUrl ?? undefined} disabled={!ticketUrl}>
+        <Button fullWidth href={ticketUrl ?? undefined} disabled={!ticketUrl} attrs={linkAttrs('event')} onClick={() => ticketUrl && trackTicketShop(lakeId, entry, ticketUrl)}>
           {t.buyTicket}
           {ticketUrl && <OpenExternal className="h-5 w-5" aria-hidden="true" />}
         </Button>

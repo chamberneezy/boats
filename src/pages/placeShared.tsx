@@ -1,6 +1,8 @@
 // What the pier and route pages share: the lake packages they read, and how they write days, times
 // and trip lengths.
 import { useEffect, useState } from 'react';
+import type { EventMap } from '../analytics/events';
+import { track } from '../analytics/track';
 import { Link } from 'react-router';
 import { minutesIn, type UiLang } from '../i18n/i18n';
 import { pierPlace } from '../places';
@@ -52,7 +54,7 @@ export const PLACE_TD = 'border-b border-hairline px-3 py-2.5 align-top md:px-4'
 export const PLACE_LINK = 'text-alpine-sky underline-offset-2';
 
 /** The page's one gold call to action, in a card with a line of text beside it. */
-export function PlaceCta({ title, text, to, label }: { title: string; text?: string; to: string; label: string }) {
+export function PlaceCta({ title, text, to, label, link }: { title: string; text?: string; to: string; label: string; link?: EventMap['select_link'] }) {
   return (
     <div className="mt-6 flex flex-col gap-3 rounded-[16px] bg-surface-card p-5 shadow-card md:mt-10 md:flex-row md:items-center md:justify-between md:p-6">
       <div>
@@ -61,6 +63,8 @@ export function PlaceCta({ title, text, to, label }: { title: string; text?: str
       </div>
       <Link
         to={to}
+        state={link ? { ui_location: link.ui_location } : undefined}
+        onClick={() => link && track('select_link', link)}
         className="inline-flex h-11 shrink-0 items-center justify-center rounded-[10px] bg-sunline-gold px-6 font-display text-[15px] font-medium text-white no-underline"
       >
         {label}

@@ -1,5 +1,7 @@
 // The end of Home (and of every Home design proposal): photo credits and the footer.
 import { Link } from 'react-router';
+import { PrivacySettingsLink } from '../analytics/ConsentBanner';
+import { ANALYTICS_ON, track } from '../analytics/track';
 import { PHOTO_CREDITS } from '../data/photoCredits';
 import { lakeNameIn, pagePathIn } from '../i18n/i18n';
 import { LOGO_SRC } from './data';
@@ -35,7 +37,20 @@ export function HomeFooter() {
           <span>{h.tagline}</span>
         </div>
         <span>
-          <Link to={pagePathIn('legal', ui)}>{t.navLegal}</Link> · <Link to={pagePathIn('privacy', ui)}>{t.navPrivacy}</Link> · {h.photosFrom}
+          <Link to={pagePathIn('legal', ui)} onClick={() => track('select_link', { cta_id: 'nav_legal', ui_location: 'footer' })}>
+            {t.navLegal}
+          </Link>{' '}
+          ·{' '}
+          <Link to={pagePathIn('privacy', ui)} onClick={() => track('select_link', { cta_id: 'nav_privacy', ui_location: 'footer' })}>
+            {t.navPrivacy}
+          </Link>
+          {ANALYTICS_ON && (
+            <>
+              {' · '}
+              <PrivacySettingsLink />
+            </>
+          )}{' '}
+          · {h.photosFrom}
         </span>
       </footer>
     </>

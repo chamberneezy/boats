@@ -3,7 +3,7 @@
 // (pages/legalContent.ts). Same facts as the English; the legal texts change no fact. In a text,
 // {key|words} is a link the page fills in. Drafts for the owner's review.
 import type { HelpContent, AboutContent } from '../../pages/infoContent.ts';
-import type { LegalContent } from '../../pages/legalContent.ts';
+import type { LegalContent, PrivacyAnalytics } from '../../pages/legalContent.ts';
 
 // ---- Help -------------------------------------------------------------------------------------
 
@@ -256,4 +256,27 @@ export const privacy: LegalContent = {
       paragraphs: ['iPhone 和 Android 版 Lacus 应用即将推出；它们将有自己的隐私声明。'],
     },
   ],
+};
+
+/** The privacy notice's words once visitor statistics are on (legalContent.ts `PrivacyAnalytics`; draft, 2026-12-30). */
+export const privacyAnalytics: PrivacyAnalytics = {
+  intro: '说明您使用 lacusapp.ch 时您的数据会如何处理。简而言之：没有账户，没有广告；访问会通过 Google Analytics 统计，您可以拒绝。',
+  description: 'lacusapp.ch 如何处理您的数据：没有账户和广告；使用 Google Analytics 的访问统计、您的浏览器会联系哪些服务，以及哪些数据保留在您的设备上。',
+  notDo: [
+    'lacusapp.ch 没有账户，不显示广告，也不会在其他网站或应用中跟踪您。我们不会询问您的姓名、电子邮件地址或位置，也不会出售任何数据或将其提供用于广告。',
+  ],
+  section: {
+    title: '访问统计（Google Analytics）',
+    paragraphs: [
+      '访问通过 Google Analytics 4 统计，这是 Google（Google Ireland Limited 和美国 Google LLC）的一项服务，经由 Google 跟踪代码管理器（www.googletagmanager.com）加载；统计数据发送到 Google 的服务器（google-analytics.com）。目的是了解哪些页面和功能被使用，以便改进网站和应用。',
+      '统计的内容：您打开的页面（其地址不含班次的日期和时间）、语言，以及搜索、打开班次、点击购票链接或水上出租车联系方式等操作，并记录湖泊和码头的编号。当您打开某个班次或点击其购票链接时，还会记录是哪一班船：日期、出发时间和时刻表中的班次编号。此外还有设备和浏览器类型，以及 Google 根据您的 IP 地址推算出的国家和地区，IP 地址本身不会被保存。不会收集：您的姓名、电子邮件地址、城市或精确位置、您输入的任何内容和广告标识符。',
+      '一个随机编号保存在两个 Cookie（_ga 和 _ga_5R0HC1C6VL）中，最长 13 个月，以便将同一浏览器的访问合并统计；您浏览器的存储中会保存一条记录来记住您的选择。不设置用户编号，Google 信号和广告个性化均已关闭。在 Google 的数据共享设置中，只开启了“技术支持”，以便我们向 Google 求助时其支持人员可以查看统计数据。Google 代表我们处理数据，不将其用于广告。详细数据在 14 个月后删除。',
+      '如果您的设备设置为瑞士时间，除非您拒绝，访问会被统计（基于我们改进网站的利益；您可以随时提出反对）。在其他地区，在您同意之前不会统计任何内容。您可以随时在菜单和首页底部的“隐私设置”中更改您的选择，也可以在浏览器中阻止 Cookie。',
+      '本网站并非面向儿童，也不会建立年龄或兴趣档案。',
+    ],
+  },
+  rights: [
+    '您可以随时询问我们处理了哪些关于您的数据（包括访问统计），并要求更正或删除：{mail|info@lacusapp.ch}。对于上述其他服务，我们也会协助您提出此类请求。您也可以联系瑞士联邦数据保护和信息专员（{fdpic|FDPIC}）。',
+  ],
+  updated: '最后更新：2026年12月31日',
 };

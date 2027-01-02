@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { type CruiseCard, useLakeCruises } from '../home/cruises';
+import { cruiseThemeOf, type CruiseCard, useLakeCruises } from '../home/cruises';
+import { CRUISE_THEMES, departureDayBucketAt, type CruiseTheme } from '../analytics/events';
+import { track, viewAttrs } from '../analytics/track';
 import { useUi } from '../i18n/useUi';
 import { dataLangOf, type UiLang } from '../i18n/i18n';
 import type { UiStrings } from '../i18n/ui';
@@ -28,6 +30,19 @@ function shown(card: CruiseCard, lang: UiLang, t: UiStrings, locale: string) {
 // title and price only here (no times, no booking), and the way to the apps.
 // A lake with no upcoming cruise in our data shows nothing.
 // `compact` (a lake guide's narrow side column): no row of small cruise tiles; the dashes pick.
+// Analytics: a cruise tab picked (`select_content`, cruise). A cruise has no id, so no content_id.
+function trackCruise(lakeId: string, card: CruiseCard, position: number) {
+  const theme = cruiseThemeOf(card.titles.en ?? card.title);
+  track('select_content', {
+    content_type: 'cruise',
+    lake_id: lakeId,
+    cruise_theme: (CRUISE_THEMES as readonly string[]).includes(theme) ? (theme as CruiseTheme) : 'none',
+    departure_day_bucket: departureDayBucketAt(card.date, Date.now() / 1000),
+    result_position: position,
+    ui_location: 'cruise_teaser',
+  });
+}
+
 export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: string; lakeName: string; compact?: boolean }) {
   const ref = useRef<HTMLElement>(null);
   const { lang, t, locale } = useUi();
@@ -58,7 +73,7 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
   const cruise = shown(items[current], lang, t, locale);
 
   return (
-    <aside ref={ref} className="mt-8 overflow-hidden rounded-[14px] bg-deep-lake text-chalk shadow-card md:rounded-[16px]">
+    <aside ref={ref} className="mt-8 overflow-hidden rounded-[14px] bg-deep-lake text-chalk shadow-card md:rounded-[16px]" {...viewAttrs({ content_type: 'cruise', lake_id: lakeId, ui_location: 'cruise_teaser' })}>
       <div className="relative h-[220px] overflow-hidden md:h-[280px]">
         {items.map((item, i) => (
           <Photo
@@ -89,7 +104,10 @@ export function CruiseTeaser({ lakeId, lakeName, compact = false }: { lakeId: st
             <button
               key={item.key}
               type="button"
-              onClick={() => setPicked(i)}
+              onClick={() => {
+                trackCruise(lakeId, item, i + 1);
+                setPicked(i);
+              }}
               aria-pressed={i === current}
               className={`flex w-[200px] shrink-0 items-center gap-2.5 rounded-[12px] p-2 text-start transition-colors md:w-auto ${i === current ? 'bg-chalk/12' : 'hover:bg-chalk/6'}`}
             >

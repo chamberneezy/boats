@@ -3,7 +3,7 @@
 // (src/pages/legalContent.ts). Keep every fact in step with the English. In a text, {key|words} is
 // a link the page fills in. Polite です/ます; glossary as ja.site.ts. A draft for review.
 import type { HelpContent, AboutContent } from '../../pages/infoContent.ts';
-import type { LegalContent } from '../../pages/legalContent.ts';
+import type { LegalContent, PrivacyAnalytics } from '../../pages/legalContent.ts';
 
 // ---- Help -------------------------------------------------------------------------------------
 
@@ -264,4 +264,27 @@ export const privacy: LegalContent = {
       paragraphs: ['iPhone・Android版Lacusアプリは近日公開予定です。アプリには独自のプライバシーポリシーが設けられます。'],
     },
   ],
+};
+
+/** The privacy notice's words once visitor statistics are on (legalContent.ts `PrivacyAnalytics`; draft, 2026-12-30). */
+export const privacyAnalytics: PrivacyAnalytics = {
+  intro: 'lacusapp.chを利用したとき、あなたのデータがどう扱われるかを説明します。要点：アカウントなし、広告なし。訪問はGoogleアナリティクスで集計されますが、拒否することができます。',
+  description: 'lacusapp.chにおけるデータの扱い：アカウントと広告はありません。Googleアナリティクスによる訪問統計、お使いのブラウザが接続するサービスと、端末に保存されるもの。',
+  notDo: [
+    'lacusapp.chにはアカウントがなく、広告も表示せず、他のサイトやアプリをまたいであなたを追跡することもありません。お名前、メールアドレス、位置情報をお尋ねすることはなく、広告のためにデータを販売したり提供したりすることもありません。',
+  ],
+  section: {
+    title: '訪問統計（Googleアナリティクス）',
+    paragraphs: [
+      '訪問は、Google（Google Ireland LimitedおよびGoogle LLC、米国）のサービスであるGoogleアナリティクス4で集計されます。Googleタグマネージャー（www.googletagmanager.com）を通じて読み込まれ、集計データはGoogleのサーバー（google-analytics.com）に送られます。目的は、どのページや機能が使われているかを知り、サイトとアプリを改善することです。',
+      '集計される内容：開いたページ（便の日付と時刻を除いたアドレス）、言語、そして検索、便を開く、乗船券のリンクや水上タクシーの連絡先をたどるといった操作で、湖と船着き場のIDとともに記録されます。便を開いたときや乗船券のリンクをたどったときは、どの船かも記録されます（日付、出発時刻、時刻表上の便番号）。また、端末とブラウザの種類、国と地域も集計されます。国と地域はGoogleがIPアドレスから割り出し、IPアドレスそのものは保存されません。収集されないもの：お名前、メールアドレス、市町村や正確な位置、入力した文字、広告ID。',
+      '同じブラウザからの訪問をまとめて数えるため、ランダムなIDが2つのCookie（_gaと_ga_5R0HC1C6VL）に最長13か月保存されます。あなたの選択はブラウザのストレージに1件保存されます。ユーザーIDは設定されず、Googleシグナルと広告のパーソナライズは無効です。Googleのデータ共有設定のうち有効なのは「テクニカル サポート」のみで、私たちがサポートを依頼したときにGoogleのサポート担当者が統計を閲覧できます。Googleは私たちの委託を受けてデータを処理し、広告には使用しません。詳細なデータは14か月後に削除されます。',
+      'お使いの端末がスイス時間に設定されている場合、拒否しない限り訪問は集計されます（サイトを改善するという私たちの利益に基づくもので、いつでも異議を申し立てることができます）。それ以外の地域では、同意するまで何も集計されません。選択はメニューとホームページ下部の「プライバシー設定」からいつでも変更でき、ブラウザでCookieをブロックすることもできます。',
+      '本サイトは子ども向けではなく、年齢や興味関心のプロファイルは作成されません。',
+    ],
+  },
+  rights: [
+    '私たちが処理しているあなたに関するデータについて、訪問統計を含め、いつでも問い合わせ、訂正または削除を求めることができます：{mail|info@lacusapp.ch}。上記のその他のサービスについても、そのような請求をお手伝いします。また、スイス連邦データ保護・情報コミッショナー（{fdpic|FDPIC}）に申し立てることもできます。',
+  ],
+  updated: '最終更新日：2026年12月31日',
 };

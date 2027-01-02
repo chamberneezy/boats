@@ -7,6 +7,7 @@
 import bundled from './data/notices.json' with { type: 'json' };
 import type { LakeNotice, NoticesManifest, NoticesPackage } from './timetable/types.ts';
 import { NOTICES_SCHEMA_VERSION } from './timetable/types.ts';
+import { reportDataLoadFailed } from './dataSourceMonitor.ts';
 
 const FETCH_TIMEOUT_MS = 8000;
 const STORAGE_KEY = 'lacus_notices';
@@ -73,6 +74,7 @@ export function refreshNotices(dataBaseUrl: string): Promise<void> {
       }
     } catch {
       // offline or the bucket unreachable: what we have stays
+      reportDataLoadFailed('notice');
     }
   })();
   return refreshing;

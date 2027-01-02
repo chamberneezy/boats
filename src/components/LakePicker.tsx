@@ -1,5 +1,6 @@
 import { ChevronDown } from '../icons/lacus';
 import { lakeNameIn } from '../i18n/i18n';
+import { track } from '../analytics/track';
 import { useUi } from '../i18n/useUi';
 import { LAKES } from '../lakes';
 
@@ -16,7 +17,10 @@ export function LakePicker({ lakeId, lakeName, onChange, size }: { lakeId: strin
       <select
         aria-label={t.lake}
         value={lakeId}
-        onChange={(event) => onChange(event.target.value)}
+        onChange={(event) => {
+          track('select_content', { content_type: 'lake', content_id: event.target.value, lake_id: event.target.value, ui_location: 'lake_picker' });
+          onChange(event.target.value);
+        }}
         className="absolute inset-0 h-full w-full cursor-pointer appearance-none border-0 opacity-0"
       >
         {LAKES.map((lake) => (

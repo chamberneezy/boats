@@ -2,13 +2,17 @@
 // notice (/privacy, /de/datenschutz, /fr/protection-donnees, /it/protezione-dati), 2026-12-18, in the
 // frame of Help and About. The words are in ./legalContent.ts.
 import { pagePathIn } from '../i18n/i18n';
+import { usePageView } from '../analytics/usePageView';
 import { useUi } from '../i18n/useUi';
-import { CONTACT_EMAIL, FDPIC_URL, LEGAL, PRIVACY } from './legalContent';
+import { ANALYTICS_BUILD } from '../analytics/track';
+import { CONTACT_EMAIL, FDPIC_URL, LEGAL, PRIVACY, PRIVACY_ANALYTICS, withAnalytics } from './legalContent';
 import { INFO_BODY, INFO_H2, InfoPage, richText } from './InfoPage';
 
 export function LegalPage({ page }: { page: 'legal' | 'privacy' }) {
   const { lang } = useUi();
-  const content = (page === 'legal' ? LEGAL : PRIVACY)[lang];
+  usePageView(page);
+  // With visitor statistics switched on, the privacy notice describes them (./legalContent.ts).
+  const content = page === 'legal' ? LEGAL[lang] : ANALYTICS_BUILD ? withAnalytics(PRIVACY[lang], PRIVACY_ANALYTICS[lang]) : PRIVACY[lang];
   const links = {
     about: pagePathIn('about', lang),
     help: pagePathIn('help', lang),

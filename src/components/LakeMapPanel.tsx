@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useReliefFailure } from '../analytics/dataLoad';
+import { track } from '../analytics/track';
 import { Close, Expand } from '../icons/lacus';
 import { LAKE_PHOTOS } from '../data/lakePhotos';
 import { RELIEF_LAKES } from '../data/reliefLakes';
@@ -23,7 +25,12 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
   const frame = useRef<HTMLIFrameElement>(null);
   const [shown, setShown] = useState(false); // the panel is laid out (it is hidden on phones after a search)
   const [large, setLarge] = useState(false);
+  const openLarge = () => {
+    track('open_lake_map', { lake_id: lakeId });
+    setLarge(true);
+  };
   const photo = LAKE_PHOTOS[lakeId];
+  useReliefFailure(key ? lakeId : undefined);
 
   // The 3D scene is created only while the panel is on the page, and rests while the larger view is open.
   useEffect(() => {
@@ -67,7 +74,7 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
             )}
             <button
               type="button"
-              onClick={() => setLarge(true)}
+              onClick={openLarge}
               aria-label={t.openLargerMap(lakeName)}
               className="absolute inset-0 cursor-pointer border-0 bg-transparent p-0"
             />
@@ -101,7 +108,7 @@ export function LakeMapPanel({ lakeId, lakeName, className = '' }: { lakeId: str
             {key && (
               <button
                 type="button"
-                onClick={() => setLarge(true)}
+                onClick={openLarge}
                 className="flex shrink-0 cursor-pointer items-center gap-1.5 border-0 bg-transparent p-0 font-display text-[13px] font-medium text-alpine-sky"
               >
                 <Expand className="h-4 w-4" aria-hidden="true" />

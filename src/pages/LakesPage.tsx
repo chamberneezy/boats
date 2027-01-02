@@ -4,6 +4,7 @@
 // guide (no local name or region; the name follows the page's language, src/i18n/i18n.ts). A
 // card opens the guide, never the search: the guide has the ways into the search.
 import { Link } from 'react-router';
+import { usePageView } from '../analytics/usePageView';
 import { guideForLake } from '../guides/guides';
 import { FALLBACK_LANG, lakeNameIn, pagePathIn, stringsFor, toArrow, uiLangOf, type Lang } from '../i18n/i18n';
 import { PLANNER_TEXT } from '../i18n/plannerText';
@@ -60,6 +61,7 @@ function LakeCard({ lakeId, large, lang }: { lakeId: string; large: boolean; lan
 export function LakesPage({ lang = 'en' }: { lang?: Lang }) {
   const t = stringsFor(lang);
   useDocumentTitle(t.lakesTitle);
+  usePageView('lakes');
   useMetaDescription(t.lakesDescription);
 
   return (

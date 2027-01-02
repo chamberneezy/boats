@@ -6,6 +6,8 @@ import { guideRouteIn, lakePageRouteIn, lakesPathIn, LANGS, pagePathIn, UI_LANGS
 import { useUi } from '../i18n/useUi';
 import { ACCOUNT_PATH, searchPath } from '../routes';
 import { MenuButton } from './Menu';
+import type { EventMap } from '../analytics/events';
+import { track } from '../analytics/track';
 import { HOME_IS_COMING_SOON, homePathFor, isHomePath, pageLang } from '../siteHome';
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}logo-mark.svg`;
@@ -73,6 +75,9 @@ function SiteBar({ section }: { section: Section }) {
     else navigate(searchTo);
   }
 
+  // A link in the bar: counted (`select_link`, ui_location `header`).
+  const count = (cta: EventMap['select_link']['cta_id']) => () => track('select_link', { cta_id: cta, ui_location: 'header' });
+
   const linkClass = (active: boolean) =>
     `font-display text-[15px] font-medium no-underline transition-colors ${active ? 'text-chalk' : 'text-alpine-sky hover:text-chalk'}`;
 
@@ -94,7 +99,7 @@ function SiteBar({ section }: { section: Section }) {
               <Back className="h-6 w-6 rtl:-scale-x-100" />
             </button>
           )}
-          <Link to={homePathFor(lang)} className="flex items-center gap-2.5 text-chalk no-underline">
+          <Link to={homePathFor(lang)} onClick={count(HOME_IS_COMING_SOON ? 'nav_lakes' : 'nav_home')} className="flex items-center gap-2.5 text-chalk no-underline">
             <img src={LOGO_SRC} alt="" className="h-7 w-7 rounded-md" />
             <span className="font-display text-lg font-medium leading-6 text-inherit">Lacus</span>
           </Link>
@@ -103,17 +108,17 @@ function SiteBar({ section }: { section: Section }) {
         <div className="flex items-center gap-4">
           <nav className="hidden gap-6 md:flex" aria-label={t.mainNav}>
             {!HOME_IS_COMING_SOON && (
-              <Link to={homePathFor(lang)} className={linkClass(false)}>
+              <Link to={homePathFor(lang)} onClick={count('nav_home')} className={linkClass(false)}>
                 {t.navHome}
               </Link>
             )}
-            <Link to={searchTo} aria-current={section === 'search' || section === 'trip' ? 'page' : undefined} className={linkClass(section === 'search' || section === 'trip')}>
+            <Link to={searchTo} onClick={count('nav_search')} aria-current={section === 'search' || section === 'trip' ? 'page' : undefined} className={linkClass(section === 'search' || section === 'trip')}>
               {t.navSearch}
             </Link>
-            <Link to={lakesPathIn(lang)} aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
+            <Link to={lakesPathIn(lang)} onClick={count('nav_lakes')} aria-current={section === 'lakes' ? 'page' : undefined} className={linkClass(section === 'lakes')}>
               {t.navLakes}
             </Link>
-            <Link to={pagePathIn('schedules', uiLangOf(lang))} aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>
+            <Link to={pagePathIn('schedules', uiLangOf(lang))} onClick={count('nav_timetables')} aria-current={section === 'schedules' ? 'page' : undefined} className={linkClass(section === 'schedules')}>
               {t.navTimetables}
             </Link>
           </nav>

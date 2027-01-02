@@ -67,6 +67,11 @@ const THEMES: [RegExp, string][] = [
 ];
 const LAKES_WITH_PHOTOS = new Set(CRUISE_LAKES.map((lake) => lake.id));
 
+/** The cruise's theme by the operator's title (analytics' `cruise_theme`), or 'none'. */
+export function cruiseThemeOf(title: string): string {
+  return THEMES.find(([pattern]) => pattern.test(title))?.[1].replace(/^theme-/, '') ?? 'none';
+}
+
 function photoFor(lakeId: string, title: string, departSec: number): string {
   const theme = THEMES.find(([pattern]) => pattern.test(title));
   if (theme) return homePhoto(theme[1]);
