@@ -2,7 +2,7 @@
  "operators": {
   "bsg": {
    "source": "https://www.bielersee.ch/events",
-   "fetchedAt": "2027-01-01T13:55:36.901Z",
+   "fetchedAt": "2027-01-02T12:36:01.669Z",
    "cruises": [
     {
      "id": "bsg:1-august-fahrt",
@@ -1604,7 +1604,7 @@
   },
   "lnm": {
    "source": "https://www.lnm.ch/Nos-croisieres",
-   "fetchedAt": "2027-01-01T13:55:40.624Z",
+   "fetchedAt": "2027-01-02T12:36:05.635Z",
    "cruises": [
     {
      "id": "lnm:Croisiere-Saint-Valentin-Neuchatel",
@@ -1745,7 +1745,7 @@
   },
   "sgz": {
    "source": "https://www.zugersee-schifffahrt.ch/en/experiences/all-experiences-and-events/",
-   "fetchedAt": "2027-01-01T13:56:10.160Z",
+   "fetchedAt": "2027-01-02T12:36:39.146Z",
    "cruises": [
     {
      "id": "sgz:1-august-fahrt",
@@ -13273,7 +13273,7 @@
   },
   "vlines": {
    "source": "https://www.vorarlberg-lines.at/en/cruises",
-   "fetchedAt": "2027-01-01T13:57:05.873Z",
+   "fetchedAt": "2027-01-02T12:37:32.267Z",
    "cruises": [
     {
      "id": "vlines:46th-star-fleet-cruise-1",
@@ -15006,39 +15006,6 @@
      ]
     },
     {
-     "id": "vlines:new-years-brunch",
-     "url": "https://www.vorarlberg-lines.at/en/cruises/pleasure-cruises/new-years-brunch",
-     "title": {
-      "en": "New Year's Brunch"
-     },
-     "description": {
-      "en": "Start the New Year with a generous brunch. The tour takes you past the festival grounds, the Bregenz \"skyline\", the mouth of the Rhine, the island town of Lindau, the Kaiserstrand in Lochau and back to Bregenz."
-     },
-     "price": {
-      "amount": 65,
-      "currency": "EUR"
-     },
-     "departures": [
-      {
-       "date": "2027-01-01",
-       "from": "Bregenz",
-       "depart": "10:45",
-       "to": "Bregenz",
-       "arrive": "12:45",
-       "stops": [
-        {
-         "pier": "Bregenz",
-         "time": "10:45"
-        },
-        {
-         "pier": "Bregenz",
-         "time": "12:45"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "vlines:nicholas-ship-1",
      "url": "https://www.vorarlberg-lines.at/en/cruises/cruises/nicholas-ship-1",
      "title": {
@@ -15592,7 +15559,7 @@
   },
   "sgv": {
    "source": "https://webshop.lakelucerne.ch/en/",
-   "fetchedAt": "2027-01-01T13:58:05.858Z",
+   "fetchedAt": "2027-01-02T12:38:28.461Z",
    "cruises": [
     {
      "id": "sgv:craft-ship",
@@ -15797,39 +15764,6 @@
      ]
     },
     {
-     "id": "sgv:new-years-magic",
-     "url": "https://webshop.lakelucerne.ch/en/stories/new-years-magic",
-     "title": {
-      "en": "New Year’s Magic with Fireworks"
-     },
-     "description": {
-      "en": "New Year cruise on Lake Lucerne on January 1st with fireworks in Lucerne and Swiss macaroni on board. Book your boat experience now."
-     },
-     "price": {
-      "amount": 84,
-      "currency": "CHF"
-     },
-     "departures": [
-      {
-       "date": "2027-01-01",
-       "from": "Luzern",
-       "depart": "18:00",
-       "to": "Luzern",
-       "arrive": "20:45",
-       "stops": [
-        {
-         "pier": "Luzern",
-         "time": "18:00"
-        },
-        {
-         "pier": "Luzern",
-         "time": "20:45"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "sgv:swiss-folk-music-boat",
      "url": "https://webshop.lakelucerne.ch/en/stories/swiss-folk-music-boat",
      "title": {
@@ -16018,7 +15952,7 @@
   },
   "sbs": {
    "source": "https://www.bodensee-schiffe.ch/erlebnisfahrten/",
-   "fetchedAt": "2027-01-01T13:58:24.449Z",
+   "fetchedAt": "2027-01-02T12:38:46.965Z",
    "cruises": [
     {
      "id": "sbs:burger",
@@ -16390,7 +16324,7 @@
   },
   "bls": {
    "source": "https://www.bls-schiff.ch/de/schiffserlebnisse",
-   "fetchedAt": "2027-01-01T13:58:58.096Z",
+   "fetchedAt": "2027-01-02T12:39:20.569Z",
    "cruises": [
     {
      "id": "bls:1-august-auf-dem-brienzersee",
